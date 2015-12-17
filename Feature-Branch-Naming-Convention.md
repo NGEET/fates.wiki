@@ -6,4 +6,4 @@ Branch naming will be similar to those used on the ACME project.
 
 Example, user rgknox wants to create a branch to implement the addition of new output variables that have special size-structured dimension.  The branch would be called:
 
-`_rgknox/IO/sizestructuredoutput_`
+`rgknox/IO/sizestructuredoutput`
