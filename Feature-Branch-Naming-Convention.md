@@ -1,6 +1,6 @@
 Branch naming will be similar to those used on the ACME project.
 
-"<gitusername>/<component>/<description>"
+`<gitusername>/<component>/<description>`
 
 
 
