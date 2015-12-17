@@ -6,12 +6,11 @@ We follow the commit protocol imposed by the CIME development team.  See:
 Commits **MUST** use the following template (that we stole from CIME):
 
 
-`[ 50 character, one line summary ]`
-``
-`[ Description of the changes in this commit. It should be enough
+`[ 50 character, one line summary ]
+[ Description of the changes in this commit. It should be enough
 information for someone not following this development to understand. 
 Lines should be wrapped at about 72 characters. ]`
-``
+
 `Test suite: `
 `Test baseline: `
 `Test namelist changes: `
