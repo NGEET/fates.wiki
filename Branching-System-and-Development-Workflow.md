@@ -2,7 +2,7 @@ Code development workflow on this project borrows from PETSc project philosophy 
 
 [https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  ](https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  )
 
-# Some key points:
+## Some key points:
 
 The central repository contains 3+ core branches, and numerous **feature** branches.  
 * **Master** is the continuously tested, stable version of the code that is updated by new features when they become vetted and available.  
