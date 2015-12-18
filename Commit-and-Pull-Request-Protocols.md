@@ -2,6 +2,7 @@ We follow the commit protocol imposed by the CIME development team.  See:
 
 [https://github.com/CESM-Development/cime/wiki/CIME-Git-Workflow](https://github.com/CESM-Development/cime/wiki/CIME-Git-Workflow)
 
+
 ### Commit Template
 
 Commits **MUST** use the following template (that we stole from CIME):
@@ -24,6 +25,7 @@ Commits **MUST** use the following template (that we stole from CIME):
 >Code review: [Names]
 
 
+
 ### Configure Automatic Use of the Template
 
 You can configure git to use this template automatically.  First, save the above text to a template on the machine where you commit: `~/.cime-commit-template.txt`
@@ -38,6 +40,7 @@ Option 2: If you want to use this project with only one project
 * `cd /path/to/sandbox`
 
 * `git config commit.template $HOME/.cime-commit-template.txt`
+
 
 
 ### Configure a Default Editor
