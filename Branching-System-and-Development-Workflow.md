@@ -20,7 +20,7 @@ The central repository contains 3+ core branches, and numerous **feature** branc
 
 * A developer creates a new branch in the code based off of "master" that will contain a specific feature or requested bug fix to be added to the code ([naming convention here](https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention)).
 * The developer completes their changes
-* The developer tests their changes (protocol here)
+* The developer tests their changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols))
 * If satisfied with test results, the developer "commits" changes (protocol here)
 * The developer issues a pull request to merge their feature branch into the “master”
 * The code administrators assign an integrator/administrator to merge this feature branch into “next” where nightly tests are run (protocol here).
