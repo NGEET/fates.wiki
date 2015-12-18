@@ -9,7 +9,7 @@ UNDER CONSTRUCTION
 
 ### NGT-ED Recommended Coding Practices
 
-* No hard-coded values, even constants, parameters, etc
+* No hard-coded values.  Bad:  `aream2 = areaha*10000`,  good: 'aream2 = areaha*ha_to_m2'
 * Constants should be given a defined type, label and "parameter" designation. E.g.: `integer,parameter :: constantfoo`
 
 UNDER CONSTRUCTION
