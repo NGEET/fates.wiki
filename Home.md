@@ -5,6 +5,11 @@ Core model code is primarily written using modern Fortran (90+)
 Scripting involved in testing, automation and generation of run-time environments may include Perl, Bash, Csh, Python, and perhaps others
 
 
+***
+
+References:
+
+
 Moorcroft et a l. 2001. Ecological Monographs, 74:557-586.
 
 Hurtt et al. 2002. PNAS, 99:1389-1394.
