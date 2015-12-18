@@ -35,7 +35,7 @@ Option 1: Issue the following onetime setup for all repos you use on this machin
 * `git config --global commit.template $HOME/.cime-commit-template.txt`
 
 
-Option 2: If you want to use this project with only one project
+Option 2: If you want to use this template with only one project (ie NGT-ED)
 
 * `cd /path/to/sandbox`
 
