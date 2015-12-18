@@ -3,11 +3,13 @@ Code development has style considerations.  Should you capitalize variables.. or
 
 ### NGT-ED Style Guide
 
-Our style will be consistent with the style adopted by the ACME project.  UNDER CONSTRUCTION
+Our style will be consistent with the style adopted by the ACME project.  
+
+UNDER CONSTRUCTION
 
 ### NGT-ED Recommended Coding Practices
 
 * No hard-coded values, even constants, parameters, etc
 * Constants should be given a defined type, label and "parameter" designation. E.g.: `integer,parameter :: constantfoo`
 
-'<MORE TO COME>'
+UNDER CONSTRUCTION
