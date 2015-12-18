@@ -18,7 +18,7 @@ The central repository contains 3+ core branches, and numerous **feature** branc
 
 ###  Process:
 
-* A developer has committed changes and supposedly tested these changes on their feature branch (how these branches are named explained later). The developer has used the proper commit message format while making their commits.
+* A developer has committed changes and supposedly tested these changes on their feature branch ([naming convention here](https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention)). The developer has used the proper commit message format while making their commits.
 * The developer issues a pull request to merge their feature branch into the “master”
 * The code administrators assign an integrator/administrator to merge this feature branch into “next” where nightly tests are run.
 * If all nightly tests pass, the integrators apply and accept the original pull request and merge the feature branch into “master”
