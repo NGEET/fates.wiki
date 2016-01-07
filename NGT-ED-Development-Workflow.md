@@ -26,7 +26,7 @@ The central repository contains 3+ core branches, and numerous **feature** branc
 * If satisfied with test results, the developer "commits" changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
 * The developer issues a pull request to merge their feature branch into the “master”
 * The code administrators assign an integrator/administrator to merge this feature branch into “next” where nightly tests are run ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols)).
-* If all nightly tests pass, the integrators apply and accept the original pull request and merge the feature branch into “master”
+* If all nightly tests pass, the integrators have the option to apply and accept the original pull request and merge the feature branch into “master”.  The administrators may also hold on merging features into master if they want to test the merging-in of multiple feature branches that were made (in parallel) into next.
 
 ***
 
