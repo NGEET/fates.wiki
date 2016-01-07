@@ -1,4 +1,6 @@
-Code development workflow on this project borrows from PETSc project philosophy and ultimately the linux kernel development workflows, ie the master/next system.  See: 
+Code development workflow on this project follows methods suggested in gitworkflows, this is the method used by PETSc, ACME and the linux kernel development, ie the master/next system.  See: 
+
+[https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html](https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html)
 
 [https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  ](https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  )
 
@@ -11,8 +13,8 @@ Code development workflow on this project borrows from PETSc project philosophy 
 The central repository contains 3+ core branches, and numerous **feature** branches.  
 * **Master** is the continuously tested, stable version of the code that is updated by new features when they become vetted and available.  
 * **Feature** branches are created by developers who wish to contribute, a feature branch is supposed to encapsulate the changes associated with a targeted development concept.
-* **Next** is based off of master and is used by the repository administrators to test merges of feature branches into master.  
-* **Maintenance** branches are selected versions of master which have been deemed as stable release points for “production style” use of the code, they also benefit from bug-fixes which may then be applied to the master branch. 
+* **Next** is based off of master and is used by the repository administrators to test merges of feature branches into master.  Both next and master benefit from automatic and continuous testing.
+* **Maintenance** branches are stable versions of the code reserved for “production style” use of the code.  Maintenance will be cloned from a special version of master that proves stable.  Maintenance will also benefit from bug fixes. 
 
 ***
 
