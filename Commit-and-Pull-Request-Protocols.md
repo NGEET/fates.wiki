@@ -13,16 +13,17 @@ Commits **MUST** use the following template (that we stole from CIME):
       information for someone not following this development to understand. 
       Lines should be wrapped at about 72 characters. ]
     
-    Test suite:
-    Test baseline:
-    Test namelist changes:
-    Test status: [bit for bit, roundoff, climate changing]
-    
     Fixes: [NGT-ED Github issue #]
     
     User interface changes?: [Yes (describe what changes), No]
-    
+
     Code review: [Names]
+    
+    Test suite: [suite name, machine, compilers]
+    Test baseline:
+    Test namelist changes:
+    Test answer changes: [bit for bit, roundoff, climate changing]
+    Test summary:
 
 
 
