@@ -24,20 +24,19 @@ The central repository contains 3+ core branches, and numerous **feature** branc
 * The developer completes their changes
 * The developer tests their changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols))
 * If satisfied with test results, the developer "commits" changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
-* The developer issues a pull request to merge their feature branch into the “master”*
+* The developer issues a pull request to merge their feature branch into the “master” (see next section for more info)
 * The code administrators assign an integrator/administrator to merge this feature branch into “next” where nightly tests are run ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols)).
 * If all nightly tests pass, the integrators have the option to apply and accept the original pull request and merge the feature branch into “master”.  The administrators may also hold on merging features into master if they want to test the merging-in of multiple feature branches that were made (in parallel) into next.
 
 ***
 
-### Collaboration and Pushing Commits
+### Fork-and-Pull System:
 
-The NGEET ed-clm project uses a "fork-and-pull" system.  Meaning, developers are expected to push their changes to their own personal forks of the ed-clm repository.  The uses forks will be the server-side location from which they can collaborate with team-mates, and allow others push/pull access to their feature branch.
+The NGEET ed-clm project uses a "fork-and-pull" system.  Meaning, developers are expected to keep their feature branches synced with their own personal forks of the ed-clm repository.  The users' forks will be the server-side location from which they can collaborate with team-mates, and allow others push/pull access to their feature branch.
 
 Pull requests to the central ed-clm repository "NGEET/ed-clm", should be issued from one of these forked repositories.
 
 For more on how to fork and what forks are, see: https://help.github.com/articles/fork-a-repo/
-
 
 
 ### Expanded Descriptions
