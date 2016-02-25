@@ -17,7 +17,7 @@ In this, the link was generated from the 'code' tab on the git browser of my loc
 
 7. **Make yourself a branch** on which to change things you might care about. For example. _git checkout -b rosie/newbranchname_ would make that happen. 'rosie' is a coding convention so that we know whose branch it is. 
 
-8. **Edit code** Change stuff in the branch. Whatever you want to do. Start with something small and easy as a proof of concept. Ideally test it. 
+8. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
 9. **Look at what you did**. Use _git diff_
 
