@@ -1,4 +1,4 @@
-## Rosie Fisher. 24 Feb 2016. 
+ Rosie Fisher. 24 Feb 2016. 
 
 Ben A just explained to me the process for basic use of GIT for modification of the NGEE-T model code. I was going to write these notes up for myself but figured they might be of more use here.  This (partially) assumes that you already know how to navigate around CESM/ACME on svn.
 
@@ -19,7 +19,7 @@ In this, the link was generated from the 'code' tab on the git browser of my loc
 
 8. **Edit code** Change stuff in the branch. Whatever you want to do. Start with something small and easy as a proof of concept. Ideally test it. 
 
-9. **Look at what you did**. Use git diff
+9. **Look at what you did**. Use _git diff_
 
 10. **'Stage' your changes**. This has no analogue in svn. These are changes you will commit to the branch, the need to be put in this staging area one file at a time, before that can happen. Like a big 'are you sure?' button.  This works using _git add components/clm/src/dir/file.F90_ where dir/file are the directory and filename you modified.  
 
