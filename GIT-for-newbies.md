@@ -6,16 +6,16 @@ Ben A just explained to me the process for basic use of GIT for modification of 
 
 2. Go to https://github.com/NGEET/ed-clm. This is the **REFERENCE REPOSITORY.** 
 
-3. **Fork the repository** using the 'fork' button in the top left. This will create your own mirror/sandbox of the reference repository, for you to do with what you please. 
+3. **Fork the repository** using the 'fork' button in the top right. This will create your own mirror/sandbox of the reference repository, for you to do with what you please. 
 
 4. **Go to a terminal.** Ideally one on which you are already set up to run CESM/ACME, such that the code will work and all of the needed libraries will be there.  
 
-5. **Clone the repository.** The command I used was : _git clone git@github.com:rosiealice/ed-clm.git ed-clm-0_
-In this, the link was generated from the 'code' tab on the git browser of my local sandbox. There is a tab which says "HTTPS". The dropdown menu can change this to 'SSH'. I had to add my ssh key to github (found in .ssh/is_rsa.pub on yellowstone) and use SSH to make this work (in settings/ssh). This is probably a user specific issue. 
+5. **Clone the repository** onto your server. The command I used was : _git clone git@github.com:rosiealice/ed-clm.git ed-clm-0_
+In this, the link was generated from the 'code' tab on the git browser of my local sandbox. There is a tab which says "HTTPS". The dropdown menu can change this to 'SSH'. I had to add my ssh key to github (found in .ssh/is_rsa.pub on yellowstone) and use SSH to make this work (in settings/ssh). This is probably a user specific issue. Ask for help if you get stuck. 
 
 6. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
 
-7. **Make yourself a branch** on which to change things you might care about. For example. _git checkout -b rosie/newbranchname_ would make that happen. 'rosie' is a coding convention so that we know whose branch it is. 
+7. **Make yourself a branch** on which to change things you might care about. For example. _git checkout -b rosie/newbranchname_ would make that happen. 'rosie' is a coding convention so that we know whose branch it is. Look at your new branch, and all the others, with _git status_
 
 8. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
