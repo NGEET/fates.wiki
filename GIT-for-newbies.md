@@ -16,6 +16,7 @@ In this, the link was generated from the 'code' tab on the git browser of my loc
 6. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
 
 7. **Make yourself a branch** on which to change things you might care about. For example. _git checkout -b rosie/newbranchname_ would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with _git status_
+Use _git branch -v -a_ to look at the list of all available branches. 
 
 8. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
