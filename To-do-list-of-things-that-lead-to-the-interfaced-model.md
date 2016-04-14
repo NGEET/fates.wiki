@@ -23,8 +23,8 @@
    2. Soil moisture sink into ED vegetation
    3. Soil biogeochemistry C source into BGC/CN routines
 9. I/O infrastructure to handoff through the interface and read and write to netcdf
-   a. history data 
-   b. restart data
-   c. parameter data and split off ED parameter file from current CLM/ALM parameter file
-   d. add new dimensions that ED requires (e.g. size/PFT dimension scpf, add ability for age class dimension)
+   1. history data 
+   2. restart data
+   3. parameter data and split off ED parameter file from current CLM/ALM parameter file
+   4. add new dimensions that ED requires (e.g. size/PFT dimension scpf, add ability for age class dimension)
 10. Repository linking infrastructure for directly pulling from NGT repo when building CESM/ACME with ED enabled
