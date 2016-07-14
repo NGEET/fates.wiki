@@ -73,3 +73,5 @@ Merge the local master code into your local branch. `git merge master`
 
 * pull a specific commit into a new local branch:
   * `git checkout -b tag_abcd123 abcd123`
+
+* a thing that's useful is to tag the git hash as part of a casename when running a simulation to keep track of what code you used.  you can do this, e.g., in a bash script, by outputting the git log command and feeding it into a variable: `git log -n 1 --format=%h`
