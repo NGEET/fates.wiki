@@ -70,3 +70,6 @@ Merge the local master code into your local branch. `git merge master`
   * bring the new changes from master onto that branch: `git merge master`
   * check to make sure you are where you think you are: `git log` and `git branch`
   * to push the changes back to that branch on the origin: `git push origin test_branch`
+
+* pull a specific commit into a new local branch:
+  * `git checkout -b tag_abcd123 abcd123`
