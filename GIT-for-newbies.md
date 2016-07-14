@@ -54,7 +54,7 @@ Merge the local master code into your local branch. `git merge master`
 * see what remote repos you have locally
   * `git remote -v`
 
-* check out a specific branch from an e specific external repo into a local repo
+* check out a specific branch from a specific external repo into a new local repo
   * `git checkout -b rgknox-bcs rgknox_repo/rgknox-bcs` where _rgknox-bcs_ is the branch on the _rgknox_repo_ repository
 
 * lets say you have a modified branch on your repository and want to merge it up to the head of the master:
