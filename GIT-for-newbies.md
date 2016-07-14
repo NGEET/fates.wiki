@@ -46,7 +46,7 @@ Merge the local master code into your local branch. `git merge master`
 
 * add another remote repository to your cloned repository (e.g. for pulling from a branch on someone else's repository); here using rgknox as the remote repository:
   * if using https: `git remote add rgknox_repo https://github.com/rgknox/ed-clm.git`
-  * or if using ssh:  `git remote add rgknox_repo hgit@github.com:rgknox/ed-clm.git`
+  * or if using ssh:  `git remote add rgknox_repo git@github.com:rgknox/ed-clm.git`
 
 * fetch the contents of that remote repository into your local repository:
   * `git fetch rgknox_repo`
