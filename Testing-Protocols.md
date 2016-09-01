@@ -4,8 +4,10 @@ UNDER CONSTRUCTION
 
 `<Manual on how to perform testing>`
 
-Running the test suite:
+The following test suites must be run prior to submitting a pull request to have code accepted into the ed-clm master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
+Running the test suite:
+```SH
     cd cime/scripts
     ./create_test -xml_category ed \
         -mach ${MACHINE} -compiler ${COMPILER} \
@@ -14,8 +16,32 @@ Running the test suite:
         -testroot ${TESTROOT} \
         -testid ${TESTID}
 
+    ./create_test -xml_category clm_short_45 \
+        -mach ${MACHINE} -compiler ${COMPILER} \
+        -xml_mach yellowstone -xml_compiler intel \
+        -compare ${BASELINE} \
+        -testroot ${TESTROOT} \
+        -testid ${TESTID}
+
+    ./create_test -xml_category clm_short_50 \
+        -mach ${MACHINE} -compiler ${COMPILER} \
+        -xml_mach yellowstone -xml_compiler intel \
+        -compare ${BASELINE} \
+        -testroot ${TESTROOT} \
+        -testid ${TESTID}
+```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user.
+
+**NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
+
+The **ed** test suite is the most comprehensive set of tests for ed/fates. The **clm** tests are to ensure that we are not changing the answers of the upstream host model. They must be bit for bit with a baseline generated from the host trunk. If you have changes that need to change the behavior of the host, they must be:
+
+1. submitted independently to the host development team for review
+
+1. included in an `if (use_ed)` block until accepted into the host
+
+
 
 ### Testing Protocols for SE's
 
-UNDER CONSTRUCTION
+Same as for scientists. While scientists only need to run tests on their production machine with one compiler, SE's should run the test suite with all supported compilers, currently gnu, intel, nag and pgi.
