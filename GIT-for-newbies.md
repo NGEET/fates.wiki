@@ -10,7 +10,7 @@ Ben A just explained to me the process for basic use of GIT for modification of 
 
 4. **Go to a terminal.** Ideally one on which you are already set up to run CESM/ACME, such that the code will work and all of the needed libraries will be there.  
 
-5.**Confirm you have an SSH key.** In your user profile on GitHub open settings. In Settings open 'SSH and GPG keys'. If you do not have an SSH key, follow the links to generate and add an SSH key in your terminal where you will run the code. (This should be the same as the location for step 4. My key was on Yellowstone.) Then add the SSH key to your GitHub account using the instructions in the link at the bottom of the page "Adding a new SSH key to your GitHub account" Ask for help if you get stuck. 
+5. **Confirm you have an SSH key.** In your user profile on GitHub open settings. In Settings open 'SSH and GPG keys'. If you do not have an SSH key, follow the links to generate and add an SSH key in your terminal where you will run the code. (This should be the same as the location for step 4. My key was on Yellowstone.) Then add the SSH key to your GitHub account using the instructions in the link at the bottom of the page "Adding a new SSH key to your GitHub account" Ask for help if you get stuck.
 
 6. **Clone the repository** onto your server. The command I used was : `git clone git@github.com:rosiealice/ed-clm.git ed-clm-0`
 
