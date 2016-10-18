@@ -10,27 +10,28 @@ Ben A just explained to me the process for basic use of GIT for modification of 
 
 4. **Go to a terminal.** Ideally one on which you are already set up to run CESM/ACME, such that the code will work and all of the needed libraries will be there.  
 
-5. **Clone the repository** onto your server. The command I used was : `git clone git@github.com:rosiealice/ed-clm.git ed-clm-0`
-In this, the link was generated from the 'code' tab on the git browser of my local sandbox. There is a tab which says "HTTPS". The dropdown menu can change this to 'SSH'. I had to add my ssh key to github (found in .ssh/is_rsa.pub on yellowstone) and use SSH to make this work (in settings/ssh). This is probably a user specific issue. Ask for help if you get stuck. 
+5.**Confirm you have an SSH key.** In your user profile on GitHub open settings. In Settings open 'SSH and GPG keys'. If you do not have an SSH key, follow the links to generate and add an SSH key in your terminal where you will run the code. (This should be the same as the location for step 4. My key was on Yellowstone.) Then add the SSH key to your GitHub account using the instructions in the link at the bottom of the page "Adding a new SSH key to your GitHub account" Ask for help if you get stuck. 
 
-6. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
+6. **Clone the repository** onto your server. The command I used was : `git clone git@github.com:rosiealice/ed-clm.git ed-clm-0`
 
-7. **Make yourself a branch** on which to change things you might care about. For example. `git checkout -b rosie/newbranchname` would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with `git status`
+7. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
+
+8. **Make yourself a branch** on which to change things you might care about. For example. `git checkout -b rosie/newbranchname` would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with `git status`
 Use `git branch -v -a` to look at the list of all available branches. 
 
-8. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
+9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
-9. **Look at what you did**. Use `git diff`
+10. **Look at what you did**. Use `git diff`
 
-10. **'Stage' your changes**. This has no analogue in svn. These are changes you will commit to the branch, the need to be put in this staging area one file at a time, before that can happen. Like a big 'are you sure?' button.  This works using `git add components/clm/src/dir/file.F90` where dir/file are the directory and filename you modified.  
+11. **'Stage' your changes**. This has no analogue in svn. These are changes you will commit to the branch, the need to be put in this staging area one file at a time, before that can happen. Like a big 'are you sure?' button.  This works using `git add components/clm/src/dir/file.F90` where dir/file are the directory and filename you modified.  
 
-11. **Look at what you did**. Use `git diff --staged` to see code mods or `git status` to see the files you changed and staged. 
+12. **Look at what you did**. Use `git diff --staged` to see code mods or `git status` to see the files you changed and staged. 
 
-12. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 
+13. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 
 
-13.  **Look at what you did**. Use `git log` to show what you did. `git log -1` (or 2,3) shows the last 1,2,3, commits. 
+14.  **Look at what you did**. Use `git log` to show what you did. `git log -1` (or 2,3) shows the last 1,2,3, commits. 
 
-14. **Push your local branch into your github repository**.  Use `git push origin rosie/newbranchname` where 'origin' directs it to _your_ repository, not the main one, and of course, rosie/newbranchname should be changed to the appropriate path. 
+15. **Push your local branch into your github repository**.  Use `git push origin rosie/newbranchname` where 'origin' directs it to _your_ repository, not the main one, and of course, rosie/newbranchname should be changed to the appropriate path. 
 
 15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET-main git@github.com:NGEET/ed-clm.git` .
 
