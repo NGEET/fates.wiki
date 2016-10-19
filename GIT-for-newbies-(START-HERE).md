@@ -1,6 +1,6 @@
- Rosie Fisher. 24 Feb 2016. 
+Rosie Fisher. 24 Feb 2016. 
 
-Ben A just explained to me the process for basic use of GIT for modification of the NGEE-T model code. I was going to write these notes up for myself but figured they might be of more use here.  This (partially) assumes that you already know how to navigate around CESM/ACME on svn.
+This document explains the process for basic use of GIT for modification of the NGEE-T model code, starting from checking out the code, through creating a branch, modifying it, and committing changes.  It should hopefully assume no prior github knowledge. 
 
 1. **Log in to github.com** (in browser, not terminal).  I am already added to the NGEET repository, but if you aren't then that needs to happen first. Email rgknox@lbl.gov to ask permission. 
 
@@ -24,7 +24,8 @@ https://github.com/NGEET/ed-clm/wiki/NGT-ED-Development-Workflow
 
 9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. Use the NGEE style guide to avoid making embarrassing mistakes:
 https://github.com/NGEET/ed-clm/wiki/Coding-Practices-and-Style-Guide 
-**insert link to instructions for generic CIME case creation, submission, etc. here**
+Here is a presentation, on the 2016 CLM tutorial site, which includes basic workflow instructions on how to test your changes by creating cases using CIME (the scripting infrastructure used in CESM & ACME). 
+http://www.cesm.ucar.edu/events/tutorials/20160912-clm/2016CLMTutorial_day1-practical-lombardozzi.pdf
 
 10. **Look at what you did**. Use `git diff`
 
