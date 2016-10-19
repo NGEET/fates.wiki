@@ -30,7 +30,8 @@ Running the test suite:
         -testroot ${TESTROOT} \
         -testid ${TESTID}5
 ```
-where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.\
+where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
+
 set TESTROOT=testrootexample
 
 * TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
