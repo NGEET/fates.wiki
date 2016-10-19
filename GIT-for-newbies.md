@@ -27,7 +27,7 @@ Use `git branch -v -a` to look at the list of all available branches.
 
 12. **Look at what you did**. Use `git diff --staged` to see code mods or `git status` to see the files you changed and staged. 
 
-13. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 'git commit -m "text of message" will automatically add the description of the commit. This should only be use for small (a few lines of changes) commits. 
+13. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 'git commit -m "text of message" will automatically add the description of the commit. This should only be use for small (a few lines of changes) commits. See here for a more comprehensive description of proper message protocol. https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
 
 14.  **Look at what you did**. Use `git log` to show what you did. `git log -1` (or 2,3) shows the last 1,2,3, commits. 
 
