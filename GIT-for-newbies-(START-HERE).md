@@ -17,7 +17,10 @@ Ben A just explained to me the process for basic use of GIT for modification of 
 7. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
 
 8. **Make yourself a branch** on which to change things you might care about. For example. `git checkout -b rosie/newbranchname` would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with `git status`
-Use `git branch -v -a` to look at the list of all available branches.  Here is a note on branch naming https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention
+Use `git branch -v -a` to look at the list of all available branches.  
+Here is a note on branch naming https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention
+and here is a description of the NGEE branch development protocol 
+https://github.com/NGEET/ed-clm/wiki/NGT-ED-Development-Workflow
 
 9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
