@@ -43,9 +43,9 @@ Use `git branch -v -a` to look at the list of all available branches.  Here is a
 
 19. **Merge the local master code into your local branch**. `git merge master`
 
-20. **Test code** One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
+20. **Test code** One you've done this for a while and are confident with it, then you'll want to test your code to make sure you didn't break it, following these instructions. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
 
-21. **Submit pull request** Then you'll want to try and **submit a pull request** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
+21. **Submit pull request** Then you'll want to try and submit a pull request to get your changes back into the reference repository. https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
 
 ## Some other commands that are handy:
 
