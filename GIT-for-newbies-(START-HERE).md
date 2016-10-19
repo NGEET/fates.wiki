@@ -22,7 +22,8 @@ Here is a note on branch naming https://github.com/NGEET/ed-clm/wiki/Feature-Bra
 and here is a description of the NGEE branch development protocol 
 https://github.com/NGEET/ed-clm/wiki/NGT-ED-Development-Workflow
 
-9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
+9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. Use the NGEE style guide to avoid making embarrassing mistakes:
+https://github.com/NGEET/ed-clm/wiki/Coding-Practices-and-Style-Guide 
 
 10. **Look at what you did**. Use `git diff`
 
