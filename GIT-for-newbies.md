@@ -39,13 +39,13 @@ Use `git branch -v -a` to look at the list of all available branches.  Here is a
 
 17. **Checkout the code from the ref. repo.** into your local master `git pull NGEET_main master` 
 
-18. **Move to your branch**, e.g.  `git checkout rosie/newbranchname`
+18. **Move back to your branch**, e.g.  `git checkout rosie/newbranchname`
 
 19. **Merge the local master code into your local branch**. `git merge master`
 
-One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
+20. **Test code** One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
 
-Then you'll want to try and **submit a pull request** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
+21. **Submit pull request** Then you'll want to try and **submit a pull request** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
 
 ## Some other commands that are handy:
 
