@@ -45,7 +45,7 @@ Merge the local master code into your local branch. `git merge master`
 
 One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
 
-Then you'll want to try and ** submit a pull request ** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
+Then you'll want to try and **submit a pull request** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
 
 ## Some other commands that are handy:
 
