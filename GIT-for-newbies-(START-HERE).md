@@ -2,7 +2,7 @@
 
 Ben A just explained to me the process for basic use of GIT for modification of the NGEE-T model code. I was going to write these notes up for myself but figured they might be of more use here.  This (partially) assumes that you already know how to navigate around CESM/ACME on svn.
 
-1. **Log in to github.com** (in browser, not terminal).  I am already added to the NGEET repository, but if you aren't then that needs to happen first. 
+1. **Log in to github.com** (in browser, not terminal).  I am already added to the NGEET repository, but if you aren't then that needs to happen first. Email rgknox@lbl.gov to ask permission. 
 
 2. Go to https://github.com/NGEET/ed-clm. This is the **REFERENCE REPOSITORY.** 
 
