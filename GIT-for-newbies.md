@@ -35,13 +35,13 @@ Use `git branch -v -a` to look at the list of all available branches.  Here is a
 
 15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET-main git@github.com:NGEET/ed-clm.git` .
 
-Next, (if your branch isn't in the reference repo (which it won't be, yet)) change to your local 'master' branch: `git checkout master`. 
+16. **Update code to the new master** First, change to your local 'master' branch: `git checkout master`. 
 
-Then, checkout the code from the ref. repo. into your local master `git pull NGEET_main master` 
+17. **Checkout the code from the ref. repo.** into your local master `git pull NGEET_main master` 
 
-Move to your branch, e.g.  `git checkout rosie/newbranchname`
+18. **Move to your branch**, e.g.  `git checkout rosie/newbranchname`
 
-Merge the local master code into your local branch. `git merge master`
+19. **Merge the local master code into your local branch**. `git merge master`
 
 One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
 
