@@ -30,7 +30,14 @@ Running the test suite:
         -testroot ${TESTROOT} \
         -testid ${TESTID}5
 ```
-where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user.
+where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g. 
+set TESTROOT=testrootexample
+
+* TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
+* TESTID is a specific name for this set of tests (user defined - there is no wrong answer)
+* BASELINE is a path to a set of baseline simulations which are defined for each answer-changing commit to the main repository master. Numerous tests determine whether the code modifications have changed the answers relative to the most-recent baseline. On yellowstone, the baselines are stored here (/glade/p/cesm/cseg/ccsm_baselines/ed-clm-*) and have a name that corresponds to the master commit in question. **someone add instruction about how to figure out what that is** 
+* MACHINE is the computer on which you are working (yellowstone, lawrencium etc.) 
+* COMPILER is, well, the compiler you want to use.  gnu, intel, nag or pgi.
 
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
 
