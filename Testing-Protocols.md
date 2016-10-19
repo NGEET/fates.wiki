@@ -14,25 +14,29 @@ Running the test suite:
         -xml_mach ed -xml_compiler ed \
         -compare ${BASELINE} \
         -testroot ${TESTROOT} \
-        -testid ${TESTID}
+        -testid ${TESTID}e
 
     ./create_test -xml_category clm_short_45 \
         -mach ${MACHINE} -compiler ${COMPILER} \
         -xml_mach yellowstone -xml_compiler intel \
         -compare ${BASELINE} \
         -testroot ${TESTROOT} \
-        -testid ${TESTID}
+        -testid ${TESTID}4
 
     ./create_test -xml_category clm_short_50 \
         -mach ${MACHINE} -compiler ${COMPILER} \
         -xml_mach yellowstone -xml_compiler intel \
         -compare ${BASELINE} \
         -testroot ${TESTROOT} \
-        -testid ${TESTID}
+        -testid ${TESTID}5
 ```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user.
 
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
+
+**NOTE**: If you are putting all the tests into the same test root directory, then the testid's must be unique to ensure proper results. The simplest way to do this is add an 'e', '4', or '5' the the end of the id, indicating ed, clm45, or clm50.
+
+**NOTE** The test suite occasionally has file name length problems. To avoid these issues, keep the testid to about 10-12 characters.
 
 The **ed** test suite is the most comprehensive set of tests for ed/fates. The **clm** tests are to ensure that we are not changing the answers of the upstream host model. They must be bit for bit with a baseline generated from the host trunk. If you have changes that need to change the behavior of the host, they must be:
 
