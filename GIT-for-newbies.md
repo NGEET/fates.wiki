@@ -17,7 +17,7 @@ Ben A just explained to me the process for basic use of GIT for modification of 
 7. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
 
 8. **Make yourself a branch** on which to change things you might care about. For example. `git checkout -b rosie/newbranchname` would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with `git status`
-Use `git branch -v -a` to look at the list of all available branches. 
+Use `git branch -v -a` to look at the list of all available branches.  Here is a note on branch naming https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention
 
 9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. 
 
@@ -42,6 +42,10 @@ Then, checkout the code from the ref. repo. into your local master `git pull NGE
 Move to your branch, e.g.  `git checkout rosie/newbranchname`
 
 Merge the local master code into your local branch. `git merge master`
+
+One you've done this for a while and are confident with it, then you'll want to **test your code** to make sure you didn't break it. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
+
+Then you'll want to try and ** submit a pull request ** https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
 
 ## Some other commands that are handy:
 
