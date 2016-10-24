@@ -1,3 +1,5 @@
+# Call notes 2016-07-07
+
 Requirements for CESM2 incorporation:  
 * No answer-changing changes to scientifically-supported configurations on CLM svn trunk after Sept. 1
 * No code changes at all after either beginning or middle of November.
