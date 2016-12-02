@@ -39,9 +39,9 @@ http://www.cesm.ucar.edu/events/tutorials/20160912-clm/2016CLMTutorial_day1-prac
 
 15. **Push your local branch into your github repository**.  Use `git push origin rosie/newbranchname` where 'origin' directs it to _your_ repository, not the main one, and of course, rosie/newbranchname should be changed to the appropriate path. 
 
-15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET-main git@github.com:NGEET/ed-clm.git` .
+15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET-main git@github.com:NGEET/ed-clm.git` 
 
-16. **Update code to the new master** First, change to your local 'master' branch: `git checkout master`. 
+16. **Update code to the new master** First, change to your local 'master' branch: `git checkout master`  
 
 17. **Checkout the code from the ref. repo.** into your local master `git pull NGEET_main master` 
 
