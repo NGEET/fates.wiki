@@ -2,6 +2,7 @@
 
 The following test suites must be run prior to submitting a pull request to have code accepted into the ed-clm master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
+## Full test suite
 Running the test suite:
 ```SH
     cd cime/scripts
@@ -40,12 +41,24 @@ set TESTROOT=testrootexample
 
 * BASELINE_X is a path to a set of baseline simulations which are defined for each answer-changing commit to the main repository master. Numerous tests determine whether the code modifications have changed the answers relative to the most-recent baseline. ED and CLM will generally have different baselines. See *Determining your baseline below*.
 
-  * On yellowstone:
-    * baselines are stored in `/glade/p/cesm/cseg/ccsm_baselines/`
-    * ed baselines are in directories following the convention `ed-clm-HASHID` where the hash id corresponds to the master commit in question.
-    * clm baselines are stored according to the clm trunk tag naming convention, e.g. `clm4_5_12_r196`. 
-
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
+
+## Single tests
+
+The full test suite takes several hours to run and isn't usable for incremental, day to day development where quick, i.e. minutes, turn around is needed. For quick testing, you can run or two single tests that cover the code you are working in or a general case to ensure you aren't breaking things.
+
+```SH
+    cd cime/scripts
+    ./create_test -testname SMS_D_Ld5.f45_f45.ICLM45ED.${MACHINE}_${COMPILER}.clm-edTest -testid junk-dev -compare ${BASELINE_X}
+    cd SMS_D_Ld5.f45_f45.ICLM45ED.${MACHINE}_${COMPILER}.clm-edTest.C.junk-dev
+    ./case.test_build
+    ./case.submit
+    cat TestStatus
+    # did everything pass?
+
+```
+
+You can run other tests manually, for example to test the fire code, change the above test name to: `ERS_D_Ld5.f10_f10.ICLM45ED.yellowstone_intel.clm-edFire`.
 
 ## Determining your baselines
 
@@ -60,6 +73,12 @@ Look through the history for merge commits. One of the first two commit comment 
 * `update ed master to clm4_5_12_r195` the clm trunk is your clm baseline.
 
 NOTE: You do provide good commit messages when you commit code, right? The ability to provide good commit messages is why you should *not* use the '-m' option to commit.
+
+### Machine specific baselines
+* On yellowstone:
+    * baselines are stored in `/glade/p/cesm/cseg/ccsm_baselines/`
+    * ed baselines are in directories following the convention `ed-clm-HASHID` where the hash id corresponds to the master commit in question.
+    * clm baselines are stored according to the clm trunk tag naming convention, e.g. `clm4_5_12_r196`. 
 
 ## Modifications to the host
 
