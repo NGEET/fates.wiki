@@ -66,6 +66,9 @@ n.b. staging and committing can be combined with 'git commit -a -m "message"' wh
 * see what remote repos you have locally
   * `git remote -v`
 
+* to see what changes have happened in your branches. 
+  * git log --oneline origin/master..master
+
 * check out a specific branch from a specific external repo into a new local repo
   * `git checkout -b rgknox-bcs rgknox_repo/rgknox-bcs` where _rgknox-bcs_ is the branch on the _rgknox_repo_ repository
 
