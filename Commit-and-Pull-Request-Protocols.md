@@ -34,11 +34,11 @@ Please always include a testing block in your commit messages, especially if you
 
 ### Configure Automatic Use of the Template
 
-You can configure git to use this template automatically.  First, save the above text to a template on the machine where you commit: `~/.cime-commit-template.txt`
+You can configure git to use this template automatically.  First, save the above text to a template on the machine where you commit: `~/cime-commit-template.txt`
 
 Option 1: Issue the following onetime setup for all repos you use on this machine.  
 
-* `git config --global commit.template $HOME/.cime-commit-template.txt`
+* `git config --global commit.template $HOME/cime-commit-template.txt`
 
 
 Option 2: If you want to use this template with only one project (ie NGT-ED)
