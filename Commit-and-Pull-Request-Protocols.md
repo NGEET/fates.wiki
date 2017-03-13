@@ -45,7 +45,7 @@ Option 2: If you want to use this template with only one project (ie NGT-ED)
 
 * `cd /path/to/sandbox`
 
-* `git config commit.template $HOME/.cime-commit-template.txt`
+* `git config commit.template $HOME/cime-commit-template.txt`
 
 
 
