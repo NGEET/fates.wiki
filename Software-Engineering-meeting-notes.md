@@ -33,14 +33,19 @@ Pull these in before the split.
 One/two necessary before split - cleaning up glbo
 Have moratorium on new pull requests before split. 
 
-**CESM interface priorities (Ben)**
+**CESM interface priorities (Ben)**  
+-Merges FATES interface back into CLM svn repository  
 
--Merges FATES interface back into CLM svn repository
--Initiate code review of CLM branch (svn) with CLM-CMT
--Test within CLM etc. 
+-Initiate code review of CLM branch (svn) with CLM-CMT  
+
+-Test within CLM etc.  
+ 
 -Make FATES external for CLM. 
--Maybe iterate any required changes back into FATES repo. 
--Add FATES tests for 4.5 CLM. 
+  
+-Maybe iterate any required changes back into FATES repo.   
+
+-Add FATES tests for 4.5 CLM.   
+
 
 Have meeting at 11-12 on Fridays.  Charlie to send invite. 
 
