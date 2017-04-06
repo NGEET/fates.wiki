@@ -42,7 +42,7 @@ Post-September 1 changes
 * Test within CLM etc.  
 * Make FATES external for CLM.  
 * Maybe iterate any required changes back into FATES repo.   
-* Add FATES tests for 4.5 CLM.   
+* Add FATES test for aux-CLM. (to make sure CLM doesn't break the interface)
 
 **Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
