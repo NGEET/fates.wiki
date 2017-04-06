@@ -30,27 +30,28 @@ Post-September 1 changes
 
 **For splitting FATES repo**
 * Pull in  #202 and #207 before the split. 
-* One/two more PR's necessary before split - cleaning up issues
 * Have moratorium on new external pull requests before split. 
+* One/two more PR's necessary before split - cleaning up issues
 * Ben: replace use_ed with use_fates
 
-**CESM interface priorities (Ben)**  
+**Immediate CESM interface priorities (Ben)**  
 * Merges FATES interface back into CLM svn repository  
-* Initiate code review of CLM branch (svn) with CLM-CMT  
+* Ben to initiate code review of CLM branch (svn) with CLM-CMT  
+* Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
 * Test within CLM etc.  
 * Make FATES external for CLM.  
 * Maybe iterate any required changes back into FATES repo.   
 * Add FATES tests for 4.5 CLM.   
 
-
-**Next priorities for FATES**
+**Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
 
-**Next priorities for CESM (Rosie/Ben)**
-* Make CLM5 compset in CLM5 
-* Change testing to have a CLM5-FATES test. 
-Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
+**Other pre-release priorities for CESM (Rosie/Ben)**
+* Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
+* Make CLM5-FATES compset in CLM5. (Ben)
+* Test CLM5-FATES compset in CLM5. (rosie)
+* Change testing to have a CLM5-FATES test. (Ben) 
 
-**Next priorities for ACME (ryan)**
+**Priorities for ACME (Ryan)**
 * Pull out code from ACME
 * Link to Gautam interface. 
