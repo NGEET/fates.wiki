@@ -28,10 +28,11 @@ Post-September 1 changes
 Critical Path(s) 
 
 **For splitting FATES repo**
-Pull requests.  #202 and #207.  
-Pull these in before the split. 
-One/two necessary before split - cleaning up glbo
-Have moratorium on new pull requests before split. 
+* Pull requests.  #202 and #207.  
+* Pull these in before the split. 
+* One/two necessary before split - cleaning up issues
+* Have moratorium on new pull requests before split. 
+* Ben: replace use_ed with use_fates
 
 **CESM interface priorities (Ben)**  
 * Merges FATES interface back into CLM svn repository  
