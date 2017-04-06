@@ -34,6 +34,7 @@ One/two necessary before split - cleaning up glbo
 Have moratorium on new pull requests before split. 
 
 **CESM interface priorities (Ben)**
+
 -Merges FATES interface back into CLM svn repository
 -Initiate code review of CLM branch (svn) with CLM-CMT
 -Test within CLM etc. 
@@ -44,13 +45,16 @@ Have moratorium on new pull requests before split.
 Have meeting at 11-12 on Fridays.  Charlie to send invite. 
 
 **Next priorities for FATES**
+
 -Parameter management code (cdl/netcdf conversions)
 
 **Next priorities for CESM (Rosie/Ben)**
+
 -Make CLM5 compset in CLM5 
 -Change testing to have a CLM5-FATES test. 
 Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
 
 **Next priorities for ACME (ryan)**
+
 - Pull out code from ACME
 - Link to Gautam interface. 
