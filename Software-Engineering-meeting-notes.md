@@ -23,15 +23,15 @@ Post-September 1 changes
 
 
 
-# Call notes 06 Apr 2017 
+# # Call notes 06 Apr 2017 
 
-Critical Path(s) 
+## Critical Path(s) 
+**Have weekly meeting at 11-12 on Fridays.  Charlie to send invite. **
 
 **For splitting FATES repo**
-* Pull requests.  #202 and #207.  
-* Pull these in before the split. 
-* One/two necessary before split - cleaning up issues
-* Have moratorium on new pull requests before split. 
+* Pull in  #202 and #207 before the split. 
+* One/two more PR's necessary before split - cleaning up issues
+* Have moratorium on new external pull requests before split. 
 * Ben: replace use_ed with use_fates
 
 **CESM interface priorities (Ben)**  
@@ -42,8 +42,6 @@ Critical Path(s)
 * Maybe iterate any required changes back into FATES repo.   
 * Add FATES tests for 4.5 CLM.   
 
-
-Have meeting at 11-12 on Fridays.  Charlie to send invite. 
 
 **Next priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
