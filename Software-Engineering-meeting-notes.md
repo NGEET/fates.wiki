@@ -30,7 +30,7 @@ Post-September 1 changes
 
 **For splitting FATES repo**
 * Ben to update PR #202 with recent changes 
-* Pull in  #202 and #207 before the split. 
+* Ryan to pull in  #202 and #207 before the split. 
 * Have moratorium on new external pull requests before split. 
 * One/two more PR's necessary before split - cleaning up issues
 * Ben: replace use_ed with use_fates
