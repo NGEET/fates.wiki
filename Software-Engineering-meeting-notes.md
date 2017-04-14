@@ -41,7 +41,7 @@ Post-September 1 changes
 * Make FATES external for CLM.  
 * Maybe iterate any required changes back into FATES repo.   
 * Add FATES test for aux-CLM. (to make sure CLM doesn't break the interface)
-* Ben: replace use_ed with use_fates
+* Replace use_ed with use_fates
 
 **Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
