@@ -57,3 +57,10 @@ Post-September 1 changes
 **Priorities for ACME (Ryan)**
 * Pull out code from ACME
 * Link to Gautam interface. 
+
+# # Call notes 14 Apr 2017 
+
+- CESM code freeze 
+- merge conflicts with PHS balance checking
+- ED tests on Cheyenne
+- progress on critical path since last week. 
