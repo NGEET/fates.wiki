@@ -30,9 +30,9 @@ Post-September 1 changes
 
 **For splitting FATES repo**
 * Ben to update PR #202 with recent changes : in progress (04/14)
-* Ryan to pull in  #202 and #207 before the split. : in progress (04/14)
+* Ryan to pull in  #202 and #207 before the split. : #202 in progress, #207 DONE (04/14)
 * Have moratorium on new external pull requests before split.  : DONE
-* One/two more PR's necessary before split - cleaning up issues : in PR (04/14)
+* One/two more PR's necessary before split - cleaning up issues : in PR #211 (04/14)
 
 **Immediate CESM interface priorities (Ben)**  
 * Merge FATES interface back into CLM svn repository  
