@@ -63,5 +63,5 @@ Post-September 1 changes
 
 * CESM code freeze: May 17th hard code freeze.  
 * merge conflicts with PHS balance checking: new routines for computerwatermass. Plan for making these changes...
-* ED tests on Cheyenne
+* ED tests on Cheyenne; going to ignore until the repo split happens. 
 * progress on critical path since last week. 
