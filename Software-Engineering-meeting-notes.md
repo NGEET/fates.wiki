@@ -71,3 +71,4 @@ Post-September 1 changes
 * progress on critical path since last week.  (see above)
 * Ryan has been working on ACME interface. A mystery person has been 'improving' it.
 * Link to step-by-step for splitting: https://docs.google.com/document/d/1RqbeyyJbyTwR9QO-CrSU0wUKl_fcOqmUii7rTGT5kx8/edit
+* Moved next weeks meeting to thursday 20th 11MDT
