@@ -50,7 +50,7 @@ Post-September 1 changes
 **Other pre-release priorities for CESM (Rosie/Ben)**
 * Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
 * Make CLM5-FATES compset in CLM5. (Ben)
-* Test CLM5-FATES compset in CLM5. (rosie)
+* Test CLM5-FATES compset in CLM5. (rosie) 04/14 waiting for a sensibly integrated branch 
 * Change testing to have a CLM5-FATES test. (Ben) 
 
 **Priorities for ACME (Ryan)**
