@@ -33,7 +33,7 @@ Post-September 1 changes
 * Ryan to pull in  #202 and #207 before the split. 
 * Have moratorium on new external pull requests before split. 
 * One/two more PR's necessary before split - cleaning up issues
-* Ben: replace use_ed with use_fates
+
 
 **Immediate CESM interface priorities (Ben)**  
 * Merges FATES interface back into CLM svn repository  
@@ -43,6 +43,7 @@ Post-September 1 changes
 * Make FATES external for CLM.  
 * Maybe iterate any required changes back into FATES repo.   
 * Add FATES test for aux-CLM. (to make sure CLM doesn't break the interface)
+* Ben: replace use_ed with use_fates
 
 **Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
@@ -60,7 +61,7 @@ Post-September 1 changes
 
 # # Call notes 14 Apr 2017 
 
-- CESM code freeze: May 17th hard code freeze. 
+- CESM code freeze: May 17th hard code freeze.  
 - merge conflicts with PHS balance checking
 - ED tests on Cheyenne
 - progress on critical path since last week. 
