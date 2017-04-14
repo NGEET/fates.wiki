@@ -58,7 +58,7 @@ Post-September 1 changes
 * Link to Gautam interface. 
 
 **Other**
-* Have weekly meetings at 11MT 
+* Have weekly meetings at 11MT : 866-740-1260 , 4866724
 * Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
 
 
