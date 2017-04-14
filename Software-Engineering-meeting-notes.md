@@ -36,7 +36,7 @@ Post-September 1 changes
 
 
 **Immediate CESM interface priorities (Ben)**  
-* Merges FATES interface back into CLM svn repository  
+* Merge FATES interface back into CLM svn repository  
 * Ben to initiate code review of CLM branch (svn) with CLM-CMT  
 * Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
 * Test within CLM etc.  
