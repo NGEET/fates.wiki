@@ -29,11 +29,10 @@ Post-September 1 changes
 **Have weekly meeting at 11-12 on Fridays.  Charlie to send invite. **
 
 **For splitting FATES repo**
-* Ben to update PR #202 with recent changes : in progress
-* Ryan to pull in  #202 and #207 before the split. : in progress
+* Ben to update PR #202 with recent changes : in progress (04/14)
+* Ryan to pull in  #202 and #207 before the split. : in progress (04/14)
 * Have moratorium on new external pull requests before split.  : DONE
-* One/two more PR's necessary before split - cleaning up issues : in PR
-
+* One/two more PR's necessary before split - cleaning up issues : in PR (04/14)
 
 **Immediate CESM interface priorities (Ben)**  
 * Merge FATES interface back into CLM svn repository  
