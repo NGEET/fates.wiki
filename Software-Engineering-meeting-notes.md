@@ -64,7 +64,7 @@ Post-September 1 changes
 
 # # Call notes 14 Apr 2017 
 
-* CESM code freeze: May 17th hard code freeze.  
+* CESM code freeze: May 17th hard code freeze.   May 1st 'soft' testing deadline.
 * merge conflicts with PHS balance checking: new routines for computerwatermass. Plan for making these changes...
 * ED tests on Cheyenne; going to ignore until the repo split happens. 
 * progress on critical path since last week.  (see above)
