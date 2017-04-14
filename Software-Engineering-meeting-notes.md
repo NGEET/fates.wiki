@@ -29,8 +29,8 @@ Post-September 1 changes
 **Have weekly meeting at 11-12 on Fridays.  Charlie to send invite. **
 
 **For splitting FATES repo**
-* Ben to update PR #202 with recent changes 
-* Ryan to pull in  #202 and #207 before the split. 
+* Ben to update PR #202 with recent changes : DONE
+* Ryan to pull in  #202 and #207 before the split. : DONE
 * Have moratorium on new external pull requests before split. 
 * One/two more PR's necessary before split - cleaning up issues
 
