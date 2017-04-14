@@ -46,6 +46,7 @@ Post-September 1 changes
 **Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
 * Other outstanding FATES issues! 
+* integer & character reads on parameter interface
 
 **Other pre-release priorities for CESM (Rosie/Ben)**
 * Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
