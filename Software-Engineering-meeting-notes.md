@@ -62,7 +62,6 @@ Post-September 1 changes
 # # Call notes 14 Apr 2017 
 
 * CESM code freeze: May 17th hard code freeze.  
-* merge conflicts with PHS balance checking: new routines in computewatermassnonlake etc. 
-
+* merge conflicts with PHS balance checking: new routines for computerwatermass. Plan for making these changes...
 * ED tests on Cheyenne
 * progress on critical path since last week. 
