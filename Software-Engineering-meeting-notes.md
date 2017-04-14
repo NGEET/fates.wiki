@@ -37,7 +37,6 @@ Post-September 1 changes
 **Immediate CESM interface priorities (Ben)**  
 * Merge FATES interface back into CLM svn repository  
 * Ben to initiate code review of CLM branch (svn) with CLM-CMT  
-* Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
 * Test within CLM etc.  
 * Make FATES external for CLM.  
 * Maybe iterate any required changes back into FATES repo.   
@@ -57,6 +56,11 @@ Post-September 1 changes
 **Priorities for ACME (Ryan)**
 * Pull out code from ACME
 * Link to Gautam interface. 
+
+**Other**
+* Have weekly meetings at 11MT 
+* Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
+
 
 # # Call notes 14 Apr 2017 
 
