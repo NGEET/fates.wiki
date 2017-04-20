@@ -75,8 +75,7 @@ Post-September 1 changes
 
 # # Call agenda 20 Apr 2017 
 
-* Updates on critical path to splitting repo. 
-** PR #211
+* Updates on critical path to splitting repo: (1) PR #211 (2) anything else?
 * bugzilla [2445](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2445) - How to deal with the new surface dataset situation in CLM which gives a separate land unit for crops, including generic crop, and always has generic crops... Probable fix is to make the crop_on_own_landunit flag (I forget its name) negative with ED, and change the logic of the negative case to entrain crop area into the nat veg soil in FATES for now.  This will continue to make all the ED test fail (and thus we won't catch any other issues) in CLM until we find a fix. 
 * bugzilla [2442](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2442) - Recap on Cheyenne numCohorts issue. (to be looked at next week?) 
 
