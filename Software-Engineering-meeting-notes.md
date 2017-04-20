@@ -83,3 +83,6 @@ Post-September 1 changes
   * bug 2442. still need to figure out if its a pio issue or what
   * bug 2445: short term plan is to turn off all generic crop-holding landunits and add that weight to the naturally vegetated landunit.  longer-term plan is to figure out how to make FATES run on its landunit, CN corp model on its landunit, and have different instances of the BGC soil model work on each, with N turned off on the FATES LU and turned on on the corp LU.  Erik will try to implement the short-term solution in next day or so so that it doesn't block CLM developments.
   * once the repo split happens, Ben will oversee migration of the code from the NGT "CLM" repo to the CLM svn repo.
+    * clean up, use_ed to use_fates
+    * add fates/CLM5 compset.  Charlie will discuss what switches ought to be enabled on that compset. then we can test and go from there.
+    * Ryan to add a change thread test.
