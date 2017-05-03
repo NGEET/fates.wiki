@@ -1,14 +1,20 @@
-Code development workflow on this project follows methods suggested in gitworkflows, this is the method used by PETSc, ACME and the linux kernel development, ie the master/next system.  See: 
+Code development workflow on this project is based loosely on gitworkflows, this is the method used by PETSc, ACME and the linux kernel development, ie the master/next system.  See: 
 
 [https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html](https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html)
 
 [https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  ](https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  )
+
+We also use git **submodule**, this was decided for consistency sake with the ACME project (although that may change.
 
 
 ***
 
 
 ### Some key points:
+
+The FATES is a collection of modules with a communication interface, not a stand-alone model itself.  Thus, it must be called by a land-model such as ALM, CLM, ATS etc.
+
+Because FATES is not a stand-alone module, the development process and process to build the model uses a **submodule** system.  In short, you must clone the land-model repository, which will indirectly handle the cloning of FATES.
 
 The central (i.e. NGEET/) repository contains a master branch, numerous potential **feature** branches, and public release branches.
 * **Master** is the continuously tested, stable version of the code that is updated by new features when they become vetted and available.
