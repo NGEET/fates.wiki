@@ -2,8 +2,6 @@ Code development workflow on this project is based loosely on gitworkflows, this
 
 [https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html](https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html)
 
-[https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  ](https://docs.google.com/drawings/d/1kMHa7O6FB5iiJG5QPTWqlMne1xv17A6jOXXyQ_74kaE.  )
-
 We also use git **submodule**, this was decided for consistency sake with the ACME project (although that may change.
 
 
