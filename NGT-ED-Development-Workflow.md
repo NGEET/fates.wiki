@@ -13,7 +13,7 @@ Code development workflow on this project follows methods suggested in gitworkfl
 The central (i.e. NGEET/) repository contains a master branch, numerous potential **feature** branches, and public release branches.
 * **Master** is the continuously tested, stable version of the code that is updated by new features when they become vetted and available.
 * **Feature** branches are created by developers who wish to contribute, a feature branch is supposed to encapsulate the changes associated with a targeted development concept.
-* **Release** branches are stable versions of the code reserved for “production style” use of the code. These are the branches that are released to ACME and CESM code repositories for their projects.  These branches will be updated with bug fixes, yet when new features will not be integrated into existing release branches, they will be integrated into new release branches.  These branches will also be given **release tags** using semantic versioning.
+* **Release** branches are stable versions of the code reserved for “production style” use of the code. These are the branches that are released to ACME and CESM code repositories for their projects.  These branches will be updated with bug fixes, yet new features will not be integrated into existing release branches, they will be integrated into new release branches.  These branches will also be given **release tags** using semantic versioning.
 
 ***
 
