@@ -11,21 +11,21 @@ Running the test suite:
         --xml_machine ed --xml_compiler ed \
         --compare ${BASELINE_ED} \
         --testroot ${TESTROOT} \
-        --test-id ${TESTID}e
+        --test-id ${TEST-ID}e
 
     ./create_test --xml_category clm_short_45 \
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml_machine yellowstone --xml_compiler intel \
         --compare ${BASELINE_CLM} \
         --testroot ${TESTROOT} \
-        --test-id ${TESTID}4
+        --test-id ${TEST-ID}4
 
     ./create_test --xml_category clm_short_50 \
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml_machine yellowstone --xml_compiler intel \
         --compare ${BASELINE_CLM} \
         --testroot ${TESTROOT} \
-        --test-id ${TESTID}5
+        --test-id ${TEST-ID}5
 ```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
 
