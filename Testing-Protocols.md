@@ -6,26 +6,26 @@ The following test suites must be run prior to submitting a pull request to have
 Running the test suite:
 ```SH
     cd cime/scripts
-    ./create_test -xml_category ed \
-        -mach ${MACHINE} -compiler ${COMPILER} \
-        -xml_mach ed -xml_compiler ed \
-        -compare ${BASELINE_ED} \
-        -testroot ${TESTROOT} \
-        -testid ${TESTID}e
+    ./create_test --xml_category ed \
+        --machine ${MACHINE} --compiler ${COMPILER} \
+        --xml_machine ed --xml_compiler ed \
+        --compare ${BASELINE_ED} \
+        --testroot ${TESTROOT} \
+        --test-id ${TESTID}e
 
-    ./create_test -xml_category clm_short_45 \
-        -mach ${MACHINE} -compiler ${COMPILER} \
-        -xml_mach yellowstone -xml_compiler intel \
-        -compare ${BASELINE_CLM} \
-        -testroot ${TESTROOT} \
-        -testid ${TESTID}4
+    ./create_test --xml_category clm_short_45 \
+        --machine ${MACHINE} --compiler ${COMPILER} \
+        --xml_machine yellowstone --xml_compiler intel \
+        --compare ${BASELINE_CLM} \
+        --testroot ${TESTROOT} \
+        --test-id ${TESTID}4
 
-    ./create_test -xml_category clm_short_50 \
-        -mach ${MACHINE} -compiler ${COMPILER} \
-        -xml_mach yellowstone -xml_compiler intel \
-        -compare ${BASELINE_CLM} \
-        -testroot ${TESTROOT} \
-        -testid ${TESTID}5
+    ./create_test --xml_category clm_short_50 \
+        --machine ${MACHINE} --compiler ${COMPILER} \
+        --xml_machine yellowstone --xml_compiler intel \
+        --compare ${BASELINE_CLM} \
+        --testroot ${TESTROOT} \
+        --test-id ${TESTID}5
 ```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
 
