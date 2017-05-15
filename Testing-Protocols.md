@@ -35,7 +35,7 @@ set TESTROOT=testrootexample
 
 * TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
 
-* TESTID is a specific name for this set of tests (user defined - there is no wrong answer). But **NOTE**:
+* TEST-ID is a specific name for this set of tests (user defined - there is no wrong answer). But **NOTE**:
   * If you are putting all the tests into the same test root directory, then the testid's must be unique to ensure proper results. The simplest way to do this is add an 'e', '4', or '5' the the end of the id, indicating ed, clm45, or clm50.
   * The test suite occasionally has file name length problems. To avoid these issues, keep the testid to about 10-12 characters.
 
