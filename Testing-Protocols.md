@@ -45,8 +45,8 @@ set TESTROOT=testrootexample
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
 
 ### Test Results
-
-/${PATH_TO_git}/git/fates-clm/parse_cime.cs.status -s cs.status*
+from tests output directory ${TEST_ROOT}:
+/${PATH_TO_GIT}/git/fates-clm/parse_cime.cs.status -s cs.status*
 
 ## Single tests
 
