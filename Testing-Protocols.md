@@ -3,6 +3,7 @@
 The following test suites must be run prior to submitting a pull request to have code accepted into the ed-clm master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
 ## Full test suite
+### Running Tests
 Running the test suite:
 ```SH
     cd cime/scripts
@@ -42,6 +43,8 @@ set TESTROOT=testrootexample
 * BASELINE_X is a path to a set of baseline simulations which are defined for each answer-changing commit to the main repository master. Numerous tests determine whether the code modifications have changed the answers relative to the most-recent baseline. ED and CLM will generally have different baselines. See *Determining your baseline below*.
 
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
+### Test Results
+/PATH TO FATES-CLM/git/fates-clm/parse_cime.cs.status -s cs.status*
 
 ## Single tests
 
