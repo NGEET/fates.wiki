@@ -36,15 +36,17 @@ set TESTROOT=testrootexample
 
 * TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
 
-* TEST-ID is a specific name for this set of tests (user defined - there is no wrong answer). But **NOTE**:
+* TEST-ID is a specific name for this set of tests (user defined - there is no wrong answer. example: MMDDfire or 0515fire). But **NOTE**:
   * If you are putting all the tests into the same test root directory, then the testid's must be unique to ensure proper results. The simplest way to do this is add an 'e', '4', or '5' the the end of the id, indicating ed, clm45, or clm50.
   * The test suite occasionally has file name length problems. To avoid these issues, keep the testid to about 10-12 characters.
 
 * BASELINE_X is a path to a set of baseline simulations which are defined for each answer-changing commit to the main repository master. Numerous tests determine whether the code modifications have changed the answers relative to the most-recent baseline. ED and CLM will generally have different baselines. See *Determining your baseline below*.
 
 **NOTE**: the clm_short_N test suites are not setup the same way as the ed test suite. You *must* specify `xml_mach=yellowstone` and `xml_mach=intel` regardless of what machine and compiler you are using.
+
 ### Test Results
-/PATH TO FATES-CLM/git/fates-clm/parse_cime.cs.status -s cs.status*
+
+/${PATH_TO_git}/git/fates-clm/parse_cime.cs.status -s cs.status*
 
 ## Single tests
 
