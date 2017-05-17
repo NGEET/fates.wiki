@@ -31,7 +31,7 @@ Running the test suite:
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
 
 set TESTROOT=testrootexample
-* MACHINE is the computer on which you are working (yellowstone, lawrencium etc.) 
+* MACHINE is the computer on which you are working (cheyenne, yellowstone, lawrencium etc.) 
 * COMPILER is, well, the compiler you want to use.  gnu, intel, nag or pgi.
 
 * TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
