@@ -46,7 +46,7 @@ set TESTROOT=testrootexample
 
 ### Test Results
 from tests output directory ${TEST_ROOT}:
--- /${PATH_TO_GIT_FATES-clm}/git/fates-clm/parse_cime.cs.status -s cs.status*
+ /${PATH_TO_GIT_FATES-clm}/git/fates-clm/parse_cime.cs.status -s cs.status*
 
 ## Single tests
 
