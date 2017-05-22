@@ -11,30 +11,30 @@ Running the test suite:
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml-machine ed --xml-compiler ed \
         --compare ${BASELINE_ED} \
-        --test-root ${TESTROOT} \
+        --test-root ${TEST-ROOT} \
         --test-id ${TEST-ID}e
 
     ./create_test --xml-category clm_short_45 \
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml-machine yellowstone --xml-compiler intel \
         --compare ${BASELINE_CLM} \
-        --test-root ${TESTROOT} \
+        --test-root ${TEST-ROOT} \
         --test-id ${TEST-ID}4
 
     ./create_test --xml-category clm_short_50 \
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml-machine yellowstone --xml-compiler intel \
         --compare ${BASELINE_CLM} \
-        --test-root ${TESTROOT} \
+        --test-root ${TEST-ROOT} \
         --test-id ${TEST-ID}5
 ```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
 
-set TESTROOT=testrootexample
+set TEST-ROOT=testrootexample
 * MACHINE is the computer on which you are working (cheyenne, yellowstone, lawrencium etc.) 
 * COMPILER is, well, the compiler you want to use.  gnu, intel, nag or pgi.
 
-* TESTROOT is the path to a directory where all of the test cases will be created. (user defined)
+* TEST-ROOT is the path to a directory where all of the test cases will be created. (user defined) 
 
 * TEST-ID is a specific name for this set of tests (user defined - there is no wrong answer. example: MMDDfire or 0515fire). But **NOTE**:
   * If you are putting all the tests into the same test root directory, then the testid's must be unique to ensure proper results. The simplest way to do this is add an 'e', '4', or '5' the the end of the id, indicating ed, clm45, or clm50.
