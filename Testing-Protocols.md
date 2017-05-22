@@ -7,25 +7,25 @@ The following test suites must be run prior to submitting a pull request to have
 Running the test suite:
 ```SH
     cd cime/scripts
-    ./create_test --xml_category ed \
+    ./create_test --xml-category ed \
         --machine ${MACHINE} --compiler ${COMPILER} \
-        --xml_machine ed --xml_compiler ed \
+        --xml-machine ed --xml-compiler ed \
         --compare ${BASELINE_ED} \
-        --testroot ${TESTROOT} \
+        --test-root ${TESTROOT} \
         --test-id ${TEST-ID}e
 
-    ./create_test --xml_category clm_short_45 \
+    ./create_test --xml-category clm_short_45 \
         --machine ${MACHINE} --compiler ${COMPILER} \
-        --xml_machine yellowstone --xml_compiler intel \
+        --xml-machine yellowstone --xml-compiler intel \
         --compare ${BASELINE_CLM} \
-        --testroot ${TESTROOT} \
+        --test-root ${TESTROOT} \
         --test-id ${TEST-ID}4
 
-    ./create_test --xml_category clm_short_50 \
+    ./create_test --xml-category clm_short_50 \
         --machine ${MACHINE} --compiler ${COMPILER} \
-        --xml_machine yellowstone --xml_compiler intel \
+        --xml-machine yellowstone --xml-compiler intel \
         --compare ${BASELINE_CLM} \
-        --testroot ${TESTROOT} \
+        --test-root ${TESTROOT} \
         --test-id ${TEST-ID}5
 ```
 where `${ALLCAPSWORD}` should be replaced with the appropriate values for the machine and user. These can either be set on the command line or in a script using 'set', e.g.
