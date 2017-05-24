@@ -1,6 +1,6 @@
 # Testing Protocols for Developers and Scientists
 
-The following test suites must be run prior to submitting a pull request to have code accepted into the ed-clm master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
+The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
 ## Full test suite
 ### Running Tests
