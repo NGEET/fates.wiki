@@ -28,7 +28,7 @@ References should be catagorized into sub-headings (and alphabetically within su
 
 - McDowell et al. 2013. Mortality model comparison. [New Phyt](https://www.researchgate.net/profile/Alison_Macalady/publication/256447744_Evaluating_theories_of_drought-induced_vegetation_mortality_using_a_multimodel-experiment_framework/links/00463523c8ca599968000000.pdf)
 
-- Oleson et al. 2013. [CLM4.5 Technical Description](http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
+- Oleson et al. 2013. CLM4.5 Technical Description [NCAR](http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
 
 - Powell et al 2013. Caxiuana drought model comparison [New Phyt](http://www.jstor.org/stable/pdf/newphytologist.200.2.350.pdf)
 
