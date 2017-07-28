@@ -9,3 +9,11 @@ https://www.researchgate.net/profile/Jens_Kattge/publication/6176897_Temperature
 
 
 ## Demography Modeling Papers
+-Moorcroft, Hurtt & Pacala 2001. Original ED paper. http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf
+
+-Fisher et al 2010. New Phyt. Assessing uncertainties in a second-generation dynamic vegetation model caused by ecological scale limitations. Describes PPA/ED coupling and C starvation module. 
+https://www2.cgd.ucar.edu/sites/default/files/asp-colloquium/files/Fisher-McDowell-etal-2010.pdf
+
+- Fisher et al. 2015. GMD. CLM(ED) description paper. Includes link to supplement tech note in acknowledgements https://www.geosci-model-dev.net/8/3593/2015/gmd-8-3593-2015.pdf
+
+-Medvigy et al. 2009. ED2 original paper. https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf
