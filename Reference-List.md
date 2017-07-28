@@ -3,7 +3,7 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 References should be catagorized into sub-headings (and alphabetically within subheadings( and ideally add a link which includes a publically accesible PDF, where possible, and few words of description.
 
 ## Plant Trait Database Papers
-- Baraoloto et al. (2010) Leaf and stem traits in tropical forests [Eco. Letters](https://www.researchgate.net/profile/Bruno_Herault/publication/46106984_Decouple_leaf_and_stem_economics_in_rain_forest_trees/links/02e7e518d4c0da06d9000000.pdf)
+- Baraloto et al. (2010) Leaf and stem traits in tropical forests [Eco. Letters](https://www.researchgate.net/profile/Bruno_Herault/publication/46106984_Decouple_leaf_and_stem_economics_in_rain_forest_trees/links/02e7e518d4c0da06d9000000.pdf)
 
 - Kattge et al. 2011. TRY database original paper. 
 [GCB](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2486.2011.02451.x/epdf) 
