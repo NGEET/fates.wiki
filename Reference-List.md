@@ -9,15 +9,15 @@ In the modeling call on 27/7/17, we noted the need for a place to keep notable p
 
 
 ## Ecosystem Demography Modeling Papers
-- Moorcroft, Hurtt & Pacala 2001. Original ED paper. http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf
+- Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs] (http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
 
-- Fisher et al 2010. New Phyt. Assessing uncertainties in a second-generation dynamic vegetation model caused by ecological scale limitations. Describes PPA/ED coupling and C starvation module. 
-https://www2.cgd.ucar.edu/sites/default/files/asp-colloquium/files/Fisher-McDowell-etal-2010.pdf
+- Fisher et al 2010. Describes PPA/ED coupling and C starvation module. 
+[New Phyt]. (https://www2.cgd.ucar.edu/sites/default/files/asp-colloquium/files/Fisher-McDowell-etal-2010.pdf)
 
-- Fisher et al. 2015. GMD. CLM(ED) description paper. Includes link to supplement tech note in acknowledgements https://www.geosci-model-dev.net/8/3593/2015/gmd-8-3593-2015.pdf
+- Fisher et al. 2015. CLM(ED) description paper. Includes link to supplement tech note in acknowledgements [GMD]. (https://www.geosci-model-dev.net/8/3593/2015/gmd-8-3593-2015.pdf)
 
-- Medvigy et al. 2009. ED2 original paper. https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf
+- Medvigy et al. 2009. ED2 original paper. [JGR](https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf)
 
 ## Other Vegetation Demography Modeling Papers
-- Sakschewski et al. 2015. LPJ ML-fit paper.  http://onlinelibrary.wiley.com/doi/10.1111/gcb.12870/epdf
-- Schieter, Langan and Higgins 2013. aDGVM2 paper. https://www.researchgate.net/profile/Simon_Scheiter/publication/236050589_Next-generation_dynamic_global_vegetation_models_Learning_from_community_ecology/links/55cb8f2108aeb975674c7e03.pdf
+- Sakschewski et al. 2015. LPJ ML-fit paper. [GCB]( http://onlinelibrary.wiley.com/doi/10.1111/gcb.12870/epdf)
+- Schieter, Langan and Higgins 2013. aDGVM2 paper. [New Phyt](https://www.researchgate.net/profile/Simon_Scheiter/publication/236050589_Next-generation_dynamic_global_vegetation_models_Learning_from_community_ecology/links/55cb8f2108aeb975674c7e03.pdf)
