@@ -21,6 +21,9 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 - Medvigy et al. 2009. ED2 original paper. [JGR](https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf)
 
 ## Other Vegetation Demography Modeling Papers
+
+- Oleson et al. 2013. [CLM4.5 Technical Description])http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
+
 - Sakschewski et al. 2015. LPJ ML-fit paper. [GCB]( http://onlinelibrary.wiley.com/doi/10.1111/gcb.12870/epdf)
 
 - Schieter, Langan and Higgins 2013. aDGVM2 paper. [New Phyt](https://www.researchgate.net/profile/Simon_Scheiter/publication/236050589_Next-generation_dynamic_global_vegetation_models_Learning_from_community_ecology/links/55cb8f2108aeb975674c7e03.pdf)
