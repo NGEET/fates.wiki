@@ -32,6 +32,8 @@ References should be catagorized into sub-headings (and alphabetically within su
 ## Other Vegetation Demography Modeling Papers
 - Ali et al. 2016 LUNA (predictive Vcmax model) version 1.  [GMD](https://www.geosci-model-dev.net/9/587/2016/gmd-9-587-2016.pdf)
 
+- Christofferson et al. 2016. TFS-hydro paper [GMD](https://www.geosci-model-dev.net/9/4227/2016/gmd-9-4227-2016.html)
+
 - Farrior et al. 2016. Dominance of the suppressed. PPA model in Panama [Science](http://science.sciencemag.org/content/351/6269/155.full)
 
 - McDowell et al. 2013. Mortality model inter-comparison. [New Phyt](https://www.researchgate.net/profile/Alison_Macalady/publication/256447744_Evaluating_theories_of_drought-induced_vegetation_mortality_using_a_multimodel-experiment_framework/links/00463523c8ca599968000000.pdf)
