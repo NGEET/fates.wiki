@@ -1,4 +1,6 @@
-In the modeling call on 27/7/17, we noted the need for a place to keep FATES-relevant papers. I am going to start this list, with a view to it being populated. There is of course the potential for this to become very long very fast, and so it's not clear how to maintain such a thing in the long run. References should be catagorized into sub-headings (and alphabetically within subheadings( and ideally add a link which includes a publically accesible PDF, where possible, and few words of description.
+In the modeling call on 27/7/17, we noted the need for a place to keep FATES-relevant papers. I am going to start this list, with a view to it being populated collectively.  The idea is to keep papers that we collectively use a lot here, to assist in collective discourse, get new people up to speed and help find PDFs quickly during discussions. It is not meant to be exhaustive! If you find yourself using a paper a lot, please please add it here, following the format below. 
+
+References should be catagorized into sub-headings (and alphabetically within subheadings( and ideally add a link which includes a publically accesible PDF, where possible, and few words of description.
 
 ## Plant Trait Database Papers
 - Kattge et al. 2011. TRY database original paper. 
