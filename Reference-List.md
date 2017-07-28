@@ -11,6 +11,8 @@ References should be catagorized into sub-headings (and alphabetically within su
 - Kattge and Knorr 2007. Temperature Acclimation of Vcmax.
 [PCE](https://www.researchgate.net/profile/Jens_Kattge/publication/6176897_Temperature_acclimation_in_a_biochemical_model_of_photosynthesis_A_reanalysis_of_data_from_36_species/links/0912f5108355376c49000000/Temperature-acclimation-in-a-biochemical-model-of-photosynthesis-A-reanalysis-of-data-from-36-species.pdf)
 
+-Walker et al. 2014. Vcmax N & P relationships [Ecol. & Evol](https://www.researchgate.net/profile/Anthony_Walker5/publication/264243556_The_relationship_of_leaf_photosynthetic_traits_-_Vcmax_and_Jmax_-_to_leaf_nitrogen_leaf_phosphorus_and_specific_leaf_area_A_meta-analysis_and_modeling_study/links/53e0fea10cf2235f35271ae4/The-relationship-of-leaf-photosynthetic-traits-Vcmax-and-Jmax-to-leaf-nitrogen-leaf-phosphorus-and-specific-leaf-area-A-meta-analysis-and-modeling-study.pdf)
+
 ## Tropical traits mini review. 
 - A couple of years ago I (rosie) collated and described some of the tropical traits literature. The review is [here](https://docs.google.com/document/d/1q3j3rWY774hG-9L7oKxm9VJgzar1GudawHA0mcJUJUE/edit#heading=h.4hze0z8vohc7) and the google drive of paper pdfs is [here](https://drive.google.com/drive/folders/0BycN001VEqf7fjk1aUpvYUVYeXpfZnM5eElXYlE0eDBXOS1uWG5RV0hZNnJ2WFlmOXFCWXc)
 
