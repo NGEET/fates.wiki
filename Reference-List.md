@@ -22,7 +22,7 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 
 ## Other Vegetation Demography Modeling Papers
 
-- Oleson et al. 2013. [CLM4.5 Technical Description])http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
+- Oleson et al. 2013. [CLM4.5 Technical Description](http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
 
 - Sakschewski et al. 2015. LPJ ML-fit paper. [GCB]( http://onlinelibrary.wiley.com/doi/10.1111/gcb.12870/epdf)
 
