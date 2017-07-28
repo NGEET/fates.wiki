@@ -9,7 +9,7 @@ In the modeling call on 27/7/17, we noted the need for a place to keep notable p
 
 
 ## Ecosystem Demography Modeling Papers
-- Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs] (http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
+- Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
 
 - Fisher et al 2010. Describes PPA/ED coupling and C starvation module. 
 [New Phyt](https://www2.cgd.ucar.edu/sites/default/files/asp-colloquium/files/Fisher-McDowell-etal-2010.pdf)
