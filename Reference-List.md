@@ -23,6 +23,8 @@ References should be catagorized into sub-headings (and alphabetically within su
 
 - Fisher et al. 2015. CLM(ED) description paper. Includes link to supplement tech note in acknowledgements [GMD](https://www.geosci-model-dev.net/8/3593/2015/gmd-8-3593-2015.pdf)
 
+- Levine et al. 2015. ED2 application in the Amazon. [PNAS](https://www.researchgate.net/profile/Ke_Zhang5/publication/288672669_Ecosystem_Heterogeneity_Determines_the_Ecological_Resilience_of_the_Amazon_to_Climate_Change/links/5687700d08aebccc4e14b29a.pdf)
+
 - Medvigy et al. 2009. ED2 original paper. [JGR](https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf)
 
 - Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
