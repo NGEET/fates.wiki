@@ -1,4 +1,4 @@
-In the modeling call on 27/7/17, we noted the need for a place to keep FATES-relevant papers. I am going to start this list, with a view to it being populated. There is of course the potential for this to become very long very fast, and so it's not clear how to maintain such a thing in the long run. References should be catagorized into sub-headings, and ideally add a link which includes a publically accesible PDF, where possible, and few words of description.
+In the modeling call on 27/7/17, we noted the need for a place to keep FATES-relevant papers. I am going to start this list, with a view to it being populated. There is of course the potential for this to become very long very fast, and so it's not clear how to maintain such a thing in the long run. References should be catagorized into sub-headings (and alphabetically within subheadings( and ideally add a link which includes a publically accesible PDF, where possible, and few words of description.
 
 ## Plant Trait Database Papers
 - Kattge et al. 2011. TRY database original paper. 
@@ -11,7 +11,6 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 - A couple of years ago I (rosie) collated and described some of the tropical traits literature. The review is [here](https://docs.google.com/document/d/1q3j3rWY774hG-9L7oKxm9VJgzar1GudawHA0mcJUJUE/edit#heading=h.4hze0z8vohc7) and the google drive of paper pdfs is [here](https://drive.google.com/drive/folders/0BycN001VEqf7fjk1aUpvYUVYeXpfZnM5eElXYlE0eDBXOS1uWG5RV0hZNnJ2WFlmOXFCWXc)
 
 ## Ecosystem Demography Modeling Papers
-- Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
 
 - Fisher et al 2010. Describes PPA/ED coupling and C starvation module. 
 [New Phyt](https://www2.cgd.ucar.edu/sites/default/files/asp-colloquium/files/Fisher-McDowell-etal-2010.pdf)
@@ -20,7 +19,10 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 
 - Medvigy et al. 2009. ED2 original paper. [JGR](https://moorcroftlab.oeb.harvard.edu/files/moorcroftlab/files/medvigy_etal_2009.pdf)
 
+- Moorcroft, Hurtt & Pacala 2001. Original ED paper. [Ecological Monographs](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Moorcroft_EcologicalMonographs_2001.pdf)
+
 ## Other Vegetation Demography Modeling Papers
+- Farrior et al. 2016. Dominance of the suppressed. [Science](http://science.sciencemag.org/content/351/6269/155.full)
 
 - Oleson et al. 2013. [CLM4.5 Technical Description](http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
 
