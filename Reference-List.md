@@ -32,11 +32,11 @@ References should be catagorized into sub-headings (and alphabetically within su
 
 - Farrior et al. 2016. Dominance of the suppressed. PPA model in Panama [Science](http://science.sciencemag.org/content/351/6269/155.full)
 
-- McDowell et al. 2013. Mortality model comparison. [New Phyt](https://www.researchgate.net/profile/Alison_Macalady/publication/256447744_Evaluating_theories_of_drought-induced_vegetation_mortality_using_a_multimodel-experiment_framework/links/00463523c8ca599968000000.pdf)
+- McDowell et al. 2013. Mortality model inter-comparison. [New Phyt](https://www.researchgate.net/profile/Alison_Macalady/publication/256447744_Evaluating_theories_of_drought-induced_vegetation_mortality_using_a_multimodel-experiment_framework/links/00463523c8ca599968000000.pdf)
 
 - Oleson et al. 2013. CLM4.5 Technical Description [NCAR](http://opensky.ucar.edu/islandora/object/technotes%3A515/datastream/PDF/view)
 
-- Powell et al 2013. Caxiuana drought model comparison [New Phyt](http://www.jstor.org/stable/pdf/newphytologist.200.2.350.pdf)
+- Powell et al 2013. Caxiuana drought model inter-comparison [New Phyt](http://www.jstor.org/stable/pdf/newphytologist.200.2.350.pdf)
 
 - Purves et al. 2008. Original PPA model reference. [PNAS](https://www.researchgate.net/profile/Nick_Strigul2/publication/23438960_Predicting_and_understanding_forest_dynamics_using_a_simple_tractable_model/links/56ad11f208ae19a385140813.pdf)
 
