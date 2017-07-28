@@ -28,4 +28,4 @@ In the modeling call on 27/7/17, we noted the need for a place to keep FATES-rel
 
 - Schieter, Langan and Higgins 2013. aDGVM2 paper. [New Phyt](https://www.researchgate.net/profile/Simon_Scheiter/publication/236050589_Next-generation_dynamic_global_vegetation_models_Learning_from_community_ecology/links/55cb8f2108aeb975674c7e03.pdf)
 
-- 
+- Thonicke et al. 2012. SPITFIRE fire model description. [Biogeosciences](https://pdfs.semanticscholar.org/616d/8f2a18b66ace44ec3f6763f6eff4349b9e7e.pdf)
