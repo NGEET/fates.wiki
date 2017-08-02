@@ -7,7 +7,17 @@ The state of the terrestrial ecosystem in FATES can be initialized in roughly th
 
 3. A "cold-start", with inventory initialization.  This mode is similar to Case 2, in that the soil biogeochemistry, hydrology and energy states are given nominal values.  However, in this case, the user can direct the initialization to read plant demographic data from a set of files.  The canopy structure and composition that is defined in the files is generally limited to the size, type and number of plants that exist, and potentially information on existing litter pools and coarse woody debris.
 
+---
 
+# Guide for Restarting a FATES Simulation  (Case 1)
+
+---
+
+# Guide for a Cold Start Simulation w/o Inventory (Case 2)
+
+---
+
+# Guide for a Cold Start Simulation with Inventory (Case 3)
 
 
 
