@@ -59,10 +59,6 @@ Type 1 inventory files are designed to be compliant with ED2 css/pss files, see:
 |years
 |Year
 |-
-|Site
-|integer
-|Site number (only included in where [[ED2IN Namelist#IED_INIT_MODE|IED_INIT_MODE]]=3, )
-|-
 |patch
 |String
 |Patch identifier (arbitrary, on output the hex memory address of the patch)
