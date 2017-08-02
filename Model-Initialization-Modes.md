@@ -9,15 +9,33 @@ The state of the terrestrial ecosystem in FATES can be initialized in roughly th
 
 ---
 
-# Guide for Restarting a FATES Simulation  (Case 1)
+## Guide for Restarting a FATES Simulation  (Case 1)
+
+CONTENT TBA
 
 ---
 
-# Guide for a Cold Start Simulation w/o Inventory (Case 2)
+## Guide for a Cold Start Simulation w/o Inventory (Case 2)
+
+CONTENT TBA
 
 ---
 
-# Guide for a Cold Start Simulation with Inventory (Case 3)
+## Guide for a Cold Start Simulation with Inventory (Case 3)
+
+The key element in an inventory initialization, is specifying what inventory data is available and what format the data is provided in.  While we have the software mechanisms to accommodate various different file formats, only 1 is currently used.
+
+### Namelist Entries
+
+Two namelist entries are required: a flag that turns on inventory initialization, and the full path to a control file, these entries can be specified in the main parameter group (clm_inparm) of user_nl_clm.
+
+```
+use_fates_inventory_init = .true.
+fates_inventory_ctrl_filename = '<full path to the control file>'
+
+```
+
+### Control File Specification
 
 
 
