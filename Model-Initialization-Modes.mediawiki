@@ -1,3 +1,4 @@
+== Overview ==
 
 The state of the terrestrial ecosystem in FATES can be initialized in roughly three different ways:
 
