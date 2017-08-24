@@ -13,7 +13,7 @@ Scripting involved in testing, automation and generation of run-time environment
 References:
 
 
-Moorcroft et a l. 2001. Ecological Monographs, 74:557-586.
+Moorcroft et al. 2001. Ecological Monographs, 74:557-586.
 
 Hurtt et al. 2002. PNAS, 99:1389-1394.
 
