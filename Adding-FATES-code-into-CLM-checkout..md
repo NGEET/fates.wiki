@@ -22,4 +22,4 @@ This is subject to a couple of caveats.
 and
 2. #5 (ssh keys) in https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE)
 
-Go forth and do modeling. 
+Go forth and do modeling. e.g. https://ncar.github.io/CLM/doc/build/html/users_guide/index.html
