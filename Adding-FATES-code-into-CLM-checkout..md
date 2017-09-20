@@ -12,4 +12,6 @@ git submodule update
 There should now be FATES code in the submodule directory. 
 
 This is subject to a couple of caveats. 
-
+1. https://github.com/NGEET/fates/wiki/Authenticating-the-NCAR-SVN-Repository
+and
+2. 
