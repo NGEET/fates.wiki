@@ -1,6 +1,6 @@
 Just noting what one needs to do to check out FATES code with CLM.
 
-Step 1. Check out the CLM-FATES mirror:
+Step 1. Check out the CLM-FATES mirror:\\
 _git clone https://github.com/NGEET/fates-clm_
 
 Step 2. Go to the FATES directory. It will be empty...
