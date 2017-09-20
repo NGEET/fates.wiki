@@ -1,4 +1,4 @@
-Just noting what one needs to do to check out FATES code with CLM.
+Noting what one needs to do to check out FATES code with CLM. (by Rosie & Erik, Sept 20th 2017)
 
 Step 1. Check out the CLM-FATES mirror:
 
