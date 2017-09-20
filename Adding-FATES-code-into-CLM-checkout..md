@@ -21,3 +21,5 @@ This is subject to a couple of caveats.
 1. https://github.com/NGEET/fates/wiki/Authenticating-the-NCAR-SVN-Repository
 and
 2. #5 (ssh keys) in https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE)
+
+Go forth and do modeling. 
