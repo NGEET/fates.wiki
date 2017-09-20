@@ -14,7 +14,8 @@ Step 3. Update the FATES submodule in that directory:
 
 _git submodule update_
 
-There should now be FATES code in the submodule directory. 
+There should now be FATES code in the submodule directory. e.g. there will be four directories called 
+biogeochem, biogeophys, fire & main 
 
 This is subject to a couple of caveats. 
 1. https://github.com/NGEET/fates/wiki/Authenticating-the-NCAR-SVN-Repository
