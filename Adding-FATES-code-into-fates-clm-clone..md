@@ -1,4 +1,4 @@
-Noting what one needs to do to check out FATES code with a fates-clm clone. (by Rosie & Erik, Sept 20th 2017)
+Noting what one needs to do to check out FATES code with a fates-clm clone.
 
 Step 1. Check out the CLM-FATES mirror:
 
