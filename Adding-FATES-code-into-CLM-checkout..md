@@ -4,9 +4,11 @@ Step 1. Check out the CLM-FATES mirror:
 
 _git clone https://github.com/NGEET/fates-clm_
 
+
 Step 2. Go to the FATES directory. It will be empty:
 
 _cd fates-clm/components/clm/src/fates_
+
 
 Step 3. Update the FATES submodule in that directory:
 
