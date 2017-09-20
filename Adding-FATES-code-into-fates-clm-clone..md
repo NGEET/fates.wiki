@@ -23,3 +23,4 @@ and
 2. #5 (ssh keys) in https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE)
 
 Go forth and do modeling. e.g. https://ncar.github.io/CLM/doc/build/html/users_guide/index.html
+and http://www.cesm.ucar.edu/events/tutorials/2016-clm/coursework.html
