@@ -12,18 +12,18 @@ This document explains the process for basic use of GIT for modification of the 
 
 5. **Confirm you have an SSH key.** In your user profile on GitHub open settings. In Settings open 'SSH and GPG keys'. If you do not have an SSH key, follow the links to generate and add an SSH key in your terminal where you will run the code. (This should be the same as the location for step 4. My key was on Yellowstone.) Then add the SSH key to your GitHub account using the instructions in the link at the bottom of the page "Adding a new SSH key to your GitHub account" Ask for help if you get stuck.
 
-6. **Clone the repository** onto your server. The command I used was : `git clone git@github.com:rosiealice/ed-clm.git ed-clm-0`
+6. **Clone the repository** onto your server. The command I used was : `git clone git@github.com:rosiealice/fates-clm.git fates-clm`
 
 7. Now you have a version of the code on your machine. It should look like CESM/ACME and have 'cime' and 'components' directories, among other things. 
 
 8. **Make yourself a branch** on which to change things you might care about. For example. `git checkout -b rosie/newbranchname` would make that happen. 'rosie' is a coding convention so that we know whose branch it is (obv. you should add your own name there). Look at your new branch, and all the others, with `git status`
 Use `git branch -v -a` to look at the list of all available branches.  
-Here is a note on branch naming https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention
+Here is a note on branch naming https://github.com/NGEET/fates/wiki/Feature-Branch-Naming-Convention
 and here is a description of the NGEE branch development protocol 
-https://github.com/NGEET/ed-clm/wiki/NGT-ED-Development-Workflow
+https://github.com/NGEET/fates/wiki/NGT-ED-Development-Workflow
 
 9. **Edit code** Change stuff in the branch.  Start with something small and easy as a proof of concept. Ideally test it. Use the NGEE style guide to avoid making embarrassing mistakes:
-https://github.com/NGEET/ed-clm/wiki/Coding-Practices-and-Style-Guide 
+https://github.com/NGEET/fates/wiki/Coding-Practices-and-Style-Guide 
 Here is a presentation, on the 2016 CLM tutorial site, which includes basic workflow instructions on how to test your changes by creating cases using CIME (the scripting infrastructure used in CESM & ACME). 
 http://www.cesm.ucar.edu/events/tutorials/20160912-clm/2016CLMTutorial_day1-practical-lombardozzi.pdf
 
@@ -33,14 +33,14 @@ http://www.cesm.ucar.edu/events/tutorials/20160912-clm/2016CLMTutorial_day1-prac
 
 12. **Look at what you did**. Use `git diff --staged` to see code mods or `git status` to see the files you changed and staged. 
 
-13. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 'git commit -m "text of message" will automatically add the description of the commit. This should only be use for small (a few lines of changes) commits. See here for a more comprehensive description of proper message protocol. https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
+13. **Commit changes to local branch**. Use `git commit` to make a new revision to your local branch. 'git commit -m "text of message" will automatically add the description of the commit. This should only be use for small (a few lines of changes) commits. See here for a more comprehensive description of proper message protocol. https://github.com/NGEET/fates/wiki/Commit-and-Pull-Request-Protocols
 n.b. staging and committing can be combined with 'git commit -a -m "message"' where -a is 'add'. 
 
 14.  **Look at what you did**. Use `git log` to show what you did. `git log -1` (or 2,3) shows the last 1,2,3, commits. 
 
 15. **Push your local branch into your github repository**.  Use `git push origin rosie/newbranchname` where 'origin' directs it to _your_ repository, not the main one, and of course, rosie/newbranchname should be changed to the appropriate path. 
 
-15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET_main git@github.com:NGEET/ed-clm.git` 
+15. **Check for updates from the reference repository**. First, add a remote link to the reference repository `git remote add NGEET_main git@github.com:NGEET/fates.git` 
 
 16. **Update code to the new master** First, change to your local 'master' branch: `git checkout master`  
 
@@ -50,15 +50,15 @@ n.b. staging and committing can be combined with 'git commit -a -m "message"' wh
 
 19. **Merge the local master code into your local branch**. `git merge master`
 
-20. **Test code** One you've done this for a while and are confident with it, then you'll want to test your code to make sure you didn't break it, following these instructions. https://github.com/NGEET/ed-clm/wiki/Testing-Protocols
+20. **Test code** One you've done this for a while and are confident with it, then you'll want to test your code to make sure you didn't break it, following these instructions. https://github.com/NGEET/fates/wiki/Testing-Protocols
 
-21. **Submit pull request** Then you'll want to try and submit a pull request to get your changes back into the reference repository. https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols
+21. **Submit pull request** Then you'll want to try and submit a pull request to get your changes back into the reference repository. https://github.com/NGEET/fates/wiki/Commit-and-Pull-Request-Protocols
 
 ## Some other commands that are handy:
 
 * add another remote repository to your cloned repository (e.g. for pulling from a branch on someone else's repository); here using rgknox as the remote repository:
-  * if using https: `git remote add rgknox_repo https://github.com/rgknox/ed-clm.git`
-  * or if using ssh:  `git remote add rgknox_repo git@github.com:rgknox/ed-clm.git`
+  * if using https: `git remote add rgknox_repo https://github.com/rgknox/fates.git`
+  * or if using ssh:  `git remote add rgknox_repo git@github.com:rgknox/fates.git`
 
 * fetch the contents of that remote repository into your local repository:
   * `git fetch rgknox_repo`
