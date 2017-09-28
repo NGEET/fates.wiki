@@ -4,7 +4,7 @@ This document explains the process for basic use of GIT for modification of the 
 
 1. **Log in to github.com** (in browser, not terminal).  I am already added to the NGEET repository, but if you aren't then that needs to happen first. Email rgknox@lbl.gov to ask permission. 
 
-2. Go to https://github.com/NGEET/ed-clm. This is the **REFERENCE REPOSITORY.** 
+2. Go to https://github.com/NGEET/fates. This is the **REFERENCE REPOSITORY.** 
 
 3. **Fork the repository** using the 'fork' button in the top right. This will create your own mirror/sandbox of the reference repository, for you to do with what you please. 
 
