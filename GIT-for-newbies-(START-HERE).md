@@ -1,5 +1,7 @@
 Rosie Fisher. 24 Feb 2016. 
 
+(EDIT RGK 10-2017) The following walk-through was written before we made FATES a submodule.  Many of the steps explained here are useful, but does not cover that there is a host repository (fates-clm) and a submodule repository (fates))
+
 This document explains the process for basic use of GIT for modification of the NGEE-T model code, starting from checking out the code, through creating a branch, modifying it, and committing changes.  It should hopefully assume no prior github knowledge. 
 
 1. **Log in to github.com** (in browser, not terminal).  I am already added to the NGEET repository, but if you aren't then that needs to happen first. Email rgknox@lbl.gov to ask permission. 
