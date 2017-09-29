@@ -15,4 +15,4 @@ Please Feel Free to List and Link Useful Scripts
 ## Simulation on User-defined Grid (example: four tropical sites)
 1) see Gautam Bisht's method (Matlab) of generating surface and domain datasets [here](https://github.com/bishtgautam/matlab-script-for-clm-sparse-grid)
 2) Here are example [surface data](https://drive.google.com/file/d/0B_5e7rc3QoQqY1ZNVU5wWjd3NTA/view?usp=sharing) and [domain data](https://drive.google.com/file/d/0B_5e7rc3QoQqVDd2TEdYOWVDSXc/view?usp=sharing) generated with GB's script
-3) Example [script](https://drive.google.com/file/d/0B_5e7rc3QoQqejRiaVRvbnFrak0/view?usp=sharing) Script to run this user defined grid (for the eddi machine)
+3) Example [script](https://drive.google.com/file/d/0B_5e7rc3QoQqejRiaVRvbnFrak0/view?usp=sharing) to run this user defined grid (for the eddi machine)
