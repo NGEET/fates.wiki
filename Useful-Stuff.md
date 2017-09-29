@@ -16,3 +16,14 @@ Please Feel Free to List and Link Useful Scripts
 1) see Gautam Bisht's method (Matlab) of generating surface and domain datasets [here](https://github.com/bishtgautam/matlab-script-for-clm-sparse-grid)
 2) Here are example [surface data](https://drive.google.com/file/d/0B_5e7rc3QoQqY1ZNVU5wWjd3NTA/view?usp=sharing) and [domain data](https://drive.google.com/file/d/0B_5e7rc3QoQqVDd2TEdYOWVDSXc/view?usp=sharing) generated with GB's script
 3) Example [script](https://drive.google.com/file/d/0B_5e7rc3QoQqejRiaVRvbnFrak0/view?usp=sharing) to run this user defined grid (for the eddi machine)
+
+
+## Examples of FATES parameter files:
+1) Template for using 13 PFTs. You can change the number of PFTs that you would like to use by changing "fates_initd" and "fates_seed_rain". If these values are left as zero, then no PFT will be simulated for that index.
+2) DISCLAIMER - the actual parameter fields and values have NOT been tested and validated.
+3) Note - strict PPA is "turned on" in this file
+4) Note - fates_initd is 0.3 for all fields, so all 13 PFTs will run if you use as is.
+5) Note - all the fates_allom parameters are still the default values from the tropical file, and are not PFT specific.
+6) Note - there are some "older" parameters that existed prior to FATES (so older CLM parameters). These parameters have been updated with the PFT specific parameters from CLM, and correspond to the first 13 PFTs as found in the CLM parameter file, in the same order. Please contact Jennifer Holm if this doesn't make sense.
+7) Netcdf parameter file here [fates_params](https://drive.google.com/file/d/0B3YITWoECxo5eVpldF90ZTNTMW8/view?usp=sharing)
+
