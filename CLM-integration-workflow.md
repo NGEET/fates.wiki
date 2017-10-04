@@ -47,3 +47,26 @@ Approximate git commands:
 1. make clm trunk tag
 
 
+# new version from Charlie. August 30th 2017. 
+
+OK, so it sounds like we’ll proceed with the force-merging rather than the force-pushing plan then.
+
+The sequence that Ben lays out doesn’t seem quite right though because the changes to master are now incompatible with CESM’s version of the inteface.  Ryan and I talked abut this yesterday and we have a slightly different plan that we’d like to follow:
+
+(1) Take the merged ncar/fates-release branch with the no history and merge that to its closest corresponding ngeet/fates commit [DONE, commit 1f82754 on ckoven/fates repo]
+
+(2) fast-forward that commit to the most recent ngeet/fates master commit that is still compatible with the CESM version of the interface, which is https://github.com/NGEET/fates/tree/sci.1.3.0_api.1.0.0
+
+(3) Ryan tests that with LBL’s testing protocol (driven by a prior version of fates-clm master) and, pulls that to ngeet/fates master and pushes it to the ngeet/fates-release master. Ryan tags that as a next release that increments fates but not the interface.
+
+(4) Ryan issues a PR to ncar/fates-release and Erik tests it with CLM as the driver.
+
+(5) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master
+
+(6) Ryan fast-forwards ngeet/fates-release master to the current head of ngeet/fates master and tests with current ngeet/fates-clm as its driver. Ryan tags that as a release that increments both fates and the interface.
+
+(7) Ryan submits a PR to ncar/fates-release and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release at the same time.
+
+Steps 1-2 are just the one-time change, steps 3-4 are the template for future non-interface-changing updates, and steps 5-7 are the template for future interface-changing updates.
+
+Does this plan work for everyone?
