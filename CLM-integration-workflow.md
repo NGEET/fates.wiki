@@ -57,15 +57,15 @@ The sequence that Ben lays out doesn’t seem quite right though because the cha
 
 (2) fast-forward that commit to the most recent ngeet/fates master (https://github.com/NGEET/fates-release) commit that is still compatible with the CESM version of the interface, which is https://github.com/NGEET/fates/tree/sci.1.3.0_api.1.0.0
 
-(3) Ryan tests that with LBL’s testing protocol (driven by a prior version of fates-clm master) and, pulls that to ngeet/fates master and pushes it to the ngeet/fates-release master. Ryan tags that as a next release that increments fates but not the interface.
+(3) Ryan tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master and pushes it to the ngeet/fates-release master. Ryan tags that as a next release that increments fates but not the interface.
 
 (4) Ryan issues a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests it with CLM as the driver.
 
 (5) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master (https://github.com/NGEET/fates-clm)
 
-(6) Ryan fast-forwards ngeet/fates-release master to the current head of ngeet/fates master and tests with current ngeet/fates-clm as its driver. Ryan tags that as a release that increments both fates and the interface.
+(6) Ryan fast-forwards ngeet/fates-release master to the current head of ngeet/fates master (https://github.com/NGEET/fates) and tests with current ngeet/fates-clm as its driver. Ryan tags that as a release that increments both fates and the interface.
 
-(7) Ryan submits a PR to ncar/fates-release and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release at the same time.
+(7) Ryan submits a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release at the same time.
 
 Steps 1-2 are just the one-time change, steps 3-4 are the template for future non-interface-changing updates, and steps 5-7 are the template for future interface-changing updates.
 
