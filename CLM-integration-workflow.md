@@ -69,4 +69,3 @@ _(2) fast-forward that commit to the most recent ngeet/fates master (https://git
 
 Steps 1-2 are just the one-time change, steps 3-4 are the template for future non-interface-changing updates, and steps 5-7 are the template for future interface-changing updates.
 
-Does this plan work for everyone?
