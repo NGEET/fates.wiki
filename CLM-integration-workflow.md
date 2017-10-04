@@ -47,11 +47,20 @@ Approximate git commands:
 1. make clm trunk tag
 
 
-# New version of workflow from Charlie. August 30th 2017. 
+# New version of workflow. August 30th 2017. 
 
-OK, so it sounds like we’ll proceed with the force-merging rather than the force-pushing plan then.
+To get code from the FATES development repo into the CLM trunk, we push it down a cascade of for repositories:
+FATES development repo: (private)
+https://github.com/NGEET/fates 
 
-The sequence that Ben lays out doesn’t seem quite right though because the changes to master are now incompatible with CESM’s version of the inteface.  Ryan and I talked abut this yesterday and we have a slightly different plan that we’d like to follow:
+FATES release repo: (public)
+https://github.com/NGEET/fates-release
+
+fates-clm repo (private)
+https://github.com/NGEET/fates-clm
+
+NCAR/fates-release repo (private)
+https://github.com/NCAR/fates-release
 
 (3) Ryan pushes NGEET/fates master to NGEET/fates-release master, and tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
 
