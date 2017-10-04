@@ -50,16 +50,14 @@ Approximate git commands:
 # New version of workflow. August 30th 2017. 
 
 To get code from the FATES development repo into the CLM trunk, we push it down a cascade of for repositories:
-FATES development repo: (private)
+
+* fates development repo: (private)
 https://github.com/NGEET/fates 
-
-FATES release repo: (public)
+* fates-release repo: (public)
 https://github.com/NGEET/fates-release
-
-fates-clm repo (private)
+* fates-clm repo (private)
 https://github.com/NGEET/fates-clm
-
-NCAR/fates-release repo (private)
+* NCAR/fates-release repo (private)
 https://github.com/NCAR/fates-release
 
 (3) Ryan pushes NGEET/fates master to NGEET/fates-release master, and tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
