@@ -1,4 +1,4 @@
-# Workflow for reintegrating changes into CLM
+# Workflow for reintegrating changes into CLM (see last list on this for the current workflow)
 
 # FATES workflow
 ## ONE TIME - Give NGEET/fates and NCAR/fates-release a common history.
@@ -58,9 +58,8 @@ To get code from the FATES development repo into the CLM trunk, we push it down 
 
 The code which is pulled by the with CLM svn repo lives in: 
 * https://github.com/NGEET/fates-clm: fates-clm repo (private)
-NCAR svn repo lives here:
+The NCAR svn repo lives here:
 * https://svn-ccsm-models.cgd.ucar.edu/clm2
-
 
 To achieve this, we do the following. 
 
