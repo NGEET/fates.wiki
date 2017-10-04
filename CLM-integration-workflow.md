@@ -55,7 +55,7 @@ The sequence that Ben lays out doesn’t seem quite right though because the cha
 
 _(1) Take the merged ncar/fates-release branch with the no history and merge that to its closest corresponding ngeet/fates commit [DONE, commit 1f82754 on ckoven/fates repo] DONE (1 time)_
 
-_(2) fast-forward that commit to the most recent ngeet/fates master (https://github.com/NGEET/fates-release) commit that is still compatible with the CESM version of the interface, which is https://github.com/NGEET/fates/tree/sci.1.3.0_api.1.0.0. DONE (1 time)_
+_(2) fast-forward that commit to the most recent ngeet/fates master (https://github.com/NGEET/fates) commit that is still compatible with the CESM version of the interface, which is https://github.com/NGEET/fates/tree/sci.1.3.0_api.1.0.0. DONE (1 time)_
 
 (3) Ryan tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
 
