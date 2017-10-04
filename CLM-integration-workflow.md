@@ -56,7 +56,7 @@ To get code from the FATES development repo into the CLM trunk, we push it down 
 * https://github.com/NGEET/fates-release: fates-release repo: (public)
 * https://github.com/NCAR/fates-release: NCAR/fates-release repo (public)
 
-To get CLM 
+The code which interacts with CLM svn repo lives in: 
 * https://github.com/NGEET/fates-clm: fates-clm repo (private)
 
 
