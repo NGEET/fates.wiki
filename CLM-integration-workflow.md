@@ -57,7 +57,7 @@ _(1) Take the merged ncar/fates-release branch with the no history and merge tha
 
 _(2) Merge that commit to the most recent ngeet/fates master (https://github.com/NGEET/fates) commit that is still compatible with the CESM version of the interface, which is https://github.com/NGEET/fates/tree/sci.1.3.0_api.1.0.0. DONE (1 time)_
 
-(3) Ryan tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
+(3) Ryan pushes NGEE/Master to NGEET/fates-release master. tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
 
 (4) Ryan issues a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests it with CLM as the driver.
 
