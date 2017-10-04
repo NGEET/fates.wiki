@@ -47,7 +47,8 @@ Approximate git commands:
 1. make clm trunk tag
 
 
-# New version of workflow. August 30th 2017. 
+# New version of workflow. 
+Discussed in Oct 4th meeting. Proposed in Charlies August 30th email. 
 
 To get code from the FATES development repo into the CLM trunk, we push it down a cascade of for repositories:
 
