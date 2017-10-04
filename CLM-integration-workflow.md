@@ -65,6 +65,6 @@ _(2) fast-forward that commit to the most recent ngeet/fates master (https://git
 
 (6) Ryan fast-forwards ngeet/fates-release master  (https://github.com/NCAR/fates-release) to the current head of ngeet/fates master (https://github.com/NGEET/fates) and tests with current ngeet/fates-clm (https://github.com/NGEET/fates-clm) as its driver. Ryan tags that as a release that increments both fates and the interface.
 
-(7) Ryan submits a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release at the same time.
+(7) Ryan submits a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release (https://github.com/NCAR/fates-release)  at the same time.
 
 Steps 1-2 are just the one-time change, steps 3-4 are the template for future non-interface-changing updates, and steps 5-7 are the template for future interface-changing updates.
