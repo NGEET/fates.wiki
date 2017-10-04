@@ -1,8 +1,9 @@
-# Workflow for reintegrating changes into CLM (see last list on this for the current workflow)
+# Workflow for reintegrating changes into CLM 
 
-# FATES workflow
+(see last list on this for the current workflow)
+
+## Previous workflow from Ben Andre. 
 ## ONE TIME - Give NGEET/fates and NCAR/fates-release a common history.
-
 Approximate git commands:
 
 1. Clone NGEET/fates
