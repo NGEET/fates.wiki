@@ -50,12 +50,15 @@ Approximate git commands:
 # New version of workflow. 
 Discussed in Oct 4th meeting. Proposed in Charlies August 30th email. 
 
-To get code from the FATES development repo into the CLM trunk, we push it down a cascade of for repositories:
+To get code from the FATES development repo into the CLM trunk, we push it down a cascade of three repositories:
 
 * https://github.com/NGEET/fates: fates development repo: (private)
 * https://github.com/NGEET/fates-release: fates-release repo: (public)
+* https://github.com/NCAR/fates-release: NCAR/fates-release repo (public)
+
+To get CLM 
 * https://github.com/NGEET/fates-clm: fates-clm repo (private)
-* https://github.com/NCAR/fates-release: NCAR/fates-release repo (private)
+
 
 To achieve this, we do the following. 
 
