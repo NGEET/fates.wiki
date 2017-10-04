@@ -47,7 +47,7 @@ Approximate git commands:
 1. make clm trunk tag
 
 
-# new version from Charlie. August 30th 2017. 
+# New version of workflow from Charlie. August 30th 2017. 
 
 OK, so it sounds like we’ll proceed with the force-merging rather than the force-pushing plan then.
 
