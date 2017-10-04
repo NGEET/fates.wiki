@@ -61,7 +61,7 @@ The sequence that Ben lays out doesn’t seem quite right though because the cha
 
 (4) Ryan issues a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests it with CLM as the driver.
 
-(5) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master
+(5) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master (https://github.com/NGEET/fates-clm)
 
 (6) Ryan fast-forwards ngeet/fates-release master to the current head of ngeet/fates master and tests with current ngeet/fates-clm as its driver. Ryan tags that as a release that increments both fates and the interface.
 
