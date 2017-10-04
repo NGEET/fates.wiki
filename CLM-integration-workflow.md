@@ -56,15 +56,16 @@ To get code from the FATES development repo into the CLM trunk, we push it down 
 * https://github.com/NGEET/fates-clm: fates-clm repo (private)
 * https://github.com/NCAR/fates-release: NCAR/fates-release repo (private)
 
+To achieve this, we do the following. 
 
-(3) Ryan pushes NGEET/fates master to NGEET/fates-release master, and tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
+(1) Ryan pushes NGEET/fates master to NGEET/fates-release master, and tests that with LBL’s testing protocol (driven by a prior version of fates-clm master (https://github.com/NGEET/fates-clm) and, pulls that to ngeet/fates master (https://github.com/NGEET/fates) and pushes it to the ngeet/fates-release master (https://github.com/NGEET/fates-release). Ryan tags that as a next release that increments fates but not the interface. DONE 
 
-(4) Ryan issues a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests it with CLM as the driver.
+(2) Ryan issues a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests it with CLM as the driver.
 
-(5) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master (https://github.com/NGEET/fates-clm) (Erik to do svn part. Ryan to do testing.) 
+(3) Ryan and Erik work to update CLM to correspond to the current ngeet/fates-clm master (https://github.com/NGEET/fates-clm) (Erik to do svn part. Ryan to do testing.) 
 
-(6) Ryan merges ngeet/fates-release master  (https://github.com/NCAR/fates-release) to the current head of ngeet/fates master (https://github.com/NGEET/fates) and tests with current ngeet/fates-clm (https://github.com/NGEET/fates-clm) as its driver. Ryan tags that as a release that increments both fates and the interface.
+(4) Ryan merges ngeet/fates-release master  (https://github.com/NCAR/fates-release) to the current head of ngeet/fates master (https://github.com/NGEET/fates) and tests with current ngeet/fates-clm (https://github.com/NGEET/fates-clm) as its driver. Ryan tags that as a release that increments both fates and the interface.
 
-(7) Ryan submits a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release (https://github.com/NCAR/fates-release)  at the same time. Change pointer in CLM to new FATES release tag. Bring changes from newest NCAR/fates-release tag (https://github.com/NCAR/fates-release) into latest CLM trunk.  
+(5) Ryan submits a PR to ncar/fates-release (https://github.com/NCAR/fates-release) and Erik tests that with the updated CLM as its driver. Erik coordinates both the update of CLM and ncar/fates-release (https://github.com/NCAR/fates-release)  at the same time. Change pointer in CLM to new FATES release tag. Bring changes from newest NCAR/fates-release tag (https://github.com/NCAR/fates-release) into latest CLM trunk.  
 
-Steps 1-2 are just the one-time change, steps 3-4 are the template for future non-interface-changing updates, and steps 5-7 are the template for future interface-changing updates.
+Steps 1-2 are the template for future non-interface-changing updates, and steps 3-5 are the template for future interface-changing updates.
