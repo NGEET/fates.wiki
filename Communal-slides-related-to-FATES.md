@@ -12,7 +12,7 @@ This is a location to keep presentation material related to FATES design, applic
 
 * These guidelines are an attempt to make explicit what is normally considered implicit, and therefore promote sharing of credit and broad publicizing of our efforts. 
 
-* Please add an 'issue' if you want to discuss any of the above more broadly.  
+* Please add an 'issue' if you want to discuss any of the above more broadly.  This is intended as a 'straw man' idea.  
 
 ___
 
