@@ -1,4 +1,8 @@
+# FATES-relevant slide archive. 
 This is a location to keep presentation material related to FATES design, applications, testing, planning etc. The idea being that we all have a collective resource from which to draw when writing talks etc.   Illustrating the collaborative nature of FATES development should be a win-win, in that more people will want to work with the model, increasing model utility, citations to publications, etc. 
+
+---
+## Crediting Slides accessed here.
 
 * For results/diagrams/hypotheses that could in principle be published, credit for the work should be clearly labeled on the slide (if desired).  **It is a condition of using this material that these credits not be removed**. Where possible, such contributions should be highlighted (e.g on title slides, in acknowledgements, etc.).  
 
