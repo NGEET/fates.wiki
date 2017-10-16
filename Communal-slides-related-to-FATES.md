@@ -20,8 +20,8 @@ Generic ED model figures: [Link](https://docs.google.com/presentation/d/1kk0wGXi
 
 Generic NGEET figures: [Link](https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
 
-Evolution of Land Surface Modeling: (slide created for generic LSM presentations) [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
+Evolution of Land Surface Modeling: (slide created for generic LSM presentations): [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
 
-N cycle wiring diagram. (Slide created for FATES nutrient cycle planning):[Link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
+N cycle wiring diagram. (Slide created for FATES nutrient cycle planning): [Link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
 
 
