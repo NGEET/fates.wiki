@@ -14,11 +14,9 @@ This is a location to keep presentation material related to FATES design, applic
 
 ___
 
-Generic ED model figures: [Link]
-(https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
+Generic ED model figures: [Link](https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
 
-Generic NGEET figures: [Link]
-(https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
+Generic NGEET figures: [Link](https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
 
 Evolution of Land Surface Modeling: (slide created for generic LSM presentations) [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
 
