@@ -1,0 +1,24 @@
+This is a location to keep presentation material related to FATES design, applications, testing, planning etc. The idea being that we all have a collective resource from which to draw when writing talks etc.   Illustrating the collaborative nature of FATES development should be a win-win, in that more people will want to work with the model, increasing model utility, citations to publications, etc. 
+
+For results/diagrams/hypotheses that could in principle be published, credit for the work should be clearly labeled on the slide (if desired).  **It is a condition of using this material that these credits not be removed**. Where possible, such contributions should be highlighted (e.g on title slides, in acknowledgements, etc.).  
+
+For more basic slides, e.g. text or simple diagrams, specific credit on each slide is not necessary, but co-authorships from material copied here should be given on the title slide. Authorship is assumed to be the first author of the presentations uploaded here. If additional credit is required, this should be stated in a slide at the beginning of the slide deck. 
+
+Slide formats should ideally be google drive links to google slides. Smaller collections of clearly labeled slides are preferable to very long talks. 
+
+Apologies for this rather involved set of guidelines. They are an attempt to make explicit what is normally considered implicit, and therefore promote sharing of credit, broad publicizing of our efforts, and 
+
+___
+
+Generic ED model figures: [Link]
+(https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
+
+Generic NGEET figures: [Link]
+(https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
+
+Evolution of Land Surface Modeling: (slide created for generic LSM presentations) [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
+
+N cycle wiring diagram. (Slide created for FATES nutrient cycle planning):[link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
+
+
+
