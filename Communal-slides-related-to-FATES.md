@@ -10,7 +10,7 @@ This is a location to keep presentation material related to FATES design, applic
 
 * Slide formats should ideally be google drive links to google slides. Smaller collections of clearly labeled slides are preferable to very long talks. 
 
-* Apologies for this rather involved set of guidelines. They are an attempt to make explicit what is normally considered implicit, and therefore promote sharing of credit and broad publicizing of our efforts. 
+* Apologies for this rather involved set of guidelines. They are an attempt to make explicit what is normally considered implicit, and therefore promote sharing of credit and broad publicizing of our efforts. Please add an 'issue' if you want to discuss any of the above more broadly.  
 
 ___
 
