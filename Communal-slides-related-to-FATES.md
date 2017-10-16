@@ -24,5 +24,5 @@ Evolution of Land Surface Modeling(Rosie): (slide created for generic LSM presen
 
 N cycle wiring diagram(Rosie). (Slide created for FATES nutrient cycle planning): [Link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
 
-Figures from New Phyt vegetation demographics paper (Rosie): https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing
+Figures from New Phyt vegetation demographics paper (Rosie): [Link](https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing)
 
