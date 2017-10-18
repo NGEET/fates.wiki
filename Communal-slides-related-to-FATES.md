@@ -33,3 +33,5 @@ MoDEx!: [Link](https://docs.google.com/presentation/d/1nhbE7CpMgl4o2YZiGChedc3Fk
 FATES release slide:  [Link](https://docs.google.com/presentation/d/1v0PGngTjCrND7S57srRp5f-UM4tSjHGlOCUM_QumJF4/edit?usp=sharing)
 
 FATES module wiring diagram:  [Link](https://docs.google.com/presentation/d/1FOrDUJW-67ZVWoyn5rqhaG54wEJjmBB6sFTl_17REVI/edit?usp=sharing)
+
+Global analysis of wood density vs drought tolerance.: [Link](https://docs.google.com/presentation/d/1boqkqo4iRH-CQq1RopQywvV3Qsick01gfSfaQ_fbigc/edit?usp=sharing)
