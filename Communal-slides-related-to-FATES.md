@@ -15,7 +15,7 @@ This is a location to keep presentation material related to FATES design, applic
 * Please add an 'issue' if you want to discuss any of the above more broadly.  This is intended as a 'straw man' idea.  
 
 ___
-
+<h2>FATES background</h2>
 Generic ED model figures: [Link](https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
 
 Generic NGEET figures: [Link](https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
@@ -34,6 +34,7 @@ FATES release slide:  [Link](https://docs.google.com/presentation/d/1v0PGngTjCrN
 
 FATES module wiring diagram:  [Link](https://docs.google.com/presentation/d/1FOrDUJW-67ZVWoyn5rqhaG54wEJjmBB6sFTl_17REVI/edit?usp=sharing)
 
+<h2>Applications</h2>
 Global analysis of wood density vs drought tolerance.: [Link](https://docs.google.com/presentation/d/1boqkqo4iRH-CQq1RopQywvV3Qsick01gfSfaQ_fbigc/edit?usp=sharing)
 
 Grass Investigation Slides: [Link](https://docs.google.com/presentation/d/1qwgb5NOmpNSQkbbRMLyinSnMQDygziNXE8-FhD39Ewk/edit?usp=sharing)
