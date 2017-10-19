@@ -21,10 +21,6 @@ Generic ED model figures: [Link](https://docs.google.com/presentation/d/1kk0wGXi
 
 Generic NGEET figures: [Link](https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
 
-Evolution of Land Surface Modeling: (slide created for generic LSM presentations): [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
-
-N cycle wiring diagram: (Slide created for FATES nutrient cycle planning): [Link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
-
 Figures from New Phyt vegetation demographics paper: [Link](https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing)
 
 FATES release slide:  [Link](https://docs.google.com/presentation/d/1v0PGngTjCrND7S57srRp5f-UM4tSjHGlOCUM_QumJF4/edit?usp=sharing)
@@ -37,8 +33,13 @@ Global analysis of wood density vs drought tolerance.: [Link](https://docs.googl
 
 Grass Investigation Slides: [Link](https://docs.google.com/presentation/d/1qwgb5NOmpNSQkbbRMLyinSnMQDygziNXE8-FhD39Ewk/edit?usp=sharing)
 
-<h3>Generically useful slides</h3>
+<h3>Other useful slides</h3>
 
 Pictures of ecosystem manipulation experiments: [Link](https://docs.google.com/presentation/d/13um5a6wHb0aJiCcCqn64ftbry_kGhQeQop8FxlK3Rvk/edit?usp=sharing)
 
 MoDEx!: [Link](https://docs.google.com/presentation/d/1nhbE7CpMgl4o2YZiGChedc3Fk0GpmWvKmU7bsrNdvd4/edit?usp=sharing)
+
+Evolution of Land Surface Modeling: (slide created for generic LSM presentations): [Link](https://docs.google.com/presentation/d/1VVjzZP0ZjikVRGEuf14tGnF28uXFWoSIvvKj_XLArq8/edit?usp=sharing)
+
+
+N cycle wiring diagram: (Slide created for FATES nutrient cycle planning): [Link](https://docs.google.com/presentation/d/1F-WLND8ftfQSB28sT6BbHZILlUZNG2RB4BcvAg3_CDM/edit?usp=sharing)
