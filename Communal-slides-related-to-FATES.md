@@ -27,16 +27,18 @@ N cycle wiring diagram: (Slide created for FATES nutrient cycle planning): [Link
 
 Figures from New Phyt vegetation demographics paper: [Link](https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing)
 
-Pictures of ecosystem manipulation experiments: [Link](https://docs.google.com/presentation/d/13um5a6wHb0aJiCcCqn64ftbry_kGhQeQop8FxlK3Rvk/edit?usp=sharing)
-
-MoDEx!: [Link](https://docs.google.com/presentation/d/1nhbE7CpMgl4o2YZiGChedc3Fk0GpmWvKmU7bsrNdvd4/edit?usp=sharing)
-
 FATES release slide:  [Link](https://docs.google.com/presentation/d/1v0PGngTjCrND7S57srRp5f-UM4tSjHGlOCUM_QumJF4/edit?usp=sharing)
 
 FATES module wiring diagram:  [Link](https://docs.google.com/presentation/d/1FOrDUJW-67ZVWoyn5rqhaG54wEJjmBB6sFTl_17REVI/edit?usp=sharing)
 
-<h3>Applications</h3>
+<h3>FATES Applications</h3>
 
 Global analysis of wood density vs drought tolerance.: [Link](https://docs.google.com/presentation/d/1boqkqo4iRH-CQq1RopQywvV3Qsick01gfSfaQ_fbigc/edit?usp=sharing)
 
 Grass Investigation Slides: [Link](https://docs.google.com/presentation/d/1qwgb5NOmpNSQkbbRMLyinSnMQDygziNXE8-FhD39Ewk/edit?usp=sharing)
+
+<h3>Generically useful slides</h3>
+
+Pictures of ecosystem manipulation experiments: [Link](https://docs.google.com/presentation/d/13um5a6wHb0aJiCcCqn64ftbry_kGhQeQop8FxlK3Rvk/edit?usp=sharing)
+
+MoDEx!: [Link](https://docs.google.com/presentation/d/1nhbE7CpMgl4o2YZiGChedc3Fk0GpmWvKmU7bsrNdvd4/edit?usp=sharing)
