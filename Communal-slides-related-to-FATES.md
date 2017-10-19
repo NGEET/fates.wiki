@@ -27,7 +27,7 @@ FATES module wiring diagram:  [Link](https://docs.google.com/presentation/d/1FOr
 
 Figures from New Phyt vegetation demographics paper: [Link](https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing)
 
-A talk that Charlie gave at the 2016 CESM meeting: https://docs.google.com/presentation/d/186du_aldiBqUoei65mgfA7O6A2eqB9xFqJOhXo5Qp3o/edit#slide=id.p20
+A talk that Charlie gave at the 2017 CESM meeting that covers some basics: [Link](https://docs.google.com/presentation/d/186du_aldiBqUoei65mgfA7O6A2eqB9xFqJOhXo5Qp3o/edit?usp=sharing)
 
 <h3>FATES Applications</h3>
 
