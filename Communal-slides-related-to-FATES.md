@@ -29,6 +29,8 @@ Figures from New Phyt vegetation demographics paper: [Link](https://docs.google.
 
 A talk that Charlie gave at the 2017 CESM meeting that covers some basics: [Link](https://docs.google.com/presentation/d/186du_aldiBqUoei65mgfA7O6A2eqB9xFqJOhXo5Qp3o/edit?usp=sharing)
 
+Visualization of mortality and disturbance (Ryan): [Link](https://docs.google.com/presentation/d/11j8DuhaPF5rxpy5LE4V754oab5JbtyVkGhxFj6tXtfQ/edit?usp=sharing)
+
 <h3>FATES Applications</h3>
 
 Global analysis of wood density vs drought tolerance.: [Link](https://docs.google.com/presentation/d/1boqkqo4iRH-CQq1RopQywvV3Qsick01gfSfaQ_fbigc/edit?usp=sharing)
