@@ -7,7 +7,7 @@ The following test suites must be run prior to submitting a pull request to have
 Running the test suite:
 ```SH
     cd cime/scripts
-    ./create_test --xml-category ed \
+    ./create_test --xml-category fates \
         --machine ${MACHINE} --compiler ${COMPILER} \
         --xml-machine ed --xml-compiler ed \
         --compare ${BASELINE_ED} \
