@@ -1,4 +1,4 @@
-## The Functionally Assembled Terrestrial Ecosystem Simulator (FATES)
+[CLM(ED) tech note (c2015)](https://drive.google.com/file/d/1waflKlIGKj127hDAiN7b-X0N-HBZdMEE/view?usp=sharing)## The Functionally Assembled Terrestrial Ecosystem Simulator (FATES)
 
 This repository houses the development of the Functionally Assembled Terrestrial Ecosystem Simulator (FATES). 
  FATES is a numerical terrestrial ecosystem model.  The funding for this project is supported by Department of Energy’s Next Generation Ecosystem Experiment - Tropics (NGEE-T) project.  The conceptual design is based off of the original Ecosystem Demography model (ED, Moorcroft et al. 2001, Hurtt et al. 2002, Fisher et al. 2015).  This model is designed so that it works as a library that can be called from a selection of driver models including Earth System Models (ESM) such as ACME and CESM.  
@@ -19,4 +19,4 @@ Hurtt et al. 2002. PNAS, 99:1389-1394.
 
 Fisher et al. 2015. GMD, Geosci. Model Dev., 8:3593-3619.
 
-CLM(ED) tech note 
+[CLM(ED) tech note](https://drive.google.com/file/d/1waflKlIGKj127hDAiN7b-X0N-HBZdMEE/view?usp=sharing)
