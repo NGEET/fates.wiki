@@ -18,3 +18,5 @@ Moorcroft et al. 2001. Ecological Monographs, 74:557-586.
 Hurtt et al. 2002. PNAS, 99:1389-1394.
 
 Fisher et al. 2015. GMD, Geosci. Model Dev., 8:3593-3619.
+
+CLM(ED) tech note 
