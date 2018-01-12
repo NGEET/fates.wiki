@@ -2,10 +2,6 @@ Here is a helpful and straightforward guide to help new users understand the bas
 
 https://guides.github.com/introduction/flow/
 
-Code development workflow on this project is based loosely on gitworkflows, this is the method used by PETSc, ACME and the linux kernel development, ie the master/next system.  See: 
-
-[https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html](https://www.kernel.org/pub/software/scm/git/docs/gitworkflows.html)
-
 We also use git **submodule**, this was decided for consistency sake with the ACME project (although that may change.
 
 
