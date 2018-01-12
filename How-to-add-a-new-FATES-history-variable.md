@@ -6,9 +6,9 @@ Many of the FATES variables are transferred over to the host model directly, but
 
 2. Determine the dimensionality of the history variable.  Options include:
   * Site-level (i.e. scalar from the perspective of FATES)
-  * PFT
-  * Patch-age
-  * Size
+  * PFT number
+  * Patch age bin. Note that the bin spacing can be set at runtime through the `fates_history_sizeclass_bin_edges` variable in the FATES parameter file
+  * Size bin. Also can be set at runtime via the `fates_history_ageclass_bin_edges` variable in the FATES parameter file.
   * Canopy Layer
   * Leaf Layer
   * CWD size class and Fuel class (which is CWD size class + indices for leaves and grass)
@@ -34,5 +34,4 @@ You set the dimensionality with the vtype argument (site_r8 = site-level, site_s
 7. If the variable that you've made is not default-on, then make sure to add it to your namelist via the `hist_fincl1` argument when you launch your run.
 
 That's it! 
-
 
