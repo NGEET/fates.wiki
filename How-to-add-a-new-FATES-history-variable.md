@@ -5,14 +5,14 @@ Many of the FATES variables are transferred over to the host model directly, but
 1. Determine the time frequency of the history variable you would like to create.  Most FATES variables are either half-hourly (physiological variables such as GPP or transpiration), or daily (structural variables such as biomass, growth or mortality rates)
 
 2. Determine the dimensionality of the history variable.  Options include:
-  * Site-level (i.e. scalar from the perspective of FATES)
-  * PFT number
-  * Patch age bin. Note that the bin spacing can be set at runtime through the `fates_history_ageclass_bin_edges ` variable in the FATES parameter file.
-  * Size bin. Also can be set at runtime via the `fates_history_sizeclass_bin_edges` variable in the FATES parameter file.
-  * Canopy Layer
-  * Leaf Layer
-  * CWD size class and Fuel class (which is CWD size class + indices for leaves and grass)
-  * multiplexed dimensions that combine the above in various ways: Age x PFT, Age x Size, Size x PFT, Size x Age x PFT, Canopy x Leaf, Canopy x Leaf x PFT
+    * Site-level (i.e. scalar from the perspective of FATES)
+    * PFT number
+    * Patch age bin. Note that the bin spacing can be set at runtime through the `fates_history_ageclass_bin_edges ` variable in the FATES parameter file.
+    * Size bin. Also can be set at runtime via the `fates_history_sizeclass_bin_edges` variable in the FATES parameter file.
+    * Canopy Layer
+    * Leaf Layer
+    * CWD size class and Fuel class (which is CWD size class + indices for leaves and grass)
+    * Multiplexed dimensions that combine the above in various ways: Age x PFT, Age x Size, Size x PFT, Size x Age x PFT, Canopy x Leaf, Canopy x Leaf x PFT.
 
 3. Create an index variable to keep track of the new history variable.  FATES needs an overall index variable to keep track of the information.  Create a new integer variable to do this, in the `FatesHistoryInterfaceMod.F90` file.  By convention, this variable starts with the prefix `ih_`, then a description of what the variable holds, then a suffix that descrtibes the dimensionality of the variable, like `_si` for site-level variables, `_scpf` for size-class x PFT variables, etc.  As an example, here is where we identify the variable for keeping track of the number of plants in each size bin:
 https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L176
