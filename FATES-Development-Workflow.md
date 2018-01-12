@@ -10,7 +10,7 @@ We also use git **submodule**, this was decided for consistency sake with the AC
 
 ### Some key points:
 
-The FATES is a collection of modules with a communication interface, not a stand-alone model itself.  Thus, it must be called by a land-model such as ALM, CLM, ATS etc.
+The FATES is a collection of modules with a communication interface, not a stand-alone model itself.  Thus, it must be called by a land-model.  Coupling with E3SM's land-model and CESM's land-model is currently supported.
 
 Because FATES is not a stand-alone module, the development process and process to build the model uses a **submodule** system.  In short, you must clone the land-model repository, which will indirectly handle the cloning of FATES.
 
