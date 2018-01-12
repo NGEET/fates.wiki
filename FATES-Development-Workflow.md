@@ -25,17 +25,23 @@ The central (i.e. NGEET/) repository contains a master branch, numerous potentia
 ###  Process:
 
 * A developer creates a new branch in the code based off of "master" that will contain a specific feature or requested bug fix to be added to the code ([naming convention here](https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention)).
+```
+   git checkout master
+   git fetch origin
+   git pull origin master
+   git checkout -b rgknox-IO-historyfix
+```
+
 * The developer modifies code, and periodically commits those changes:
 ```
    git add ChangedFile1.F90
    git add ChangedFile2.F90
    git commit -m "Two generic changes were applied to two generic files."
 ```
-* The developer tests their changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols))
-* If satisfied with test results, the developer "commits" changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
+* The developer periodically tests their changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols)) as they make commits.
+* The developer periodically pushes their committed changes to their fork. This is also useful for sharing work with team-members, and allows the developer a place to save work that can be retrieved on another computer (PUSHING, PULLING AND WORKING WITH FORKS)
+* The developer may then decide that their features are complete, or they simply decide that it is time to submit what they have been doing to the NGEET/ team for feedback and help. ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
 * The developer issues a pull request to merge their feature branch into the “master” (see next section for more info)
-* The code administrators assign an integrator/administrator to merge this feature branch into “next” where nightly tests are run ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols)).
-* If all nightly tests pass, the integrators have the option to apply and accept the original pull request and merge the feature branch into “master”.  The administrators may also hold on merging features into master if they want to test the merging-in of multiple feature branches that were made (in parallel) into next.
 
 ***
 
