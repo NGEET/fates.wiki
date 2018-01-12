@@ -17,14 +17,20 @@ Because FATES is not a stand-alone module, the development process and process t
 The central (i.e. NGEET/) repository contains a master branch, numerous potential **feature** branches, and public release branches.
 * **Master** is the continuously tested, stable version of the code that is updated by new features when they become vetted and available.
 * **Feature** branches are created by developers who wish to contribute, a feature branch is supposed to encapsulate the changes associated with a targeted development concept.
-* **Release** branches are stable versions of the code reserved for “production style” use of the code. These are the branches that are released to ACME and CESM code repositories for their projects.  These branches will be updated with bug fixes, yet new features will not be integrated into existing release branches, they will be integrated into new release branches.  These branches will also be given **release tags** using semantic versioning.
 
 ***
+
+
 
 ###  Process:
 
 * A developer creates a new branch in the code based off of "master" that will contain a specific feature or requested bug fix to be added to the code ([naming convention here](https://github.com/NGEET/ed-clm/wiki/Feature-Branch-Naming-Convention)).
-* The developer completes their changes
+* The developer modifies code, and periodically commits those changes:
+```
+   git add ChangedFile1.F90
+   git add ChangedFile2.F90
+   git commit -m "Two generic changes were applied to two generic files."
+```
 * The developer tests their changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Testing-Protocols))
 * If satisfied with test results, the developer "commits" changes ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
 * The developer issues a pull request to merge their feature branch into the “master” (see next section for more info)
