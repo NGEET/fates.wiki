@@ -27,7 +27,7 @@ Pull requests to the central ed-clm repository "NGEET/ed-clm", should be issued 
 
 For more on how to fork and what forks are, see: https://help.github.com/articles/fork-a-repo/
 
-
+***
 
 ###  Process:
 
@@ -49,9 +49,6 @@ For more on how to fork and what forks are, see: https://help.github.com/article
 * The developer periodically pushes their committed changes to their fork. This is also useful for sharing work with team-members, and allows the developer a place to save work that can be retrieved on another computer (PUSHING, PULLING AND WORKING WITH FORKS)
 * The developer may then decide that their features are complete, or they simply decide that it is time to submit what they have been doing to the NGEET/ team for feedback and help. ([protocol here](https://github.com/NGEET/ed-clm/wiki/Commit-and-Pull-Request-Protocols))
 * The developer issues a pull request to merge their feature branch into the “master” (see next section for more info)
-
-***
-
 
 
 ### Expanded Descriptions
