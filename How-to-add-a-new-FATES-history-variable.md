@@ -1,0 +1,38 @@
+Because FATES variables exist outside the normal HLM variable hierarchy, they need to be passed through an interface layer in order to be output to standard HLM history variables. This requires them to be transferred from the linked-list structure that they are natively on to a vector structure that can be used by the history infrastructure.  Furthermore, because the ED-derived structure of cohorts and patches in FATES are ephemeral over the intervals used for history averaging, the history variables need to be tracked in a more persistent structure that can be transferred to the history, and because of the complex structure within FATES, there may be multiple ways of slicing across this structure to look at quantities of interest.
+
+Many of the FATES variables are transferred over to the host model directly, but a user may want to add a new one.  This guide is meant to show how to do so. 
+
+1. Determine the time frequency of the history variable you would like to create.  Most FATES variables are either half-hourly (physiological variables such as GPP or transpiration), or daily (structural variables such as biomass, growth or mortality rates)
+
+2. Determine the dimensionality of the history variable.  Options include:
+  * Site-level (i.e. scalar from the perspective of FATES)
+  * PFT
+  * Patch-age
+  * Size
+  * Canopy Layer
+  * Leaf Layer
+  * CWD size class and Fuel class (which is CWD size class + indices for leaves and grass)
+  * multiplexed dimensions that combine the above in various ways: Age x PFT, Age x Size, Size x PFT, Size x Age x PFT, Canopy x Leaf, Canopy x Leaf x PFT
+
+3. Create an index variable to keep track of the new history variable.  FATES needs an overall index variable to keep track of the information.  Create a new integer variable to do this, in the `FatesHistoryInterfaceMod.F90` file.  By convention, this variable starts with the prefix `ih_`, then a description of what the variable holds, then a suffix that descrtibes the dimensionality of the variable, like `_si` for site-level variables, `_scpf` for size-class x PFT variables, etc.  As an example, here is where we identify the variable for keeping track of the number of plants in each size bin:
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L176
+
+4. Associate a local pointer to the region of memory that gets passed through the interface to the history file.  Basically, FATES passes a massive chunk of memory back and forth to the HLM, but for purposes of tractability, you want to give that chunk of memory a local name.  By convention, this local pointer starts with the prefix `hio_`, and then the rest of it is like the index variable you made in step 3.  An example of this, again for keeping track of the number of plants in each size bin, is here:
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L1236 
+Basically you want to cut and paste so that your code looks like the above, varying only the variable name and dimensionality suffix.  Note that the index variable is on the right had side, and the pointer variable is on the left hand side of the statement.
+Also, this is where you need to keep track of what timestep you output the history variable on.  For daily timestep variables, you do this in the part of the code where the above is pointing to (subroutine `update_history_dyn`).  For half-hourly timestep variables, you need to do that in a different part of the code (in the `update_history_prod subroutine`), near here:
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L1953
+
+5. Fill the pointer with the information you want it to have.  In the same subroutine where you added the local memory pointer with the associate statement, now you want to to take the information from the FATES variable that you are tracking, and add it to the pointer.  Again, following the variable tracking the number of plants in each size bin, see here:
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L1525
+Note a couple things here.  (1) is that, for many of the structured variables, you'll be working within a patch of cohort loop, and the key thing is to index the correct point in the variable.  (2) is that the pointer variables get zeroes every timestep so you don't have to zero them before entering the loop. (3) is that there are likely already in place a bunch of variables for indexing: `scls` for indexing by size class, `iscag` for size-class by age-class, `scpf` for size x pft, `ft` for pft.
+
+6. Now pass the attributes of the new variable to the history interface.  You'll need to tell it what dimension its on, what frequency its on, whether its a default variable or not, what its name, long name, and units are, etc.  An example for the same variable we've bee looking at is here:
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L3429
+You set the dimensionality with the vtype argument (site_r8 = site-level, site_size_r8 = size-class dimensioned, etc), the update frequency with the upfreq argument (1 = daily, 2=half-hourly, etc). Crucially, you put the index variable that you made in step 3 as the index argument.
+
+7. If the variable that you've made is not default-on, then make sure to add it to your namelist via the `hist_fincl1` argument when you launch your run.
+
+That's it! 
+
+
