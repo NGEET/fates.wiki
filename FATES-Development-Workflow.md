@@ -19,6 +19,13 @@ The central (i.e. NGEET/) repository contains a master branch, numerous potentia
 * **Feature** branches are created by developers who wish to contribute, a feature branch is supposed to encapsulate the changes associated with a targeted development concept.
 
 ***
+### Fork-and-Pull System:
+
+The NGEET fates project uses a "fork-and-pull" system.  Meaning, developers are expected to keep their feature branches synced with their own personal forks of the fates repository.  The users' forks will be the server-side location from which they can collaborate with team-mates, and allow others push/pull access to their feature branch.
+
+Pull requests to the central ed-clm repository "NGEET/ed-clm", should be issued from one of these forked repositories.
+
+For more on how to fork and what forks are, see: https://help.github.com/articles/fork-a-repo/
 
 
 
@@ -45,13 +52,6 @@ The central (i.e. NGEET/) repository contains a master branch, numerous potentia
 
 ***
 
-### Fork-and-Pull System:
-
-The NGEET ed-clm project uses a "fork-and-pull" system.  Meaning, developers are expected to keep their feature branches synced with their own personal forks of the ed-clm repository.  The users' forks will be the server-side location from which they can collaborate with team-mates, and allow others push/pull access to their feature branch.
-
-Pull requests to the central ed-clm repository "NGEET/ed-clm", should be issued from one of these forked repositories.
-
-For more on how to fork and what forks are, see: https://help.github.com/articles/fork-a-repo/
 
 
 ### Expanded Descriptions
