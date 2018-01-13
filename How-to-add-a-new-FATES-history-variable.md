@@ -1,6 +1,6 @@
 Because FATES variables exist outside the normal HLM variable hierarchy, they need to be passed through an interface layer in order to be output to standard HLM history variables. This requires them to be transferred from the linked-list structure that they are natively on to a vector structure that can be used by the history infrastructure.  Furthermore, because the ED-derived structure of cohorts and patches in FATES are ephemeral over the intervals used for history averaging, the history variables need to be tracked in a more persistent structure that can be transferred to the history, and because of the complex structure within FATES, there may be multiple ways of slicing across this structure to look at quantities of interest.
 
-Many of the FATES variables are transferred over to the host model directly, but a user may want to add a new one.  This guide is meant to show how to do so. 
+Many of the FATES variables are transferred over to the host model already, but a user may want to add a new one.  This guide is meant to show how to do so. 
 
 1. Determine the time frequency of the history variable you would like to create.  Most FATES variables are either half-hourly (physiological variables such as GPP or transpiration), or daily (structural variables such as biomass, or vegetation-dynamical variables such as growth or mortality rates).
 
