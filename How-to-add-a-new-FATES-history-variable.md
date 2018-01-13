@@ -8,11 +8,11 @@ Many of the FATES variables are transferred over to the host model already, but 
     * Site-level (i.e. scalar from the perspective of FATES)
     * PFT number
     * Patch age bin. Note that the bin spacing can be set at runtime through the `fates_history_ageclass_bin_edges ` variable in the FATES parameter file.
-    * Size bin. Also can be set at runtime via the `fates_history_sizeclass_bin_edges` variable in the FATES parameter file.
+    * Cohort size bin. Also can be set at runtime via the `fates_history_sizeclass_bin_edges` variable in the FATES parameter file.
     * Canopy Layer
     * Leaf Layer
     * CWD size class and Fuel class (which is CWD size class + indices for leaves and grass)
-    * Multiplexed dimensions that combine the above in various ways: Age x PFT, Age x Size, Size x PFT, Size x Age x PFT, Canopy x Leaf, Canopy x Leaf x PFT. Some of these can be end up making quite large variables in the history file, so only use those if you really need them.
+    * Multiplexed dimensions that combine the above in various ways: Patch-Age x PFT, Patch-Age x Cohort-Size, Cohort-Size x PFT, Cohort-Size x Patch-Age x PFT, Canopy x Leaf, Canopy x Leaf x PFT. Some of these can be end up making quite large variables in the history file, so only use those if you really need them.
 
 3. Create an index variable to keep track of the new history variable.  FATES needs an overall index variable to keep track of the information.  Create a new integer variable to do this, in the `FatesHistoryInterfaceMod.F90` file.  By convention, this variable starts with the prefix `ih_`, then a description of what the variable holds, then a suffix that descrtibes the dimensionality of the variable, like `_si` for site-level variables, `_si_scpf` for size-class x PFT variables, etc.  As an example, here is where we identify the variable for keeping track of the number of plants in each size bin:
 https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L176
@@ -34,4 +34,3 @@ You set the dimensionality with the vtype argument (`site_r8` = site-level, `sit
 7. If the variable that you've made is not default-on, then make sure to add it to your namelist via the `hist_fincl1` argument when you launch your run.
 
 That's it! 
-
