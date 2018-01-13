@@ -2,7 +2,7 @@ Because FATES variables exist outside the normal HLM variable hierarchy, they ne
 
 Many of the FATES variables are transferred over to the host model directly, but a user may want to add a new one.  This guide is meant to show how to do so. 
 
-1. Determine the time frequency of the history variable you would like to create.  Most FATES variables are either half-hourly (physiological variables such as GPP or transpiration), or daily (structural variables such as biomass, growth or mortality rates)
+1. Determine the time frequency of the history variable you would like to create.  Most FATES variables are either half-hourly (physiological variables such as GPP or transpiration), or daily (structural variables such as biomass, or vegetation-dynamical variables such as growth or mortality rates).
 
 2. Determine the dimensionality of the history variable.  Options include:
     * Site-level (i.e. scalar from the perspective of FATES)
