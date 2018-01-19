@@ -27,3 +27,16 @@ Please Feel Free to List and Link Useful Scripts
 6) Note - there are some "older" parameters that existed prior to FATES (so older CLM parameters). These parameters have been updated with the PFT specific parameters from CLM, and correspond to the first 13 PFTs as found in the CLM parameter file, in the same order. Please contact Jennifer Holm if this doesn't make sense.
 7) Netcdf parameter file here [fates_params](https://drive.google.com/file/d/0B3YITWoECxo5eVpldF90ZTNTMW8/view?usp=sharing)
 
+***
+
+## Scripts for Manipulating FATES Parameter Files
+
+Some useful scripts are stored and added to the fates tools/ directory.  
+
+[fates/tools/PFTIndexSwapper.py](https://github.com/NGEET/fates/blob/master/tools/FatesPFTIndexSwapper.py) is a python script that allows a user to cherry pick the pfts (allowing for redundancy) of an existing FATES parameter file and use the selected pfts to populate a new file. It will copy all non-pft dimensioned variables with it. Execute the script with the "--help" flag for usage.
+
+[fates/tools/modify_fates_paramfile.py](https://github.com/NGEET/fates/blob/master/tools/modify_fates_paramfile.py) is a python script that allows a user to change the values of specific variables in the FATES parameter file, and optionally generate a new file, or overwrite the existing file.  See comments at the top of the script for usage.
+
+
+
+
