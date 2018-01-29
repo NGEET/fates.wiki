@@ -3,7 +3,7 @@
 ***
 
 ### Materials:   
-1. A super-computer
+1. An HPC
 2. Modest computational allocation
 2. The “FATESTutorialPacket_Feb2018.tgz” packet
 3. Terminal connection with either:
@@ -19,7 +19,7 @@
 
 ***
 
-### Walk-through:
+### Walk-through 1. Retrieving and Exploring FATES:
 
 1. Connect to Cheyenne/Cori/etc:
 
@@ -146,6 +146,9 @@ Also, note the github server associated with "origin":
 
 ***
 
+### Walk-through Part 2. Building and Running FATES
+
+Two scripts written in bash shell language are provided, these will help us see the anatomy of building and running an FATES simulation in the CIME environment.
 
 
 
