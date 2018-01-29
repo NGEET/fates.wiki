@@ -13,6 +13,9 @@
 ***
 
 ### Notes:
+0. git is your friend  :)
+1. block-quotes is used to show terminal interactions
+2. the "$" in block-quotes distinguishes a terminal **command**
 
 ***
 
@@ -20,9 +23,9 @@
 
 1. Connect to Cheyenne/Cori/etc:
 
->  ssh -XC <user-name>@cheyenne.ucar.edu
+> $ ssh -XC <user-name>@cheyenne.ucar.edu
 
->  ssh -XC <user-name>@cori.nersc.gov
+> $ ssh -XC <user-name>@cori.nersc.gov
 
 ***
 
@@ -30,27 +33,27 @@
 	
 Cheyenne: 
 
-> du -h /path/FATESTutorialPacket_Feb2018.tar
+> $ du -h /path/FATESTutorialPacket_Feb2018.tar
 >
-> cp /path/FATESTutorialPacket_Feb2018.tar ~/
+> $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 >
-> tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
+> $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 
 Cori:
 
-> /path/FATESTutorialPacket_Feb2018.tar
+> $ du -h /path/FATESTutorialPacket_Feb2018.tar
 >
-> cp /path/FATESTutorialPacket_Feb2018.tar ~/
+> $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 >
-> tar -xvf ~/FATESTutorialPacket_Feb2018.tar
+> $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 
 ***
 
 3. Look through contents of packet:
 
-> cd FatesTutorial_Feb2018
+> $ cd FatesTutorial_Feb2018
 >
-> ls 
+> $ ls 
 >
 > ACME TestCloneSpace acre fates-clm doc
 
@@ -58,32 +61,44 @@ Cori:
 
 4. Practice downloading (cloning/updating) the code
 
-> cd TestCloneSpace
+> $ cd TestCloneSpace
 
 Note that you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
 * For E3SM:
 
-> git clone git@github.com:ACME-Climate/ACME.git
+> $ git clone git@github.com:ACME-Climate/ACME.git
 >
-> cd ACME
+> $ cd ACME
 
 * For CESM:
 
-> git clone git@github.com:NGEET/fates-clm.git
+> $ git clone git@github.com:NGEET/fates-clm.git
 >
-> cd fates-clm
+> $ cd fates-clm
 
 Important step! FATES is a "submodule". Retrieve and update all submodules in ACME or fates-clm via:
 
-> git submodule update --init --recursive
+> $ git submodule update --init --recursive
 
 Look around, note folders: "components/" and "cime/"
 
 Also, note the github server associated with "origin":
 
+* For E3SM: 
 
+> $ git remote -v
+>
+> origin	git@github.com:ACME-Climate/ACME.git (fetch)
+>
+> origin	git@github.com:ACME-Climate/ACME.git (push)
 
+* For CESM:
+> $ git remote -v
+>
+> origin	git@github.com:NGEET/fates-clm.git (fetch)
+>
+> origin	git@github.com:NGEET/fates-clm.git (push)
 
 ***
 
@@ -95,11 +110,25 @@ Also, note the github server associated with "origin":
 * For CESM:
 > cd components/clm/src/fates/
 
-6. Acknowledge the git origin:
+*** 
+
+6. Note the **NEW** git origin, and its implications:
 
 > $ git remote -v
 >
 > origin	git@github.com:ACME-Climate/fates.git (fetch)
+>
 > origin	git@github.com:ACME-Climate/fates.git (push)
+
+***
+
+7. Lets familiarize ourselves with the FATES source code. Also see main FATES page: https://github.com/NGEET/fates
+
+> $ ls
+>
+> LICENSE.txt  README.md  biogeochem  biogeophys  fire  main
+
+
+
 
 
