@@ -19,49 +19,54 @@
 ### Walk-through:
 
 1. Connect to Cheyenne/Cori/etc:
-```
-ssh -XC <user-name>@cheyenne.ucar.edu
-ssh -XC <user-name>@cori.nersc.gov
-```
+
+>  ssh -XC <user-name>@cheyenne.ucar.edu
+
+>  ssh -XC <user-name>@cori.nersc.gov
+
 2. Find FATESTutorialPacket_Feb2018.tar and copy to your personal folder, if low on space, use scratch space.
 	
 Cheyenne: 
-```
-du -h /path/FATESTutorialPacket_Feb2018.tar
-cp /path/FATESTutorialPacket_Feb2018.tar ~/
-tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
-```
+
+> du -h /path/FATESTutorialPacket_Feb2018.tar
+>
+> cp /path/FATESTutorialPacket_Feb2018.tar ~/
+>
+> tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
+
 Cori:
-```
-/path/FATESTutorialPacket_Feb2018.tar
-cp /path/FATESTutorialPacket_Feb2018.tar ~/
-tar -xvf ~/FATESTutorialPacket_Feb2018.tar
-```
+
+> /path/FATESTutorialPacket_Feb2018.tar
+>
+> cp /path/FATESTutorialPacket_Feb2018.tar ~/
+>
+> tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 
 3. Look through contents of packet:
 
-```
-cd FatesTutorial_Feb2018
-ls 
-
-ACME TestCloneSpace acre fates-clm doc
-```
+> cd FatesTutorial_Feb2018
+>
+> ls 
+>
+> ACME TestCloneSpace acre fates-clm doc
 
 4. Practice downloading (cloning/updating) the code
 
-```
-cd TestCloneSpace
-```
+> cd TestCloneSpace
+
 Note that you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
     * For E3SM:
-```
-git clone git@github.com:ACME-Climate/ACME.git
-```
+> git clone git@github.com:ACME-Climate/ACME.git
+>
+> cd ACME
+
     * For CESM:
-```
-git clone git@github.com:NGEET/fates-clm.git
-```
+> git clone git@github.com:NGEET/fates-clm.git
+>
+> cd fates-clm
 
+Important step! FATES is a "submodule". Retrieve and update all submodules in ACME or fates-clm via:
 
+> git submodule update --init --recursive
 
