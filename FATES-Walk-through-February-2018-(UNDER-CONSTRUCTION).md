@@ -148,8 +148,21 @@ Also, note the github server associated with "origin":
 
 ### Walk-through Part 2. Building and Running FATES
 
-Two scripts written in bash shell language are provided, these will help us see the anatomy of building and running an FATES simulation in the CIME environment.
+Two scripts written in the bash shell language are provided, these will help us see the anatomy of building and running a FATES simulation in the CIME environment.
 
+Script 1: "create_1x1brazil_fates.sh"
+
+1. Move into the scripts directory. This is where most people (I think!?) create simulations and generate tests.  See "cime/scripts"
+
+* For E3SM: 
+> $ cd <>/FatesTutorial_Feb2018/ACME/cime/scripts
+
+* For CESM:
+> $ cd <>/FatesTutorial_Feb2018/fates-clm/cime/scripts
+
+2. Open "create_1x1brazil_fates.sh" with your favorite editor
+
+> $ emacs -nw create_1x1brazil_fates.sh
 
 
 
