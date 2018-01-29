@@ -164,5 +164,17 @@ Script 1: "create_1x1brazil_fates.sh"
 
 > $ emacs -nw create_1x1brazil_fates.sh
 
+3. After reviewing (and potentially, modifying) the contents of file. Execute the file:
+
+> $ ./create_1x1brazil_fates.sh
+
+This does many things, but ultimately creates:
+* An executable
+* Namelist, parameter-files and data streams in-out of execution
+* A script to call the executable, one which calls the MPI environment correctly
+
+4. Step into the "case folder" (see standard out during previous step if different from below):
+
+
 
 
