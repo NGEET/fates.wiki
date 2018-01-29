@@ -122,11 +122,29 @@ Also, note the github server associated with "origin":
 
 ***
 
+6a. (optional) synchronize your "master" branch with the NGEET/ repository
+
+> $ git remote add ngeet_repo git@github.com:NGEET/fates.git
+>
+> $ git remote -v
+>
+> $ git branch -v
+>
+> $ git fetch ngeet_repo
+> 
+> $ git checkout master 
+>
+> $ git pull ngeet_repo master
+
+***
+
 7. Lets familiarize ourselves with the FATES source code. Also see main FATES page: https://github.com/NGEET/fates
 
 > $ ls
 >
 > LICENSE.txt  README.md  biogeochem  biogeophys  fire  main
+
+***
 
 
 
