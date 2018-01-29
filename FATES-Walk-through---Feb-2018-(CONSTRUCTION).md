@@ -24,6 +24,8 @@
 
 >  ssh -XC <user-name>@cori.nersc.gov
 
+***
+
 2. Find FATESTutorialPacket_Feb2018.tar and copy to your personal folder, if low on space, use scratch space.
 	
 Cheyenne: 
@@ -42,6 +44,8 @@ Cori:
 >
 > tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 
+***
+
 3. Look through contents of packet:
 
 > cd FatesTutorial_Feb2018
@@ -50,18 +54,22 @@ Cori:
 >
 > ACME TestCloneSpace acre fates-clm doc
 
+***
+
 4. Practice downloading (cloning/updating) the code
 
 > cd TestCloneSpace
 
 Note that you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
-    * For E3SM:
+* For E3SM:
+
 > git clone git@github.com:ACME-Climate/ACME.git
 >
 > cd ACME
 
-    * For CESM:
+* For CESM:
+
 > git clone git@github.com:NGEET/fates-clm.git
 >
 > cd fates-clm
@@ -69,4 +77,29 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 Important step! FATES is a "submodule". Retrieve and update all submodules in ACME or fates-clm via:
 
 > git submodule update --init --recursive
+
+Look around, note folders: "components/" and "cime/"
+
+Also, note the github server associated with "origin":
+
+
+
+
+***
+
+5. Step-into the FATES module
+
+* For E3SM:
+> cd components/clm/src/external_models/fates
+
+* For CESM:
+> cd components/clm/src/fates/
+
+6. Acknowledge the git origin:
+
+> $ git remote -v
+>
+> origin	git@github.com:ACME-Climate/fates.git (fetch)
+> origin	git@github.com:ACME-Climate/fates.git (push)
+
 
