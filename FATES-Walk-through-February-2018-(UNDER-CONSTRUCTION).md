@@ -23,9 +23,9 @@
 
 1. Connect to Cheyenne/Cori/etc:
 
-> $ ssh -XC <user-name>@cheyenne.ucar.edu
+> $ ssh -Y <user-name>@cheyenne.ucar.edu
 
-> $ ssh -XC <user-name>@cori.nersc.gov
+> $ ssh -Y <user-name>@cori.nersc.gov
 
 ***
 
@@ -47,9 +47,7 @@ Cori:
 >
 > $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 
-***
-
-3. Look through contents of packet:
+Contents of packet:
 
 > $ cd FatesTutorial_Feb2018
 >
@@ -59,7 +57,7 @@ Cori:
 
 ***
 
-4. Practice downloading (cloning/updating) the code
+3. Practice downloading (cloning/updating) the code
 
 > $ cd TestCloneSpace
 
@@ -71,19 +69,53 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 >
 > $ cd ACME
 
-* For CESM:
+* For ESCOMP/CTSM:
 
-> $ git clone git@github.com:NGEET/fates-clm.git
+> $ git clone git@github.com:ESCOMP/ctsm.git
 >
-> $ cd fates-clm
+> $ cd ctsm
 
-Important step! FATES is a "submodule". Retrieve and update all submodules in ACME or fates-clm via:
+***
+
+ 4.  Important step! FATES is a component of both land-models. Each has its own method of initializing and retrieving FATES:
+
+* For E3SM, fates is handled as a "sub-module".  Retrieve and update all sub-modules in ACME via:
 
 > $ git submodule update --init --recursive
 
-Look around, note folders: "components/" and "cime/"
+* For CTSM, a script is used to import fates.
 
-Also, note the github server associated with "origin":
+> $ ./manage_externals/checkout_externals
+
+ 5. Directory structure.  FATES source code is found in the fates/ folder with the following paths. Check it out!
+
+* For E3SM:
+> cd components/clm/src/external_models/fates
+
+* For CTSM:
+> cd src/fates/
+
+*** 
+
+5. Now inside fates/ folder. Note the git origin, and its implications:
+
+> $ git remote -v
+
+* For E3SM:
+> origin	git@github.com:ACME-Climate/fates.git (fetch)
+>
+> origin	git@github.com:ACME-Climate/fates.git (push)
+
+* For CTSM:
+> origin	https://github.com/NCAR/fates-release (fetch)
+>
+> origin	https://github.com/NCAR/fates-release (push)
+
+
+
+The FATES folder points to a different git repository, compared with the rest of the land-model.  Move back into the parent directory and compare.
+
+> $ cd ..
 
 * For E3SM: 
 
@@ -93,36 +125,18 @@ Also, note the github server associated with "origin":
 >
 > origin	git@github.com:ACME-Climate/ACME.git (push)
 
-* For CESM:
-> $ git remote -v
->
-> origin	git@github.com:NGEET/fates-clm.git (fetch)
->
-> origin	git@github.com:NGEET/fates-clm.git (push)
-
-***
-
-5. Step-into the FATES module
-
-* For E3SM:
-> cd components/clm/src/external_models/fates
-
-* For CESM:
-> cd components/clm/src/fates/
-
-*** 
-
-6. Note the **NEW** git origin, and its implications:
+* For CTSM:
 
 > $ git remote -v
 >
-> origin	git@github.com:ACME-Climate/fates.git (fetch)
+> origin	git@github.com:ESCOMP/ctsm.git (fetch)
 >
-> origin	git@github.com:ACME-Climate/fates.git (push)
+> origin	git@github.com:ESCOMP/ctsm.git (push)
+
 
 ***
 
-6a. (optional) synchronize your "master" branch with the NGEET/ repository
+5a. (optional) synchronize your "master" branch with the NGEET/ repository
 
 > $ git remote add ngeet_repo git@github.com:NGEET/fates.git
 >
@@ -138,7 +152,7 @@ Also, note the github server associated with "origin":
 
 ***
 
-7. Lets familiarize ourselves with the FATES source code. Also see main FATES page: https://github.com/NGEET/fates
+6. Lets familiarize ourselves with the FATES source code. Also see main FATES page: https://github.com/NGEET/fates
 
 > $ ls
 >
