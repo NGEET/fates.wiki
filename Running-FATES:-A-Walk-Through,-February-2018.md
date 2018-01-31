@@ -338,14 +338,24 @@ In this example, lets craft a simulation that will generate the following diagno
 
 3. After reviewing main/FatesHistoryInterfaceMod.F90, and using keyword searches, we have the following variables:
 
-* GPP_BY_AGE
-* BA_SCPF
-* DDBH_SCPF
-* MORTALITY_CANOPY_SCPF
-* MORTALITY_UNDERSTORY_SCPF
+* GPP_BY_AGE   (inactive)
+* BA_SCPF      (inactive)
+* DDBH_SCPF    (inactive)
+* MORTALITY_CANOPY_SCPF (inactive)
+* MORTALITY_UNDERSTORY_SCPF  (inactive)
 
+*** 
 
+4. These variables, are not added to the default list of output variables because they have large dimensions. These variables should be added to the user_nl_clm file in the case directory that is created in a new case.  In a simple example, with only 1 type of output file, and all other variables removed except explicitly this group of variables:
 
+```
+hist_empty_htapes = .true.
+hist_fincl1       = 'GPP_BY_AGE','BA_SCPF','DDBH_SCPF','MORTALITY_CANOPY_SCPF','MORTALITY_UNDERSTORY_SCPF'
+```
+
+5. To generate a new simulation with these conditions, one does not need to re-build the model (which may take time).  Return to the folder from the simulation 1 case.  Open and modify user_nl_clm as above.
+
+***
 
 [Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
