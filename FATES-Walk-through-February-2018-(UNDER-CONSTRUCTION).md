@@ -93,7 +93,7 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 
 *** 
 
-5. Now inside fates/ folder. Note the git origin, and its implications:
+6. Now inside fates/ folder. Note the git origin, and its implications:
 
 > $ git remote -v
 
@@ -131,7 +131,7 @@ The FATES folder points to a different git repository, compared with the rest of
 
 ***
 
-5a. (optional) synchronize your "master" branch with the NGEET/ repository
+7. (optional) synchronize your "master" branch with the NGEET/ repository
 
 > $ git remote add ngeet_repo git@github.com:NGEET/fates.git
 >
@@ -149,26 +149,99 @@ _Warning. Make sure that the land-model and FATES have the same API version. In 
 
 ***
 
+### Example Simulation 1: A Simple Case
 
-### Walk-through Part 2. Building and Running FATES
+A script written in the bash shell, **create_1x1brazil_fates.sh** contains the relevant commands and settings for Example Simulation 1.
 
-Two scripts written in the bash shell language are provided, these will help us see the anatomy of building and running a FATES simulation in the CIME environment.
 
-Script 1: "create_1x1brazil_fates.sh"
-
-1. Move into the scripts directory. This is where most people (I think!?) create simulations and generate tests.  See "cime/scripts"
+1. Move into the scripts directory. This is the folder from which most all simulation environments will be created.
 
 * For E3SM: 
 > $ cd <>/FatesTutorial_Feb2018/ACME/cime/scripts
 
-* For CESM:
-> $ cd <>/FatesTutorial_Feb2018/fates-clm/cime/scripts
+* For CTSM:
+> $ cd <>/FatesTutorial_Feb2018/ctsm/cime/scripts
 
-2. Open "create_1x1brazil_fates.sh" with your favorite editor
+2. Open "create_1x1brazil_fates.sh" with your favorite editor and review the contents of file. Some settings will need to be modified at the top of the file:
 
 > $ emacs -nw create_1x1brazil_fates.sh
 
-3. After reviewing (and potentially, modifying) the contents of file. Execute the file:
+2a.  Here is the script text:
+
+```
+#!/bin/bash
+
+#=============================================================================================
+#
+# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.
+# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are
+# already available. This is a single-site, located roughly in the southern Amazon.
+#
+# This script taks NO ARGUMENTS
+#
+# contact rgknox@lbl.gov with questions/comments/cake.
+#=============================================================================================
+
+
+
+
+# UNCOMMENT FOR CESM/CTSM SYSTEM
+#CIME_MODEL=cesm         
+#MACH=cheyenne
+#COMP=ICLM45ED
+#FATESHASH=F`(cd ../../components/clm/src/fates;git log -n 1 --format=%h)`
+
+# UNCOMMENT FOR E3SM SYSTEM
+CIME_MODEL=acme
+PROJECT=acme
+MACH=cori-haswell
+#MACH=cori-knl
+COMP=ICLM45ED
+FATESHASH=F`(cd ../../components/clm/src/external_models/fates;git log -n 1 --format=%h)`
+
+
+# PROCESS SOME ENVIRONMENT VARIABLES RELATED TO NAMING THIS SIMULATION
+
+
+GITHASH=C`git log -n 1 --format=%h`-${FATESHASH}
+TAG="tutorial-v1"
+CASE=BR1x1-${GITHASH}-${TAG}
+CROOT=${SCRATCH}/fates_runs/
+
+if [ -d ${CROOT} ]; then
+    echo "Found ${CROOT}, building there"
+else
+    echo "Initializing land_runs directory:"
+    mkdir ${CROOT}
+fi
+
+
+WORKDIR=`pwd`
+
+export CASEROOT=${CROOT}${CASE}
+echo "CREATING NEW CASE IN "${CASEROOT}
+
+
+./create_newcase --case ${CASEROOT} --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --queue debug --walltime 00:30:00
+
+cd ${CASEROOT}
+
+
+./xmlchange -file env_build.xml -id CIME_OUTPUT_ROOT -val ${CASEROOT}
+./xmlchange -file env_build.xml -id DEBUG -val FALSE
+./xmlchange -file env_run.xml -id STOP_N -val 5
+./xmlchange -file env_run.xml -id RUN_STARTDATE -val '2001-01-01'
+./xmlchange -file env_run.xml -id STOP_OPTION -val nyears
+
+./case.setup
+./case.build
+
+cd $WORKDIR
+
+```
+
+
+3. When can either execute the script to build
 
 > $ ./create_1x1brazil_fates.sh
 
