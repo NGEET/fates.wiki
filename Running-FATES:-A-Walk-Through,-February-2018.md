@@ -281,7 +281,11 @@ Load python, along with the matplotlib and scipy libraries
 > $ pip install --user matplotlib
 
 * On cheyenne:
-> MODULE LOAD? PIP?
+> $ module load python
+>
+> $ pip install --user matplotlib
+> 
+> $ pip install --user scipy
 
 Run the acre script with help flags to see options.
 
@@ -295,8 +299,20 @@ Run the python script, pointing to the history output from Run 1:
 
 A PDF and text summary table should be generated. This can be downloaded, or viewed over an windowing connection.
 
+***
 
 ### Example Simulation 2: Adding Variables and Investigating Ecosystem Structure
+
+The second simulation gives a practical learning experience on the following objectives:
+* Learn about different sorts of FATES output
+* Learn about adding new history variables.
+* Plotting up FATES-specific size-structured output (python)
+
+1. Before jumping into the creation of a new case, lets first open up the FATES source file that handles "history" output.  See: https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90
+
+Alternatively, this file can be found in your local copy of FATES, in main/FatesHistoryInterfaceMod.F90.
+
+
 
 
 
