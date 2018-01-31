@@ -240,18 +240,63 @@ cd $WORKDIR
 
 ```
 
+3. When can either execute the script itself, or work through the scripts commands, sequentially entering them in the terminal.
 
-3. When can either execute the script to build
+* On cheyenne:
+
+> $ qcmd -- ./create_1x1brazil_fates.sh
+
+* On systems with no tasking-queue:
 
 > $ ./create_1x1brazil_fates.sh
 
-This does many things, but ultimately creates:
+This does everything but run the job, but ultimately creates:
 * An executable
 * Namelist, parameter-files and data streams in-out of execution
 * A script to call the executable, one which calls the MPI environment correctly
 
 4. Step into the "case folder" (see standard out during previous step if different from below):
 
+> $ cd <path to the newly created case, see std output from script or commands>
+>
+> $ ./case.submit
+
+***
+
+5. Sample of output from Simulation 1 is available in: FatesTutorial_Feb2018/Data/SampleOutputRun1
+
+***
+
+6. ACRE is a tool that is used for doing simple/first-pass/sanity checks on FATES output.  More information can be found here:
+
+https://github.com/NGEET/acre
+
+Lets use that to look at the output.
+
+> $ cd <ROOT>/FatesTutorial_Feb2018/Tools/acre
+
+Load python, along with the matplotlib and scipy libraries
+
+* On cori:
+> $ pip install --user matplotlib
+
+* On cheyenne:
+> MODULE LOAD? PIP?
+
+Run the acre script with help flags to see options.
+
+> $ python acre_driver.py --help
+
+The control file acre_controls.xml can be crafted to change variables and units, the current file is based off the (poorly named) default acre_controls_all.xml.
+
+Run the python script, pointing to the history output from Run 1:
+
+> $ python acre_driver.py --eval-id=Run1 --plotmode --test-hist-pref=../../Data/SampleOutputRun1/
+
+A PDF and text summary table should be generated. This can be downloaded, or viewed over an windowing connection.
+
+
+### Example Simulation 2: Adding Variables and Investigating Ecosystem Structure
 
 
 
