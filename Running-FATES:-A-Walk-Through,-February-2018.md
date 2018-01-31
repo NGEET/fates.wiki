@@ -240,7 +240,7 @@ cd $WORKDIR
 
 ```
 
-3. When can either execute the script itself, or work through the scripts commands, sequentially entering them in the terminal.
+3. One can either execute the script itself, or work through the scripts commands, sequentially entering them in the terminal.
 
 * On cheyenne:
 
@@ -295,7 +295,8 @@ The control file acre_controls.xml can be crafted to change variables and units,
 
 Run the python script, pointing to the history output from Run 1:
 
-> $ python acre_driver.py --eval-id=Run1 --plotmode --test-hist-pref=../../Data/SampleOutputRun1/
+> $ python acre_driver.py --eval-id=Run1 --plotmode 
+>    --test-hist-pref=../../Data/SampleOutputRun1/
 
 A PDF and text summary table should be generated. This can be downloaded, or viewed over an windowing connection.
 
@@ -451,4 +452,8 @@ I'M HAVING TROUBLE GETTING THIS WORKING
 > $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
 >
 > $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
+
+
+
+
 
