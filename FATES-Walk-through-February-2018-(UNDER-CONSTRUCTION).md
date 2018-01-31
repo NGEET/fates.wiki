@@ -19,7 +19,7 @@
 
 ***
 
-### Walk-through 1. Retrieving and Exploring FATES:
+### 0. Preparation for running example simulations
 
 1. Connect to Cheyenne/Cori/etc:
 
@@ -33,19 +33,15 @@
 	
 Cheyenne: 
 
-> $ du -h /path/FATESTutorialPacket_Feb2018.tar
->
 > $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 >
 > $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 
 Cori:
 
-> $ du -h /path/FATESTutorialPacket_Feb2018.tar
+> $ cp /global/cscratch1/sd/rgknox/FATESTutorialPacket_Feb2018.tar ~/
 >
-> $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
->
-> $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar
+> $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 
 Contents of packet:
 
@@ -53,7 +49,7 @@ Contents of packet:
 >
 > $ ls 
 >
-> ACME TestCloneSpace acre fates-clm doc
+> ACME TestCloneSpace tools CTSM doc
 
 ***
 
@@ -77,7 +73,7 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 
 ***
 
- 4.  Important step! FATES is a component of both land-models. Each has its own method of initializing and retrieving FATES:
+ 4.  Important step! FATES is a **component** of both land-models. Each has its own method of initializing and retrieving FATES:
 
 * For E3SM, fates is handled as a "sub-module".  Retrieve and update all sub-modules in ACME via:
 
@@ -110,7 +106,6 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 > origin	https://github.com/NCAR/fates-release (fetch)
 >
 > origin	https://github.com/NCAR/fates-release (push)
-
 
 
 The FATES folder points to a different git repository, compared with the rest of the land-model.  Move back into the parent directory and compare.
@@ -150,15 +145,10 @@ The FATES folder points to a different git repository, compared with the rest of
 >
 > $ git pull ngeet_repo master
 
-***
-
-6. Lets familiarize ourselves with the FATES source code. Also see main FATES page: https://github.com/NGEET/fates
-
-> $ ls
->
-> LICENSE.txt  README.md  biogeochem  biogeophys  fire  main
+_Warning. Make sure that the land-model and FATES have the same API version. In rare cases they may differ for short periods of time while we are synchronizing repositories._
 
 ***
+
 
 ### Walk-through Part 2. Building and Running FATES
 
