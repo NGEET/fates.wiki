@@ -418,10 +418,8 @@ https://github.com/NGEET/fates/wiki/Parameter-File-History
 Let create a new trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
 
 | trait         | PFT 1  | PFT 2 |
-| -------------- | -------- | ------- |
 | wood_density  |  0.65  | 0.75  |
 | smpsc         | -200000 | -300000 |
-| -------------- | --------- | ---------- |
 
 
 
