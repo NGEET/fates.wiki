@@ -400,7 +400,8 @@ The file is named as such because it contains only 2 generic tropical PFTs (broa
 
 Lets look through the contents of the file by converting it to text ("CDL" format).
 
-> $ cd ${TUT_ROOT}/FatesTutorial_Feb2018/Data/ParameterFiles/
+> $ cd ${TUT_ROOT}/FatesTutorial_Feb2018/Data/ParameterFiles
+>
 > $ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
 
 Open the file in your desired editor
@@ -415,14 +416,39 @@ https://github.com/NGEET/fates/wiki/Parameter-File-History
 
 3. Next, lets try to make our simulation more interesting by modifying the contents of the file.
 
-Let create a new trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
+Let create a new trade-off, with **wood density** and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
 
-| trait         | PFT 1  | PFT 2 |
-| wood_density  |  0.65  | 0.75  |
-| smpsc         | -200000 | -300000 |
+UNITS? THE SMPSC UNITS LOOK SUSPICIOUS (mm?)
 
+| trait         | variable name | PFT 1  | PFT 2 |
+| ------------- | ------------- | ------ | ----- |
+| Wood Density  | fates_wood_density | 0.65  | 0.75  |
+| Suction at stomatal closure | fates_smpsc |-200000 | -300000 |
 
 
 There are multiple ways to do this:
 
-* 
+* Edit the CDL text file and convert back to netcdf
+
+> $ cp fates_params_2troppftclones.c171018.cdl fates_params_2troppft_denssuct.c180209.cdl
+>
+> $ emacs -nw fates_params_2troppft_denssuct.c180209.cdl
+>
+> $ ncgen -o fates_params_2troppft_denssuct.c180209.nc fates_params_2troppft_denssuct.c180209.cdl
+
+* Use a manipulation script (ideal of batch processes)
+
+See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating Parameter Files.  A copy of that script is provided in this folder.
+
+I'M HAVING TROUBLE GETTING THIS WORKING
+
+> $ ./modify_fates_paramfile.py --help
+>
+> $ ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_2troppftclones.c171018.nc --fout fates_params_2troppft_denssuct.c180209.nc
+>
+> $ ./modify_fates_paramfile.py --O --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
+>
+> $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
+>
+> $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
+
