@@ -310,7 +310,27 @@ The second simulation gives a practical learning experience on the following obj
 
 1. Before jumping into the creation of a new case, lets first open up the FATES source file that handles "history" output.  See: https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90
 
+Some take-aways from this file:
+* History variables handle all of our "diagnostic" outputs that are written to file
+* These variables are stored in "derived type" objects, via a registry
+* These objects have metadata that define each variable (dimensions, number types, unit definitions, long name definitions)
+* These types are necessary because we need to pass an arbitrary list of things to the host model, because it handles output
+
+2. The object lists are passed to the host model in "the interface".  The process is similar in E3SM/CTSM, where the land-model's native functions are used to set-up pointers to the FATES object arrays.
+
+https://github.com/ESCOMP/ctsm/blob/master/src/utils/clmfates_interfaceMod.F90#L1867
+
+
+
+
+
+
 Alternatively, this file can be found in your local copy of FATES, in main/FatesHistoryInterfaceMod.F90.
+
+
+[Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
+
+
 
 
 
