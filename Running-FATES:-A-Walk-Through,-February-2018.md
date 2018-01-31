@@ -330,9 +330,9 @@ https://github.com/ESCOMP/ctsm/blob/master/src/utils/clmfates_interfaceMod.F90#L
 
 In this example, lets craft a simulation that will generate the following diagnostics:
 * GPP (site x patch-age)
-* Basal Area (site x size x PFT)
-* Growth Rate (site x size x PFT)
-* Mortality Rate (site x size x PFT)
+* Basal Area (site x size x pft)
+* Growth Rate (site x size x pft)
+* Mortality Rate (site x size x pft)
 
 ***
 
@@ -343,6 +343,8 @@ In this example, lets craft a simulation that will generate the following diagno
 * DDBH_SCPF    (inactive)
 * MORTALITY_CANOPY_SCPF (inactive)
 * MORTALITY_UNDERSTORY_SCPF  (inactive)
+* NPLANT_CANOPY_SCPF         (inactive)
+* NPLANT_UNDERSTORY_SCPF     (inactive)
 
 *** 
 
@@ -357,11 +359,73 @@ hist_fincl1       = 'GPP_BY_AGE','BA_SCPF','DDBH_SCPF','MORTALITY_CANOPY_SCPF','
 
 ***
 
+ANALYSIS?
+
+
+***
+
+X. While the simulations are running/building. This is a good time to learn about the process of adding a new variable to the code.  Here is a guide:
+
 [Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
+***
+
+### Example Simulation 3: PFTs and Global Runs
+
+The third simulation gives a practical learning experience on the following objectives:
+* Learn about FATES Plant Functional Types (PFTs)
+* Learn about changing PFT file
+* Do a global run
+* Plot output of global run. (matlab)
+
+***
+
+1. The identity and traits of a PFT are governed by the parameters associated with that PFT, which are set in the fates parameter file.
+
+To specify a PFT parameter file, change the namelist setting in user_nl_clm, found in the case directory.  Otherwise, the model will use whichever default is currently available for its release version.
+
+Here is the syntax:
+
+```
+fates_paramfile = '<path>/non_default_fates_parameterfile.nc'
+```
+
+***
+
+2. Parameter files are required to be in NETCDF format to be read in by both E3SM and CTSM.  
+
+A copy of the current default parameter file is available in the Tutorial packet: Data/ParameterFiles/fates_params_2troppftclones.c171018.nc.
+
+The file is named as such because it contains only 2 generic tropical PFTs (broadleaf evergreens), which are clones of each other (same parameters).
+
+Lets look through the contents of the file by converting it to text ("CDL" format).
+
+> $ cd ${TUT_ROOT}/FatesTutorial_Feb2018/Data/ParameterFiles/
+> $ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
+
+Open the file in your desired editor
+
+> $ emacs -nw fates_params_2troppftclones.c171018.cdl
+
+Also, a record of the history of our default parameter files is stored here:
+
+https://github.com/NGEET/fates/wiki/Parameter-File-History
+
+***
+
+3. Next, lets try to make our simulation more interesting by modifying the contents of the file.
+
+Let create a new trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
+
+|---------------|--------|-------|
+| trait         | PFT 1  | PFT 2 |
+| --------------|--------|-------|
+| wood_density  |  0.65  | 0.75  |
+| smpsc         | -200000 | -300000 |
+| --------------|---------|----------|
 
 
 
+There are multiple ways to do this:
 
-
-
+* 
