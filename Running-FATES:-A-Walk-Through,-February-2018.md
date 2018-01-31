@@ -310,22 +310,41 @@ The second simulation gives a practical learning experience on the following obj
 
 1. Before jumping into the creation of a new case, lets first open up the FATES source file that handles "history" output.  See: https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90
 
+Alternatively, this file can be found in your local copy of FATES, in main/FatesHistoryInterfaceMod.F90.
+
 Some take-aways from this file:
 * History variables handle all of our "diagnostic" outputs that are written to file
 * These variables are stored in "derived type" objects, via a registry
 * These objects have metadata that define each variable (dimensions, number types, unit definitions, long name definitions)
 * These types are necessary because we need to pass an arbitrary list of things to the host model, because it handles output
+* We have some special "multi-plexed" dimensions
+* The naming convention of variables indicates its dimensioning
 
-2. The object lists are passed to the host model in "the interface".  The process is similar in E3SM/CTSM, where the land-model's native functions are used to set-up pointers to the FATES object arrays.
+The object lists are passed to the host model in "the interface".  The process is similar in E3SM/CTSM, where the land-model's native functions are used to set-up pointers to the FATES object arrays.
 
 https://github.com/ESCOMP/ctsm/blob/master/src/utils/clmfates_interfaceMod.F90#L1867
 
+***
+
+2. There is (currently) no wiki or support page that lists all history variables.  So looking at main/FatesHistoryInterfaceMod.F90 is the best way to understand the options for history variables.  
+
+In this example, lets craft a simulation that will generate the following diagnostics:
+* GPP (site x patch-age)
+* Basal Area (site x size x PFT)
+* Growth Rate (site x size x PFT)
+* Mortality Rate (site x size x PFT)
+
+***
+
+3. After reviewing main/FatesHistoryInterfaceMod.F90, and using keyword searches, we have the following variables:
+
+* GPP_BY_AGE
+* BA_SCPF
+* DDBH_SCPF
+* MORTALITY_CANOPY_SCPF
+* MORTALITY_UNDERSTORY_SCPF
 
 
-
-
-
-Alternatively, this file can be found in your local copy of FATES, in main/FatesHistoryInterfaceMod.F90.
 
 
 [Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
