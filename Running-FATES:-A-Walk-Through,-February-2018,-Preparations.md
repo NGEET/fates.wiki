@@ -146,7 +146,7 @@ _Warning. Make sure that the land-model and FATES have the same API version. In 
 
 This completes the preparation component of the walk-through.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES%3A-A-Walk-Through%2C-February-2018/_edit)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018)
 
 
 
