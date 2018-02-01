@@ -166,7 +166,7 @@ A script written in the bash shell, **create_1x1brazil_fates.sh** contains the r
 * For CTSM:
 > $ cd <>/FatesTutorial_Feb2018/ctsm/cime/scripts
 
-2. Open "create_1x1brazil_fates.sh" with your favorite editor and review the contents of file. Some settings will need to be modified at the top of the file:
+2. Open "create_1x1brazil_fates.sh" with your favorite editor (nedit, gedit, emacs) and review the contents of file. Some settings will need to be modified at the top of the file:
 
 > $ emacs -nw create_1x1brazil_fates.sh
 
@@ -568,5 +568,4 @@ cd $WORKDIR
 > $ matlab -nodesktop 
 >
 > $ matlab-prompt> fates_pft_climate_envelopes_tutorial
-
 
