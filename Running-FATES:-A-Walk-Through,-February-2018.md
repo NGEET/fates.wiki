@@ -334,22 +334,25 @@ https://github.com/ESCOMP/ctsm/blob/master/src/utils/clmfates_interfaceMod.F90#L
 2. There is (currently) no wiki or support page that lists all history variables.  So looking at main/FatesHistoryInterfaceMod.F90 is the best way to understand the options for history variables.  
 
 In this example, lets craft a simulation that will generate the following diagnostics:
-* GPP (site x patch-age)
-* Basal Area (site x size x pft)
-* Growth Rate (site x size x pft)
-* Mortality Rate (site x size x pft)
+* Productivity and canopy structure (site x patch-age)
+* Tree abundance and basal area (site x size x canopy position)
+* Growth rate (site x size x canopy position)
+* Mortality rate (site x size x canopy position)
 
 ***
 
 3. After reviewing main/FatesHistoryInterfaceMod.F90, and using keyword searches, we have the following variables:
 
 * GPP_BY_AGE   (inactive)
-* BA_SCPF      (inactive)
-* DDBH_SCPF    (inactive)
-* MORTALITY_CANOPY_SCPF (inactive)
-* MORTALITY_UNDERSTORY_SCPF  (inactive)
-* NPLANT_CANOPY_SCPF         (inactive)
-* NPLANT_UNDERSTORY_SCPF     (inactive)
+* PATCH_AREA_BY_AGE (active)
+* CANOPY_AREA_BY_AGE (active)
+* BA_SCLS      (active)
+* NPLANT_CANOPY_SCLS         (active)
+* NPLANT_UNDERSTORY_SCLS     (active)
+* DDBH_CANOPY_SCLS    (active)
+* DDBH_UNDERSTORY_SCLS    (active)
+* MORTALITY_CANOPY_SCLS (active)
+* MORTALITY_UNDERSTORY_SCLS  (active)
 
 *** 
 
@@ -357,7 +360,8 @@ In this example, lets craft a simulation that will generate the following diagno
 
 ```
 hist_empty_htapes = .true.
-hist_fincl1       = 'GPP_BY_AGE','BA_SCPF','DDBH_SCPF','MORTALITY_CANOPY_SCPF','MORTALITY_UNDERSTORY_SCPF'
+hist_fincl1       = 'GPP_BY_AGE','PATCH_AREA_BY_AGE','CANOPY_AREA_BY_AGE','BA_SCLS','NPLANT_CANOPY_SCLS',\
+'NPLANT_UNDERSTORY_SCLS','DDBH_CANOPY_SCLS','DDBH_UNDERSTORY_SCLS','MORTALITY_CANOPY_SCLS','MORTALITY_UNDERSTORY_SCLS'
 ```
 
 5. To generate a new simulation with these conditions, one does not need to re-build the model (which may take time).  Return to the folder from the simulation 1 case.  Open and modify user_nl_clm as above.
@@ -568,4 +572,3 @@ cd $WORKDIR
 > $ matlab -nodesktop 
 >
 > $ matlab-prompt> fates_pft_climate_envelopes_tutorial
-
