@@ -68,7 +68,7 @@ hist_fincl1       = 'GPP_BY_AGE','PATCH_AREA_BY_AGE','CANOPY_AREA_BY_AGE','BA_SC
 'NPLANT_UNDERSTORY_SCLS','DDBH_CANOPY_SCLS','DDBH_UNDERSTORY_SCLS','MORTALITY_CANOPY_SCLS','MORTALITY_UNDERSTORY_SCLS'
 ```
 
-#### 2-5. Build the Run
+#### 2-4. Build the Run
 
 Building the model takes time.  We _could_ modify our Run 1 case to try out our new simulation conditions. We would avoid building the model.  But for simplicity's sake, we will perform a new build with a new case.
 
@@ -135,7 +135,7 @@ EOF
 
 ***
 
-### 2-6. Submit the Run
+### 2-5. Submit the Run
 
 ```
 $ cd run2_1x1brazil_structure
@@ -144,13 +144,13 @@ $ cd run2_1x1brazil_structure
 
 ***
 
-### 2-7. How about adding new output variables?
+### 2-6. How about adding new output variables?
 
 [Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
 ***
 
-### 2-8. Visualizing structured FATES output
+### 2-7. Visualizing structured FATES output
 
 A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.
 
@@ -158,6 +158,7 @@ A sample of output data has been pre-generated for visualizing run 2.  Head back
 $ cd <path>/FatesTutorial_Feb2018/Data/run2_1x1brazil_structured
 ```
 
+TBD...
 
 
 *** 
