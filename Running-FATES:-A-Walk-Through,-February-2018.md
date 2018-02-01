@@ -498,7 +498,6 @@ PROJECT=P93300641
 #MACH=cori-haswell
 #MACH=cori-knl
 #COMP=ICLM45ED
-#CASEROOT=${SCRATCH}/fates_tutorial
 
 
 # USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT
@@ -538,7 +537,30 @@ cd $WORKDIR
 
 ***
 
+7. Submit the run to the job scheduler
+
+> cd run3_f45_2pfts
+>
+> ./case.submit
+
+***
+
+8. An example of the output from this simulation is pre-made.  Change over to that directory:
+
+> $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output
+
+***
+
+9. A MATLAB script in this folder provides an example method for regional analysis. 
 
 
+* On Cheyenne:
+> $ module load matlab
+
+* On Cori:
+>
+
+> $ matlab -nodesktop 
+> $matlab-prompt> fates_pft_climate_envelopes_tutorial
 
 
