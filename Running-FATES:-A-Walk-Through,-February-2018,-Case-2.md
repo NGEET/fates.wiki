@@ -74,4 +74,4 @@ X. While the simulations are running/building. This is a good time to learn abou
 
 This completes the Run 2 unit.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES%3A-A-Walk-Through%2C-February-2018/_edit)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018)
