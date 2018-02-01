@@ -16,6 +16,7 @@
 0. git is your friend  :)
 1. block-quotes is used to show terminal interactions
 2. the "$" in block-quotes distinguishes a terminal **command**
+3. the <> generally will indicate some type of arbitrary variable
 
 ***
 
