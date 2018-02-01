@@ -2,6 +2,10 @@
 
 ***
 
+###DESIGN NOTES: 
+1. MAKE UPDATED SECTION NUMBERS
+2. Simple label for each section, in command form
+
 ### Materials:   
 1. An HPC
 2. Modest computational allocation
