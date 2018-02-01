@@ -8,19 +8,9 @@ The third simulation gives a practical learning experience on the following obje
 
 ***
 
-1. The identity and traits of a PFT are governed by the parameters associated with that PFT, which are set in the fates parameter file.
+#### 3-1. The FATES Parameter File
 
-To specify a PFT parameter file, change the namelist setting in user_nl_clm, found in the case directory.  Otherwise, the model will use whichever default is currently available for its release version.
-
-Here is the syntax:
-
-```
-fates_paramfile = '<path>/non_default_fates_parameterfile.nc'
-```
-
-***
-
-2. Parameter files are required to be in NETCDF format to be read in by both E3SM and CTSM.  
+Parameter files are required to be in NETCDF format to be read in by both E3SM and CTSM.  
 
 A copy of the current default parameter file is available in the Tutorial packet: Data/ParameterFiles/fates_params_2troppftclones.c171018.nc.
 
@@ -42,7 +32,7 @@ https://github.com/NGEET/fates/wiki/Parameter-File-History
 
 ***
 
-3. Next, lets try to make our simulation more interesting by modifying the contents of the file.
+#### 3-2. Next, lets try to make our simulation more interesting by modifying the contents of the file.
 
 Let create a new trade-off, with **wood density** and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
 
@@ -70,13 +60,13 @@ See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating P
 
 *** 
 
-4. Next we will create a global simulation that uses this modified parameter file.  You can use the file just made, or on that is pre-made:
+#### 3-3. Next we will create a global simulation that uses this modified parameter file.  You can use the file just made, or on that is pre-made:
 
 > FatesTutorial_Feb2018/Data/ParameterFiles/fates_params_tutorial_run3.nc
 
 *** 
 
-5. Change to the scripts directory again.
+#### 3-4. Change to the scripts directory again.
 
 *For CTSM:
 > $ cd FatesTutorial_Feb2018/ctsm/cime/scripts
@@ -87,7 +77,17 @@ See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating P
 
 ***
 
-6. A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.  Or alternatively, simply use it as a guide for building a global simulation with a user defined parameter file.
+#### 3-5. The identity and traits of a PFT are governed by the parameters associated with that PFT, which are set in the fates parameter file.
+
+To specify a PFT parameter file, change the namelist setting in user_nl_clm, found in the case directory.  Otherwise, the model will use whichever default is currently available for its release version.
+
+Here is the syntax:
+
+```
+fates_paramfile = '<path>/non_default_fates_parameterfile.nc'
+```
+
+A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.  Or alternatively, simply use it as a guide for building a global simulation with a user defined parameter file.
 
 > $ ./create_run3_f45_2pfts_fates.sh
 
@@ -164,7 +164,7 @@ cd $WORKDIR
 
 ***
 
-7. Submit the run to the job scheduler
+#### 3-7. Submit the run to the job scheduler
 
 > cd run3_f45_2pfts
 >
@@ -172,13 +172,13 @@ cd $WORKDIR
 
 ***
 
-8. An example of the output from this simulation is pre-made.  Change over to that directory:
+#### 3-8. An example of the output from this simulation is pre-made.  Change over to that directory:
 
 > $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output
 
 ***
 
-9. A MATLAB script in this folder provides an example method for regional analysis. 
+#### 3-9. A MATLAB script in this folder provides an example method for regional analysis. 
 
 
 * On Cheyenne:
