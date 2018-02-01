@@ -558,9 +558,11 @@ cd $WORKDIR
 > $ module load matlab
 
 * On Cori:
->
+> CHECK CORI FOR MATLAB
+
 
 > $ matlab -nodesktop 
-> $matlab-prompt> fates_pft_climate_envelopes_tutorial
+>
+> $ matlab-prompt> fates_pft_climate_envelopes_tutorial
 
 
