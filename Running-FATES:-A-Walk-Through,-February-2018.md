@@ -12,6 +12,13 @@
 
 ***
 
+### Requisite/Helpful Knowledge
+1. Basic familiarity with Unix/Linux operating system (required)
+2. Basic familiarity with git (helpful)
+
+
+***
+
 ### Notes:
 0. git is your friend  :)
 1. block-quotes is used to show terminal interactions
