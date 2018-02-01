@@ -6,7 +6,7 @@
 1. An HPC
 2. Modest computational allocation
 2. The “FATESTutorialPacket_Feb2018.tgz” packet
-3. Terminal connection with either:
+3. An ssh connection with either:
     * X-windows connection
     * Ability to scp/sftp (transfer files back to your lappy)
 
