@@ -2,10 +2,6 @@
 
 ***
 
-###DESIGN NOTES: 
-1. MAKE UPDATED SECTION NUMBERS
-2. Simple label for each section, in command form
-
 ### Materials:   
 1. An HPC
 2. Modest computational allocation
@@ -23,9 +19,16 @@
 
 ***
 
+[Preparations](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Preparations)
+[Run 1](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-1)
+[Run 2](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-2)
+[Run 3](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-3)
+
+*** 
+
 ### 0. Preparation for running example simulations
 
-1. Connect to Cheyenne/Cori/etc:
+0-1. Connect to your HPC
 
 > $ ssh -Y <user-name>@cheyenne.ucar.edu
 
@@ -33,17 +36,19 @@
 
 ***
 
-2. Find FATESTutorialPacket_Feb2018.tar and copy to your personal folder, if low on space, use scratch space.
+0-2. Find FATESTutorialPacket_Feb2018.tar 
+
+Copy to your personal folder, if low on space, use scratch space.
 	
-Cheyenne: 
+* Cheyenne: 
 
 > $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 >
 > $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 
-Cori:
+* Cori:
 
-> $ cp /global/cscratch1/sd/rgknox/FATESTutorialPacket_Feb2018.tar ~/
+> $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 >
 > $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 
@@ -57,11 +62,12 @@ Contents of packet:
 
 ***
 
-3. Practice downloading (cloning/updating) the code
+0-3. Practice a git clone
+
 
 > $ cd TestCloneSpace
 
-Note that you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
+Note that for ACME/E3SM, you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
 * For E3SM:
 
@@ -69,7 +75,7 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 >
 > $ cd ACME
 
-* For ESCOMP/CTSM:
+* For CTSM:
 
 > $ git clone git@github.com:ESCOMP/ctsm.git
 >
@@ -77,7 +83,9 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 
 ***
 
- 4.  Important step! FATES is a **component** of both land-models. Each has its own method of initializing and retrieving FATES:
+0-4.  FATES as a component
+
+Important step! FATES is a **component** of either land-model. Each has its own method of initializing and retrieving FATES:
 
 * For E3SM, fates is handled as a "sub-module".  Retrieve and update all sub-modules in ACME via:
 
@@ -87,7 +95,11 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 
 > $ ./manage_externals/checkout_externals
 
- 5. Directory structure.  FATES source code is found in the fates/ folder with the following paths. Check it out!
+***
+
+0-5. Directory structure.  
+
+FATES source code is found in the fates/ folder with the following paths. Check it out!
 
 * For E3SM:
 > $ cd components/clm/src/external_models/fates
@@ -97,7 +109,9 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 
 *** 
 
-6. Now inside fates/ folder. Note the git origin, and its implications:
+0-6. Distinguishing "remotes"
+
+Now inside fates/ folder. Note the git origin, and its implications:
 
 > $ git remote -v
 
@@ -115,11 +129,11 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
 The FATES folder points to a different git repository, compared with the rest of the land-model.  Move back into the parent directory and compare.
 
 > $ cd ..
+>
+> $ git remote -v
 
 * For E3SM: 
 
-> $ git remote -v
->
 > origin	git@github.com:ACME-Climate/ACME.git (fetch)
 >
 > origin	git@github.com:ACME-Climate/ACME.git (push)
@@ -135,13 +149,17 @@ The FATES folder points to a different git repository, compared with the rest of
 
 ***
 
-7. (optional) synchronize your "master" branch with the NGEET/ repository
+0-7. (optional) Staying up-to-date with NGEET/ master
 
+Synchronize your "master" branch with the NGEET/ repository
+
+> $ cd fates
+>
+> $ git branch -v
+>
 > $ git remote add ngeet_repo git@github.com:NGEET/fates.git
 >
 > $ git remote -v
->
-> $ git branch -v
 >
 > $ git fetch ngeet_repo
 > 
@@ -150,6 +168,13 @@ The FATES folder points to a different git repository, compared with the rest of
 > $ git pull ngeet_repo master
 
 _Warning. Make sure that the land-model and FATES have the same API version. In rare cases they may differ for short periods of time while we are synchronizing repositories._
+
+https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Preparations
+
+
+
+
+
 
 ***
 
