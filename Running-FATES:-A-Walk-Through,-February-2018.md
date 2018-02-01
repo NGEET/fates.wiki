@@ -401,7 +401,7 @@ The file is named as such because it contains only 2 generic tropical PFTs (broa
 
 Lets look through the contents of the file by converting it to text ("CDL" format).
 
-> $ cd ${TUT_ROOT}/FatesTutorial_Feb2018/Data/ParameterFiles
+> $ cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
 >
 > $ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
 
@@ -431,27 +431,112 @@ There are multiple ways to do this:
 
 * Edit the CDL text file and convert back to netcdf
 
-> $ cp fates_params_2troppftclones.c171018.cdl fates_params_2troppft_denssuct.c180209.cdl
+> $ cp fates_params_2troppftclones.c171018.cdl fates_params_test_run3.cdl 
 >
-> $ emacs -nw fates_params_2troppft_denssuct.c180209.cdl
+> $ emacs -nw fates_params_test_run3.cdl
 >
-> $ ncgen -o fates_params_2troppft_denssuct.c180209.nc fates_params_2troppft_denssuct.c180209.cdl
+> $ ncgen -o fates_params_test_run3.nc fates_params_test_run3.cdl
 
 * Use a manipulation script (ideal of batch processes)
 
 See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating Parameter Files.  A copy of that script is provided in this folder.
 
-I'M HAVING TROUBLE GETTING THIS WORKING
+*** 
 
-> $ ./modify_fates_paramfile.py --help
->
-> $ ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_2troppftclones.c171018.nc --fout fates_params_2troppft_denssuct.c180209.nc
->
-> $ ./modify_fates_paramfile.py --O --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
->
-> $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
->
-> $ ./modify_fates_paramfile.py --O --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_2troppft_denssuct.c180209.nc --fout fates_params_2troppft_denssuct.c180209.nc
+4. Next we will create a global simulation that uses this modified parameter file.  You can use the file just made, or on that is pre-made:
+
+> FatesTutorial_Feb2018/Data/ParameterFiles/fates_params_tutorial_run3.nc
+
+*** 
+
+5. Change to the scripts directory again.
+
+*For CTSM:
+> $ cd FatesTutorial_Feb2018/ctsm/cime/scripts
+
+
+*For ACME:
+> $ cd FatesTutorial_Feb2018/ACME/cime/scripts
+
+***
+
+6. A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.  Or alternatively, simply use it as a guide for building a global simulation with a user defined parameter file.
+
+> $ ./create_run3_f45_2pfts_fates.sh
+
+```
+#!/bin/bash
+
+#=============================================================================================
+#
+# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.
+# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are
+# already available. This is a single-site, located roughly in the southern Amazon.
+#
+# This script taks NO ARGUMENTS
+#
+# contact rgknox@lbl.gov, rfisher@ucar.edu and cdkoven@lbl.gov with questions/comments/cake.
+#
+#
+# THIS SCRIPT ASSUMES YOU HAVE CREATED THE DIRECTORY "fates_tutorial", and can be found in
+# ${CASEROOT}
+#
+
+#=============================================================================================
+
+
+
+# UNCOMMENT AND MODIFY FOR CESM/CTSM SYSTEM
+CIME_MODEL=cesm         
+MACH=cheyenne
+COMP=I2000Clm50Fates
+PROJECT=P93300641
+
+# UNCOMMENT AND MODIFY FOR E3SM SYSTEM
+#CIME_MODEL=acme
+#PROJECT=acme
+#MACH=cori-haswell
+#MACH=cori-knl
+#COMP=ICLM45ED
+#CASEROOT=${SCRATCH}/fates_tutorial
+
+
+# USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT
+# JUST ENSURE CONSISTENCY WITH WHAT IS IN FILE: "user_nl_clm"
+FATES_PARAM_FILE=fates_params_tutorial_run3.nc
+FATES_PARAM_FILE_PATH=../../../../Data/ParameterFiles/
+
+./create_newcase --case run3_f45_2pfts --res f45_f45_mg37 --compset ${COMP} --mach ${MACH} --project ${PROJECT}
+
+cd run3_f45_2pfts
+
+CASEDIR=`pwd`
+
+cp ${FATES_PARAM_FILE_PATH}/${FATES_PARAM_FILE} .
+
+
+./xmlchange --id DEBUG --val FALSE
+./xmlchange --id STOP_N --val 10
+./xmlchange --id RUN_STARTDATE --val '2001-01-01'
+./xmlchange --id STOP_OPTION --val nyears
+./xmlchange CLM_FORCE_COLDSTART=on
+./xmlchange JOB_WALLCLOCK_TIME=3:00
+
+./case.setup
+
+cat >> user_nl_clm <<EOF
+fates_paramfile = "`pwd`/${FATES_PARAM_FILE}"
+EOF
+
+
+
+
+./case.build
+
+cd $WORKDIR
+```
+
+***
 
 
 
