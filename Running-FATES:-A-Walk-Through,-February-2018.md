@@ -90,10 +90,10 @@ Note that you will need the public ssh-key from your HPC machine loaded into git
  5. Directory structure.  FATES source code is found in the fates/ folder with the following paths. Check it out!
 
 * For E3SM:
-> cd components/clm/src/external_models/fates
+> $ cd components/clm/src/external_models/fates
 
 * For CTSM:
-> cd src/fates/
+> $ cd src/fates/
 
 *** 
 
