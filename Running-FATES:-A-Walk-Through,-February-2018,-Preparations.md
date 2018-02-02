@@ -22,15 +22,8 @@ $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 ```
 
-* Cori:
 
-```
-$ cp /path/FATESTutorialPacket_Feb2018.tar ~/
-$ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
-```
-
-
-* Edison:
+* Cori/Edison:
 
 ```
 $ cp /global/cscratch1/sd/rgknox/FATESTutorialPacket_Feb2018_v3.tgz ~/
