@@ -145,7 +145,7 @@ The control file acre_controls.xml can be crafted to change variables and units,
 Run the python script, pointing to the history output from Run 1:
 
 ```
-$ python acre_driver.py --eval-id=Run1 --plotmode --test-hist-pref=../../Data/SampleOutputRun1/
+$ python acre_driver.py --eval-id=Run1 --plotmode --test-hist-pref=../../Data/run1_1x1brazil_output/
 ```
 
 A PDF and text summary table should be generated. This can be downloaded, or viewed over an windowing connection.
