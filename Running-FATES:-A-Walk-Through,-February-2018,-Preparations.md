@@ -7,6 +7,8 @@
 
 `$ ssh -Y <user-name>@cori.nersc.gov`
 
+`$ ssh -Y <user-name>@edison.nersc.gov`
+
 ***
 
 #### 0-2. Find FATESTutorialPacket_Feb2018.tar
@@ -26,6 +28,18 @@ $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 $ cp /path/FATESTutorialPacket_Feb2018.tar ~/
 $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
 ```
+
+
+* Edison:
+
+```
+$ cp /global/cscratch1/sd/rgknox/FATESTutorialPacket_Feb2018_v3.tgz ~/
+$ tar -xvf ~/FATESTutorialPacket_Feb2018_v3.tgz
+```
+
+
+
+
 
 Contents of packet:
 
