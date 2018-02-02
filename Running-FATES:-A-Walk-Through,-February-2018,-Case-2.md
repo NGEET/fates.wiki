@@ -8,7 +8,7 @@ The second simulation gives a practical learning experience on the following obj
 
 ***
 
-#### 2-1. The FATES code handling output
+#### 2-1. The FATES code - output handling
 
 Before jumping into the creation of a new case, lets first open up the FATES source file that handles "history" output.  See: https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90
 
