@@ -109,7 +109,7 @@ The simulation will generate "history" files. These files are for diagnosing mod
 
 Sample of output from Simulation 1 is available in the FatesTutorial_Feb2018 packet.
 
-`$ cd <path>/FatesTutorial_Feb2018/Data/SampleOutputRun1`
+`$ cd <path>/FatesTutorial_Feb2018/Data/run1_1x1brazil_output`
 
 ***
 
