@@ -12,9 +12,9 @@ The following parameters can be modified for different logging practices and int
 $ ./modify_fates_paramfile.py --var fates_logging_dbhmin --fates_scalar 1 --val 50.0 --fin fates_params_2troppftclones.c171018.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
 $ ./modify_fates_paramfile.py --var fates_logging_direct_frac fates_scalar 1 --val 0.09 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
 $ ./modify_fates_paramfile.py --var fates_logging_collateral_frac fates_scalar 1 --val 0.009 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
-$./modify_fates_paramfile.py --var fates_logging_coll_under_frac fates_scalar 1 --val 0.65 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
-$./modify_fates_paramfile.py --var fates_logging_mechanical_frac fates_scalar 1 --val 0.02 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
-$./modify_fates_paramfile.py --var fates_logging_event_code fates_scalar 1 --val 20010901.0 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
+$ ./modify_fates_paramfile.py --var fates_logging_coll_under_frac fates_scalar 1 --val 0.65 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
+$ ./modify_fates_paramfile.py --var fates_logging_mechanical_frac fates_scalar 1 --val 0.02 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
+$ ./modify_fates_paramfile.py --var fates_logging_event_code fates_scalar 1 --val 20010901.0 --fin fates_params_2troppftclones.c171018.RILlow.nc --fout fates_params__2troppftclones.c171018.RILlow.nc
 ```
 
 === Namelist Entries ===
