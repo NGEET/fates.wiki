@@ -39,7 +39,7 @@ Contents of packet:
 ```
 $ cd FatesTutorial_Feb2018
 $ ls 
-ACME TestCloneSpace tools CTSM doc
+./  ../  Data/  TestCloneSpace/  Tools/  ctsm/  doc/
 ```
 
 ***
