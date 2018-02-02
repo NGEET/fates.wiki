@@ -1,4 +1,7 @@
-[CLM(ED) tech note (c2015)](https://drive.google.com/file/d/1waflKlIGKj127hDAiN7b-X0N-HBZdMEE/view?usp=sharing)
+[CLM(ED) tech note from Fisher et al 2015 (GMD)](https://drive.google.com/file/d/1waflKlIGKj127hDAiN7b-X0N-HBZdMEE/view?usp=sharing)
+
+[FATES techical documentation from CLM5.0 release](
+https://escomp.github.io/ctsm-docs/doc/build/html/tech_note/DGVM/CLM50_Tech_Note_DGVM.html)
 
 ## The Functionally Assembled Terrestrial Ecosystem Simulator (FATES)
 
