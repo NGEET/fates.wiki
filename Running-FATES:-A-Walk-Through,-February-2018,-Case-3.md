@@ -187,12 +187,14 @@ An example of the output from this simulation is pre-made.  Change over to that 
 
 ` $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output`
 
-A MATLAB script in this folder provides an example method for regional analysis. 
+A MATLAB script in this folder provides an example method for regional analysis. The file is set to read a history file from December of 2010 in the current directory, but can also be changed to look in other locations.  This file corresponds to the last month of simulation for our example simulation, it is provided in the folder.
 
 
 * On Cheyenne:
-`$ qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular`
-`$ module load matlab`
+```
+$ qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular
+$ module load matlab
+```
 
 
 * On Cori:
