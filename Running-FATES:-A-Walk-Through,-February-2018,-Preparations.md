@@ -26,7 +26,7 @@ $ tar -xvf ~/FATESTutorialPacket_Feb2018.tar
 * Cori/Edison:
 
 ```
-$ cp /global/project/projectdirs/m2420/FATESTutorialPacket_Feb2018_v3.tgz ~/
+$ cp  /global/project/projectdirs/m2420/FatesTutorial_Feb2018_v3.tgz ~/
 $ tar -xvf ~/FATESTutorialPacket_Feb2018_v3.tgz
 ```
 
@@ -153,5 +153,4 @@ _Warning. Make sure that the land-model and FATES have the same API version. In 
 This completes the preparation component of the walk-through.
 
 [Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018)
-
 
