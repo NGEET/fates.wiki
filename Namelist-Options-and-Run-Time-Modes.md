@@ -10,7 +10,7 @@ For more information on how to set and use these modes, click on the links in th
 | use_ed/use_fates     | true/false        | .true.       | Turns on/off fates! |
 | fates_paramfile      | String (filepath) | default file | path to an alternative netcdf fates parameter file |
 | use_fates_spitfire   | true/false        | .false.      | SPITFIRE fire model |
-| use_fates_logging    | true/false        | .false.      | Turns on/off the logging module (https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated)|
+| use_fates_logging    | true/false        | .false.      | [Turns on/off the logging module](https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated) |
 | use_fates_planthydro | true/false        | .false.      | Turns on/off the plant hydrodynamics module |
 | use_fates_ed_st3     | true/false        | .false.      | Turns on/off Static Stand Structure mode |
 | use_fates_ed_prescribed_phys | true/false | .false.     | Turns on/off Prescribed Physiology mode |
