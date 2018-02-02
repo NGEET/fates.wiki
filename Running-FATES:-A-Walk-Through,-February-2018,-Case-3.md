@@ -12,19 +12,22 @@ The third simulation gives a practical learning experience on the following obje
 
 Parameter files are required to be in NETCDF format to be read in by both E3SM and CTSM.  
 
-A copy of the current default parameter file is available in the Tutorial packet: Data/ParameterFiles/fates_params_2troppftclones.c171018.nc.
+A copy of the current default parameter file is available in the Tutorial packet: 
+
+`Data/ParameterFiles/fates_params_2troppftclones.c171018.nc`
 
 The file is named as such because it contains only 2 generic tropical PFTs (broadleaf evergreens), which are clones of each other (same parameters).
 
 Lets look through the contents of the file by converting it to text ("CDL" format).
 
-> $ cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
->
-> $ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
+```
+$ cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
+$ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
+```
 
 Open the file in your desired editor
 
-> $ emacs -nw fates_params_2troppftclones.c171018.cdl
+`$ emacs -nw fates_params_2troppftclones.c171018.cdl`
 
 Also, a record of the history of our default parameter files is stored here:
 
@@ -32,64 +35,62 @@ https://github.com/NGEET/fates/wiki/Parameter-File-History
 
 ***
 
-#### 3-2. Next, lets try to make our simulation more interesting by modifying the contents of the file.
+#### 3-2. Modifying the parameter file
 
-Let create a new trade-off, with **wood density** and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
+Next, lets try to make our simulation more interesting by modifying the contents of the file.
 
-UNITS? THE SMPSC UNITS LOOK SUSPICIOUS (mm?)
+Let create a trait trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
 
 | trait         | variable name | PFT 1  | PFT 2 |
 | ------------- | ------------- | ------ | ----- |
 | Wood Density  | fates_wood_density | 0.65  | 0.75  |
 | Suction at stomatal closure | fates_smpsc |-200000 | -300000 |
 
-
-There are multiple ways to do this:
+Here are two ways to do this change:
 
 * Edit the CDL text file and convert back to netcdf
 
-> $ cp fates_params_2troppftclones.c171018.cdl fates_params_test_run3.cdl 
->
-> $ emacs -nw fates_params_test_run3.cdl
->
-> $ ncgen -o fates_params_test_run3.nc fates_params_test_run3.cdl
+```
+$ cp fates_params_2troppftclones.c171018.cdl fates_params_test_run3.cdl 
+$ emacs -nw fates_params_test_run3.cdl
+$ ncgen -o fates_params_test_run3.nc fates_params_test_run3.cdl
+```
 
-* Use a manipulation script (ideal of batch processes)
+* Use a the FATES parameter modification python script (ideal of batch processes)
+
+```
+$ ./modify_fates_paramfile.py --help
+$ ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_2troppftclones.c171018.nc --fout fates_params_test_run3.nc
+$ ./modify_fates_paramfile.py --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+$ ./modify_fates_paramfile.py --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+$ ./modify_fates_paramfile.py --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+```
 
 See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating Parameter Files.  A copy of that script is provided in this folder.
 
 *** 
 
-#### 3-3. Next we will create a global simulation that uses this modified parameter file.  You can use the file just made, or on that is pre-made:
+#### 3-3. Build a Global Simulation with Modified Parameters
 
-> FatesTutorial_Feb2018/Data/ParameterFiles/fates_params_tutorial_run3.nc
+Next we will create a global simulation that uses this modified parameter file.  And if you guessed this would be an unrealistic parameter set to use globally, as it has only two tropical plants, you are right.  
 
-*** 
+You can use the file you just made, or one that is pre-made:
 
-#### 3-4. Change to the scripts directory again.
+`<path>/FatesTutorial_Feb2018/Data/ParameterFiles/fates_params_tutorial_run3.nc `
+
+Change to the scripts directory again.
 
 *For CTSM:
-> $ cd FatesTutorial_Feb2018/ctsm/cime/scripts
+`$ cd FatesTutorial_Feb2018/ctsm/cime/scripts`
 
 
 *For ACME:
-> $ cd FatesTutorial_Feb2018/ACME/cime/scripts
+`$ cd FatesTutorial_Feb2018/ACME/cime/scripts`
 
-***
+A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.
 
-#### 3-5. The identity and traits of a PFT are governed by the parameters associated with that PFT, which are set in the fates parameter file.
+Note that our new parameter file is being specified in the user_nl_clm file:
 
-To specify a PFT parameter file, change the namelist setting in user_nl_clm, found in the case directory.  Otherwise, the model will use whichever default is currently available for its release version.
-
-Here is the syntax:
-
-```
-fates_paramfile = '<path>/non_default_fates_parameterfile.nc'
-```
-
-A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.  Or alternatively, simply use it as a guide for building a global simulation with a user defined parameter file.
-
-> $ ./create_run3_f45_2pfts_fates.sh
 
 ```
 #!/bin/bash
@@ -162,35 +163,46 @@ EOF
 cd $WORKDIR
 ```
 
-***
+After customizing the script for your particular machine, either call the script or execute its components.
 
-#### 3-7. Submit the run to the job scheduler
 
-> cd run3_f45_2pfts
->
-> ./case.submit
+` $ ./create_run3_f45_2pfts_fates.sh`
 
-***
 
-#### 3-8. An example of the output from this simulation is pre-made.  Change over to that directory:
-
-> $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output
 
 ***
 
-#### 3-9. A MATLAB script in this folder provides an example method for regional analysis. 
+#### 3-7. Submit the run
+
+```
+cd run3_f45_2pfts
+./case.submit
+```
+
+***
+
+#### 3-8. Visualizing Global/Gridded Output
+
+An example of the output from this simulation is pre-made.  Change over to that directory:
+
+` $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output`
+
+A MATLAB script in this folder provides an example method for regional analysis. 
 
 
 * On Cheyenne:
-> $ module load matlab
+`$ qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular`
+`$ module load matlab`
+
 
 * On Cori:
-> CHECK CORI FOR MATLAB
+> 
 
 
-> $ matlab -nodesktop 
->
-> $ matlab-prompt> fates_pft_climate_envelopes_tutorial
+```
+$ matlab -nodesktop
+$ matlab-prompt> fates_pft_climate_envelopes_tutorial
+```
 
 ***
 
