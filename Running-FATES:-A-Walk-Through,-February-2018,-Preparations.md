@@ -62,6 +62,7 @@ $ cd ACME
 
 ```
 $ git clone git@github.com:ESCOMP/ctsm.git
+$ git clone https://github.com/ESCOMP/ctsm.git
 $ cd ctsm
 ```
 
