@@ -17,7 +17,7 @@ Move into the scripts directory of your respective model system (E3SM/CTSM). Thi
 
 Open "create_run1_1x1brazil_fates.sh" with your favorite editor (nedit, gedit, emacs) and review the contents of file. 
 
-`$ emacs -nw create_1x1brazil_fates.sh`
+`$ emacs -nw create_run1_1x1brazil_fates.sh`
 
 Minor changes to the script, to accomodate your computer/model combination will be likely.  The script text is provided here for convenience:
 
