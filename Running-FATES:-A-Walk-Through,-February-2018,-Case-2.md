@@ -135,7 +135,7 @@ EOF
 
 ***
 
-### 2-5. Submit the Run
+#### 2-5. Submit the Run
 
 ```
 $ cd run2_1x1brazil_structure
@@ -144,13 +144,13 @@ $ cd run2_1x1brazil_structure
 
 ***
 
-### 2-6. How about adding new output variables?
+#### 2-6. How about adding new output variables?
 
 [Adding History Variables](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
 ***
 
-### 2-7. Visualizing structured FATES output
+#### 2-7. Visualizing structured FATES output
 
 A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.
 
