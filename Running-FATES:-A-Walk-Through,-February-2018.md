@@ -3,7 +3,7 @@
 ***
 
 ### Materials:   
-1. An HPC
+1. This course is supported on the cheyenne and edison HPCs
 2. Modest computational allocation
 2. The “FATESTutorialPacket_Feb2018_v4.tgz” packet
 3. An ssh connection with either:
@@ -16,6 +16,7 @@
 ### Requisite/Helpful Knowledge
 1. Basic familiarity with Unix/Linux operating system (required)
 2. Basic familiarity with git (helpful)
+3. Use of auto-complete to avoid typos ("Tab")
 
 
 ***
