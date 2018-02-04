@@ -5,13 +5,11 @@
 
 `$ ssh -Y <user-name>@cheyenne.ucar.edu`
 
-`$ ssh -Y <user-name>@cori.nersc.gov`
-
 `$ ssh -Y <user-name>@edison.nersc.gov`
 
 ***
 
-#### 0-2. Find FATESTutorialPacket_Feb2018.tar
+#### 0-2. Retrieve and open FATESTutorialPacket_Feb2018.tar
 
 Copy to your personal folder, if low on space, use scratch space.
 	
