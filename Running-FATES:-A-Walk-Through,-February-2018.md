@@ -5,10 +5,11 @@
 ### Materials:   
 1. An HPC
 2. Modest computational allocation
-2. The “FATESTutorialPacket_Feb2018.tgz” packet
+2. The “FATESTutorialPacket_Feb2018_v4.tgz” packet
 3. An ssh connection with either:
     * X-windows connection
     * Ability to scp/sftp (transfer files back to your lappy)
+4. (optional) A text editor to modify text files
 
 ***
 
@@ -19,11 +20,11 @@
 
 ***
 
-### Notes:
-0. git is your friend  :)
+### Notes
 1. block-quotes is used to show terminal interactions
 2. the "$" in block-quotes distinguishes a terminal **command**
 3. the <> generally will indicate some type of arbitrary variable
+4. there are 4 Sections - each links back to this page at their end
 
 ***
 
