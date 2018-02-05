@@ -11,26 +11,19 @@
 
 #### 0-2. Retrieve and open FATESTutorialPacket_Feb2018.tar
 
-Copy to your personal folder, if low on space, use scratch space.
+The tutorial package is stored in a shared folder in dropbox. Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
+
+```
+cd ~/
+wget -O FatesTutorial_Feb2018_v4.tgz https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz?dl=0
+```
+
+
+Once this is downloaded, untar the file.
 	
-* Cheyenne: 
+`$ tar -xvf ~/FATESTutorialPacket_Feb2018_v4.tar `
 
-```
-$ cp /path/FATESTutorialPacket_Feb2018.tar ~/
-$ tar -xvf ~/FATESTutorialPacket_Feb2018.tar 
-```
-
-
-* Cori/Edison:
-
-```
-$ cp  /global/project/projectdirs/m2420/FatesTutorial_Feb2018_v3.tgz ~/
-$ tar -xvf ~/FatesTutorial_Feb2018_v3.tgz
-```
-
-
-
-
+Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
 
 Contents of packet:
 
