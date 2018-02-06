@@ -37,7 +37,7 @@ echo $USER
 cd /global/cscratch1/sd/$USER
 pwd
 ```
-
+***
 
 #### 0-3. Retrieve and open FATESTutorialPacket_Feb2018.tar
 
