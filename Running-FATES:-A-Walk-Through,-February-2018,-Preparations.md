@@ -13,15 +13,23 @@
 
 The tutorial package is stored in a shared folder in dropbox. Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
 
+* On Edison:
+
 ```
 cd ~/
 wget -O FatesTutorial_Feb2018_v4.tgz https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz?dl=0
 ```
 
+* On Cheyenne:
+
+```
+cd ~/
+curl -L -O https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz
+```
 
 Once this is downloaded, untar the file.
 	
-`$ tar -xvf ~/FATESTutorialPacket_Feb2018_v4.tar `
+`$ tar -xzvf ~/FATESTutorialPacket_Feb2018_v4.tgz `
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
 
