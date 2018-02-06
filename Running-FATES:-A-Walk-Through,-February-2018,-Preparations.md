@@ -9,7 +9,37 @@
 
 ***
 
-#### 0-2. Retrieve and open FATESTutorialPacket_Feb2018.tar
+#### 0-2. Two important locations, home and scratch
+
+**Home** **Folder**:
+
+You log-into your home folder.  You can return to the home folder, from anywhere, by the "cd" command with no other arguments.
+
+```
+$ cd
+$ pwd
+```
+
+**Scratch** **Folder**:
+
+Scratch folders are large file-system partitions, often with high input-output rates, and are used for storing model output.  The CIME software will automatically place model output in your scratch folder, unless you tell it otherwise.
+
+* For cheyenne (has a system environment variable):
+```
+echo $GSCRATCH
+cd $GSCRATCH
+pwd
+```
+
+* For edison (no default environment variable?):
+```
+echo $USER
+cd /global/cscratch1/sd/$USER
+pwd
+```
+
+
+#### 0-3. Retrieve and open FATESTutorialPacket_Feb2018.tar
 
 The tutorial package is stored in a shared folder in dropbox. Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
 
@@ -43,7 +73,7 @@ $ ls
 
 ***
 
-#### 0-3. Practice a git clone
+#### 0-4. Practice a git clone
 
 
 `$ cd TestCloneSpace`
@@ -67,7 +97,7 @@ $ cd ctsm
 
 ***
 
-#### 0-4.  FATES as a component
+#### 0-5.  FATES as a component
 
 Important step! FATES is a **component** of either land-model. Each has its own method of initializing and retrieving FATES:
 
@@ -81,7 +111,7 @@ Important step! FATES is a **component** of either land-model. Each has its own 
 
 ***
 
-#### 0-5. Directory structure.  
+#### 0-6. Directory structure.  
 
 FATES source code is found in the fates/ folder with the following paths. Check it out!
 
@@ -93,7 +123,7 @@ FATES source code is found in the fates/ folder with the following paths. Check 
 
 *** 
 
-#### 0-6. Distinguishing "remotes"
+#### 0-7. Distinguishing "remotes"
 
 Now inside fates/ folder. Note the git origin, and its implications:
 
@@ -132,7 +162,7 @@ origin	git@github.com:ESCOMP/ctsm.git (push)
 
 ***
 
-#### 0-7. (optional) Staying up-to-date with NGEET/ master
+#### 0-8. (optional) Staying up-to-date with NGEET/ master
 
 Synchronize your "master" branch with the NGEET/ repository
 
