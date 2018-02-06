@@ -26,16 +26,18 @@ Scratch folders are large file-system partitions, often with high input-output r
 
 * For cheyenne (has a system environment variable):
 ```
-echo $GSCRATCH
-cd $GSCRATCH
-pwd
+> echo $GSCRATCH
+> cd $GSCRATCH
+> pwd
+> cd 
 ```
 
 * For edison (no default environment variable?):
 ```
-echo $USER
-cd /global/cscratch1/sd/$USER
-pwd
+> echo $USER
+> cd /global/cscratch1/sd/$USER
+> pwd
+> cd
 ```
 ***
 
