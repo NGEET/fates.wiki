@@ -3,9 +3,9 @@
 
 #### 0-1. Connect to your HPC
 
-`$ ssh -Y <user-name>@cheyenne.ucar.edu`
+`> ssh -Y <user-name>@cheyenne.ucar.edu`
 
-`$ ssh -Y <user-name>@edison.nersc.gov`
+`> ssh -Y <user-name>@edison.nersc.gov`
 
 ***
 
@@ -16,8 +16,8 @@
 You log-into your home folder.  You can return to the home folder, from anywhere, by the "cd" command with no other arguments.
 
 ```
-$ cd
-$ pwd
+> cd
+> pwd
 ```
 
 **Scratch** **Folder**:
