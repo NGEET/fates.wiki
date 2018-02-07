@@ -48,30 +48,37 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 * On Edison:
 
 ```
-cd ~/
-wget -O FatesTutorial_Feb2018_v4.tgz https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz?dl=0
-wget -O FatesTutorial_Feb2018_v5.tgz https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz?dl=0
+> cd ~/
+> wget -O FatesTutorial_Feb2018_v4.tgz https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz?dl=0
+> wget -O FatesTutorial_Feb2018_v5.tgz https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz?dl=0
 ```
 
 * On Cheyenne:
 
 ```
-cd ~/
-curl -L -O https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz
-curl -L -O https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz
+> cd ~/
+> curl -L -O https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz
+> curl -L -O https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz
 ```
 
 Once this is downloaded, untar the file.
 	
-`$ tar -xzvf ~/FATESTutorialPacket_Feb2018_v4.tgz `
+`> tar -xzvf FATESTutorialPacket_Feb2018_v4.tgz`
+
+or optionally
+
+```
+> gunzip FATESTutorialPacket_Feb2018_v4.tgz
+> tar -xvf FATESTutorialPacket_Feb2018_v4.tar
+```
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
 
 Contents of packet:
 
 ```
-$ cd FatesTutorial_Feb2018
-$ ls 
+> cd FatesTutorial_Feb2018
+> ls 
 ./  ../  Data/  TestCloneSpace/  Tools/  ctsm/  doc/
 ```
 
@@ -80,23 +87,23 @@ $ ls
 #### 0-4. Practice a git clone
 
 
-`$ cd TestCloneSpace`
+`> cd TestCloneSpace`
 
 Note that for ACME/E3SM, you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
 * For E3SM:
 
 ```
-$ git clone git@github.com:ACME-Climate/ACME.git
-$ cd ACME
+> git clone git@github.com:ACME-Climate/ACME.git
+. cd ACME
 ```
 
 * For CTSM:
 
 ```
-$ git clone git@github.com:ESCOMP/ctsm.git
-$ git clone https://github.com/ESCOMP/ctsm.git
-$ cd ctsm
+> git clone git@github.com:ESCOMP/ctsm.git
+> git clone https://github.com/ESCOMP/ctsm.git
+> cd ctsm
 ```
 
 ***
@@ -107,11 +114,11 @@ Important step! FATES is a **component** of either land-model. Each has its own 
 
 * For E3SM, fates is handled as a "sub-module".  Retrieve and update all sub-modules in ACME via:
 
-`$ git submodule update --init --recursive`
+`> git submodule update --init --recursive`
 
 * For CTSM, a script is used to import fates.
 
-`$ ./manage_externals/checkout_externals`
+`> ./manage_externals/checkout_externals`
 
 ***
 
@@ -120,10 +127,10 @@ Important step! FATES is a **component** of either land-model. Each has its own 
 FATES source code is found in the fates/ folder with the following paths. Check it out!
 
 * For E3SM:
-`$ cd components/clm/src/external_models/fates`
+`> cd components/clm/src/external_models/fates`
 
 * For CTSM:
-`$ cd src/fates/`
+`> cd src/fates/`
 
 *** 
 
@@ -131,7 +138,7 @@ FATES source code is found in the fates/ folder with the following paths. Check 
 
 Now inside fates/ folder. Note the git origin, and its implications:
 
-`$ git remote -v`
+`> git remote -v`
 
 * For E3SM:
 ```
@@ -148,8 +155,8 @@ origin	https://github.com/NCAR/fates-release (push)
 The FATES folder points to a different git repository, compared with the rest of the land-model.  Move back into the parent directory and compare.
 
 ```
-$ cd ..
-$ git remote -v
+> cd ..
+> git remote -v
 ```
 
 * For E3SM: 
@@ -171,13 +178,13 @@ origin	git@github.com:ESCOMP/ctsm.git (push)
 Synchronize your "master" branch with the NGEET/ repository
 
 ```
-$ cd fates
-$ git branch -v
-$ git remote add ngeet_repo git@github.com:NGEET/fates.git
-$ git remote -v
-$ git fetch ngeet_repo
-$ git checkout master 
-$ git pull ngeet_repo master
+> cd fates
+> git branch -v
+> git remote add ngeet_repo git@github.com:NGEET/fates.git
+> git remote -v
+> git fetch ngeet_repo
+> git checkout master 
+> git pull ngeet_repo master
 ```
 
 _Warning. Make sure that the land-model and FATES have the same API version. In rare cases they may differ for short periods of time while we are synchronizing repositories._
