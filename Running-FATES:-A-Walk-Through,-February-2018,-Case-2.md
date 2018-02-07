@@ -152,11 +152,25 @@ EOF
 
 #### 2-7. Visualizing structured FATES output
 
-A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.
+A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.  Also, load python and matplotlib if not already done.
 
 ```
 > cd <path>/FatesTutorial_Feb2018/Data/run2_1x1brazil_structured
 ```
+
+* On cori: 
+``` 
+> pip install --user matplotlib
+```
+
+* On cheyenne:
+```
+> module load python
+> pip install --user matplotlib
+> pip install --user scipy
+```
+
+
 
 The script below will generate some figures based on the output from the run.
 ```
