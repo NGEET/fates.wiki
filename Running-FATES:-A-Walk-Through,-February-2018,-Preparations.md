@@ -32,7 +32,7 @@ Scratch folders are large file-system partitions, often with high input-output r
 > cd 
 ```
 
-* For edison (no default environment variable?):
+* For edison (no default environment variable):
 ```
 > echo $USER
 > cd /global/cscratch1/sd/$USER
