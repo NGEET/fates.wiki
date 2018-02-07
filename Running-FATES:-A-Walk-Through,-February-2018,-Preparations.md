@@ -95,7 +95,7 @@ Note that for ACME/E3SM, you will need the public ssh-key from your HPC machine 
 
 ```
 > git clone git@github.com:ACME-Climate/ACME.git
-. cd ACME
+> cd ACME
 ```
 
 * For CTSM:
