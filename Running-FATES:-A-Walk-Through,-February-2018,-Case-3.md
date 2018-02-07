@@ -21,13 +21,13 @@ The file is named as such because it contains only 2 generic tropical PFTs (broa
 Lets look through the contents of the file by converting it to text ("CDL" format).
 
 ```
-$ cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
-$ ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
+> cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
+> ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
 ```
 
 Open the file in your desired editor
 
-`$ emacs -nw fates_params_2troppftclones.c171018.cdl`
+`> emacs -nw fates_params_2troppftclones.c171018.cdl`
 
 Also, a record of the history of our default parameter files is stored here:
 
@@ -51,19 +51,19 @@ Here are two ways to do this change:
 * Edit the CDL text file and convert back to netcdf
 
 ```
-$ cp fates_params_2troppftclones.c171018.cdl fates_params_test_run3.cdl 
-$ emacs -nw fates_params_test_run3.cdl
-$ ncgen -o fates_params_test_run3.nc fates_params_test_run3.cdl
+> cp fates_params_2troppftclones.c171018.cdl fates_params_test_run3.cdl 
+> emacs -nw fates_params_test_run3.cdl
+> ncgen -o fates_params_test_run3.nc fates_params_test_run3.cdl
 ```
 
 * Use a the FATES parameter modification python script (ideal of batch processes)
 
 ```
-$ ./modify_fates_paramfile.py --help
-$ ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_2troppftclones.c171018.nc --fout fates_params_test_run3.nc
-$ ./modify_fates_paramfile.py --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
-$ ./modify_fates_paramfile.py --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
-$ ./modify_fates_paramfile.py --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+> ./modify_fates_paramfile.py --help
+> ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_2troppftclones.c171018.nc --fout fates_params_test_run3.nc
+> ./modify_fates_paramfile.py --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+> ./modify_fates_paramfile.py --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
+> ./modify_fates_paramfile.py --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_test_run3.nc --fout fates_params_test_run3.nc --O 
 ```
 
 See https://github.com/NGEET/fates/wiki/Useful-Stuff, Scripts for Manipulating Parameter Files.  A copy of that script is provided in this folder.
@@ -81,11 +81,11 @@ You can use the file you just made, or one that is pre-made:
 Change to the scripts directory again.
 
 *For CTSM:
-`$ cd FatesTutorial_Feb2018/ctsm/cime/scripts`
+`> cd FatesTutorial_Feb2018/ctsm/cime/scripts`
 
 
 *For ACME:
-`$ cd FatesTutorial_Feb2018/ACME/cime/scripts`
+`> cd FatesTutorial_Feb2018/ACME/cime/scripts`
 
 A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.
 
@@ -166,7 +166,7 @@ cd $WORKDIR
 After customizing the script for your particular machine, either call the script or execute its components.
 
 
-` $ ./create_run3_f45_2pfts_fates.sh`
+`> ./create_run3_f45_2pfts_fates.sh`
 
 
 
@@ -175,8 +175,8 @@ After customizing the script for your particular machine, either call the script
 #### 3-7. Submit the run
 
 ```
-cd run3_f45_2pfts
-./case.submit
+> cd run3_f45_2pfts
+> ./case.submit
 ```
 
 ***
@@ -185,15 +185,15 @@ cd run3_f45_2pfts
 
 An example of the output from this simulation is pre-made.  Change over to that directory:
 
-` $ cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output`
+`> cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output`
 
 A MATLAB script in this folder provides an example method for regional analysis. The file is set to read a history file from December of 2010 in the current directory, but can also be changed to look in other locations.  This file corresponds to the last month of simulation for our example simulation, it is provided in the folder.
 
 
 * On Cheyenne:
 ```
-$ qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular
-$ module load matlab
+> qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular
+> module load matlab
 ```
 
 
@@ -202,8 +202,8 @@ $ module load matlab
 
 
 ```
-$ matlab -nodesktop
-$ matlab-prompt> fates_pft_climate_envelopes_tutorial
+> matlab -nodesktop
+> matlab-prompt> fates_pft_climate_envelopes_tutorial
 ```
 
 ***
