@@ -49,16 +49,14 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 
 ```
 > cd ~/
-> wget -O FatesTutorial_Feb2018_v4.tgz https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz?dl=0
-> wget -O FatesTutorial_Feb2018_v5.tgz https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz?dl=0
+> wget -O FatesTutorial_Feb2018_v6.tgz  https://www.dropbox.com/s/v37t7q4rgbwac6y/FatesTutorial_Feb2018_v6.tgz?dl=0
 ```
 
 * On Cheyenne:
 
 ```
 > cd ~/
-> curl -L -O https://www.dropbox.com/s/i28idloghy8hc55/FatesTutorial_Feb2018_v4.tgz
-> curl -L -O https://www.dropbox.com/s/ifr84ib86ie6bqo/FatesTutorial_Feb2018_v5.tgz
+> curl -L -O https://www.dropbox.com/s/v37t7q4rgbwac6y/FatesTutorial_Feb2018_v6.tgz
 ```
 
 Once this is downloaded, untar the file.
