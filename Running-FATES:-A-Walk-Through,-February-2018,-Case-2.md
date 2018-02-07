@@ -138,8 +138,8 @@ EOF
 #### 2-5. Submit the Run
 
 ```
-$ cd run2_1x1brazil_structure
-# ./case.submit
+> cd run2_1x1brazil_structure
+> ./case.submit
 ```
 
 ***
@@ -155,7 +155,7 @@ $ cd run2_1x1brazil_structure
 A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.
 
 ```
-$ cd <path>/FatesTutorial_Feb2018/Data/run2_1x1brazil_structured
+> cd <path>/FatesTutorial_Feb2018/Data/run2_1x1brazil_structured
 ```
 
 The script below will generate some figures based on the output from the run.
