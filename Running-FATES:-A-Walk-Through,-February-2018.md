@@ -25,7 +25,7 @@
 
 ### Notes
 1. block-quotes is used to show terminal interactions
-2. the "$" in block-quotes distinguishes a terminal **command**
+2. block quotes that begin with ">" distinguishes a terminal **command**
 3. the <> generally will indicate some type of arbitrary variable
 4. there are 4 Sections - each links back to this page at their end
 
