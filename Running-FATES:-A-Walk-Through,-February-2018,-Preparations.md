@@ -66,8 +66,8 @@ Once this is downloaded, untar the file.
 or optionally
 
 ```
-> gunzip FATESTutorialPacket_Feb2018_v6.tgz
-> tar -xvf FATESTutorialPacket_Feb2018_v6.tar
+> gunzip FatesTutorialPacket_Feb2018_v6.tgz
+> tar -xvf FatesTutorialPacket_Feb2018_v6.tar
 ```
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
