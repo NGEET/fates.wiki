@@ -61,7 +61,7 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 
 Once this is downloaded, untar the file.
 	
-`> tar -xzvf FATESTutorialPacket_Feb2018_v6.tgz`
+`> tar -xzvf FatesTutorialPacket_Feb2018_v6.tgz`
 
 or optionally
 
