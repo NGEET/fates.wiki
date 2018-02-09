@@ -197,7 +197,7 @@ A MATLAB script in this folder provides an example method for regional analysis.
 ```
 
 
-* On Cori:
+* On Cori and Cheyenne:
 > 
 
 
