@@ -202,7 +202,7 @@ A MATLAB script in this folder provides an example method for regional analysis.
 
 
 ```
-> matlab -nodesktop
+> matlab -nodesktop -nosplash
 > matlab-prompt> fates_pft_climate_envelopes_tutorial
 ```
 
