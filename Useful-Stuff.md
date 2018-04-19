@@ -38,5 +38,17 @@ Some useful scripts are stored and added to the fates tools/ directory.
 [fates/tools/modify_fates_paramfile.py](https://github.com/NGEET/fates/blob/master/tools/modify_fates_paramfile.py) is a python script that allows a user to change the values of specific variables in the FATES parameter file, and optionally generate a new file, or overwrite the existing file.  See comments at the top of the script for usage.
 
 
+***
 
+## Scripts for setting up, compiling, and executing your runs
 
+Its useful to set up a case all at once, following a template script.  Attached a couple examples, which both do the same thing for different build environments (CTSM model on Cheyenne, and E3SM model on Edison). These both set up a run on a regional grid over California, but ought to be useful in setting up a general case.
+* get info on the git hashes of both the host model and fates version
+* set up a case, and include the git hashes in the case name for purposes of provenance-tracking
+* modify a bunch of options
+* use scripts to take the default cdl-format parameter file and then generate and modify a netcdf-format parameter file
+* set some namelist options
+* compile the model
+* submit the case to a queue
+
+CTSM/Cheyenne  E3SM/Edison
