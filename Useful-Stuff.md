@@ -51,4 +51,5 @@ Its useful to set up a case all at once, following a template script.  Attached 
 * compile the model
 * submit the case to a queue
 
-[CTSM/Cheyenne](files/fates_ctsm_cheyenne_template.csh)  [E3SM/Edison](files/fates_e3sm_edison_template.csh)
+[CTSM/Cheyenne](files/fates_ctsm_cheyenne_template.csh) 
+[E3SM/Edison](files/fates_e3sm_edison_template.csh)
