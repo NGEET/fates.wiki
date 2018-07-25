@@ -61,7 +61,7 @@ Type 1 inventory files are designed to be compliant with ED2 css/pss files, see:
 |-
 |patch
 |String
-|Patch identifier (arbitrary, on output the hex memory address of the patch)
+|Patch identifier (arbitrary, any unique string that can be used to match cohorts)
 |-
 |trk
 |0 – non-forest
@@ -122,7 +122,7 @@ Type 1 inventory files are designed to be compliant with ED2 css/pss files, see:
 |-
 | patch
 | string
-| Unique identifier
+| Unique identifier (the string matching with the patch its on)
 |-
 |cohort
 |string
