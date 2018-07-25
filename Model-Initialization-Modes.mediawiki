@@ -126,7 +126,7 @@ Type 1 inventory files are designed to be compliant with ED2 css/pss files, see:
 |-
 |cohort
 |string
-|Unique identifier
+|Unique identifier (arbitrary, not used)
 |-
 |dbh
 |cm
