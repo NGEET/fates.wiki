@@ -1,3 +1,15 @@
+
+NGEET/fates now tracks the default fates parameter files in their CDL form via git!
+
+These files can be found here:
+
+https://github.com/NGEET/fates/tree/master/parameter_files
+
+---
+
+A short history of the changes to parameter files before they were added to version control is as follows:
+
+
 Time description format is `c<YYMMDD>.cdl`
 
 There are two ways to get the netcdf version of these files.
