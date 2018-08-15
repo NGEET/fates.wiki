@@ -1,4 +1,4 @@
-To facilitate collaboration and aid in proper attribution of work, please consult this list of references relevant to FATES and its components.  Additions, updates and corrections to this list are welcomed.
+To facilitate collaboration and aid in proper attribution of work, please consult this list of references relevant to FATES and its components.  Additions, updates and corrections to this list are welcomed.  Also, please do not consider this list exhaustive and perform due diligence in attribution of work using FATES.
 
 Users should also consult referencing guides from respective host land models (HLM).
 
