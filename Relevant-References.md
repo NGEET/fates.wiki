@@ -2,6 +2,8 @@ To facilitate collaboration and aid in proper attribution of work, please consul
 
 Users should also consult referencing guides from respective host land models (HLM).
 
+---------------------
+
 ### Core Reference(s)
 
 Fisher, R. A., Muszala, S., Verteinstein, M., Lawrence, P., Xu, C., McDowell, N. G., Knox, R. G., Koven, C., Holm, J., Rogers, B. M., Spessa, A., Lawrence, D., and Bonan, G.: Taking off the training wheels: the properties of a dynamic vegetation model without climate envelopes, CLM4.5(ED), Geosci. Model Dev., 8, 3593-3619, https://doi.org/10.5194/gmd-8-3593-2015, 2015.
