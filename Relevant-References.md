@@ -14,10 +14,11 @@ Fisher, R. A., Muszala, S., Verteinstein, M., Lawrence, P., Xu, C., McDowell, N.
 ### Foundation References
 
 
-Moorcroft, P.R., G.C. Hurtt, and S.W. Pacala, 2001. A method for scaling vegetation dynamics: the ecosystem demography model ED. Ecological monographs 71.4, pp. 557-586.
+ED Patch and Cohort approach: Moorcroft, P.R., G.C. Hurtt, and S.W. Pacala, 2001. A method for scaling vegetation dynamics: the ecosystem demography model ED. Ecological monographs 71.4, pp. 557-586.
 
-Purves, D.W. et al.,  2008. Predicting and understanding forest dynamics using a simple tractable model. Proceedings of the National Academy of Sciences 105.44, pp. 17018-17022.
+Perfect Plasticity Approximation: Purves, D.W. et al.,  2008. Predicting and understanding forest dynamics using a simple tractable model. Proceedings of the National Academy of Sciences 105.44, pp. 17018-17022.
 
+SPITFIRE Fire Model: Thonicke, K., Spessa, A., Prentice, I. C., Harrison, S. P., Dong, L., and Carmona-Moreno, C.: The influence of vegetation, fire spread and fire behaviour on biomass burning and trace gas emissions: results from a process-based model, Biogeosciences, 7, 1991-2011, https://doi.org/10.5194/bg-7-1991-2010, 2010.
 ---------------------
 
 
@@ -37,7 +38,7 @@ Christoffersen, B.O., Gloor, M., Fauset, S., Fyllas, N. M., Galbraith, D. R., Ba
 
 ### LAI
 
-_If you enable variable LAI with crown depth, activated when parameters fates_leaf_slamax != fates_leaf_slatop, you must reach out to **Marlies Kovenock** and **Abigail Swann**_
+_If you enable variable SLA with crown depth, activated when parameters fates_leaf_slamax != fates_leaf_slatop, you must reach out to **Marlies Kovenock** and **Abigail Swann**_
 
 ---------------------
 
