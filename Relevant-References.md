@@ -73,3 +73,8 @@ Hubbell, S.P., R.B. Foster, S.T. O'Brien, K.E. Harms, R. Condit, B. Wechsler, S.
 
 Cushman, K. C., Muller‐Landau, H. C., Condit, R. S., Hubbell, S. P. and Freckleton, R. (2014), Improving estimates of biomass change in buttressed trees using tree taper models. Methods Ecol Evol, 5: 573-582. doi:10.1111/2041-210X.12187
 
+### Driver Data
+
+> The NGEET development team has meteorological driver data generated for Barro Colorado Island Panama, users of this data **must** cite:
+
+Faybishenko B; Paton S; Powell T; Knox R; Pastorello G; Varadharajan C; Christianson D; Agarwal D (2018): QA/QC-ed BCI meteorological drivers. 1.0. NGEE Tropics Data Collection. (dataset). http://dx.doi.org/10.15486/ngt/1423307
