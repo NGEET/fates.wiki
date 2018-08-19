@@ -1,0 +1,31 @@
+This is a listing of features that users and developers should be wary of when running FATES.
+
+Last updated:  8/19/2018
+
+
+-----------------------------
+
+### Key:
+
+**Broken** features have been identified as having a critical flaw or bug associated with them.  It is not recommended that anyone use the model in these configurations, unless they are an expert user who is actively mitigating or addressing the relevant problem.
+
+
+**Unsupported** features may or may not produce scientifically valid and bug-free results.  These features may be currently in active development, or may be untested, or maybe just poorly understood.  It is not recommended that new users, or users unfamiliar with the code itself use these features.
+
+----------------------------
+###  Broken Features:
+
+Stress deciduous plants (fates_stress_deciduous == 1) generate mass conservation errors
+
+Single PFT cases. Work-around: Simply define two clones of the same PFT in the parameter
+
+-----------------------------
+
+### Unsupported Features:
+
+FATES Hydro is currently undergoing testing, tweaking and refining
+
+Grasses are currently undergoing testing and evaluation and behavior is not well understood 
+
+Plants with no sapwood or structural biomass, users may want try specifying grasses with very small quantities of each.  
+
