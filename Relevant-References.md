@@ -29,6 +29,14 @@ _All research and publications using FATES with logging enabled, must reach out 
 
 ---------------------
 
+### Fire
+
+_All research and publications using FATES with SPITFIRE should reach out to **Jacquelyn Shuman** and **Rosie Fisher**._
+
+
+---------------------
+
+
 ### FATES-Hydro 
 
 _All research and publications using FATES-Hydro must reach out to **Brad Christoffersen** and **Chonggang Xu**_
