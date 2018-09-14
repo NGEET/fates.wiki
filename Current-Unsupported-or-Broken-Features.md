@@ -1,6 +1,6 @@
 This is a listing of features that users and developers should be wary of when running FATES.
 
-Last updated:  8/19/2018
+Last updated:  9/14/2018
 
 
 -----------------------------
