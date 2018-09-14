@@ -19,7 +19,7 @@ Stress deciduous plants (fates_stress_deciduous == 1) generate mass conservation
 
 Single PFT cases. Work-around: Simply define two clones of the same PFT in the parameter
 
-Snow occlusion of understory plants is not activated.  Regardless of how much snow has fallen, all plants leaf areas and stem areas are 100% exposed.
+Snow occlusion of understory plants is not activated.  Regardless of how much snow has fallen, all leaf areas and stem areas are 100% exposed.
 
 -----------------------------
 
