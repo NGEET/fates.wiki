@@ -1,6 +1,6 @@
 This is a listing of features that users and developers should be wary of when running FATES.
 
-Last updated:  9/14/2018
+Last updated:  9/16/2018
 
 
 -----------------------------
@@ -15,8 +15,6 @@ Last updated:  9/14/2018
 ----------------------------
 ###  Broken Features:
 
-Stress deciduous plants (fates_stress_deciduous == 1) generate mass conservation errors
-
 Single PFT cases. Work-around: Simply define two clones of the same PFT in the parameter
 
 Snow occlusion of understory plants is not activated.  Regardless of how much snow has fallen, all leaf areas and stem areas are 100% exposed.
@@ -24,6 +22,8 @@ Snow occlusion of understory plants is not activated.  Regardless of how much sn
 -----------------------------
 
 ### Unsupported Features:
+
+Stress deciduous plants (fates_stress_deciduous == 1) has generated mass conservation errors in the past.  Testing is, provisionally, not generating these errors. But more comprehensive testing is required to determine if this is still an issue.
 
 FATES Hydro is currently undergoing testing, tweaking and refining
 
