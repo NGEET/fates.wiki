@@ -8,7 +8,7 @@ Please Feel Free to List and Link Useful Scripts
 
 ## Testing Scripts
 
-[Ryan's Fates Developer Test Script on Cheyenne](https://drive.google.com/file/d/0B_5e7rc3QoQqV0JGLW9WZGpvVlk/view?usp=sharing)
+[Ryan's Fates Developer Test Script on Cheyenne](https://drive.google.com/file/d/1SPNF9HqyA1GJNpC-Ya8HBjMUsBoHSVKm/view?usp=sharing)
 
 [Script for generating 100+ year runs on Cheyenne (f45 and 1x1 brazil)](https://drive.google.com/file/d/0B_5e7rc3QoQqc3lXWlp5SkN3ajQ/view?usp=sharing)
 
