@@ -17,6 +17,12 @@ Please Feel Free to List and Link Useful Scripts
 2) Here are example [surface data](https://drive.google.com/file/d/0B_5e7rc3QoQqY1ZNVU5wWjd3NTA/view?usp=sharing) and [domain data](https://drive.google.com/file/d/0B_5e7rc3QoQqVDd2TEdYOWVDSXc/view?usp=sharing) generated with GB's script
 3) Example [script](https://drive.google.com/file/d/0B_5e7rc3QoQqejRiaVRvbnFrak0/view?usp=sharing) to run this user defined grid (for the eddi machine)
 
+## Python Scripts for Evaluation
+
+This python script in the ACRE toolset requires the "basemap" library.  basemap is not the easiest library to intall, but it is useful:
+
+[ACRE Grid Comparison](https://github.com/NGEET/acre/blob/master/acre_gridcomp.py)
+
 
 ## Examples of FATES parameter files:
 1) Template for using 13 PFTs. You can change the number of PFTs that you would like to use by changing "fates_initd" and "fates_seed_rain". If these values are left as zero, then no PFT will be simulated for that index.
