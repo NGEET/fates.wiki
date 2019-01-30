@@ -15,6 +15,7 @@ All allometry coefficients are critical to growth, these parameters are mostly d
 
 All parameters prefixed by `fates_prt_*`, short for Plant Reactive Transport parameters, are salient to PARTEH as well.
 
+`fates_leaf_stor_priority`, which governs the replacement priority between leaves, fine-roots and storage, is dimensioned by `pft`.
 
 `fates_prt_nitr_stoich_p1`, which is the nitrogen content in grams per gram carbon for each plant organ, is dimensioned `plant organ x pft`.
 
