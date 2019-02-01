@@ -2,7 +2,7 @@
 
 The third simulation gives a practical learning experience on the following objectives:
 * Learn about FATES Plant Functional Types (PFTs)
-* Learn about changing PFT file
+* Learn about changing the PFT parameter file
 * Do a global run
 * Plot output of global run. (matlab)
 
@@ -10,7 +10,19 @@ The third simulation gives a practical learning experience on the following obje
 
 #### 3-1. The FATES Parameter File
 
-Parameter files are required to be in NETCDF format to be read in by both E3SM and CTSM.  
+Parameter files are required to be in the NETCDF binary format to be read in by both E3SM and CTSM.  
+
+NETCDF binary files can also be transcribed into a text file, these files are commonly called the "CDL" version of the netcdf file.
+
+| Netcdf Binary |  Netcdf Text |
+| ------------- | ------------ |
+|     .nc       |    .cdl      |
+
+FATES maintains a few "default" parameter files in the "CDL" text form.  These default values have not expectation of being scientifically valid. Their primary purpose is to help us test the features of the model, and also provide a reasonable starting point for users.
+
+Here is a link to a default file we maintain that has 14 PFTs from around the globe: 
+
+[14 PFT parameter file](https://github.com/NGEET/fates/blob/master/parameter_files/fates_params_14pfts.cdl)
 
 A copy of the current default parameter file is available in the Tutorial packet: 
 
