@@ -33,9 +33,9 @@
 
 [**Preparations**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019,-Preparations)
 
-[**Run 1**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-1)
+[**Run 1**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019,-Case-1)
 
-[**Run 2**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-2)
+[**Run 2**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019,-Case-2)
 
-[**Run 3**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-3)
+[**Run 3**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019,-Case-3)
 
