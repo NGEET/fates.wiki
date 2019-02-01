@@ -151,7 +151,7 @@ cd run2_1x1brazil_structure
 A sample of output data has been pre-generated for visualizing run 2.  Head back to the Data directory in the packet.  Also, load python and matplotlib if not already done.
 
 ```
-> cd <path>/FatesTutorial_Feb2018/Data/run2_1x1brazil_structured
+> cd <path>/FatesTutorial_Feb2019/Data/run2_1x1brazil_structured
 ```
 
 * On cori: 
