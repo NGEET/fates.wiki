@@ -63,7 +63,7 @@ JOB_QUEUE=R4210177
 WORKDIR=`pwd`
 
 
-./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported
+./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported --queue ${JOB_QUEUE}
 
 cd run1_1x1brazil
 
