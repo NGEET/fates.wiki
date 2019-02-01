@@ -26,16 +26,18 @@ Here are links to two different PFT default files we maintain:
 
 [2 PFT tropical parameter file](https://github.com/NGEET/fates/blob/master/parameter_files/fates_params_default.cdl)
 
-Both of these files can be found in the fates folder system as well.  Lets change into that directory.
+Both of these files can be found in the fates folder system as well.  Change into that directory.
 
 * For E3SM: 
+
 `> cd <path>/FatesTutorial_Feb2019/E3SM/components/clm/src/external_models/fates/parameter_files`
 
 * For CTSM:
+
 `> cd <path>/FatesTutorial_Feb2019/ctsm/src/fates/parameter_files`
 
 
-Lets look through, and try to modify the contents of the 2 PFT tropical parameter file.  But start by making a copy of it, so the original is not changed.
+Our next objective is to modify the contents of the 2 PFT tropical parameter file.  But start by making a copy of it, so the original is not changed.
 
 ```
 > cp fates_params_default.cdl fates_params_tutorial_run3.cdl
@@ -46,9 +48,7 @@ Lets look through, and try to modify the contents of the 2 PFT tropical paramete
 
 #### 3-2. Modifying the parameter file
 
-Next, lets try to make our simulation more interesting by modifying the contents of the file.
-
-Let create a trait trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
+Lets create a trait trade-off, with wood density and the soil water potential at stomatal closure.  High density wood will take more carbon to grow in size, yet a lower negative suction will allow it to be productive in dry conditions.
 
 | trait         | variable name | PFT 1  | PFT 2 |
 | ------------- | ------------- | ------ | ----- |
