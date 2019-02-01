@@ -189,9 +189,9 @@ _Warning. Make sure that the land-model and FATES have the same API version. In 
 Change the branch from CTSM master, to CTSM "fates_next_api".
 
 ```
-cd ..
-git fetch origin
-git checkout -b fates_next_api origin/fates_next_api
+> cd ..
+> git fetch origin
+> git checkout -b fates_next_api origin/fates_next_api
 
 ```
 
