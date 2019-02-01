@@ -41,7 +41,7 @@ Scratch folders are large file-system partitions, often with high input-output r
 ```
 ***
 
-#### 0-3. Retrieve and open FATESTutorialPacket_Feb2018.tar
+#### 0-3. Retrieve and open FATESTutorialPacket_Feb2019.tar
 
 The tutorial package is stored in a shared folder in dropbox. Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
 
@@ -57,7 +57,6 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 ```
 > cd ~/
 > cp  /glade/p/cgd/tss/CTSM_tutorial2019/Practical5/FatesTutorial_Feb2019.tgz
-> curl -L -O https://www.dropbox.com/s/v37t7q4rgbwac6y/FatesTutorial_Feb2018_v6.tgz
 ```
 
 Once this is downloaded, untar the file.
@@ -139,8 +138,8 @@ Now inside fates/ folder. Note the git origin, and its implications:
 
 * For E3SM:
 ```
-origin	git@github.com:ACME-Climate/fates.git (fetch)
-origin	git@github.com:ACME-Climate/fates.git (push)
+origin	git@github.com:NGEET/fates.git (fetch)
+origin	git@github.com:NGEET/fates.git (push)
 ```
 
 * For CTSM:
