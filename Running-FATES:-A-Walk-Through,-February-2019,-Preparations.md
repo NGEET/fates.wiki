@@ -56,18 +56,19 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 
 ```
 > cd ~/
+> cp  /glade/p/cgd/tss/CTSM_tutorial2019/Practical5/FatesTutorial_Feb2019.tgz
 > curl -L -O https://www.dropbox.com/s/v37t7q4rgbwac6y/FatesTutorial_Feb2018_v6.tgz
 ```
 
 Once this is downloaded, untar the file.
 	
-`> tar -xzvf FatesTutorialPacket_Feb2018_v6.tgz`
+`> tar -xzvf FatesTutorialPacket_Feb2019.tgz`
 
 or optionally
 
 ```
-> gunzip FatesTutorialPacket_Feb2018_v6.tgz
-> tar -xvf FatesTutorialPacket_Feb2018_v6.tar
+> gunzip FatesTutorialPacket_Feb2019.tgz
+> tar -xvf FatesTutorialPacket_Feb2019.tar
 ```
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
@@ -75,7 +76,7 @@ Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**
 Contents of packet:
 
 ```
-> cd FatesTutorial_Feb2018
+> cd FatesTutorial_Feb2019
 > ls 
 ./  ../  Data/  TestCloneSpace/  Tools/  ctsm/  doc/
 ```
@@ -87,19 +88,17 @@ Contents of packet:
 
 `> cd TestCloneSpace`
 
-Note that for ACME/E3SM, you will need the public ssh-key from your HPC machine loaded into github.  See directions here: https://help.github.com/articles/connecting-to-github-with-ssh/
 
 * For E3SM:
 
 ```
-> git clone git@github.com:ACME-Climate/ACME.git
-> cd ACME
+> git clone https://github.com/E3SM-Project/E3SM.git
+> cd E3SM
 ```
 
 * For CTSM:
 
 ```
-> git clone git@github.com:ESCOMP/ctsm.git
 > git clone https://github.com/ESCOMP/ctsm.git
 > cd ctsm
 ```
@@ -108,7 +107,7 @@ Note that for ACME/E3SM, you will need the public ssh-key from your HPC machine 
 
 #### 0-5.  FATES as a component
 
-Important step! FATES is a **component** of either land-model. Each has its own method of initializing and retrieving FATES:
+Important step! FATES is a **component** of the CLM and ELM land-models. Each has its own method of initializing and retrieving FATES:
 
 * For E3SM, fates is handled as a "sub-module".  Retrieve and update all sub-modules in ACME via:
 
@@ -122,7 +121,7 @@ Important step! FATES is a **component** of either land-model. Each has its own 
 
 #### 0-6. Directory structure.  
 
-FATES source code is found in the fates/ folder with the following paths. Check it out!
+FATES source code is found in the fates/ folder with the following paths. Take a look!
 
 * For E3SM:
 `> cd components/clm/src/external_models/fates`
