@@ -23,25 +23,24 @@ FATES maintains a few "default" parameter files in the "CDL" text form.  These d
 Here are links to two different PFT default files we maintain: 
 
 [14 PFT global parameter file](https://github.com/NGEET/fates/blob/master/parameter_files/fates_params_14pfts.cdl)
+
 [2 PFT tropical parameter file](https://github.com/NGEET/fates/blob/master/parameter_files/fates_params_default.cdl)
 
+Both of these files can be found in the fates folder system as well.  Lets look through, and try to modify the contents of the 2 PFT tropical parameter file.  But start by making a copy of it, so the original is not changed.
 
-A copy of the current default parameter file is available in the Tutorial packet: 
+* For E3SM: 
+`> cd <path>/FatesTutorial_Feb2019/E3SM/components/`
 
-`Data/ParameterFiles/fates_params_2troppftclones.c171018.nc`
+* For CTSM:
+`> cd <path>/FatesTutorial_Feb2019/ctsm/cime/scripts`
 
-The file is named as such because it contains only 2 generic tropical PFTs (broadleaf evergreens), which are clones of each other (same parameters).
-
-Lets look through the contents of the file by converting it to text ("CDL" format).
-
-```
-> cd <path>/FatesTutorial_Feb2018/Data/ParameterFiles
-> ncdump fates_params_2troppftclones.c171018.nc > fates_params_2troppftclones.c171018.cdl
-```
 
 Open the file in your desired editor
 
-`> emacs -nw fates_params_2troppftclones.c171018.cdl`
+```
+> cd
+> emacs -nw fates_params_2troppftclones.c171018.cdl`
+```
 
 Also, a record of the history of our default parameter files is stored here:
 
