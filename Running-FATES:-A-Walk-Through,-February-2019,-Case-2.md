@@ -2,8 +2,8 @@
 ### Example Simulation 2: Adding Variables and Investigating Ecosystem Structure
 
 The second simulation gives a practical learning experience on the following objectives:
-* Learn about different sorts of FATES output
-* Learn about adding new history variables.
+* Learn about different FATES output
+* Learn about adding new history variables
 * Visualizing long-term FATES-specific size-structured dynamics
 
 ***
@@ -74,60 +74,56 @@ Building the model takes time.  We _could_ modify our Run 1 case to try out our 
 
 Return to the scripts directory, open and modify "create_run2_1x1brazil_structured_fates.sh"
 
+
 ```
-!/bin/bash                                                                                                                                                                    
+#!/bin/bash                                                                                                                                                       
 
-#=============================================================================================                                                                                 
-#                                                                                                                                                                              
-# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.                                                                                    
-# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                      
-# already available. This is a single-site, located roughly in the southern Amazon.                                                                                            
-#                                                                                                                                                                              
-# This script taks NO ARGUMENTS                                                                                                                                                
-#                                                                                                                                                                              
-# contact rgknox@lbl.gov with questions/comments/cake.                                                                                                                         
-#=============================================================================================                                                                                 
+#=============================================================================================                                                                    
+#                                                                                                                                                                 
+# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.                                                                       
+# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                         
+# already available. This is a single-site, located roughly in the southern Amazon.                                                                               
+#                                                                                                                                                                 
+# This script taks NO ARGUMENTS                                                                                                                                   
+#                                                                                                                                                                 
+#                                                                                                                                                                 
+#                                                                                                                                                                 
+# IMPORTANT:  If you are on cheyenne, you must call this script via their qcmd command                                                                            
+#             This will launch a job to run this script, and is important to cheyenne.                                                                            
+#             You will get booted if you don't do this (well...maybe, probably).                                                                                  
+#             Assuming your PROJECT ID IS UCGD0004, execute this script as follows:                                                                               
+#                                                                                                                                                                 
+#             qcmd -A UCGD0004 -q R4210177 -- ./create_run1_1x1brazil_fates.sh                                                                                    
+#                                                                                                                                                                 
+#                                                                                                                                                                 
+# contact rgknox@lbl.gov with questions/comments/cake.                                                                                                            
+#=============================================================================================                                                                    
 
 
-# UNCOMMENT FOR CHEYENNE CESM/CTSM SYSTEM                                                                                                                                      
+# UNCOMMENT FOR CHEYENNE CESM/CTSM SYSTEM                                                                                                                         
 CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50FatesGs
-PROJECT=P93300641
+PROJECT=UCGD0004
+JOB_QUEUE=R4210177
+
+#PROJECT=P93300041                                                                                                                                                
 
 
-# UNCOMMENT FOR CORI E3SM SYSTEM                                                                                                                                               
-#CIME_MODEL=acme                                                                                                                                                               
-#PROJECT=acme                                                                                                                                                                  
-#MACH=cori-haswell                                                                                                                                                             
-#MACH=cori-knl                                                                                                                                                                 
-#COMP=ICLM45ED                                                                                                                                                                 
-
-WORKDIR=`pwd`
-
-#./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --queue debug --walltime 00:30:00                               
-./create_newcase --case run2_1x1brazil_structure --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported
+./create_newcase --case run2_1x1brazil_structure --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT}  --queue ${JOB_QUEUE} --run-unsupported
 
 
 cd run2_1x1brazil_structure
 
-./xmlchange --id DEBUG --val FALSE
 ./xmlchange --id STOP_N --val 10
 ./xmlchange --id RUN_STARTDATE --val '1900-01-01'
 ./xmlchange --id STOP_OPTION --val nyears
-./xmlchange CLM_FORCE_COLDSTART=on
-./xmlchange RESUBMIT=10
+./xmlchange --id CLM_FORCE_COLDSTART --val on
+./xmlchange --id RESUBMIT --val 2
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
 
 ./case.setup
-
-cat >> user_nl_clm <<EOF                                                                                                                                                       
-hist_empty_htapes = .true.                                                                                                                                                     
-hist_fincl1       = 'GPP_BY_AGE','PATCH_AREA_BY_AGE','CANOPY_AREA_BY_AGE','BA_SCLS','NPLANT_CANOPY_SCLS',\                                                                     
-'NPLANT_UNDERSTORY_SCLS','DDBH_CANOPY_SCLS','DDBH_UNDERSTORY_SCLS','MORTALITY_CANOPY_SCLS','MORTALITY_UNDERSTORY_SCLS'                                                         
-EOF                                                                                                                                                                            
-
-./case.build
-
 
 ```
 
