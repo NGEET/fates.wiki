@@ -157,14 +157,15 @@ The FATES folder points to a different git repository, compared with the rest of
 
 * For E3SM: 
 ```
-origin	git@github.com:ACME-Climate/ACME.git (fetch)
-origin	git@github.com:ACME-Climate/ACME.git (push)
+origin	https://github.com/E3SM-Project/E3SM.git (fetch)
+origin	https://github.com/E3SM-Project/E3SM.git (push)
 ```
 
 * For CTSM:
 ```
 origin	git@github.com:ESCOMP/ctsm.git (fetch)
 origin	git@github.com:ESCOMP/ctsm.git (push)
+
 ```
 
 ***
@@ -175,7 +176,6 @@ Synchronize your "master" branch with the NGEET/ repository
 
 ```
 > cd fates
-> git branch -v
 > git remote add ngeet_repo git@github.com:NGEET/fates.git
 > git remote -v
 > git fetch ngeet_repo
@@ -183,7 +183,17 @@ Synchronize your "master" branch with the NGEET/ repository
 > git pull ngeet_repo master
 ```
 
-_Warning. Make sure that the land-model and FATES have the same API version. In rare cases they may differ for short periods of time while we are synchronizing repositories._
+_Warning. Make sure that the land-model and FATES have the same API version. In E3SM the API versions should always match.  In CTSM, we have a special branch that maintains API compatability with FATES master._
+
+* For CTSM:
+Change the branch from CTSM master, to CTSM "fates_next_api".
+
+```
+cd ..
+git fetch origin
+git checkout -b fates_next_api origin/fates_next_api
+
+```
 
 ***
 
