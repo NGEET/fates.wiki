@@ -25,49 +25,55 @@ emacs quick tips:
 * close editor:   ctrl-x ctrl-c
 
 
-Minor changes to the script, to accommodate your computer/model combination will be likely.  The script text is provided here for convenience:
+Minor changes to the script, to accommodate your computer/model combination will be likely.  The script text for a CTSM run on cheyenne is provided here for convenience:
 
 ```
-#!/bin/bash                                                                                                                                                                    
+#!/bin/bash                                                                                                                                                                               
 
-#=============================================================================================                                                                                 
-#                                                                                                                                                                              
-# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.                                                                                    
-# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                      
-# already available. This is a single-site, located roughly in the southern Amazon.                                                                                            
-#                                                                                                                                                                              
-# This script taks NO ARGUMENTS                                                                                                                                                
-#                                                                                                                                                                              
-# contact rgknox@lbl.gov with questions/comments/cake.                                                                                                                         
-#=============================================================================================                                                                                 
+#=============================================================================================                                                                                            
+#                                                                                                                                                                                         
+# This script will BUILD a CESM single point simulation for the 1x1_brazil resolution.                                                                                                    
+# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                                 
+# already available. This is a single-site, located roughly in the southern Amazon.                                                                                                       
+#                                                                                                                                                                                         
+# This script taks NO ARGUMENTS                                                                                                                                                           
+#                                                                                                                                                                                         
+#                                                                                                                                                                                         
+# IMPORTANT:  If you are on cheyenne, you must call this script via their qcmd command                                                                                                    
+#             This will launch a job to run this script, and is important to cheyenne.                                                                                                    
+#             You will get booted if you don't do this (well...maybe, probably).                                                                                                          
+#             Assuming your PROJECT ID IS UCGD0004, execute this script as follows:                                                                                                       
+#                                                                                                                                                                                         
+#             qcmd -A UCGD0004 -q R4210177 -- ./create_run1_1x1brazil_fates.sh                                                                                                            
+#                                                                                                                                                                                         
+#                                                                                                                                                                                         
+# contact rgknox@lbl.gov with questions/comments/cake.                                                                                                                                    
+#=============================================================================================                                                                                            
 
 
-# UNCOMMENT FOR CHEYENNE CESM/CTSM SYSTEM                                                                                                                                      
+# UNCOMMENT FOR CHEYENNE CESM/CTSM SYSTEM                                                                                                                                                 
 CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50FatesGs
-PROJECT=P93300641
+PROJECT=UCGD0004
+JOB_QUEUE=R4210177
 
-
-# UNCOMMENT FOR CORI E3SM SYSTEM                                                                                                                                               
-#CIME_MODEL=acme                                                                                                                                                               
-#PROJECT=acme                                                                                                                                                                  
-#MACH=cori-haswell                                                                                                                                                             
-#MACH=cori-knl                                                                                                                                                                 
-#COMP=ICLM45ED                                                                                                                                                                 
+#PROJECT=P93300041                                                                                                                                                                        
 
 WORKDIR=`pwd`
 
-#./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --queue debug --walltime 00:30:00                               
+
 ./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported
+
 
 cd run1_1x1brazil
 
-./xmlchange --id DEBUG --val FALSE
 ./xmlchange --id STOP_N --val 5
 ./xmlchange --id RUN_STARTDATE --val '2001-01-01'
 ./xmlchange --id STOP_OPTION --val nyears
-./xmlchange CLM_FORCE_COLDSTART=on
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
+./xmlchange --id CLM_FORCE_COLDSTART --val on
 
 
 ./case.setup
