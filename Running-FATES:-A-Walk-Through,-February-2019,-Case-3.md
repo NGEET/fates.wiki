@@ -210,4 +210,4 @@ A MATLAB script in this folder provides an example method for regional analysis.
 
 This completes the Run 3 unit.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
