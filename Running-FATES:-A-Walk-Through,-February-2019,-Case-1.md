@@ -30,8 +30,8 @@ Minor changes to the script, to accommodate your computer/model combination will
 ```
 #!/bin/bash                                                                                                                                                                               
 
-#=============================================================================================                                                                                            
-#                                                                                                                                                                                         
+#=============================================================================================
+#
 # This script will BUILD a CESM single point simulation for the 1x1_brazil resolution.                                                                                                    
 # 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                                 
 # already available. This is a single-site, located roughly in the southern Amazon.                                                                                                       
@@ -65,7 +65,6 @@ WORKDIR=`pwd`
 
 ./create_newcase --case run1_1x1brazil --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported
 
-
 cd run1_1x1brazil
 
 ./xmlchange --id STOP_N --val 5
@@ -87,7 +86,7 @@ cd run1_1x1brazil
 
 One can either execute the script itself, or work through the scripts commands, sequentially entering them in the terminal.
 
-* On cheyenne:  `> qcmd -- ./create_1x1brazil_fates.sh`
+* On cheyenne:  `> qcmd -A UCGD0004 -q R4210177 -- ./create_run1_1x1brazil_fates.sh`
 
 * On systems with no tasking-queue: `> ./create_1x1brazil_fates.sh`
 
@@ -119,9 +118,9 @@ On NERSC: `> cd $SCRATCH/<user>/run1_1x1brazil`
 
 The simulation will generate "history" files. These files are for diagnosing model predictions/estimations, or simply the standard model output. While the model is running, they appear in the run/ directory, and are sometimes archived and moved again when the simulation completes.
 
-Sample of output from Simulation 1 is available in the FatesTutorial_Feb2018 packet.
+Sample of output from Simulation 1 is available in the FatesTutorial_Feb2019 packet.
 
-`> cd <path>/FatesTutorial_Feb2018/Data/run1_1x1brazil_output`
+`> cd <path>/FatesTutorial_Feb2019/Data/run1_1x1brazil_output`
 
 ***
 
