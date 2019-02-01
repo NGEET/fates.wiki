@@ -166,9 +166,8 @@ A sample of output data has been pre-generated for visualizing run 2.  Head back
 > pip install --user scipy
 ```
 
+A python script has been prepared to visualize out variables of interest, it will use these newly installed modules.  See, "plot_fates_structuredvariables.py".   The script is also shown below:
 
-
-The script below will generate some figures based on the output from the run.
 ```
 import numpy as np
 from scipy.io import netcdf as nc
