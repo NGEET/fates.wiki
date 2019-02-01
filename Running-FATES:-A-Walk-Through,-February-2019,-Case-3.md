@@ -26,25 +26,21 @@ Here are links to two different PFT default files we maintain:
 
 [2 PFT tropical parameter file](https://github.com/NGEET/fates/blob/master/parameter_files/fates_params_default.cdl)
 
-Both of these files can be found in the fates folder system as well.  Lets look through, and try to modify the contents of the 2 PFT tropical parameter file.  But start by making a copy of it, so the original is not changed.
+Both of these files can be found in the fates folder system as well.  Lets change into that directory.
 
 * For E3SM: 
-`> cd <path>/FatesTutorial_Feb2019/E3SM/components/`
+`> cd <path>/FatesTutorial_Feb2019/E3SM/components/clm/src/external_models/fates/parameter_files`
 
 * For CTSM:
-`> cd <path>/FatesTutorial_Feb2019/ctsm/cime/scripts`
+`> cd <path>/FatesTutorial_Feb2019/ctsm/src/fates/parameter_files`
 
 
-Open the file in your desired editor
+Lets look through, and try to modify the contents of the 2 PFT tropical parameter file.  But start by making a copy of it, so the original is not changed.
 
 ```
-> cd
-> emacs -nw fates_params_2troppftclones.c171018.cdl`
+> cp fates_params_default.cdl fates_params_tutorial_run3.cdl
+> emacs -nw fates_params_tutorial_run3.cdl
 ```
-
-Also, a record of the history of our default parameter files is stored here:
-
-https://github.com/NGEET/fates/wiki/Parameter-File-History
 
 ***
 
