@@ -31,7 +31,7 @@
 
 ***
 
-[**Preparations**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Preparations)
+[**Preparations**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019,-Preparations)
 
 [**Run 1**](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018,-Case-1)
 
