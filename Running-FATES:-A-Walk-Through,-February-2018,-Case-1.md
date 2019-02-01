@@ -6,10 +6,10 @@
 Move into the scripts directory of your respective model system (E3SM/CTSM). This is the folder from which most all simulation environments will be created.
 
 * For E3SM: 
-`> cd <path>/FatesTutorial_Feb2018/ACME/cime/scripts`
+`> cd <path>/FatesTutorial_Feb2019/E3SM/cime/scripts`
 
 * For CTSM:
-`> cd <path>/FatesTutorial_Feb2018/ctsm/cime/scripts`
+`> cd <path>/FatesTutorial_Feb2019/ctsm/cime/scripts`
 
 ***
 
