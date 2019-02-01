@@ -199,4 +199,4 @@ Change the branch from CTSM master, to CTSM "fates_next_api".
 
 This completes the preparation component of the walk-through.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2018)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
