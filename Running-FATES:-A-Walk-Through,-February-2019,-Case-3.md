@@ -103,47 +103,48 @@ Note that our new parameter file is being specified in the user_nl_clm file:
 
 
 ```
-#!/bin/bash
+#!/bin/bash                                                                                                                                                                             
 
-#=============================================================================================
-#
-# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.
-# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are
-# already available. This is a single-site, located roughly in the southern Amazon.
-#
-# This script taks NO ARGUMENTS
-#
-# contact rgknox@lbl.gov, rfisher@ucar.edu and cdkoven@lbl.gov with questions/comments/cake.
-#
-#
-# THIS SCRIPT ASSUMES YOU HAVE CREATED THE DIRECTORY "fates_tutorial", and can be found in
-# ${CASEROOT}
-#
+#=============================================================================================                                                                                          
+#                                                                                                                                                                                       
+# This script will BUILD a CESM/E3SM single point simulation for the 1x1_brazil resolution.                                                                                             
+# 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                               
+# already available. This is a single-site, located roughly in the southern Amazon.                                                                                                     
+#                                                                                                                                                                                       
+# This script taks NO ARGUMENTS                                                                                                                                                         
+#                                                                                                                                                                                       
+# IMPORTANT:  If you are on cheyenne, you must call this script via their qcmd command                                                                                                  
+#             This will launch a job to run this script, and is important to cheyenne.                                                                                                  
+#             You will get booted if you don't do this (well...maybe, probably).                                                                                                        
+#             Assuming your PROJECT ID IS UCGD0004, execute this script as follows:                                                                                                     
+#                                                                                                                                                                                       
+#             qcmd -A UCGD0004 -q R4210177 -- ./create_run3_f45_2pfts_fates.sh                                                                                                          
+#                                                                                                                                                                                       
+# contact rgknox@lbl.gov, rfisher@ucar.edu and cdkoven@lbl.gov with questions/comments/cake.                                                                                            
+#                                                                                                                                                                                       
+#                                                                                                                                                                                       
+# THIS SCRIPT ASSUMES YOU HAVE CREATED THE DIRECTORY "fates_tutorial", and can be found in                                                                                              
+# ${CASEROOT}                                                                                                                                                                           
+#                                                                                                                                                                                       
 
-#=============================================================================================
+#=============================================================================================                                                                                          
 
 
 
-# UNCOMMENT AND MODIFY FOR CESM/CTSM SYSTEM
-CIME_MODEL=cesm         
+# UNCOMMENT AND MODIFY FOR CESM/CTSM SYSTEM                                                                                                                                             
+CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50Fates
-PROJECT=P93300641
+#PROJECT=UCGD0004                                                                                                                                                                       
+PROJECT=P93300041
 
-# UNCOMMENT AND MODIFY FOR E3SM SYSTEM
-#CIME_MODEL=acme
-#PROJECT=acme
-#MACH=cori-haswell
-#MACH=cori-knl
-#COMP=ICLM45ED
+# USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT                                                                                                                       
+# JUST ENSURE CONSISTENCY WITH WHAT IS IN FILE: "user_nl_clm"                                                                                                                           
 
-
-# USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT
-# JUST ENSURE CONSISTENCY WITH WHAT IS IN FILE: "user_nl_clm"
 FATES_PARAM_FILE=fates_params_tutorial_run3.nc
 FATES_PARAM_FILE_PATH=../../../../Data/ParameterFiles/
 
-./create_newcase --case run3_f45_2pfts --res f45_f45_mg37 --compset ${COMP} --mach ${MACH} --project ${PROJECT}
+./create_newcase --case run3_f45_2pfts --res f45_f45_mg37 --compset ${COMP} --mach ${MACH} --project ${PROJECT} --run-unsupported
 
 cd run3_f45_2pfts
 
@@ -151,26 +152,26 @@ CASEDIR=`pwd`
 
 cp ${FATES_PARAM_FILE_PATH}/${FATES_PARAM_FILE} .
 
-
 ./xmlchange --id DEBUG --val FALSE
 ./xmlchange --id STOP_N --val 10
 ./xmlchange --id RUN_STARTDATE --val '2001-01-01'
 ./xmlchange --id STOP_OPTION --val nyears
-./xmlchange CLM_FORCE_COLDSTART=on
-./xmlchange JOB_WALLCLOCK_TIME=3:00
+./xmlchange --id CLM_FORCE_COLDSTART --val on
+./xmlchange --id JOB_WALLCLOCK_TIME --val 3:00
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
 
 ./case.setup
 
-cat >> user_nl_clm <<EOF
-fates_paramfile = "`pwd`/${FATES_PARAM_FILE}"
-EOF
-
-
-
+cat >> user_nl_clm <<EOF                                                                                                                                                                
+fates_paramfile = "`pwd`/${FATES_PARAM_FILE}"                                                                                                                                           
+EOF                                                                                                                                                                                     
 
 ./case.build
 
 cd $WORKDIR
+
+
 ```
 
 After customizing the script for your particular machine, either call the script or execute its components.
