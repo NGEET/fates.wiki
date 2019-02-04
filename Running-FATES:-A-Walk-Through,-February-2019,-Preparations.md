@@ -92,7 +92,7 @@ Contents of packet:
 
 ```
 > git clone https://github.com/E3SM-Project/E3SM.git
-> cd E3SM
+> cd E3SMhttps://github.com/NGEET/fates.git
 ```
 
 * For CTSM:
@@ -176,7 +176,7 @@ Synchronize your "master" branch with the NGEET/ repository
 
 ```
 > cd fates
-> git remote add ngeet_repo git@github.com:NGEET/fates.git
+> git remote add ngeet_repo https://github.com/NGEET/fates.git
 > git remote -v
 > git fetch ngeet_repo
 > git checkout master 
