@@ -26,18 +26,14 @@ Scratch folders are large file-system partitions, often with high input-output r
 
 * For cheyenne (has a system environment variable), the scratch folder has the path /glade/scratch/$USER, where $USER is the environment variable for your user name.
 
-Print out your user name:
+1) Print out your user name, 2) change into your scratch directory, 3) verify that you have moved into your scratch folder by "Printing" you "working directory" (PWD), and then 4) change back to your home directory.
 
-`> echo $USER`
-
-Change into your scratch directory:
-
-`> cd /glade/scratch/$USER`
-
-Verify that you have moved into your scratch folder by "Printing" you "working directory" (PWD), then change back to your home.
-
-`> pwd`
-`> cd `
+```
+> echo $USER
+> cd /glade/scratch/$USER
+> pwd
+> cd
+```
 
 * For edison (no default environment variable):
 ```
