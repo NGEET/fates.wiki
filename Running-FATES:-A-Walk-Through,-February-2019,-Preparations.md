@@ -24,13 +24,20 @@ You log-into your home folder.  You can return to the home folder, from anywhere
 
 Scratch folders are large file-system partitions, often with high input-output rates, and are used for storing model output.  The CIME software will automatically place model output in your scratch folder, unless you tell it otherwise.
 
-* For cheyenne (has a system environment variable):
-```
-> echo $GSCRATCH
-> cd $GSCRATCH
-> pwd
-> cd 
-```
+* For cheyenne (has a system environment variable), the scratch folder has the path /glade/scratch/$USER, where $USER is the environment variable for your user name.
+
+Print out your user name:
+
+`> echo $USER`
+
+Change into your scratch directory:
+
+`> cd /glade/scratch/$USER`
+
+Verify that you have moved into your scratch folder by "Printing" you "working directory" (PWD), then change back to your home.
+
+`> pwd`
+`> cd `
 
 * For edison (no default environment variable):
 ```
