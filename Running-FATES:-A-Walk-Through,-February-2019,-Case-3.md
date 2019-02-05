@@ -99,7 +99,7 @@ Change to the scripts directory again.
 
 A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.
 
-**Important note: This is a bigger simulations (its the whole globe), so we will NOT be using job-queue R4231271 which has a limited allocation. When no job-queue is specified, the default "regular" is used.  This queue may take longer to be submitted, so expect it to run over-night.**
+**Important note: This is a bigger simulation (its the whole globe), so we will NOT be using job-queue R4231271 which has a limited allocation. When no job-queue is specified, the default "regular" is used.  This queue may take longer to be submitted, so expect it to run over-night.**
 
 Note that our new parameter file is being specified in the user_nl_clm file:
 
