@@ -124,7 +124,7 @@ Sample of output from Simulation 1 is available in the FatesTutorial_Feb2019 pac
 
 ***
 
-#### 1-6a. Simple Visualization (option 1)
+#### 1-6a. Simple Visualization
 
 Some HPC machines, like cheyenne, have a netcdf visualization tool "ncview".  This GUI based tool can evaluate the contents of a file.
 
@@ -134,47 +134,6 @@ For this example, all of the output from run1 was "concatenated" together into a
 > module load ncview
 > ncview run1.nc
 ```
-
-
-
-***
-
-#### 1-6b. Simple visualization (option 2)
-
-ACRE is a tool that is used for doing simple/first-pass/sanity-check type things on FATES output.  More information can be found here:
-
-https://github.com/NGEET/acre
-
-Lets use that to look at the output.
-
-ACRE is written in python, and has low (but not impossibly-low) module compatibility requirements.
-First, load python, along with the matplotlib and scipy libraries
-
-* On cori: 
-``` 
-> pip install --user matplotlib
-```
-
-* On cheyenne:
-```
-> module load python
-> pip install --user matplotlib
-> pip install --user scipy
-```
-
-Run the acre script with help flags to see options.
-
-`> python acre_driver.py --help `
-
-The control file acre_controls.xml can be crafted to change variables and units, the current file is based off the (poorly named) default acre_controls_all.xml.
-
-Run the python script, pointing to the history output from Run 1:
-
-```
-> python acre_driver.py --eval-id=Run1 --plotmode --test-hist-pref=../../Data/run1_1x1brazil_output/
-```
-
-A PDF and text summary table should be generated. This can be downloaded, or viewed over an windowing connection.
 
 ***
 
