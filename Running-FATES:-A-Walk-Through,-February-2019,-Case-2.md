@@ -93,7 +93,7 @@ Return to the scripts directory, open and modify "create_run2_1x1brazil_structur
 #             You will get booted if you don't do this (well...maybe, probably).                                                                                  
 #             Assuming your PROJECT ID IS UCGD0004, execute this script as follows:                                                                               
 #                                                                                                                                                                 
-#             qcmd -A UCGD0004 -q R4210177 -- ./create_run1_1x1brazil_fates.sh                                                                                    
+#             qcmd -A UCGD0004 -q R4231271 -- ./create_run1_1x1brazil_fates.sh                                                                                    
 #                                                                                                                                                                 
 #                                                                                                                                                                 
 # contact rgknox@lbl.gov with questions/comments/cake.                                                                                                            
@@ -105,7 +105,7 @@ CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50FatesGs
 PROJECT=UCGD0004
-JOB_QUEUE=R4210177
+JOB_QUEUE=R4231271
 
 #PROJECT=P93300041                                                                                                                                                
 
