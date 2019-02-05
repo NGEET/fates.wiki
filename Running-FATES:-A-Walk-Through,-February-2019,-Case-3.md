@@ -118,7 +118,7 @@ Note that our new parameter file is being specified in the user_nl_clm file:
 #             You will get booted if you don't do this (well...maybe, probably).                                                                                                        
 #             Assuming your PROJECT ID IS UCGD0004, execute this script as follows:                                                                                                     
 #                                                                                                                                                                                       
-#             qcmd -A UCGD0004 -q R4210177 -- ./create_run3_f45_2pfts_fates.sh                                                                                                          
+#             qcmd -A UCGD0004 -q R4231271 -- ./create_run3_f45_2pfts_fates.sh                                                                                                          
 #                                                                                                                                                                                       
 # contact rgknox@lbl.gov, rfisher@ucar.edu and cdkoven@lbl.gov with questions/comments/cake.                                                                                            
 #                                                                                                                                                                                       
@@ -135,8 +135,8 @@ Note that our new parameter file is being specified in the user_nl_clm file:
 CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50Fates
-#PROJECT=UCGD0004                                                                                                                                                                       
-PROJECT=P93300041
+PROJECT=UCGD0004                                                                                                                                                                       
+#PROJECT=P93300041
 
 # USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT                                                                                                                       
 # JUST ENSURE CONSISTENCY WITH WHAT IS IN FILE: "user_nl_clm"                                                                                                                           
