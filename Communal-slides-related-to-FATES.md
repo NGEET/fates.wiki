@@ -33,6 +33,8 @@ A talk that Charlie gave at the 2017 CESM meeting that covers some basics: [Link
 
 Visualization of mortality and disturbance: [Link](https://docs.google.com/presentation/d/11j8DuhaPF5rxpy5LE4V754oab5JbtyVkGhxFj6tXtfQ/edit?usp=sharing)
 
+FATES Tutorial Practical Session 2019: [Link](https://docs.google.com/presentation/d/1vcCo2eOpK5LUfrLe68xAkF2y_cH_C0Almm1749ev0l8/edit#slide=id.g3060ed3a86_10_0)
+
 <h3>FATES Applications</h3>
 
 Global analysis of wood density vs drought tolerance.: [Link](https://docs.google.com/presentation/d/1boqkqo4iRH-CQq1RopQywvV3Qsick01gfSfaQ_fbigc/edit?usp=sharing)
