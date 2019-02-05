@@ -1,6 +1,11 @@
 ## Introduction to Running FATES - FATES Tutorial February 2019
 
 ***
+### Accompanying Slides:
+
+https://docs.google.com/presentation/d/1vcCo2eOpK5LUfrLe68xAkF2y_cH_C0Almm1749ev0l8/edit#slide=id.g3060ed3a86_10_0
+
+***
 
 ### Materials:   
 1. This course is supported on the following HPCs 
