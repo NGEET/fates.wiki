@@ -112,7 +112,7 @@ Step into the "case folder", and execute:
 
 Output files will often take up **lots of space** , more than the scripts and code that is used to build and execute the model.  Therefore, the model developers make it so output (and other things, including the executable itself) will automatically be sent to a user's scratch folder, where space typically is unconstrained.  Lets go there:
 
-On cheyenne:  `> cd $GSCRATCH/<user>/run1_1x1brazil`
+On cheyenne:  `> cd /glade/scratch/$USER/run1_1x1brazil`
 
 On NERSC: `> cd $SCRATCH/<user>/run1_1x1brazil`
 
