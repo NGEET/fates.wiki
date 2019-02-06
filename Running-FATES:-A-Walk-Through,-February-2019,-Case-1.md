@@ -58,8 +58,6 @@ COMP=I2000Clm50FatesGs
 PROJECT=UCGD0004
 JOB_QUEUE=R4231271
 
-#PROJECT=P93300041                                                                                                                                                                        
-
 WORKDIR=`pwd`
 
 
