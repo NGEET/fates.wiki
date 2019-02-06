@@ -101,7 +101,19 @@ Change to the scripts directory again.
 
 A pre-made build script is available, **create_run3_f45_2pfts_fates.sh**. Read through and evaluate its contents.
 
-**Important note: This is a bigger simulation (its the whole globe), so we will NOT be using job-queue R4231271 which has a limited allocation. When no job-queue is specified, the default "regular" is used.  This queue may take longer to be submitted, so expect it to run over-night.**
+**Important note: This is a bigger simulation (its the whole globe), so we will NOT be using the tutorial job-queue R4231271 for the simulation itself (which has a limited allocation),  We WILL use that queue to build the model though... (See below). When no job-queue is specified, the default "regular" is used.  This queue may take longer to be submitted, so expect it to run over-night.**
+
+Execute the build script.
+
+* On cheyenne:  
+```
+> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh
+```
+
+* On systems with no tasking-queue: 
+```
+> ./create_run2_1x1brazil_structured_fates.sh
+```
 
 Note that our new parameter file is being specified in the user_nl_clm file:
 
