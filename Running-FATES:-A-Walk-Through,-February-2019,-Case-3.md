@@ -67,6 +67,8 @@ The text file has three sections. The top section describes the dimensions, the 
 
 * Option 2. Use a the FATES parameter modification python [script](https://github.com/NGEET/fates/blob/master/tools/modify_fates_paramfile.py) (ideal of batch processes). Note that you must first convert your text file to binary format, and copy the script into the parameter file folder.
 
+**Remember to load the same python environment described in run 2**
+
 ```
 > ncgen -o fates_params_tutorial_run3.nc fates_params_tutorial_run3.cdl
 > cp ../tools/modify_fates_paramfile.py .
