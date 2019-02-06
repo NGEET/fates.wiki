@@ -161,7 +161,7 @@ A sample of output data has been pre-generated for visualizing run 2.  Head back
 
 * On cheyenne:
 ```
-> module load python
+> module load python/2.7.14
 > pip install --user matplotlib
 > pip install --user scipy
 ```
