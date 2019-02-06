@@ -219,9 +219,8 @@ A MATLAB script in this folder provides an example method for regional analysis.
 ```
 
 * On NERSC:
-```
- please consult the guide, this may or may not be allowed on the head-node
-```
+
+Please consult their documentation, this may or may not be allowed on the head-node.
 
 
 ```
