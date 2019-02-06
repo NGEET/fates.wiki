@@ -214,13 +214,14 @@ A MATLAB script in this folder provides an example method for regional analysis.
 
 * On Cheyenne:
 ```
-> qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A P93300641 -q regular
+> qsub -I -l select=1:ncpus=1 -l walltime=30:00:00 -A UCGD0004 -q R4231271
 > module load matlab
 ```
 
-
-* On Cori and Cheyenne:
-> 
+*On NERSC:
+```
+ please consult the guide, this may or may not be allowed on the head-node
+```
 
 
 ```
