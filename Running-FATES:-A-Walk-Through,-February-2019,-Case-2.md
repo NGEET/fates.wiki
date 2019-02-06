@@ -86,7 +86,7 @@ Execute the build script.
 > ./create_run2_1x1brazil_structured_fates.sh
 ```
 
-
+The script is provided below for convenience.
 
 ```
 #!/bin/bash                                                                                                                                                       
