@@ -73,7 +73,7 @@ The text file has three sections. The top section describes the dimensions, the 
 > ncgen -o fates_params_tutorial_run3.nc fates_params_tutorial_run3.cdl
 > cp ../tools/modify_fates_paramfile.py .
 > ./modify_fates_paramfile.py --help
-> ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_tutorial_run3.nc --fout fates_params_tutorial_run3.nc
+> ./modify_fates_paramfile.py --var fates_wood_density --pft 1 --val 0.65 --fin fates_params_tutorial_run3.nc --fout fates_params_tutorial_run3.nc --O
 > ./modify_fates_paramfile.py --var fates_wood_density --pft 2 --val 0.75 --fin fates_params_tutorial_run3.nc --fout fates_params_tutorial_run3.nc --O 
 > ./modify_fates_paramfile.py --var fates_smpsc --pft 1 --val -200000.0 --fin fates_params_tutorial_run3.nc --fout fates_params_tutorial_run3.nc --O 
 > ./modify_fates_paramfile.py --var fates_smpsc --pft 2 --val -300000.0 --fin fates_params_tutorial_run3.nc --fout fates_params_tutorial_run3.nc --O 
