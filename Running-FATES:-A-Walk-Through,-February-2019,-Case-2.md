@@ -136,11 +136,17 @@ cd $WORKDIR
 
 ```
 
-
-
 ***
 
-#### 2-5. Submit the Run
+#### 2-5. Execute the Build andSubmit the Run
+
+Execute the build script.
+
+* On cheyenne:  `> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh`
+
+* On systems with no tasking-queue: `> ./create_run2_1x1brazil_structured_fates.sh`
+
+Execute the simulation when the build is complete:
 
 ```
 > cd run2_1x1brazil_structure
