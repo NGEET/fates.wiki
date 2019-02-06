@@ -126,7 +126,7 @@ Sample of output from Simulation 1 is available in the FatesTutorial_Feb2019 pac
 
 Some HPC machines, like cheyenne, have a netcdf visualization tool "ncview".  This GUI based tool can evaluate the contents of a file.
 
-For this example, all of the output from run1 was "concatenated" together into a file called run1.nc.
+For this example, all of the output from run1 was "concatenated" together into a file called run1.nc. We will view the 1D output using ncview.
 
 ```
 > module load ncview
