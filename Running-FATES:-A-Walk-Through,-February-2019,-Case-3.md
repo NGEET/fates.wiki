@@ -215,6 +215,12 @@ A MATLAB script in this folder provides an example method for regional analysis.
 * On Cheyenne:
 ```
 > qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A UCGD0004 -q R4231271
+```
+if the R4231271 queue is not loading, you can use the regular queue
+```
+> qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A UCGD0004 -q regular
+```
+```
 > module load matlab
 ```
 
