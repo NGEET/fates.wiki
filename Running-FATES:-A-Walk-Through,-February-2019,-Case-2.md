@@ -107,9 +107,6 @@ COMP=I2000Clm50FatesGs
 PROJECT=UCGD0004
 JOB_QUEUE=R4231271
 
-#PROJECT=P93300041                                                                                                                                                
-
-
 ./create_newcase --case run2_1x1brazil_structure --res 1x1_brazil --compset ${COMP} --mach ${MACH} --project ${PROJECT}  --queue ${JOB_QUEUE} --run-unsupported
 
 
