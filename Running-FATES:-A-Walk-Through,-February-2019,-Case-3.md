@@ -140,7 +140,6 @@ CIME_MODEL=cesm
 MACH=cheyenne
 COMP=I2000Clm50Fates
 PROJECT=UCGD0004                                                                                                                                                                       
-#PROJECT=P93300041
 
 # USER MAY WANT TO RE-NAME THESE FILES OR TRY SOMETHING DIFFERENT                                                                                                                       
 # JUST ENSURE CONSISTENCY WITH WHAT IS IN FILE: "user_nl_clm"                                                                                                                           
