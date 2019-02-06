@@ -74,6 +74,13 @@ Building the model takes time.  We _could_ modify our Run 1 case to try out our 
 
 Return to the scripts directory, open and modify "create_run2_1x1brazil_structured_fates.sh"
 
+Execute the build script.
+
+* On cheyenne:  `> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh`
+
+* On systems with no tasking-queue: `> ./create_run2_1x1brazil_structured_fates.sh`
+
+
 
 ```
 #!/bin/bash                                                                                                                                                       
@@ -138,13 +145,8 @@ cd $WORKDIR
 
 ***
 
-#### 2-5. Execute the Build andSubmit the Run
+#### 2-5. Submit the Run
 
-Execute the build script.
-
-* On cheyenne:  `> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh`
-
-* On systems with no tasking-queue: `> ./create_run2_1x1brazil_structured_fates.sh`
 
 Execute the simulation when the build is complete:
 
