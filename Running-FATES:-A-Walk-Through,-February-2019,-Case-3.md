@@ -218,7 +218,7 @@ A MATLAB script in this folder provides an example method for regional analysis.
 > module load matlab
 ```
 
-*On NERSC:
+* On NERSC:
 ```
  please consult the guide, this may or may not be allowed on the head-node
 ```
