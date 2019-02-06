@@ -189,7 +189,17 @@ A sample of output data has been pre-generated for visualizing run 2.  Head back
 > pip install --user scipy
 ```
 
-A python script has been prepared to visualize out variables of interest, it will use these newly installed modules.  See, "plot_fates_structuredvariables.py".   The script is also shown below:
+A python script has been prepared to visualize out variables of interest, it will use these newly installed modules.  See, "plot_fates_structuredvariables.py".   
+
+To execute the script, simply run the python command with the script as the only argument:
+
+```
+> python plot_fates_structuredvariables.py
+```
+
+
+
+The script is also shown below:
 
 ```
 import numpy as np
