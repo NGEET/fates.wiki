@@ -209,7 +209,9 @@ An example of the output from this simulation is pre-made.  Change over to that 
 
 `> cd <path>/FatesTutorial_Feb2018/Data/run3_f45_2pfts_output`
 
-A MATLAB script in this folder provides an example method for regional analysis. The file is set to read a history file from December of 2010 in the current directory, but can also be changed to look in other locations.  This file corresponds to the last month of simulation for our example simulation, it is provided in the folder.
+A MATLAB script in this folder provides an example method for regional analysis. The file is set to read a history file from December of 2010 in the current directory, but can also be changed to look in other locations.  This file corresponds to the last month of simulation for our example simulation, it is provided in the folder.  
+
+This analysis may require some processing power, so we will first request an interactive node to perform the work:
 
 
 * On Cheyenne:
@@ -220,18 +222,21 @@ if the R4231271 queue is not loading, you can use the regular queue
 ```
 > qsub -I -l select=1:ncpus=1 -l walltime=00:30:00 -A UCGD0004 -q regular
 ```
-load matlab onto your terminal
-```
-> module load matlab
-```
 
 * On NERSC:
 
 Please consult their documentation, this may or may not be allowed on the head-node.
 
+Once the interactive queue has been loaded, go ahead and load the matlab module and run matlab: 
 
 ```
+> module load matlab
 > matlab -nodesktop -nosplash
+```
+
+After starting matlab, you will then be given a prompt inside matlab's environment. Go ahead and execute the script like so: 
+
+```
 > matlab-prompt> fates_pft_climate_envelopes_tutorial
 ```
 
