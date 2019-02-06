@@ -76,9 +76,15 @@ Return to the scripts directory, open and modify "create_run2_1x1brazil_structur
 
 Execute the build script.
 
-* On cheyenne:  `> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh`
+* On cheyenne:  
+```
+> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh
+```
 
-* On systems with no tasking-queue: `> ./create_run2_1x1brazil_structured_fates.sh`
+* On systems with no tasking-queue: 
+```
+> ./create_run2_1x1brazil_structured_fates.sh
+```
 
 
 
