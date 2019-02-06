@@ -189,10 +189,6 @@ cd $WORKDIR
 
 ```
 
-After customizing the script for your particular machine, either call the script or execute its components.
-
-
-`> ./create_run3_f45_2pfts_fates.sh`
 
 
 
