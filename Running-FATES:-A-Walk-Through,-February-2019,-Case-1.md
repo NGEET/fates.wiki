@@ -36,7 +36,7 @@ Minor changes to the script, to accommodate your computer/model combination will
 # 1x1_brazil is a pre-made "resolution", meaning the support files domain/surface/etc are                                                                                                 
 # already available. This is a single-site, located roughly in the southern Amazon.                                                                                                       
 #                                                                                                                                                                                         
-# This script taks NO ARGUMENTS                                                                                                                                                           
+# This script takes NO ARGUMENTS                                                                                                                                                           
 #                                                                                                                                                                                         
 #                                                                                                                                                                                         
 # IMPORTANT:  If you are on cheyenne, you must call this script via their qcmd command                                                                                                    
