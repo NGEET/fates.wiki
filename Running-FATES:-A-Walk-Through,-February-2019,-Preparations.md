@@ -94,7 +94,7 @@ Contents of packet:
 
 ```
 > git clone https://github.com/E3SM-Project/E3SM.git
-> cd E3SMhttps://github.com/NGEET/fates.git
+> cd E3SM
 ```
 
 * For CTSM:
