@@ -409,7 +409,14 @@ Take some time out of that daily grind to chat with your neighbor about the outp
 
 Question: Why are their two time axes? What is the difference between the date on the x axis and the "age" on the y axis?
 
-[Figure 1:](https://drive.google.com/file/d/1XXiYgug-CR4RIgcOBKwxbyN1U7bpqMeC/view?usp=sharing)
+[Figure 1](https://drive.google.com/file/d/1XXiYgug-CR4RIgcOBKwxbyN1U7bpqMeC/view?usp=sharing)
+
+
+[Figure 2](https://drive.google.com/file/d/1VUkpH4BFrW9skiOR9NrlWSiVqw1UH4cj/view?usp=sharing)
+
+
+[Figure 3](https://drive.google.com/file/d/17n43lfd1I5U7L7KPU8ACb99QYRaLyiU8/view?usp=sharing)
+
 
 ***
 
