@@ -413,13 +413,16 @@ Question: Why are there two time axes? What is the difference between the date o
 
 [Figure 2](https://drive.google.com/file/d/1VUkpH4BFrW9skiOR9NrlWSiVqw1UH4cj/view?usp=sharing)
 
+Question: Why is it possible to have newly recruited plants in the canopy?  And why is it possible to have large trees in the understory?
+
 Question: Can you rationalize why the plots for basal area and the number of plants have different patterns? 
 
 [Figure 3](https://drive.google.com/file/d/17n43lfd1I5U7L7KPU8ACb99QYRaLyiU8/view?usp=sharing)
 
-Question: If you were a plant, would you want to live in the under-story, or the upper-story?
+Question: If you were a plant, would you want to live in the under-story, or the upper-story?  For instance, how does the survival of newly recruited plants compare in understory versus canopy plants?
 
 Question: Look at figure 2 compare it with figure 3.  How is the changing number density in figure 2 reflected in the growth and mortality rates of figure 3?
+
 
 ***
 
