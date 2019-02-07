@@ -70,7 +70,6 @@ Once this is downloaded, untar the file.
 or optionally
 
 `> tar -xzvf FatesTutorial_Feb2019.tgz`
-```
 
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
