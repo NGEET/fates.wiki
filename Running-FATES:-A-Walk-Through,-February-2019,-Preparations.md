@@ -57,17 +57,17 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 
 ```
 > cd ~/
-> cp  /glade/p/cgd/tss/CTSM_tutorial2019/Practical5/FatesTutorial_Feb2019.tgz .
+> cp  /glade/p/cgd/tss/CTSM_tutorial2019/Practical5/FatesTutorial_Feb2019.tar.gz .
 ```
 
 Once this is downloaded, untar the file.
 	
-`> tar -xzvf FatesTutorial_Feb2019.tgz`
+`> tar -xzvf FatesTutorial_Feb2019.tar.gz`
 
 or optionally
 
 ```
-> gunzip FatesTutorial_Feb2019.tgz
+> gunzip FatesTutorial_Feb2019.tar.gz
 > tar -xvf FatesTutorial_Feb2019.tar
 ```
 
