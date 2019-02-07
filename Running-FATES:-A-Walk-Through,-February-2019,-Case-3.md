@@ -242,6 +242,20 @@ After starting matlab, you will then be given a prompt inside matlab's environme
 
 ***
 
+
+#### 3-9. Discussion Time!
+
+Sometimes its nice to just sit back, put your feet up, and think about global Mean Annual Temperature and its effects on competition, right?
+
+Question 1: Take a look at the map of biomass fraction of the second PFT in your test.  Given how the parameters of PFT 2 differ from PFT 1, do the locations around the world where it is more or less competitive make sense to you?
+
+Question 2: One of the plots showed the biomass fraction as a function of mean annual temperature and mean precipitation.  Can you think of other metrics that may also show structure or pattern differences in biomass fraction?
+
+
+
+*** 
+
+
 This completes the Run 3 unit.
 
 [Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
