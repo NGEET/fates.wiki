@@ -122,7 +122,7 @@ Sample of output from Simulation 1 is available in the FatesTutorial_Feb2019 pac
 
 ***
 
-#### 1-6a. Simple Visualization
+#### 1-6. Simple Visualization
 
 Some HPC machines, like cheyenne, have a netcdf visualization tool "ncview".  This GUI based tool can evaluate the contents of a file.
 
@@ -132,6 +132,13 @@ For this example, all of the output from run1 was "concatenated" together into a
 > module load ncview
 > ncview run1.nc
 ```
+
+*** 
+
+#### 1-7. Discussion Time!
+
+Try to walk through the example script and explain to yourself or a bear what is being achieved in each step.  For instance, what is a compset?  What are those XMLCHANGE commands doing?
+
 
 ***
 
