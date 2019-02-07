@@ -419,6 +419,8 @@ Question: Can you rationalize why the plots for basal area and the number of pla
 
 Question: If you were a plant, would you want to live in the under-story, or the upper-story?
 
+Question: Look at figure 2 compare it with figure 3.  How is the changing number density in figure 2 reflected in the growth and mortality rates of figure 3?
+
 ***
 
 This completes the Run 2 unit.
