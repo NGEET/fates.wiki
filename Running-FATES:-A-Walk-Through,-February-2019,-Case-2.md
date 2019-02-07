@@ -403,6 +403,16 @@ plt.show()
 
 *** 
 
+#### 2-8. Discussion Time!
+
+Take some time out of that daily grind to chat with your neighbor about the output generated.
+
+Question: Why are their two time axes? What is the difference between the date on the x axis and the "age" on the y axis?
+
+[Figure 1:](https://drive.google.com/file/d/1XXiYgug-CR4RIgcOBKwxbyN1U7bpqMeC/view?usp=sharing)
+
+***
+
 This completes the Run 2 unit.
 
 [Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
