@@ -165,8 +165,8 @@ origin	https://github.com/E3SM-Project/E3SM.git (push)
 
 * For CTSM:
 ```
-origin	git@github.com:ESCOMP/ctsm.git (fetch)
-origin	git@github.com:ESCOMP/ctsm.git (push)
+origin	https://github.com/ESCOMP/ctsm.git (fetch)
+origin	https://github.com/ESCOMP/ctsm.git (push)
 
 ```
 
