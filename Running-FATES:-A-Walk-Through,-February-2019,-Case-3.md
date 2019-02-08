@@ -107,12 +107,12 @@ Execute the build script.
 
 * On cheyenne:  
 ```
-> qcmd -A UCGD0004 -q R4231271 -- ./create_run2_1x1brazil_structured_fates.sh
+> qcmd -A UCGD0004 -q R4231271 -- ./create_run3_f45_2pfts_fates.sh
 ```
 
 * On systems with no tasking-queue: 
 ```
-> ./create_run2_1x1brazil_structured_fates.sh
+> ./create_run3_f45_2pfts_fates.sh
 ```
 
 Note that our new parameter file is being specified in the user_nl_clm file:
