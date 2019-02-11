@@ -7,7 +7,7 @@
 
 `> ssh -Y <user-name>@edison.nersc.gov`
 
-**Windows users**:  There are various ssh applications available, it seems most users using moba xterm have had success connecting to HPC machines and getting windowing to work.  Winslow Hansen found this helpful [thread](https://unix.stackexchange.com/questions/412065/ssh-connection-x11-connection-rejected-because-of-wrong-authentication) that may help solve problems related to authentication and windows forwarding:
+**Windows users**:  There are various ssh applications available, it seems most users using [moba xterm](https://mobaxterm.mobatek.net/) have had success connecting to HPC machines and getting windowing to work.  Winslow Hansen found this helpful [thread](https://unix.stackexchange.com/questions/412065/ssh-connection-x11-connection-rejected-because-of-wrong-authentication) that may help solve problems related to authentication and windows forwarding:
 
 
 ***
