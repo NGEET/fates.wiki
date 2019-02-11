@@ -258,4 +258,4 @@ Question 2: One of the plots showed the biomass fraction as a function of mean a
 
 This completes the Run 3 unit.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through:-February-2019)
