@@ -428,4 +428,4 @@ Question: Look at figure 2 compare it with figure 3.  How is the changing number
 
 This completes the Run 2 unit.
 
-[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
+[Return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through:-February-2019)
