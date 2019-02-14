@@ -25,6 +25,8 @@ Snow occlusion of understory plants is not activated.  Regardless of how much sn
 
 Stress deciduous plants (fates_stress_deciduous == 1) has generated mass conservation errors in the past.  Testing is, provisionally, not generating these errors. But more comprehensive testing is required to determine if this is still an issue.
 
+"HYBRID" simulations a la CLM/ELM.  This may very well work, but we just haven't tested it.
+
 FATES Hydro is currently undergoing testing, tweaking and refining
 
 Grasses are currently undergoing testing and evaluation and behavior is not well understood 
