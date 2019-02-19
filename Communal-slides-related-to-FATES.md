@@ -17,9 +17,9 @@ This is a location to keep presentation material related to FATES design, applic
 ___
 <h3>FATES background</h3>
 
-FATES tutorial lecture. Most comprehensive set of FATES slides. 
-[February 2019 version.](https://docs.google.com/presentation/d/1kztSENcOOw54XpjDCebcOLWciC8kqJegkMJGnuQKisI/edit?usp=sharing)
-[March 2018 version.](https://docs.google.com/presentation/d/1x5BDSgFfETdoQd_lxF49tQsDJZzDTaqxgrlYQfCy73Y/edit?usp=sharing)
+FATES tutorial lecture. Most comprehensive set of FATES slides:
+* [February 2019 version](https://docs.google.com/presentation/d/1kztSENcOOw54XpjDCebcOLWciC8kqJegkMJGnuQKisI/edit?usp=sharing)
+* [March 2018 version](https://docs.google.com/presentation/d/1x5BDSgFfETdoQd_lxF49tQsDJZzDTaqxgrlYQfCy73Y/edit?usp=sharing)
 
 
 Generic ED/FATES figures: [Link](https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
