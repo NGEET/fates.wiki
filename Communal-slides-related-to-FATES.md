@@ -18,6 +18,7 @@ ___
 <h3>FATES background</h3>
 
 FATES tutorial lecture. Most comprehensive set of FATES slides as of March 2018: [Link](https://docs.google.com/presentation/d/1x5BDSgFfETdoQd_lxF49tQsDJZzDTaqxgrlYQfCy73Y/edit?usp=sharing)
+[February 2019 version](https://docs.google.com/presentation/d/1x5BDSgFfETdoQd_lxF49tQsDJZzDTaqxgrlYQfCy73Y/edit?usp=sharing)
 
 Generic ED/FATES figures: [Link](https://docs.google.com/presentation/d/1kk0wGXiNzHPY-JiT-jk8cMBEqDTcHtTvJqewsC_gOAE/edit?usp=sharing)
 
