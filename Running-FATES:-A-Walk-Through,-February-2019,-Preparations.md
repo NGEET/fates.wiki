@@ -196,7 +196,7 @@ Change the branch from CTSM master, to CTSM "fates_next_api".
 ```
 > cd ..
 > git fetch origin
-> git checkout -b fates_next_api origin/fates_next_api
+> git checkout origin/fates_next_api -b fates_next_api
 
 ```
 
