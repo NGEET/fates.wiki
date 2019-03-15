@@ -144,4 +144,4 @@ Try to walk through the example script and explain to yourself or a bear what is
 
 This completes the Run 1 unit.
 
-[Return to Walk-through Home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through:-February-2019)
+[Return to Walk-through Home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
