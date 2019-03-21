@@ -87,11 +87,15 @@ Contents of packet:
 
 ***
 
-#### 0-4. Practice a git clone
+#### 0-4. (optional) Practice a git clone
 
+The package provides all the necessary setup for this tutorial and it is assumed that you already have trained on how to download or clone CTSM/E3SM.  The remaining sections provide optional practice guiding you through the necessary steps for cloning, checking out and syncing fates to the terrestrial models.  Feel free to [return to walk-through home](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019) if you would like to skip the following optional sections.
+
+Move into the folder space provided for the optional practice:
 
 `> cd TestCloneSpace`
 
+Clone the terrestrial models:
 
 * For E3SM:
 
@@ -109,7 +113,7 @@ Contents of packet:
 
 ***
 
-#### 0-5.  FATES as a component
+#### 0-5.  (optional) FATES as a component 
 
 Important step! FATES is a **component** of the CLM and ELM land-models. Each has its own method of initializing and retrieving FATES:
 
@@ -123,7 +127,7 @@ Important step! FATES is a **component** of the CLM and ELM land-models. Each ha
 
 ***
 
-#### 0-6. Directory structure.  
+#### 0-6. (optional) Directory structure.
 
 FATES source code is found in the fates/ folder with the following paths. Take a look!
 
@@ -135,7 +139,7 @@ FATES source code is found in the fates/ folder with the following paths. Take a
 
 *** 
 
-#### 0-7. Distinguishing "remotes"
+#### 0-7. (optional) Distinguishing "remotes" 
 
 Now inside fates/ folder. Note the git origin, and its implications:
 
