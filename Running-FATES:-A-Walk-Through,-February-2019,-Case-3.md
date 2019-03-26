@@ -18,7 +18,7 @@ NETCDF binary files can also be transcribed into a text file, these files are co
 | ------------- | ------------ |
 |     .nc       |    .cdl      |
 
-FATES maintains a few "default" parameter files in the "CDL" text form.  These default values have not expectation of being scientifically valid. Their primary purpose is to help us test the features of the model, and also provide a reasonable starting point for users.
+FATES maintains a few "default" parameter files in the "CDL" text form.  These default values have no expectation of being scientifically valid. Their primary purpose is to help us test the features of the model, and also provide a reasonable starting point for users.
 
 Here are links to two different PFT default files we maintain: 
 
