@@ -11,7 +11,19 @@ The state of the terrestrial ecosystem in FATES can be initialized in roughly th
 
 == Guide for Restarting a FATES Simulation  (Case 1) ==
 
-CONTENT TBA
+To start up a new case using the restart file from a prior case as your initial conditions, add a line like this to your user_nl_clm file:
+
+```
+finidat=‘full_path_to_restart_file.clm2.r.0000.nc’
+
+```
+
+To extend a case using a restart file from that case, then do this command from the case directory:
+
+```
+./xmlchange CONTINUE_RUN=TRUE
+
+```
 
 == Guide for a Cold Start Simulation w/o Inventory (Case 2) ==
 
@@ -156,6 +168,5 @@ Type 1 inventory files are designed to be compliant with ED2 css/pss files, see:
 |
 |No longer used (was average radial growth)
 |}
-
 
 
