@@ -19,6 +19,8 @@ Single PFT cases. Work-around: Simply define two clones of the same PFT in the p
 
 Snow occlusion of understory plants is not activated.  Regardless of how much snow has fallen, all leaf areas and stem areas are 100% exposed.
 
+Long-term FATES-HYDRO runs with dynamics turned on (non-ST3) contains an important simplification. When FATES-HYDRO is active, all water in dying plants is banked into a storage pool that has no return flux to the ecosystem. 
+
 -----------------------------
 
 ### Unsupported Features:
@@ -27,9 +29,14 @@ Stress deciduous plants (fates_stress_deciduous == 1) has generated mass conserv
 
 "HYBRID" simulations a la CLM/ELM.  This may very well work, but we just haven't tested it.
 
-FATES Hydro is currently undergoing testing, tweaking and refining
+FATES Hydro, generally, is currently undergoing testing, tweaking and refining.
+
+FATES Hydro combined with fire and logging modes has not had significant evaluation either.
 
 Grasses are currently undergoing testing and evaluation and behavior is not well understood 
 
 Plants with no sapwood or structural biomass, users may want try specifying grasses with very small quantities of each.  
 
+-------------------------------------
+
+Updated 07/30/2019
