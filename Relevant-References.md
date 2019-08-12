@@ -67,7 +67,7 @@ Poorter L, L Bongers and F Bongers.  Architecture of 54 moist-forest tree specie
 
 > Used when fates_allom_hmode = 5, and provides parameters (if used):
 
-Martinez Cano, I., Muller-Landau, H. C., Wright, S. J., Bohlman, S. A., and Pacala, S. W.: Interspecific variation in tropical tree height and crown allometries in relation to life history traits, Biogeosciences Discuss., https://doi.org/10.5194/bg-2018-314, in review, 2018.
+Martinez Cano, I. and Muller-Landau, H. C. and Wright, S. J. and Bohlman, S. A. and Pacala, S. W. Tropical tree height and crown allometries for the Barro Colorado Nature Monument, Panama: a comparison of alternative hierarchical models incorporating interspecific variation in relation to life history traits, Biogeosciences, 16(4), pp. 847--862, 2019.
 
 ---------------------
 
