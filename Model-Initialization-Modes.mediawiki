@@ -18,10 +18,11 @@ finidat=‘full_path_to_restart_file.clm2.r.0000.nc’
 
 ```
 
-To extend a case using a restart file from that case, then do this command from the case directory:
+To extend a case using a restart file from that case, from the case directory run:
 
 ```
 ./xmlchange CONTINUE_RUN=TRUE
+./case.submit
 
 ```
 
