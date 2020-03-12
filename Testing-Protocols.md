@@ -6,6 +6,28 @@ MUCH OF THIS PAGE IS OUT-DATED AND UNVERIFIED (RGK)
 
 The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
+## Functional (scientific) Unit Tests
+
+### Example unit test directory structure - allometry
+```
+.
+├── AutoGenVarCon.py
+├── drive_allomtests.py
+├── f90src
+│   └── AllomUnitWrap.F90_in
+├── include
+│   └── README
+├── plots
+│   └── README
+└── simple_build.sh
+```
+
+### Setup
+### FATES wrapped code
+### Python driver
+### Build script
+
+
 ## Full test suite
 ### Running Tests
 Running the test suite:
