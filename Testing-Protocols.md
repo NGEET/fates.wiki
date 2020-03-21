@@ -6,26 +6,22 @@ MUCH OF THIS PAGE IS OUT-DATED AND UNVERIFIED (RGK)
 
 The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
-## Functional (scientific) Unit Tests
 
-### Example unit test directory structure - allometry
-```
-.
-├── AutoGenVarCon.py
-├── drive_allomtests.py
-├── f90src
-│   └── AllomUnitWrap.F90_in
-├── include
-│   └── README
-├── plots
-│   └── README
-└── simple_build.sh
-```
+# Testing Protocols for Developers and Scientists
 
-### Setup
-### FATES wrapped code
-### Python driver
-### Build script
+The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
+
+## Functional Unit Tests
+
+Functional unit tests help research programmers evaluate validity of scientific code they are developing.  A unit test is intended to be well-bounded so as to only test the correctness of the code being developed.  As such, the extent of the code is typically much smaller in size, and includes as few dependencies as possible.  Ideally the unit test will directory validate the outputs of the code (i.e. not test indirectly through other variables as emmergent phenomenon).      
+
+### Unit Test Components
+
+- FATES wrapped code: Fortran module files that wrap the source FATES code to be called by the python driver.  
+- Python driver: The python driver makes use of the `ctypes` [library](https://docs.python.org/3.8/library/ctypes.html) to enable calling of C compatible data types.
+- Build script: The script is used to manipulate the fortran wrapped code to convert to ctypes and compile for use by the python driver.
+
+### Example description
 
 
 ## Full test suite
