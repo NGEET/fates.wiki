@@ -6,14 +6,9 @@ MUCH OF THIS PAGE IS OUT-DATED AND UNVERIFIED (RGK)
 
 The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
 
-
-# Testing Protocols for Developers and Scientists
-
-The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
-
 ## Functional Unit Tests
 
-Functional unit tests help research programmers evaluate validity of scientific code they are developing.  A unit test is intended to be well-bounded so as to only test the correctness of the code being developed.  As such, the extent of the code is typically much smaller in size, and includes as few dependencies as possible.  Ideally the unit test will directory validate the outputs of the code (i.e. not test indirectly through other variables as emmergent phenomenon).      
+Functional unit tests help research programmers evaluate validity of scientific code they are developing.  A unit test is intended to be well-bounded so as to only test the correctness of the code being developed.  As such, the extent of the code is typically much smaller in size, and includes as few dependencies as possible.  Ideally the unit test will directory validate the outputs of the code (i.e. not test indirectly through other variables as emmergent phenomenon).
 
 ### Unit Test Components
 
