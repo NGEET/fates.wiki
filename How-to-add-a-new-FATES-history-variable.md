@@ -4,7 +4,7 @@ To add a new variable you basically have to add four pieces of code to `FatesHis
 1. Add a variable to serve as an index (like this:  https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L335)
 2. Associate a pointer to the chunk of memory indexed by the prior variable (like this:  https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L1857)
 3. Do whatever logic needs to be done to get the information you want into the variable you are adding (like this:  https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L2359)
-4. Add the variable name and metadata to the list of history variables, and link those to the variable you've added above (like this: https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L4935-L4938)
+4. Add the variable name and metadata to the list of history variables, and link those to the index variable you've added above (like this: https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L4935-L4938)
 
 ## Long Answer:
 
