@@ -1,3 +1,14 @@
+Warning that the line numbers linked here may get out of date quickly, bug one of us if the links don't seem to make sense.
+
+## TLDR:
+To add a new variable you basically have to add four pieces of code to `FatesHistoryInterfaceMod.F90`:
+1. Add a variable to serve as an index (like this:  https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L335)
+2. Associate a pointer to the chunk of memory indexed by the prior variable (like this:  https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L1857)
+3. Do whatever logic needs to be done to get the information you want into the variable you are adding (like this:  https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L2359)
+4. Add the variable name and metadata to the list of history variables, and link those to the variable you've added above (like this: https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L4935-L4938)
+
+## Long Answer:
+
 Because FATES variables exist outside the normal host land model (HLM) variable hierarchy, they need to be passed through an interface layer in order to be output to standard HLM history variables. This requires them to be transferred from the linked-list structure that they are natively on to a vector structure that can be used by the history infrastructure.  Furthermore, because the ED-derived structure of cohorts and patches in FATES are ephemeral over the intervals used for history averaging, the history variables need to be tracked in a more persistent structure that can be transferred to the history, and because of the complex structure within FATES, there may be multiple ways of slicing across this structure to look at quantities of interest.
 
 Many of the FATES variables are transferred over to the host model already, but a user may want to add a new one.  This guide is meant to show how to do so. 
@@ -28,7 +39,7 @@ https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L23
 Note a couple things here.  (1) is that, for many of the structured variables, you'll be working within a patch of cohort loop, and the key thing is to index the history variable correctly so that it corresponds to the right point in the FATES linked-list structure.  There are likely already in place a bunch of variables for indexing: `scls` for indexing by size class, `iscag` for size-class by age-class, `scpf` for size x pft, `ft` for pft; there are also several helper functions in [FatesSizeAgeTypeIndicesMod](https://github.com/NGEET/fates/blob/master/main/FatesSizeAgeTypeIndicesMod.F90) that keep track of that indexing, which you can call as needed. (2) is that the pointer variables get initialized every timestep so you don't have to zero them before entering the loop.
 
 6. Now pass the attributes of the new variable to the history interface.  You'll need to tell it what dimension it's on, what frequency it's to be updated, whether it's a default variable or not, what it's name, long name, and units are, etc.  An example for the same variable we've bee looking at is here:
-https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L4935
+https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L4935-L4938
 You set the dimensionality with the vtype argument (`site_r8` = site-level, `site_size_r8` = size-class dimensioned, etc), the update frequency with the upfreq argument (`1` = daily, `2` = half-hourly, etc). Crucially, you put the index variable that you made in step 3 as the index argument (not the pointer variable). Double-check that you've set the dimensionality correctly, because this is something that is not always caught by the compiler if you get it wrong and can lead to buffer overflows.
 
 7. If the variable that you've made is not default-on, then make sure to add it to your namelist via the `hist_fincl1` argument when you launch your run.
