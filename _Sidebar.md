@@ -63,4 +63,6 @@
 
 ### Editing documentation (tech note, user's guide)
 
+[fates-doc github repo](https://github.com/NGEET/fates-docs)
+
 
