@@ -2,12 +2,44 @@
 
 [Choosing a Version of FATES](https://github.com/NGEET/fates/wiki/Choosing-a-Version-of-FATES)
 
-## Meetings
-### FATES modeling meetings
+[How to add a new FATES history variable](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
-[2020 meeting notes](https://github.com/NGEET/fates/wiki/FATES-modeling-call-notes)
+[Model Initialization Mode](https://github.com/NGEET/fates/wiki/Model-Initialization-Modes)
+
+[Namelist Options and Runtime Modes](https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes)
+
+[Parameter File History](https://github.com/NGEET/fates/wiki/Parameter-File-History)
+
+[PARTEH Modes](https://github.com/NGEET/fates/wiki/PARTEH-Modes)
+
+[Running FATES with selective logging](https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated)
+
+[Useful Stuff](https://github.com/NGEET/fates/wiki/Useful-Stuff)
+
+## Documents
+
+[Communal slides related to FATES](https://github.com/NGEET/fates/wiki/Communal-slides-related-to-FATES)
+
+[References List](https://github.com/NGEET/fates/wiki/Reference-List)
+
+[Relevant References](https://github.com/NGEET/fates/wiki/Relevant-References)
+
+## Bugs
+
+[Broken or Unsupported Features](https://github.com/NGEET/fates/wiki/Current-Unsupported-or-Broken-Features)
+
+## Meetings
+### FATES modeling
+
+[2020 notes](https://github.com/NGEET/fates/wiki/FATES-modeling-call-notes)
+
+### Software Engineering
+
+[2017 notes](https://github.com/NGEET/fates/wiki/Software-Engineering-meeting-notes)
 
 ## Tutorials
+
+[CTSM workshop 2019 tutorial](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
 
 ## Development Guides
 
@@ -18,6 +50,16 @@
 [Coding Practices and Style Guide](https://github.com/NGEET/fates/wiki/Coding-Practices-and-Style-Guide)
 
 [Commit and Pull Request Protocols](https://github.com/NGEET/fates/wiki/Commit-and-Pull-Request-Protocols)
+
+[Fates Development Workflow](https://github.com/NGEET/fates/wiki/FATES-Development-Workflow)
+
+[Feature Branch Naming Convention](https://github.com/NGEET/fates/wiki/Feature-Branch-Naming-Convention)
+
+[Git for newbies](https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE))
+
+[NGEET git walkthrough](https://github.com/NGEET/fates/wiki/ngeet-git-walkthrough)
+
+[Testing Protocols](https://github.com/NGEET/fates/wiki/Testing-Protocols)
 
 ### Editing documentation (tech note, user's guide)
 
