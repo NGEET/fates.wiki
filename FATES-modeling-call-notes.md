@@ -8,9 +8,7 @@ Agenda: Open discussion
 
 8 pull requests currently open. 
 
-One in ready state:
-
-https://github.com/NGEET/fates/pull/665  is ready. Fire and hydro coexisting.
+https://github.com/NGEET/fates/pull/665  is ready. Allows Fire and FATES-hydro to coexist.
 
 Ryan’s nutrients. Lots of code…
 https://github.com/NGEET/fates/pull/598
