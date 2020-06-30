@@ -5,6 +5,7 @@ Semi inspired by https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2020-Science
 Agenda: Open discussion
 
 ## 1. Pull request updates:
+
 8 pull requests currently open. 
 One in ready state
 https://github.com/NGEET/fates/pull/665  is ready. Fire and hydro coexisting.
@@ -35,6 +36,7 @@ https://github.com/NGEET/fates/pull/584
 ## 2. Switching from FATES Release branch to Master/Main branch
 
 Moving to master from the release branch
+
 https://github.com/ESCOMP/CTSM/tree/master
 
 https://github.com/ESCOMP/CTSM/tree/release-clm5.0
