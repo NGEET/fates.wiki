@@ -7,7 +7,9 @@ Agenda: Open discussion
 ## 1. Pull request updates:
 
 8 pull requests currently open. 
-One in ready state
+
+One in ready state:
+
 https://github.com/NGEET/fates/pull/665  is ready. Fire and hydro coexisting.
 
 Ryan’s nutrients. Lots of code…
