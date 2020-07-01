@@ -1,13 +1,13 @@
 # Frequently Asked Questions on the FATES model. 
 
 1. What is FATES?
-> FATES is a module, designed to operate insides a **'host' land surface scheme**, that simulates vegetation physiology, growth, competition, ecosystem assembly and vegetation distribution.
+> FATES is a module, designed to operate insides a 'host' land surface scheme, that simulates vegetation physiology, growth, competition, ecosystem assembly and vegetation distribution. FATES is a vegetation demographic model (VDM) that uses a cohortized representation of plant populations to approximate ecosystem behaviour. 
 
 2. Where does FATES live? 
 > FATES is currently coupled to the [E3SM](https://github.com/E3SM-Project/E3SM) land model, and the **Community Land Model ([CLM](https://github.com/escomp/ctsm)) (which is part of both the  Community Earth System Model [CESM](https://github.com/ESCOMP/CESM) and the Norwegian Earth System Model [NorESM](https://github.com/NorESMhub/NorESM)). More interfaces are envisaged as time goes on. 
 
 3. How is FATES different to the Ecosystem Demography model?
-> FATES uses the core concept of size and age-structured representation of vegetation as proposed by Moorcroft et al. (2001) and started life as the EDv1.0 code.Many aspect of the model have diverged since then. The different parallel developments of the ED concept are described in Fisher et al. 2018. 
+> FATES uses the core concept of size and age-structured representation of vegetation as proposed by Moorcroft et al. (2001) and started life as the EDv1.0 code. Many aspect of the model have diverged since then. The different parallel developments of the ED concept are described in Fisher et al. 2018. 
 
 4. Does FATES work globally?
 > Yes, and, No. FATES can be and is run globally. We are working on a scientifically supportable plant functional type characterisation for 'standard' global runs at present. 
@@ -20,10 +20,10 @@
 
 7. Does FATES do nutrients, land use, fire, plant hydraulics? 
 > We are actively working on land use and nutrient cycling. 
-FATES has the SPITFIRE model embedded, and a plant hydrodynamic scheme. 
+FATES already has the SPITFIRE model embedded, and a plant hydrodynamic scheme. 
 
 8. Isn't this all really complicated? I don't want to have to think about plant demography whenever I run my favourite land surface model...
-> We have implemented numerous 'reduced complecity modes' in FATES and will implement more. For details see: 
+> We have implemented numerous 'reduced complexity modes' in FATES and will implement more. For details see: 
 https://docs.google.com/presentation/d/1_z2PIroU0AzLgwHuDf-ast-OrLPpSiSzW-liLvH5vyo/edit
 
 9. I want to develop a process or parameterization in FATES, what should I do? 
@@ -31,19 +31,23 @@ https://docs.google.com/presentation/d/1_z2PIroU0AzLgwHuDf-ast-OrLPpSiSzW-liLvH5
 or. 
 email the FATES co-leads (Rosie Fisher or Charlie Koven)
 and
-check out the Developers Guides on the wiki, e.g.
+check out the **Developers Guides** on the wiki, e.g.
 https://github.com/NGEET/fates/wiki/FATES-Development-Workflow
 
 10. I want to run the code, how to I find out how to do that? 
-> We have a tutorial here:
+> We have a **tutorial** here:
 https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019
 
-11. How do I keep up with everything that is going on in FATES?
-> Sign up for our google group mailing list, which we primarily use to advertise bi-weekly meetings (Thursday, 11am Pacific/12am Mountain/8pm CEST)  and to publicize new releases and features. 
+11. Where can I find the **technical documentation**? 
+> [Here](https://fates-docs.readthedocs.io/en/latest/index.html)
+
+12. How do I keep up with everything that is going on in FATES?
+> Sign up for our **google group mailing list**, which we primarily use to advertise bi-weekly meetings (Thursday, 11am Pacific/12am Mountain/8pm CEST)  and to publicize new releases and features. 
 https://groups.google.com/forum/#!forum/fates_model
 
-12. What is in the 'host land model' and what is in FATES? 
+13. What is in the 'host land model' and what is in FATES? 
 > Everything pertaining to **vegetation** is housed inside FATES. This includes radiation transfer, gas exchange, growth, allocation, allometry, turnover, mortality, litter/fuels, fire, seed pools and secondary forests. The 'host land model' retains soil hydrology and physics, surface gas exchange, canopy hydrology, snow physics, river routing, urban processes, soil evaporation, ![]( https://docs.google.com/presentation/d/1XhHGaxt7Wo3yGb5QULsEzktWPNa9b-tGoC2Sg7liZIY/edit#slide=id.p)
+
 
 
 
