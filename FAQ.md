@@ -10,10 +10,10 @@
 > FATES uses the core concept of size and age-structured representation of vegetation as proposed by Moorcroft et al. (2001) and started life as the EDv1.0 code. Many aspect of the model have diverged since then. The different parallel developments of the ED concept are described in Fisher et al. 2018. 
 
 4. Does FATES work globally?
-> Yes, and, No. FATES can be and is run globally. We are working on a scientifically supportable plant functional type characterisation for 'standard' global runs at present. 
+> Yes, and, No. FATES can be and is run globally. We are working on a scientifically supportable plant functional type characterisation for 'standard' global runs at present.  
 
-5. Oh yes, what plant functional types does FATES have?
-> FATES is designed specifically to do experiments with alternative representations of plant functional types and to investigate the mechanistic causes of plant distribution in space and time (e.g. Koven et al. 2020) Each PFT is just a vector of traits in the input file.  You can have as many as your computing architecture will allow...  
+5. What plant functional types does FATES have?
+> FATES is designed specifically to do experiments with alternative representations of plant functional types and to investigate the mechanistic causes of plant distribution in space and time (e.g. Koven et al. 2020) Each PFT is just a vector of traits in the input file.  You can have as many as your computing architecture will allow... We currently have a **default** PFT parameterization based off the ELM/CLM configurations but this is to be taken with a pinch of salt.   
 
 6. I don't have a supercomputer that runs a climate model at my disposal. Can I still use FATES?
 > Yes, we are actively working on accesible user platforms. e.g. https://github.com/NGEET/docker-fates-tutorial
