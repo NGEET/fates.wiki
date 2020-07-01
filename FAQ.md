@@ -23,8 +23,8 @@
 FATES already has the [SPITFIRE](https://github.com/NGEET/fates/tree/master/fire) model embedded, and a plant hydrodynamic scheme. 
 
 8. Isn't this all really complicated? I don't want to have to think about plant demography whenever I run my favourite land surface model...
-> We have implemented numerous '[reduced complexity modes](https://github.com/NGEET/fates/projects/5)' in FATES and will implement more. For details see: 
-https://docs.google.com/presentation/d/1_z2PIroU0AzLgwHuDf-ast-OrLPpSiSzW-liLvH5vyo/edit
+> We have implemented numerous '[reduced complexity modes](https://github.com/NGEET/fates/projects/5)' in FATES and will implement more. Slides on this idea are  
+[here](https://docs.google.com/presentation/d/1_z2PIroU0AzLgwHuDf-ast-OrLPpSiSzW-liLvH5vyo/edit)
 
 9. I want to develop a process or parameterization in FATES, what should I do? 
 > 1. Either add an issue to the github repo here, to figure out if it's already happening, whether other people have tried, if anyone could offer useful collaboration or resources.
