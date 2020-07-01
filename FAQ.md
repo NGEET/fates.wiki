@@ -29,7 +29,7 @@ FATES already has the [SPITFIRE](https://github.com/NGEET/fates/tree/master/fire
 9. I want to develop a process or parameterization in FATES, what should I do? 
 > 1. Either add an issue to the github repo here, to figure out if it's already happening, whether other people have tried, if anyone could offer useful collaboration or resources.
 or. 
-email the FATES co-leads (Rosie Fisher or Charlie Koven)
+email the FATES co-leads (Rosie Fisher or Charlie Koven) 
 and
 check out the **Developers Guides** on the wiki, e.g.
 https://github.com/NGEET/fates/wiki/FATES-Development-Workflow
@@ -44,12 +44,11 @@ and a basic script for generating a 100 year global model run [here](https://dri
 
 12. How do I keep up with everything that is going on in FATES?
 > Sign up for our **google group mailing list**, which we primarily use to advertise bi-weekly meetings (Thursday, 11am Pacific/12am Mountain/8pm CEST)  and to publicize new releases and features. 
-https://groups.google.com/forum/#!forum/fates_model
+https://groups.google.com/forum/#!forum/fates_model. 
+Also look through the 'issues', 'pull requests', and 'project' tabs on this github site to see what is in the works. 
 
 13. What is in the 'host land model' and what is in FATES? 
 > Everything pertaining to **vegetation** is housed inside FATES. This includes radiation transfer, gas exchange, growth, allocation, allometry, turnover, mortality, litter/fuels, fire, seed pools and secondary forests. The 'host land model' retains soil hydrology and physics, surface gas exchange, canopy hydrology, snow physics, river routing, urban processes, soil evaporation, ![]( https://docs.google.com/presentation/d/1XhHGaxt7Wo3yGb5QULsEzktWPNa9b-tGoC2Sg7liZIY/edit#slide=id.p)
-
-
 
 
 ### References
