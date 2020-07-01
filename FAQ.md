@@ -19,11 +19,11 @@
 > Yes, we are actively working on accesible user platforms. e.g. https://github.com/NGEET/docker-fates-tutorial
 
 7. Does FATES do nutrients, land use, fire, plant hydraulics? 
-> We are actively working on land use and nutrient cycling. 
-FATES already has the SPITFIRE model embedded, and a plant hydrodynamic scheme. 
+> We are actively working on [land use](https://github.com/NGEET/fates/projects/2) and [nutrient cycling](https://github.com/NGEET/fates/tree/master/parteh). 
+FATES already has the [SPITFIRE](https://github.com/NGEET/fates/tree/master/fire) model embedded, and a plant hydrodynamic scheme. 
 
 8. Isn't this all really complicated? I don't want to have to think about plant demography whenever I run my favourite land surface model...
-> We have implemented numerous 'reduced complexity modes' in FATES and will implement more. For details see: 
+> We have implemented numerous '[reduced complexity modes](https://github.com/NGEET/fates/projects/5)' in FATES and will implement more. For details see: 
 https://docs.google.com/presentation/d/1_z2PIroU0AzLgwHuDf-ast-OrLPpSiSzW-liLvH5vyo/edit
 
 9. I want to develop a process or parameterization in FATES, what should I do? 
