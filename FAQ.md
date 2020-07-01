@@ -7,13 +7,13 @@
 > FATES is currently coupled to the [E3SM](https://github.com/E3SM-Project/E3SM) land model, and the **Community Land Model ([CLM](https://github.com/escomp/ctsm)) (which is part of both the  Community Earth System Model [CESM](https://github.com/ESCOMP/CESM) and the Norwegian Earth System Model [NorESM](https://github.com/NorESMhub/NorESM)). More interfaces are envisaged as time goes on. 
 
 3. How is FATES different to the Ecosystem Demography model?
-> FATES uses the core concept of size and age-structured representation of vegetation as proposed by Moorcroft et al. (2001) and started life as the EDv1.0 code. Many aspect of the model have diverged since then. The different parallel developments of the ED concept are described in Fisher et al. 2018. 
+> FATES uses the core concept of size and age-structured representation of vegetation as proposed by Moorcroft et al. (2001) and started life as the EDv1.0 code. Almost every aspects of the model has since diverged from that codebase, either moderately or fundamentally. The different parallel developments of the ED concept are described in [Fisher et al. 2018](https://www.bnl.gov/isd/documents/95213.pdf)
 
 4. Does FATES work globally?
 > Yes, and, No. FATES can be and is run globally. We are working on a scientifically supportable plant functional type characterisation for 'standard' global runs at present.  
 
 5. What plant functional types does FATES have?
-> FATES is designed specifically to do experiments with alternative representations of plant functional types and to investigate the mechanistic causes of plant distribution in space and time (e.g. Koven et al. 2020) Each PFT is specified by a vector of traits in the input file.  You can have as many as your computing architecture will allow... We currently have a _default_ PFT parameterization based off the ELM/CLM configurations but this is to be taken with a pinch of salt.   
+> FATES is designed specifically to do experiments with alternative representations of plant functional types and to investigate the mechanistic causes of plant distribution in space and time (e.g. [Koven et al. 2020](https://www.biogeosciences.net/17/3017/2020/bg-17-3017-2020-discussion.html)) Each PFT is specified by a vector of traits in the input file.  You can have as many as your computing architecture will allow... We currently have a _default_ PFT parameterization based off the ELM/CLM configurations but this is to be taken with a pinch of salt.   
 
 6. I don't have a supercomputer that runs a climate model at my disposal. Can I still use FATES?
 > Yes, we are actively working on accesible user platforms. e.g. https://github.com/NGEET/docker-fates-tutorial
