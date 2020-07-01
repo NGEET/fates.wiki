@@ -39,8 +39,9 @@ https://github.com/NGEET/fates/wiki/FATES-Development-Workflow
 https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019
 and a basic script for generating a 100 year global model run [here](https://drive.google.com/file/d/0B_5e7rc3QoQqc3lXWlp5SkN3ajQ/view)
 
-11. Where can I find the **technical documentation**? 
-> [Here](https://fates-docs.readthedocs.io/en/latest/index.html)
+11. How can I find out more about how FATES works?
+> Either in the [technical documentation](https://fates-docs.readthedocs.io/en/latest/index.html)
+or in this slide deck from the [2019 FATES tutorial](https://docs.google.com/presentation/d/1kztSENcOOw54XpjDCebcOLWciC8kqJegkMJGnuQKisI/edit) 
 
 12. How do I keep up with everything that is going on in FATES?
 > Sign up for our **google group mailing list**, which we primarily use to advertise bi-weekly meetings (Thursday, 11am Pacific/12am Mountain/8pm CEST)  and to publicize new releases and features. 
