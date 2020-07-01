@@ -1,3 +1,5 @@
+[Frequently Asked Questions](https://github.com/NGEET/fates/wiki/FAQ)
+
 ## Usage
 
 [Choosing a Version of FATES](https://github.com/NGEET/fates/wiki/Choosing-a-Version-of-FATES)
