@@ -37,6 +37,7 @@ https://github.com/NGEET/fates/wiki/FATES-Development-Workflow
 10. I want to run the code, how to I find out how to do that? 
 > We have a **tutorial** here:
 https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019
+and a basic script for generating a 100 year global model run [here](https://drive.google.com/file/d/0B_5e7rc3QoQqc3lXWlp5SkN3ajQ/view)
 
 11. Where can I find the **technical documentation**? 
 > [Here](https://fates-docs.readthedocs.io/en/latest/index.html)
