@@ -18,6 +18,12 @@
 
 [Useful Stuff](https://github.com/NGEET/fates/wiki/Useful-Stuff)
 
+### CLM-FATES
+
+[Transitioning from fates_next_api to fates_main_api](https://github.com/NGEET/fates/wiki/Transition-from-fates_next_api-to-fates_main_api)
+
+### ELM-FATES
+
 ## Documents
 
 [Communal slides related to FATES](https://github.com/NGEET/fates/wiki/Communal-slides-related-to-FATES)
