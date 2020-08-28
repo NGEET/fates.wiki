@@ -20,7 +20,7 @@
 
 ### CLM-FATES
 
-[Transitioning from fates_next_api to fates_main_api](https://github.com/NGEET/fates/wiki/Transition-from-fates_next_api-to-fates_main_api)
+[Transitioning from fates_next_api to fates_main_api](https://github.com/NGEET/fates/wiki/Transitioning-from-fates_next_api-to-fates_main_api)
 
 ### ELM-FATES
 
