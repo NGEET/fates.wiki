@@ -10,7 +10,7 @@ The development of `fates_main_api` started out as an effort to bring the branch
 
 FATES developers and users that create domain and surface datafiles have seen issues with using older files that are formatted for netcdf-4 format.  Converting the format of existing files to netCDF 64-bit data format (i.e. [CDF-5](http://cucis.ece.northwestern.edu/projects/PnetCDF/CDF-5.html)) alliviates this issue.  This can be accomplished via `nccopy -k 5 <old> <new>`.  More information is available in the [netcdf utilities guide](https://www.unidata.ucar.edu/software/netcdf/docs/netcdf_utilities_guide.html).
 
-For the creation of new files, the [netCDF4-python](https://unidata.github.io/netcdf4-python/netCDF4/index.html), should be able to support CDF-5 format, but is TBD.
+For the creation of new files the [netCDF4-python](https://unidata.github.io/netcdf4-python/netCDF4/index.html) package should be able to support CDF-5 format, but is TBD.
 
 ### RUN_STARTDATE defaults to year 2000
 
