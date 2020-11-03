@@ -1,10 +1,8 @@
 
-MUCH OF THIS PAGE IS OUT-DATED AND UNVERIFIED (RGK)
+## Testing Protocols for Developers and Scientists
 
-
-# Testing Protocols for Developers and Scientists
-
-The following test suites must be run prior to submitting a pull request to have code accepted into the fates master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
+- Testing through `newcase`
+- Funtional unit tests
 
 ## Functional Unit Tests
 
@@ -18,8 +16,31 @@ Functional unit tests help research programmers evaluate validity of scientific 
 
 ### Example description
 
+*This is a placeholder*
 
-## Full test suite
+## Testing protocol for FATES integrators
+
+FATES integrators, i.e. members of the FATES dev team with administrative privledges must run the `fates` regression tests suite provided through CIME's testing functionality prior to integrating a pull request into the main branch.  Developers and scientists are not expected to run these tests, but may if so inclined.  These tests must take place on an HPC assets that the FATES dev team has access to and on which a FATES supported host land model is maintained.  This list currently consists of the following:
+
+- [Cheyenne](https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne)
+  - NCAR asset.  CESM and other models (e.g. CTSM) officially maintained.
+- [Cori](https://docs.nersc.gov/systems/cori/)
+  - DOE asset.  E3SM officially maintained.
+- [Lawrencium](https://sites.google.com/a/lbl.gov/high-performance-computing-services-group/lbnl-supercluster/lawrencium)).  
+  - LBL asset.  E3SM and CTSM maintained by FATES dev team. 
+
+The following test suites must be run prior to submitting a pull request to have code accepted into the FATES master branch. These tests provide reproducible evidence that the code is working the way you expect it to be working.
+
+
+## CIME test suites
+
+
+
+
+[CIME documentation](http://esmci.github.io/cime/versions/master/html/users_guide/testing.html)
+
+
+
 ### Running Tests
 Running the test suite:
 ```SH
