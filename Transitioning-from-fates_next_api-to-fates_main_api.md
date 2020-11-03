@@ -16,7 +16,7 @@ For the creation of new files the [netCDF4-python](https://unidata.github.io/net
 
 This issue cropped up both in case runs and regression tests since fates_next_api defaults to year 0000.  This presented an issue when attempting to compare fates_main_api test suites that were generated using `run_sys_test` (see also [the section](#RUN_STARTDATE-defaults-to-year-2000) discussing this new regression test wrapper).  
 
-To set the start date back to zero, if desired, include the necessary changes to env_run.xml via `./xmlchange RUN_STARTDATE=0000-00-00`.
+To set the start date back to zero, if desired, include the necessary changes to env_run.xml via `./xmlchange RUN_STARTDATE=0000-01-01`.
 
 ### Confirm compset longname for MOSART
 
