@@ -65,6 +65,8 @@
 
 [Git for newbies](https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE))
 
+[Tags and releases](https://github.com/NGEET/fates/wiki/Tags-and-releases)
+
 [NGEET git walkthrough](https://github.com/NGEET/fates/wiki/ngeet-git-walkthrough)
 
 [Testing Protocols](https://github.com/NGEET/fates/wiki/Testing-Protocols)
