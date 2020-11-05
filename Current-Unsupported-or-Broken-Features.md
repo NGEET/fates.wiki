@@ -1,6 +1,6 @@
 This is a listing of features that users and developers should be wary of when running FATES.
 
-Last updated:  9/16/2018
+Last updated:  11/3/2020 (RGK)
 
 
 -----------------------------
@@ -23,7 +23,6 @@ Long-term FATES-HYDRO runs with dynamics turned on (non-ST3) contains an importa
 
 ### Unsupported Features:
 
-Stress deciduous plants (fates_stress_deciduous == 1) has generated mass conservation errors in the past.  Testing is, provisionally, not generating these errors. But more comprehensive testing is required to determine if this is still an issue.
 
 "HYBRID" simulations a la CLM/ELM.  This may very well work, but we just haven't tested it.
 
