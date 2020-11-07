@@ -4,8 +4,6 @@
 
 [Choosing a Version of FATES](https://github.com/NGEET/fates/wiki/Choosing-a-Version-of-FATES)
 
-[How to add a new FATES history variable](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
-
 [Model Initialization Mode](https://github.com/NGEET/fates/wiki/Model-Initialization-Modes)
 
 [Namelist Options and Runtime Modes](https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes)
@@ -64,6 +62,8 @@
 [Feature Branch Naming Convention](https://github.com/NGEET/fates/wiki/Feature-Branch-Naming-Convention)
 
 [Git for newbies](https://github.com/NGEET/fates/wiki/GIT-for-newbies-(START-HERE))
+
+[How to add a new FATES history variable](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable)
 
 [NGEET git walkthrough](https://github.com/NGEET/fates/wiki/ngeet-git-walkthrough)
 
