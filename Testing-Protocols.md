@@ -28,7 +28,7 @@ FATES integrators, i.e. members of the FATES dev team with administrative privle
   - NCAR asset.  CESM and other models (e.g. CTSM) officially maintained.
 - [Cori](https://docs.nersc.gov/systems/cori/)
   - DOE asset.  E3SM officially maintained.
-- [Lawrencium](https://sites.google.com/a/lbl.gov/high-performance-computing-services-group/lbnl-supercluster/lawrencium)).  
+- [Lawrencium](https://sites.google.com/a/lbl.gov/high-performance-computing-services-group/lbnl-supercluster/lawrencium)  
   - LBL asset.  E3SM and CTSM maintained by FATES dev team. 
 
 ### CIME test suites

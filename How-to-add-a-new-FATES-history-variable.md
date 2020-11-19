@@ -44,3 +44,66 @@ You set the dimensionality with the vtype argument (`site_r8` = site-level, `sit
 7. If the variable that you've made is not default-on, then make sure to add it to your namelist via the `hist_fincl1` argument when you launch your run.
 
 That's it! 
+
+## Adding new multiplexed dimensions
+
+### New dimension checklist
+
+The following checklist is organized by FATES code module file name:
+
+FatesHistoryInterfaceMod:
+- [ ] Add new multiplexed suffix name to comments
+- [ ] Add `vtype=site_...` (defined in FatesIOVariableKindMod - see below)
+- [ ] Call `this%dim_kinds(index)%Init(site_...` in `init_dim_kinds_maps` subroutine    
+    - [ ] Add `site_...` to FatesHistoryVariableType for call to `this%hvars(ivar)%Init` and `his%hvars(ivar)%flush` calls
+- [ ] Call `this%set_dim_indices(site_...` in `assemble_history_output_types` subroutine using `lev..index`
+    - [ ] Add `lev..._index` index variable in `fates_history_interface_type`
+        - [ ] Add `lev..._index_`
+        - [ ] Add `procedure :: lev..._index_`
+            - [ ] Create `lev..._index_` subroutine
+                - [ ] Set `index` using `lev..._index` call in `SetThreadBoundsEach` subroutine
+                - [ ] Add call to `this%dim_bounds(index)%SetThreadBounds(lev...` in `SetThreadBoundsEach` subroutine
+                    - [ ] Define `lev...` in FatesIODimensionMod (see below)
+        - [ ] Add `procedure :: set_lev..._index_`
+            - [ ] Create `set_lev..._index_` subroutine
+                - [ ] Add call to `set_lev..._index` in `Init` subroutine
+                - [ ] Add call to `this%dim_bounds(dim_count)%Init` in `Init` subroutine
+                    - [ ] Define bounds `..._begin` and `..._end` in `fates_bounds_type` in FatesIODimensionsMod (see below)
+
+FatesHistoryVariableType
+- [ ] Add `case(site_...)` to `Init` subroutine (called from FatesHistoryInterfaceMod)
+- [ ] Add `case(site_...)` to `Flush` subroutine (called from FatesHistoryInterfaceMod)
+
+FatesIOVariableKindMod
+- [ ] Add new parameter `site...`: `site_agenfsc_r8`
+    - [ ] Add new parameter `site_...` in clmfates_interfacemod (cstm - see below)
+
+FatesIODimensionsMod
+- [ ] Add bounds `..._begin` and `..._end` in `fates_bounds_type`: `agenfsc_begin`
+    - [ ] Set bounds `..._begin` and `..._end` index in clmfates_interfacemod (see below)
+- [ ] Add `lev...` parameter and associated string `fates_...` : `levagenfsc`
+    - [ ] Add `fates_...` parameter in histFileMod in ctsm (see below)
+
+clmfates_interfacemod (ctsm)
+- [ ] Set bounds `..._begin` and `..._end` index in `hlm_bounds_to_fates_bounds` subroutine: 
+    - [ ] Define `nlev...` in FatesInterfaceTypesMod (see below) *as necessary*
+- [ ] Add new parameter `site_...` to `case` call in `init_history_io`
+
+histFileMod (ctsm)
+- [ ] Call `ncd_defdim(lnfid, 'fates_...` in `htape_create` subroutine
+    - This seems to replicate what is done in `hlm_bounds_to_fates_bounds`
+- [ ] Create `case ('fates_...')` to define `num2d` in `hist_addfld2d` subroutine
+- [ ] Call `ncd_defvar(..., dim1name='fates_...` in `htape_timeconst` subroutine
+    - [ ] Define `fates_...map_...` `varname here
+    - Is the order dependent on the order of multiplication?
+- [ ] Call `ncd_io(varname='fates_...map_..., data=fates_hdim_...` in `htape_timeconst` subroutine
+    - [ ] Define `fates_hdim_...` in FatesInterfaceTypesMod (see below)
+
+FatesInterfaceTypeMod:
+- [ ] Define `fates_hdim_...map_...lev`
+    - [ ] Allocate in FatesInterfaceMod (see below)
+- [ ] Define `nlev...` bins as necessary if new *base* dimension to be used (i.e. not combination of existing dims)
+
+FatesInterfaceMod
+- [ ] Call `allocate ( fates_hdim_...map_...lev)` in `fates_history_maps` subroutine
+- [ ] Set `fates_hdim_...map_...lev...(i)` in  `fates_history_maps` subroutine
