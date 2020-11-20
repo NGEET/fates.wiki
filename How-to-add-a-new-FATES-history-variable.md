@@ -47,63 +47,77 @@ That's it!
 
 ## Adding new multiplexed dimensions
 
+Variables to be defined:
+- `site_<newdim>`:
+- `nlev<newdim>`:
+- `lev<newdim>`:
+- `fates_lev<newdim>`
+- `lev<newdim>_index`:
+- `lev<newdim>_index_`:
+- `<newdim>_begin` and `<newdim>_end`:
+- `fates_...map_lev<newdim>`:
+- `fates_hdim_...map_lev<newdim>`:
+
+
 ### New dimension checklist
 
-The following checklist is organized by FATES code module file name:
+The following checklist is organized by FATES code module file name and then broken down further by procedure.
 
-FatesHistoryInterfaceMod:
-- [ ] Add new multiplexed suffix name to comments
-- [ ] Add `vtype=site_...` (defined in FatesIOVariableKindMod - see below)
-- [ ] Call `this%dim_kinds(index)%Init(site_...` in `init_dim_kinds_maps` subroutine    
-    - [ ] Add `site_...` to FatesHistoryVariableType for call to `this%hvars(ivar)%Init` and `his%hvars(ivar)%flush` calls
-- [ ] Call `this%set_dim_indices(site_...` in `assemble_history_output_types` subroutine using `lev..index`
-    - [ ] Add `lev..._index` index variable in `fates_history_interface_type`
-        - [ ] Add `lev..._index_`
-        - [ ] Add `procedure :: lev..._index_`
-            - [ ] Create `lev..._index_` subroutine
-                - [ ] Set `index` using `lev..._index` call in `SetThreadBoundsEach` subroutine
-                - [ ] Add call to `this%dim_bounds(index)%SetThreadBounds(lev...` in `SetThreadBoundsEach` subroutine
-                    - [ ] Define `lev...` in FatesIODimensionMod (see below)
-        - [ ] Add `procedure :: set_lev..._index_`
-            - [ ] Create `set_lev..._index_` subroutine
-                - [ ] Add call to `set_lev..._index` in `Init` subroutine
+#### FatesHistoryInterfaceMod:
+- [ ] Define the new multiplexed abbreviation `<newdim>` in the [header comments](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L127)
+- [ ] Set `vtype=site_<newdim>` for the [new history output variable](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4503) in `define_history_vars` subroutine
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4162) in `define_history_vars` subroutine
+        - [ ] Define `site_<newdim>` is [FatesIOVariableKindMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIOVariableKindMod))
+- [ ] Call `this%dim_kinds(index)%Init(site_<newdim>` in `init_dim_kinds_maps` subroutine    
+    - [ ] Add `site_<newdim>` to FatesHistoryVariableType for call to `this%hvars(ivar)%Init` and `his%hvars(ivar)%flush` calls
+- [ ] Call `this%set_dim_indices(site_<newdim>` in `assemble_history_output_types` subroutine using `lev..index`
+    - [ ] Add `lev<newdim>_index` index variable in `fates_history_interface_type`
+        - [ ] Add `lev<newdim>_index_`
+        - [ ] Add `procedure :: lev<newdim>_index_`
+            - [ ] Create `lev<newdim>_index_` subroutine
+                - [ ] Set `index` using `lev<newdim>_index` call in `SetThreadBoundsEach` subroutine
+                - [ ] Add call to `this%dim_bounds(index)%SetThreadBounds(lev<newdim>` in `SetThreadBoundsEach` subroutine
+                    - [ ] Define `lev<newdim>` in FatesIODimensionMod (see below)
+        - [ ] Add `procedure :: set_lev<newdim>_index_`
+            - [ ] Create `set_lev<newdim>_index_` subroutine
+                - [ ] Add call to `set_lev<newdim>_index` in `Init` subroutine
                 - [ ] Add call to `this%dim_bounds(dim_count)%Init` in `Init` subroutine
-                    - [ ] Define bounds `..._begin` and `..._end` in `fates_bounds_type` in FatesIODimensionsMod (see below)
+                    - [ ] Define bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type` in FatesIODimensionsMod (see below)
 
-FatesHistoryVariableType
-- [ ] Add `case(site_...)` to `Init` subroutine (called from FatesHistoryInterfaceMod)
-- [ ] Add `case(site_...)` to `Flush` subroutine (called from FatesHistoryInterfaceMod)
+#### FatesIOVariableKindMod
+- [ ] [Add new parameter `site<newdim>`: `site_agenfsc_r8`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesIOVariableKindMod.F90#L37)
+    - [ ] Add new parameter `site_<newdim>` in [clmfates_interfacemod (hlm)](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#clmfates_interfacemod-(HLM)))
+#### FatesHistoryVariableType
+- [ ] Add `case(site_<newdim>)` to `Init` subroutine (called from FatesHistoryInterfaceMod)
+- [ ] Add `case(site_<newdim>)` to `Flush` subroutine (called from FatesHistoryInterfaceMod)
 
-FatesIOVariableKindMod
-- [ ] Add new parameter `site...`: `site_agenfsc_r8`
-    - [ ] Add new parameter `site_...` in clmfates_interfacemod (cstm - see below)
+#### FatesIODimensionsMod
+- [ ] Add bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type`: `agenfsc_begin`
+    - [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in clmfates_interfacemod (see below)
+- [ ] Add `lev<newdim>` parameter and associated string `fates_lev<newdim>` : `levagenfsc`
+    - [ ] Add `fates_lev<newdim>` parameter in histFileMod in ctsm (see below)
 
-FatesIODimensionsMod
-- [ ] Add bounds `..._begin` and `..._end` in `fates_bounds_type`: `agenfsc_begin`
-    - [ ] Set bounds `..._begin` and `..._end` index in clmfates_interfacemod (see below)
-- [ ] Add `lev...` parameter and associated string `fates_...` : `levagenfsc`
-    - [ ] Add `fates_...` parameter in histFileMod in ctsm (see below)
+#### clmfates_interfacemod (HLM)
+- [ ] Add new parameter `site_<newdim>` to `case` call in `init_history_io`
+- [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in `hlm_bounds_to_fates_bounds` subroutine: 
+    - [ ] Define `nlev<newdim>` in FatesInterfaceTypesMod (see below) *as necessary*
 
-clmfates_interfacemod (ctsm)
-- [ ] Set bounds `..._begin` and `..._end` index in `hlm_bounds_to_fates_bounds` subroutine: 
-    - [ ] Define `nlev...` in FatesInterfaceTypesMod (see below) *as necessary*
-- [ ] Add new parameter `site_...` to `case` call in `init_history_io`
 
-histFileMod (ctsm)
-- [ ] Call `ncd_defdim(lnfid, 'fates_...` in `htape_create` subroutine
+#### histFileMod (ctsm)
+- [ ] Call `ncd_defdim(lnfid, 'fates_lev<newdim>` in `htape_create` subroutine
     - This seems to replicate what is done in `hlm_bounds_to_fates_bounds`
-- [ ] Create `case ('fates_...')` to define `num2d` in `hist_addfld2d` subroutine
-- [ ] Call `ncd_defvar(..., dim1name='fates_...` in `htape_timeconst` subroutine
-    - [ ] Define `fates_...map_...` `varname here
+- [ ] Create `case ('fates_<newdim>lev')` to define `num2d` in `hist_addfld2d` subroutine
+- [ ] Call `ncd_defvar(<newdim>, dim1name='fates_lev<newdim>` in `htape_timeconst` subroutine
+    - [ ] Define `fates_...map_lev<newdim>` `varname here
     - Is the order dependent on the order of multiplication?
-- [ ] Call `ncd_io(varname='fates_...map_..., data=fates_hdim_...` in `htape_timeconst` subroutine
-    - [ ] Define `fates_hdim_...` in FatesInterfaceTypesMod (see below)
+- [ ] Call `ncd_io(varname='fates_...map_lev<newdim>, data=fates_hdim_...map_lev<newdim>` in `htape_timeconst` subroutine
+    - [ ] Define `fates_hdim_...map_lev<newdim>` in FatesInterfaceTypesMod (see below)
 
-FatesInterfaceTypeMod:
-- [ ] Define `fates_hdim_...map_...lev`
+#### FatesInterfaceTypeMod:
+- [ ] Define `fates_hdim_...map_lev<newdim>`
     - [ ] Allocate in FatesInterfaceMod (see below)
-- [ ] Define `nlev...` bins as necessary if new *base* dimension to be used (i.e. not combination of existing dims)
+- [ ] Define `nlev<newdim>` bins as necessary if new *base* dimension to be used (i.e. not combination of existing dims)
 
-FatesInterfaceMod
-- [ ] Call `allocate ( fates_hdim_...map_...lev)` in `fates_history_maps` subroutine
-- [ ] Set `fates_hdim_...map_...lev...(i)` in  `fates_history_maps` subroutine
+#### FatesInterfaceMod
+- [ ] Call `allocate ( fates_hdim_...map_lev<newdim> )` in `fates_history_maps` subroutine
+- [ ] Set `fates_hdim_...map_lev<newdim>(i)` in  `fates_history_maps` subroutine
