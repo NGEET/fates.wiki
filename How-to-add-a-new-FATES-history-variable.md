@@ -30,10 +30,10 @@ https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L3
 4. Associate a local pointer to the region of memory that gets passed through the interface to the history file.  Basically, FATES passes a massive chunk of memory back and forth to the HLM, but for purposes of tractability, you want to give a small piece of that large chunk of memory a local name.  By convention, this local pointer starts with the prefix `hio_`, and then the rest of it is like the index variable you made in step 3.  An example of this, again for keeping track of the number of plants in each size bin, is here:
 https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L1857 
 Basically you want to cut and paste so that your code looks like the above, varying only the variable name and dimensionality suffix.  Note that the index variable from step 3 is on the right had side, and the new pointer variable you are hereby making is on the left hand side of the statement.
-Also, this is where you need to keep track of what timestep you output the history variable on.  For daily timestep variables, you add the local pointer in the part of the code where the above is pointing to (subroutine `update_history_dyn`).  For half-hourly timestep variables, you need to add the local pointer in a different part of the code (in the `update_history_prod` subroutine), near here:
+Also, this is where you need to keep track of what timestep you output the history variable on.  For daily timestep variables, you add the local pointer in the part of the code where the above is pointing to (procedure `update_history_dyn`).  For half-hourly timestep variables, you need to add the local pointer in a different part of the code (in the `update_history_prod` procedure), near here:
 https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L3032
 
-5. Pass the information from the FATES variable to the history buffer via the local pointer you made in step 4.  In the same subroutine where you added the local memory pointer with the associate statement, now you want to to take the information from the FATES variable that you are tracking, and send it to the pointer. You first want to figure out which variable is holding the information that you want to the history file to keep track of.  Most likely, this FATES variable is on one of the FATES linked-list types (cohort, patch, or site), which are defined in [EDTypesMod](https://github.com/NGEET/fates/blob/7c065e2/main/EDTypesMod.F90).  Depending on which of these types your variable of interest is, you want to pass the information within either the site loop, the patch loop, or the cohort loop of the subroutine. As an example of this step, again following the variable tracking the number of plants in each size bin, see here:
+5. Pass the information from the FATES variable to the history buffer via the local pointer you made in step 4.  In the same procedure where you added the local memory pointer with the associate statement, now you want to to take the information from the FATES variable that you are tracking, and send it to the pointer. You first want to figure out which variable is holding the information that you want to the history file to keep track of.  Most likely, this FATES variable is on one of the FATES linked-list types (cohort, patch, or site), which are defined in [EDTypesMod](https://github.com/NGEET/fates/blob/7c065e2/main/EDTypesMod.F90).  Depending on which of these types your variable of interest is, you want to pass the information within either the site loop, the patch loop, or the cohort loop of the procedure. As an example of this step, again following the variable tracking the number of plants in each size bin, see here:
 https://github.com/NGEET/fates/blob/7c065e2/main/FatesHistoryInterfaceMod.F90#L2359
 Note a couple things here.  (1) is that, for many of the structured variables, you'll be working within a patch of cohort loop, and the key thing is to index the history variable correctly so that it corresponds to the right point in the FATES linked-list structure.  There are likely already in place a bunch of variables for indexing: `scls` for indexing by size class, `iscag` for size-class by age-class, `scpf` for size x pft, `ft` for pft; there are also several helper functions in [FatesSizeAgeTypeIndicesMod](https://github.com/NGEET/fates/blob/7c065e2/main/FatesSizeAgeTypeIndicesMod.F90) that keep track of that indexing, which you can call as needed. (2) is that the pointer variables get initialized every timestep so you don't have to zero them before entering the loop.
 
@@ -61,56 +61,87 @@ Variables to be defined:
 
 ### New dimension checklist
 
-The following checklist is organized by FATES code module file name and then broken down further by procedure.
+
+- [ ] [Initialize `site_<newdim>` in fates_io_variable_kind_type`](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIOVariableKindMod)
+- [ ] [Add calls to `site_<newdim>` in fates_history_variable_type`](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesHistoryVariableType)
+- [ ] [Initialize `lev<newdim>` in `fates_io_dimension_type`](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIODimensionMod)
+
+- [ ] Add `site_<newdim>` to FatesHistoryVariableType for call to `this%hvars(ivar)%Init` and `his%hvars(ivar)%flush` calls
+
+Checklist is ordered by fates module file and then by procedure.  It starts with FatesHistoryInterfaceMod assuming that the impetus for the new dimension comes from a new history output variable definition.  The checklist contains internal links to other modules to try and note the connection to other modules.  The cross referencing is not thorough, however, and assumes the reader with proceed through the checklist from top to bottom in order.
 
 #### FatesHistoryInterfaceMod:
 - [ ] Define the new multiplexed abbreviation `<newdim>` in the [header comments](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L127)
-- [ ] Set `vtype=site_<newdim>` for the [new history output variable](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4503) in `define_history_vars` subroutine
-    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4162) in `define_history_vars` subroutine
-        - [ ] Define `site_<newdim>` is [FatesIOVariableKindMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIOVariableKindMod))
-- [ ] Call `this%dim_kinds(index)%Init(site_<newdim>` in `init_dim_kinds_maps` subroutine    
-    - [ ] Add `site_<newdim>` to FatesHistoryVariableType for call to `this%hvars(ivar)%Init` and `his%hvars(ivar)%flush` calls
-- [ ] Call `this%set_dim_indices(site_<newdim>` in `assemble_history_output_types` subroutine using `lev..index`
-    - [ ] Add `lev<newdim>_index` index variable in `fates_history_interface_type`
-        - [ ] Add `lev<newdim>_index_`
-        - [ ] Add `procedure :: lev<newdim>_index_`
-            - [ ] Create `lev<newdim>_index_` subroutine
-                - [ ] Set `index` using `lev<newdim>_index` call in `SetThreadBoundsEach` subroutine
-                - [ ] Add call to `this%dim_bounds(index)%SetThreadBounds(lev<newdim>` in `SetThreadBoundsEach` subroutine
-                    - [ ] Define `lev<newdim>` in FatesIODimensionMod (see below)
-        - [ ] Add `procedure :: set_lev<newdim>_index_`
-            - [ ] Create `set_lev<newdim>_index_` subroutine
-                - [ ] Add call to `set_lev<newdim>_index` in `Init` subroutine
-                - [ ] Add call to `this%dim_bounds(dim_count)%Init` in `Init` subroutine
-                    - [ ] Define bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type` in FatesIODimensionsMod (see below)
+
+- `fates_history_interface_type` type definition
+    - [ ] [Initialize `lev<newdim>_index_` integer](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L671)
+    - [ ] [Initialize `lev<newdim>_index` procedure]((https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L713))
+    - [ ] [Initialize `set_lev<newdim>_index` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L740)
+
+- `set_lev<newdim>_index_` and `lev<newdim>_index_` procedures
+    - [ ] [Create `set_lev<newdim>_index_` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1464-L1469)
+    - [ ] [Create `lev<newdim>_index_` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1471-L1475)
+
+- `Init` procudure
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L766)
+        - Define `site_<newdim>` in [FatesIOVariableKindMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIOVariableKindMod)
+    - [ ] [Add call to `set_lev<newdim>_index`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L888-L889)
+    - [ ] [Add call to `dim_bounds(dim_count)%Init(lev<newdims>...)`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L890-L891)
+        - [ ] Define fates bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type` in [FatesIODimensionsMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIODimensionsMod)
+
+- `SetThreadBoundsEach` procedure
+    - [ ] [Set `index` using `lev<newdim>_index()` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1003)
+    - [ ] [Add call to `this%dim_bounds(index)%SetThreadBounds` with `<newdim>_begin` and `<newdim>_end`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1004-L1005)
+
+- `assemble_history_output_types` procedure
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1023)
+        - [ ] Define `site_<newdim>` in [FatesIOVariableKindMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesIOVariableKindMod)
+    - [ ] [Call `this%set_dim_indices(site_<newdim>` procedure using `lev<newdim>_index()` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1103-L1104)
+
+- `flush_hvars` procedure
+    - [ ] Add `site_<newdim>` to [FatesHistoryVariableType](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesHistoryVariableType) for call to `his%hvars(ivar)%flush` call
+
+- `set_history_var` procedure
+    - [ ] Add `site_<newdim>` to [FatesHistoryVariableType](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesHistoryVariableType) for call to `this%hvars(ivar)%Init` call
+
+- `init_dim_kinds_maps` procedure
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1572)
+    - [ ] [Call `this%dim_kinds(index)%Init(site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L1680-L1682)
+
+- `define_history_vars` procedure 
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4162)
+    - [ ] [Set `vtype=site_<newdim>` for the new history output variable](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L4503)
+
 
 #### FatesIOVariableKindMod
-- [ ] [Add new parameter `site<newdim>`: `site_agenfsc_r8`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesIOVariableKindMod.F90#L37)
-    - [ ] Add new parameter `site_<newdim>` in [clmfates_interfacemod (hlm)](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#clmfates_interfacemod-(HLM)))
+- [ ] [Add new parameter `site<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesIOVariableKindMod.F90#L37)
+    
+    - [ ] Add new parameter `site_<newdim>` in [clmfates_interfacemod (hlm)](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#clmfates_interfacemod-hlm)
 #### FatesHistoryVariableType
-- [ ] Add `case(site_<newdim>)` to `Init` subroutine (called from FatesHistoryInterfaceMod)
-- [ ] Add `case(site_<newdim>)` to `Flush` subroutine (called from FatesHistoryInterfaceMod)
+- [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L17)
+- [ ] [Add `case(site_<newdim>)` to `Init` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L204-L206)
+- [ ] [Add `case(site_<newdim>)` to `Flush` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L335-L336)
 
 #### FatesIODimensionsMod
-- [ ] Add bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type`: `agenfsc_begin`
+- [ ] Add bounds `<newdim>_begin` and `<newdim>_end` in `fates_bounds_type`
     - [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in clmfates_interfacemod (see below)
-- [ ] Add `lev<newdim>` parameter and associated string `fates_lev<newdim>` : `levagenfsc`
+- [ ] Add `lev<newdim>` parameter and associated string `fates_lev<newdim>`
     - [ ] Add `fates_lev<newdim>` parameter in histFileMod in ctsm (see below)
 
 #### clmfates_interfacemod (HLM)
 - [ ] Add new parameter `site_<newdim>` to `case` call in `init_history_io`
-- [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in `hlm_bounds_to_fates_bounds` subroutine: 
+- [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in `hlm_bounds_to_fates_bounds` procedure: 
     - [ ] Define `nlev<newdim>` in FatesInterfaceTypesMod (see below) *as necessary*
 
 
 #### histFileMod (ctsm)
-- [ ] Call `ncd_defdim(lnfid, 'fates_lev<newdim>` in `htape_create` subroutine
+- [ ] Call `ncd_defdim(lnfid, 'fates_lev<newdim>` in `htape_create` procedure
     - This seems to replicate what is done in `hlm_bounds_to_fates_bounds`
-- [ ] Create `case ('fates_<newdim>lev')` to define `num2d` in `hist_addfld2d` subroutine
-- [ ] Call `ncd_defvar(<newdim>, dim1name='fates_lev<newdim>` in `htape_timeconst` subroutine
+- [ ] Create `case ('fates_<newdim>lev')` to define `num2d` in `hist_addfld2d` procedure
+- [ ] Call `ncd_defvar(<newdim>, dim1name='fates_lev<newdim>` in `htape_timeconst` procedure
     - [ ] Define `fates_...map_lev<newdim>` `varname here
     - Is the order dependent on the order of multiplication?
-- [ ] Call `ncd_io(varname='fates_...map_lev<newdim>, data=fates_hdim_...map_lev<newdim>` in `htape_timeconst` subroutine
+- [ ] Call `ncd_io(varname='fates_...map_lev<newdim>, data=fates_hdim_...map_lev<newdim>` in `htape_timeconst` procedure
     - [ ] Define `fates_hdim_...map_lev<newdim>` in FatesInterfaceTypesMod (see below)
 
 #### FatesInterfaceTypeMod:
@@ -119,5 +150,5 @@ The following checklist is organized by FATES code module file name and then bro
 - [ ] Define `nlev<newdim>` bins as necessary if new *base* dimension to be used (i.e. not combination of existing dims)
 
 #### FatesInterfaceMod
-- [ ] Call `allocate ( fates_hdim_...map_lev<newdim> )` in `fates_history_maps` subroutine
-- [ ] Set `fates_hdim_...map_lev<newdim>(i)` in  `fates_history_maps` subroutine
+- [ ] Call `allocate ( fates_hdim_...map_lev<newdim> )` in `fates_history_maps` procedure
+- [ ] Set `fates_hdim_...map_lev<newdim>(i)` in  `fates_history_maps` procedure
