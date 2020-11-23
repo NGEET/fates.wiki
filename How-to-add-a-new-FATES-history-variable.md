@@ -65,7 +65,7 @@ Variables to be defined:
 - [ ] Add new parameter `site_<newdim>` in [clmfates_interfacemod (hlm)](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#clmfates_interfacemod-hlm)
 - [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in clmfates_interfacemod (see below)
 
-This checklist is ordered by fates module file and then by procedure.  It starts with FatesHistoryInterfaceMod assuming that the impetus for the new dimension comes from a new history output variable definition.  The checklist contains internal links to other modules to try and note the connection to other modules.  The cross referencing is not thorough, however, and assumes the reader with proceed through the checklist from top to bottom in order.
+This checklist is ordered by fates module file and then by procedure.  It starts with FatesHistoryInterfaceMod assuming that the impetus for the new dimension comes from a new history output variable definition.  The checklist contains internal links to other modules to try and note the code's own connection to other modules.  The cross referencing is not thorough, however, and assumes the reader with proceed through the checklist from top to bottom in order.
 
 #### FatesHistoryInterfaceMod:
 - [ ] Define the new multiplexed abbreviation `<newdim>` in the [header comments](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryInterfaceMod.F90#L127)
@@ -119,22 +119,26 @@ This checklist is ordered by fates module file and then by procedure.  It starts
 
 #### histFileMod (HLM):
 - `htape_create` procedure
-    - [ ] [Call `ncd_defdim(lnfid, 'fates_lev<newdim>`](https://github.com/ESCOMP/CTSM/blob/aec6dd0a5e1c1fc1446572918fe225f9c4af1d34/src/main/histFileMod.F90#L2095)
+    - [ ] [Call `ncd_defdim(lnfid, 'fates_lev<newdim>`](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L2095)
 
-- [ ] Create `case ('fates_<newdim>lev')` to define `num2d` in `hist_addfld2d` procedure
-- [ ] Call `ncd_defvar(<newdim>, dim1name='fates_lev<newdim>` in `htape_timeconst` procedure
-    - [ ] Define `fates_...map_lev<newdim>` `varname here
-    - Is the order dependent on the order of multiplication?
-- [ ] Call `ncd_io(varname='fates_...map_lev<newdim>, data=fates_hdim_...map_lev<newdim>` in `htape_timeconst` procedure
-    - [ ] Define `fates_hdim_...map_lev<newdim>` in [FatesInterfaceTypesMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesInterfaceTypesMod)
+- `htape_timeconst` procedure
+    - [ ] [Add `use FatesInterfaceTypesMod, only : fates_hdim_...map_lev<newdimi>` map variables as necessary](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L2540-L2541)
+        - [ ] Define `fates_hdim_...map_lev<newdim>` variables in [FatesInterfaceTypesMod](https://github.com/NGEET/fates/wiki/How-to-add-a-new-FATES-history-variable#FatesInterfaceTypesMod)
+    - [ ] [Call `ncd_defvar(<newdim>, dim1name='fates_lev<newdim>`](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L2646-L2649)
+    - [ ] [Call `ncd_io(varname='fates_...map_lev<newdim>, data=fates_hdim_...map_lev<newdim>` to set the appropriate mappings as necessary](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L2644-L2647)
+
+- `hist_addfld2d` procedure
+    - [ ] [Create `case ('fates_lev<newdim>')`](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L4958)
+        - [ ] [Define `num2d` using the existing dimensions for this case](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/main/histFileMod.F90#L4959)
 
 #### FatesIOVariableKindMod:
-- [ ] [Add new parameter `site<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesIOVariableKindMod.F90#L37)
+- [ ] [Add new parameter `site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesIOVariableKindMod.F90#L37)
 
 #### FatesHistoryVariableType:
 - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L17)
 - [ ] [Add `case(site_<newdim>)` to `Init` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L204-L206)
 - [ ] [Add `case(site_<newdim>)` to `Flush` procedure](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesHistoryVariableType.F90#L335-L336)
+
 #### FatesInterfaceTypeMod:
 - [ ] Define `fates_hdim_...map_lev<newdim>`
     - [ ] Allocate in FatesInterfaceMod (see below)
