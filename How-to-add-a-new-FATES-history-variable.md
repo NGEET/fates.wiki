@@ -149,7 +149,9 @@ This checklist is ordered by fates module file and then by procedure.  It starts
     - [ ] [Set `fates_hdim_...map_lev<newdim>(i)`](https://github.com/NGEET/fates/blob/86e8f11cbe9f7b98b30ea70171b5e885a330a84b/main/FatesInterfaceMod.F90#L1058-L1065)
 
 #### clmfates_interfacemod (HLM):
-- [ ] Add new parameter `site_<newdim>` to `case` call in `init_history_io`
-- [ ] Set bounds `<newdim>_begin` and `<newdim>_end` index in `hlm_bounds_to_fates_bounds` procedure: 
-    - [ ] Define `nlev<newdim>` in FatesInterfaceTypesMod (see below) *as necessary*
+- `init_history_io` procedure
+    - [ ] [Add `use FatesIOVariableKindMod, only site_<newdim>`](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/utils/clmfates_interfaceMod.F90#L2366)
+    - [ ] [Add new parameter `site_<newdim>` to `case` call](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/utils/clmfates_interfaceMod.F90#L2500-L2505)
 
+- `hlm_bounds_to_fates_bounds` procedure
+    - [ ] [Set bounds `<newdim>_begin` and `<newdim>_end` index](https://github.com/ESCOMP/CTSM/blob/0392347e51747abf16039b2d4771cc97785be987/src/utils/clmfates_interfaceMod.F90#L2879-L2880)
