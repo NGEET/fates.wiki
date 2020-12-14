@@ -47,9 +47,9 @@
 
 [CTSM workshop 2019 tutorial](https://github.com/NGEET/fates/wiki/Running-FATES:-A-Walk-Through,-February-2019)
 
-[GALAXY FATES training using GUI] (https://training.galaxyproject.org/training-material/topics/climate/tutorials/fates/tutorial.html) 
+[GALAXY FATES training using GUI](https://training.galaxyproject.org/training-material/topics/climate/tutorials/fates/tutorial.html) 
 
-[and using Jupyter notebooks] (https://training.galaxyproject.org/training-material/topics/climate/tutorials/fates-jupyterlab/tutorial.html)
+[and using Jupyter notebooks](https://training.galaxyproject.org/training-material/topics/climate/tutorials/fates-jupyterlab/tutorial.html)
 
 ## Development Guides
 
