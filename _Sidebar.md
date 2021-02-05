@@ -18,8 +18,6 @@
 
 ### CLM-FATES
 
-[Transitioning from fates_next_api to fates_main_api](https://github.com/NGEET/fates/wiki/Transitioning-from-fates_next_api-to-fates_main_api)
-
 ### ELM-FATES
 
 ## Documents
@@ -74,5 +72,10 @@
 ### Editing documentation (tech note, user's guide)
 
 [fates-doc github repo](https://github.com/NGEET/fates-docs)
+
+## Archive
+
+[Transitioning from fates_next_api to fates_main_api](https://github.com/NGEET/fates/wiki/Transitioning-from-fates_next_api-to-fates_main_api)
+
 
 

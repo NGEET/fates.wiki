@@ -192,10 +192,15 @@ Synchronize your "master" branch with the NGEET/ repository
 > git pull ngeet_repo master
 ```
 
+**NOTE: The following instructions are no longer necessary for users that are using fates tag [sci.1.43.2_api.14.2.0](https://github.com/NGEET/fates/releases/tag/sci.1.43.2_api.14.2.0) or later.  For these users, you can simply work from ctsm `master` starting from tag [ctsm5.1.dev022](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev022). If you are using an early version of fates, please see the following steps:**
+
 _Warning. Make sure that the land-model and FATES have the same API version. In E3SM the API versions should always match.  In CTSM, we have a special branch that maintains API compatability with FATES master._
 
-* For CTSM:
-Change the branch from CTSM master, to CTSM "fates_next_api".
+CTSM branch to use based on fates tag:
+- Between `sci.1.43.2_api.14.2.0` and `sci.1.34.0_api.9.0.0`: `fates_main_api`
+- Prior to `sci.1.34.0_api.9.0.0`: `fates_next_api`.
+
+To change the ctsm branch, the commands are as follows.  Replace `fates_next_api` with `fates_main_api` as necessary:
 
 ```
 > cd ..

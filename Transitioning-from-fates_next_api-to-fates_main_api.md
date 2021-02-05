@@ -29,3 +29,7 @@ Runs with `_RTM_` in the longname also fail even if `MOSART=NULL`.  Use a compse
 This python test wrapper is now available to fates developers on supported machines and usage is discussed [here](https://github.com/ESCOMP/CTSM/wiki/System-Testing-Guide#running-test-suites-with-the-run-sys-tests-wrapper).
 
 Generating baselines with this wrapper will condense all testmods for all compilers into the same baseline directory.  This is different from the way we had been generating `fates` suite baselines for fates_next_api in which the baselines were separated by compiler type.  This was accomplished by using the `create_test` command in a larger shell script.  It is still possible to generate the baselines using `create_test` based scripts, but such scripts should be modified to save all testmods regardless of compiler type under the same baseline directory.
+
+## fates_main_api merge into ctsm master branch
+
+On 5 Feb 2021, fates_main_api was merged into the ctsm master branch.  This was accomplished by incremental merges of ctsm master tags into fates_main_api first, over the course of about 6 months and 4 pull requests.  All new fates api development with ctsm will now be based off of and merged into the ctsm master branch, similar to development of the fates api with e3sm.  The fates_main_api branch will remain available for an as yet indeterminant period of time, but not active development or management fates_main_api (or fates_next_api) will take place. 

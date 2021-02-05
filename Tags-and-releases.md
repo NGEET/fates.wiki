@@ -13,7 +13,7 @@ The first three version numbers after `sci` are related to the scientific code u
 
 The major stable release number increments rarely and are based upon large long-term devlopment milestones.  The vast majority of updates to the FATES code are individual feature updates.  This includes, but is not limited to, new scientific features, submodule refactors, performance improvements, etc.  As such, the number of lines of code may vary widely for such updates and are not necessarily answer-changing.  Bug fixes are given their own version number.
 
-The three version numbers after `api` are related to code changes on the host land model (e.g. [CTSM](https://github.com/ESCOMP/CTSM/tree/fates_main_api)) side that are necessary for the use of the FATES code:  
+The three version numbers after `api` are related to code changes on the host land model (e.g. [CTSM](https://github.com/ESCOMP/ctsm)) side that are necessary for the use of the FATES code:  
 - `a`: major API update
 - `b`: minor API update
 - `c`: API bug fix
