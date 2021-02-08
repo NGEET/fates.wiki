@@ -28,6 +28,8 @@
 
 [Relevant References](https://github.com/NGEET/fates/wiki/Relevant-References)
 
+[fates-doc github repo](https://github.com/NGEET/fates-docs)
+
 ## Bugs
 
 [Broken or Unsupported Features](https://github.com/NGEET/fates/wiki/Current-Unsupported-or-Broken-Features)

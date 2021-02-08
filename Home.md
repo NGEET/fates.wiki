@@ -1,6 +1,5 @@
 
-[FATES techical documentation from CLM5.0 release](
-https://escomp.github.io/ctsm-docs/versions/master/html/tech_note/DGVM/CLM50_Tech_Note_DGVM.html#technical-documentation-for-fates)
+[FATES techical documentation](https://fates-docs.readthedocs.io/en/latest/index.html)
 
 ## The Functionally Assembled Terrestrial Ecosystem Simulator (FATES)
 
