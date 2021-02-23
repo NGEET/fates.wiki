@@ -26,8 +26,6 @@ Generic ED/FATES figures: [Link](https://docs.google.com/presentation/d/1kk0wGXi
 
 Generic NGEET figures: [Link](https://docs.google.com/presentation/d/18bt31Z50UF_PJQdr6QQDcCN8GSs9pDmPAl5xxeB-Oqc/edit?usp=sharing)
 
-FATES release slide:  [Link](https://docs.google.com/presentation/d/1v0PGngTjCrND7S57srRp5f-UM4tSjHGlOCUM_QumJF4/edit?usp=sharing)
-
 FATES module wiring diagram:  [Link](https://docs.google.com/presentation/d/1FOrDUJW-67ZVWoyn5rqhaG54wEJjmBB6sFTl_17REVI/edit?usp=sharing)
 
 Figures from New Phyt vegetation demographics paper: [Link](https://docs.google.com/presentation/d/1W5FBd-jlxlYmvxBTp30UEWa5NbWj01z7fOXx8_tRPQM/edit?usp=sharing)
