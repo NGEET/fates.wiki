@@ -45,15 +45,15 @@ Scratch folders are large file-system partitions, often with high input-output r
 ```
 ***
 
-#### 0-3. Retrieve and open FATESTutorialPacket_Feb2019.tar
+#### 0-3. Retrieve and open the tutorial data package
 
-The tutorial package is stored in a shared folder in dropbox. Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
+The tutorial package is stored in a shared folder on OSF: ([https://osf.io/rp6g8/](https://osf.io/rp6g8/)). Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
 
-* On Edison:
+* On any workstation:
 
 ```
 > cd ~/
-> wget -O FatesTutorial_Feb2018_v6.tgz  https://www.dropbox.com/s/v37t7q4rgbwac6y/FatesTutorial_Feb2018_v6.tgz?dl=0
+> wget -O FatesTutorial_Feb2019_v6.tar.gz https://osf.io/rp6g8/download
 ```
 
 * On Cheyenne:
@@ -66,7 +66,7 @@ The tutorial package is stored in a shared folder in dropbox. Use wget to retrie
 Once this is downloaded, untar the file.
 	
 ```
-> gunzip FatesTutorial_Feb2019.tgz
+> gunzip FatesTutorial_Feb2019_v6.tar.gz
 > tar -xvf FatesTutorial_Feb2019.tar
 ```
 
