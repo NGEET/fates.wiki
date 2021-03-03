@@ -49,30 +49,27 @@ Scratch folders are large file-system partitions, often with high input-output r
 
 The tutorial package is stored in a shared folder on OSF: ([https://osf.io/rp6g8/](https://osf.io/rp6g8/)). Use wget to retrieve it. We recommend downloading it to your home folder for simplicity sake, your user's scratch space is also a good location.
 
+Note: The tutorial package was last updated for tag sci.1.43.3_api.14.2.0, as of March 2nd 2021.  Use the updated package, and update the name of the tutorial folder in the instructions accordingly. 
+
 * On any workstation:
 
 ```
 > cd ~/
-> wget -O FatesTutorial_Feb2019_v6.tar.gz https://osf.io/rp6g8/download
+> wget -O FatesTutorial_Mar2021.tar.gz https://osf.io/6uz83/download
 ```
 
-* On Cheyenne:
 
-```
-> cd ~/
-> cp  /glade/p/cgd/tss/CTSM_tutorial2019/Practical5/FatesTutorial_Feb2019.tgz .
-```
 
 Once this is downloaded, untar the file.
 	
 ```
-> gunzip FatesTutorial_Feb2019_v6.tar.gz
-> tar -xvf FatesTutorial_Feb2019.tar
+> gunzip FatesTutorial_<>.tar.gz
+> tar -xvf FatesTutorial_<>.tar
 ```
 
 or optionally
 
-`> tar -xzvf FatesTutorial_Feb2019.tgz`
+`> tar -xzvf FatesTutorial_<>.tgz`
 
 
 Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**".
@@ -80,7 +77,7 @@ Wherever you put this folder, we will call this "**FATES** **Tutorial** **Root**
 Contents of packet:
 
 ```
-> cd FatesTutorial_Feb2019
+> cd FatesTutorial_<>
 > ls 
 ./  ../  Data/  TestCloneSpace/  Tools/  ctsm/  doc/
 ```
