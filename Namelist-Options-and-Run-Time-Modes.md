@@ -9,7 +9,7 @@ For more information on how to set and use these modes, click on the links in th
 | -------------------- |:-----------------:| :------:             |------------:|
 | use_fates            | true/false        | .true.       | Turns on/off fates! |
 | fates_paramfile      | String (filepath) | default file | path to an alternative netcdf fates parameter file |
-| fates_spitfire_mode  | int 0-4           | 0            | SPITFIRE fire model |
+| fates_spitfire_mode  | int 0-4           | 0            | [SPITFIRE fire model](https://github.com/NGEET/fates/wiki/SPITFIRE-Namelist-Options) |
 | use_fates_logging    | true/false        | .false.      | [Turns on/off the logging module](https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated) |
 | use_fates_planthydro | true/false        | .false.      | Turns on/off the plant hydrodynamics module |
 | use_fates_ed_st3     | true/false        | .false.      | Turns on/off Static Stand Structure mode |
