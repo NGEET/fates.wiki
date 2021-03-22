@@ -13,6 +13,6 @@ The setting for this variable should be an integer, with a value from 0 to 4 wit
 ignitions.
 ```
 
-Most users of the FATES model will start by either turning this feature off (if perhaps fire is not a critical ecosystem process in their location of interest), or using the a global constant lightning dataset.  The default generated when nothing is specified is:
+Most users of the FATES model will start by either turning this feature off (if perhaps fire is not a critical ecosystem process in their location of interest), or using the a global constant lightning rate.  The default generated when nothing is specified is:
 
 > fates_spitfire_mode = 0
