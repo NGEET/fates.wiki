@@ -16,6 +16,8 @@
 
 [Useful Stuff](https://github.com/NGEET/fates/wiki/Useful-Stuff)
 
+[Status of E3SM and CTSM tags relative to FATES API versions](https://github.com/NGEET/fates/wiki/Table-of-FATES-API-and-HLM-STATUS)
+
 ### CLM-FATES
 
 ### ELM-FATES
