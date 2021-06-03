@@ -14,6 +14,8 @@
 
 [Running FATES with selective logging](https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated)
 
+[Table of FATES API and HLM tags](https://github.com/NGEET/fates/wiki/Table-of-FATES-API-and-HLM-STATUS)
+
 [Useful Stuff](https://github.com/NGEET/fates/wiki/Useful-Stuff)
 
 [Status of E3SM and CTSM tags relative to FATES API versions](https://github.com/NGEET/fates/wiki/Table-of-FATES-API-and-HLM-STATUS)
