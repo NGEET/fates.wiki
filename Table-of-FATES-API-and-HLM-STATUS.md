@@ -3,7 +3,7 @@
 | [API 16.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.46.0_api.16.0.0) | [ctsm5.1.dev041](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev041) | to-do |
 | [API 15.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.45.0_api.15.0.0)   | [ctsm5.1.dev036](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev036) | [6c3e30e](https://github.com/NGEET/fates/tree/6c3e30e), [PR 4216](https://github.com/E3SM-Project/E3SM/pull/4216) |
 | [API 14.2.0](https://github.com/NGEET/fates/releases/tag/sci.1.43.2_api.14.2.0)   | [ctsm5.1.dev023](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev023) | tag |
-| [API 14.1.0](https://github.com/NGEET/fates/releases/tag/sci.1.43.0_api.14.1.0)   | tag | tag |
+| [API 14.1.0](https://github.com/NGEET/fates/releases/tag/sci.1.43.0_api.14.1.0)   | [ctsm1.0.dev105](https://github.com/ESCOMP/CTSM/releases/tag/ctsm1.0.dev105_fates_api14.1.0.n01)* | tag |
 | [API 14.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.42.0_api.14.0.0)   | tag | tag |
 
 
