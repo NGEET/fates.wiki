@@ -50,7 +50,7 @@ Some useful scripts are stored and added to the fates tools/ directory.
 
 ## Scripts for setting up, compiling, and executing your runs
 
-Its useful to set up a case all at once, following a template script.  Attached a couple examples, which both do the same thing for different build environments (CTSM model on Cheyenne, and E3SM model on Edison). These both set up a run on a regional grid over California, but ought to be useful in setting up a general case.
+It's useful to set up a case all at once, following a template script.  Attached a couple examples, which both do the same thing for different build environments (CTSM model on Cheyenne, and E3SM model on Edison). These both set up a run on a regional grid over California, but ought to be useful in setting up a general case.
 * get info on the git hashes of both the host model and fates version
 * set up a case, and include the git hashes in the case name for purposes of provenance-tracking
 * modify a bunch of options
@@ -62,3 +62,33 @@ Its useful to set up a case all at once, following a template script.  Attached 
 [CTSM/Cheyenne](files/fates_ctsm_cheyenne_template.csh) 
 
 [E3SM/Edison](files/fates_e3sm_edison_template.csh)
+
+***
+
+## RStudio-based workflow to create drivers, run, and evaluate the model for single site.
+
+This [set of scripts](https://github.com/mpaiao/FATES_Utils/edit/master/) is useful for using eddy covariance tower data to drive and benchmark ELM-FATES or CLM-FATES (single-site runs).
+
+1. [**make_fates_met_driver.Rmd**](https://github.com/mpaiao/FATES_Utils/edit/master/make_fates_met_driver.Rmd) – This R Markdown script generates a meteorological driver from an ascii file containing the time series of variables relevant to ELM and CLM (with or without FATES).
+2. [**make_fates_domain+surface.Rmd**](https://github.com/mpaiao/FATES_Utils/edit/master/make_fates_domain+surface.Rmd) – This R Markdown script produces the domain and the surface data files needed to initialise ELM and CLM (with or without FATES).
+3. [**create_case_hlm-fates.sh**](https://github.com/mpaiao/FATES_Utils/edit/master/create_case_hlm-fates.sh) - This shell scripts sets up a single-point simulation using ELM or CLM (with or without FATES).
+4. [**fates_plot_monthly.Rmd**](https://github.com/mpaiao/FATES_Utils/edit/master/fates_plot_monthly.Rmd) - This R Markdown script produces time series of multiple variables.  It works best with CLM-FATES, but it can be used for ELM-FATES, ELM, and CLM too.
+5. [**make_fates_tower_summary.Rmd**](https://github.com/mpaiao/FATES_Utils/edit/master/make_fates_tower_summary.Rmd) - This R Markdown script takes eddy covariance data, convert units to be compatible with ELM and CLM, computes averages by month and year, and creates a netCDF file that can be used for benchmarking the model.
+6. [**fates_tower_compare_monthly.Rmd**](https://github.com/mpaiao/FATES_Utils/edit/master/fates_tower_compare_monthly.Rmd) - This R Markdown script loads the tower benchmarking file (see 5) and plots a series of comparisons with the model predictions.
+
+For additional details on these scripts and examples, check the [documentation here](https://mpaiao.github.io/FATES_Utils/index.html).
+
+**Important notes**.
+
+* Rmd files work best in [RStudio](https://www.rstudio.com), but it is possible to run it in the terminal too. For the first time, you may need to install package `rmarkdown`.
+```
+> install.packages("rmarkdown")
+```
+then it can be run using the following commands (it will also produce a html file with the notes).
+```
+> require(rmarkdown)
+> rmarkdown::render("fates_tower_compare_monthly.Rmd")
+```
+* In most cases, you will need to edit the beginning of the scripts, to adjust paths, case names, and a few additional settings.
+* For **fates_plot_monthly.Rmd** and **fates_tower_compare_monthly.Rmd**, you will also need all the scripts in directory [RUtils](https://github.com/mpaiao/FATES_Utils/edit/master/RUtils). It is a good idea to keep the scripts in a separate directory and set `util_path` in both scripts to the saved location.
+* These scripts are (permanently?) under development.  Contributions, suggestions, and bug fixes are always welcome, just submit an issue [here](https://github.com/mpaiao/FATES_Utils/issues).
