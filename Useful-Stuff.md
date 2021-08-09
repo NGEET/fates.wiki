@@ -8,9 +8,9 @@ Please Feel Free to List and Link Useful Scripts
 
 ## Testing Scripts
 
-[Ryan's Fates Developer Test Script on Cheyenne](https://drive.google.com/file/d/1SPNF9HqyA1GJNpC-Ya8HBjMUsBoHSVKm/view?usp=sharing)
+[Ryan's Fates Developer Test Script on Cheyenne (super old by now)](https://drive.google.com/file/d/1SPNF9HqyA1GJNpC-Ya8HBjMUsBoHSVKm/view?usp=sharing)
 
-[Script for generating 100+ year runs on Cheyenne (f45 and 1x1 brazil)](https://drive.google.com/file/d/0B_5e7rc3QoQqc3lXWlp5SkN3ajQ/view?usp=sharing)
+[Script for generating 100+ year runs on Cheyenne (f45 and 1x1 brazil) (also super old)](https://drive.google.com/file/d/0B_5e7rc3QoQqc3lXWlp5SkN3ajQ/view?usp=sharing)
 
 ## Simulation on User-defined Grid (example: four tropical sites)
 1) see Gautam Bisht's method (Matlab) of generating surface and domain datasets [here](https://github.com/bishtgautam/matlab-script-for-clm-sparse-grid)
