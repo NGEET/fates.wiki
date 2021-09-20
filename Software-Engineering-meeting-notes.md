@@ -1,9 +1,10 @@
 # Call notes 2021-09-20
 * plant hydraulics / frozen soils issues
 * restarts. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
+* format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers.
 
 
-#### old things
+# Very Old Notes
 
 # Call notes 2016-07-07
 
