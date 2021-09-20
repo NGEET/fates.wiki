@@ -8,6 +8,8 @@
     * https://github.com/NGEET/fates/pull/724
     * https://github.com/NGEET/fates/pull/765
     * https://github.com/NGEET/fates/pull/750
+    * https://github.com/NGEET/fates/pull/758 -- ready for testing and integration. should be b4b.
+    * https://github.com/NGEET/fates/pull/764 -- need to remove change to pftindexswapper. otherwise ready to merge.
 * Longer term PRs:
     * https://github.com/NGEET/fates/pull/735 -- needs scientific testing and comparison of observations on roughness
     * Hydraulics PRs. Need more testing and review by others. Also remove overlap between some of them as well as changes to caps, multipliers, etc.
