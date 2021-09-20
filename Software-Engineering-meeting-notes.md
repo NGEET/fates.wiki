@@ -1,3 +1,10 @@
+# Call notes 2021-09-20
+* plant hydraulics / frozen soils issues
+* restarts. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
+
+
+#### old things
+
 # Call notes 2016-07-07
 
 Requirements for CESM2 incorporation:  
