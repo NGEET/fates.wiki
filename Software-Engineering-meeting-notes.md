@@ -1,4 +1,5 @@
 ## Agenda items for call 2021-09-27
+* discuss https://github.com/NGEET/fates/issues/770
 
 ## Call notes 2021-09-20
 * plant hydraulics / frozen soils issues. set kmax_aroot_radial_out to near-zero when soils are frozen?
