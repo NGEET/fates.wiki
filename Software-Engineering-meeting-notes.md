@@ -10,7 +10,7 @@
     * https://github.com/NGEET/fates/pull/750
 * Longer term PRs:
     * https://github.com/NGEET/fates/pull/735 -- needs scientific testing and comparison of observations on roughness
-    * Hydraulics PRs. Need more testing and review by others.
+    * Hydraulics PRs. Need more testing and review by others. Also remove overlap between some of them as well as changes to caps, multipliers, etc.
 
 
 # Very Old Notes
