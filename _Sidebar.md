@@ -47,7 +47,7 @@
 
 ### Software Engineering
 
-[2017 notes](https://github.com/NGEET/fates/wiki/Software-Engineering-meeting-notes)
+[Software Meeting Notes](https://github.com/NGEET/fates/wiki/Software-Engineering-meeting-notes)
 
 ## Tutorials
 
