@@ -3,6 +3,9 @@
 * restarts. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
 * format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers. 
 * next PRs to deal with:
+https://github.com/NGEET/fates/pull/724
+https://github.com/NGEET/fates/pull/765
+https://github.com/NGEET/fates/pull/750
 
 
 # Very Old Notes
