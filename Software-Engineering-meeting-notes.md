@@ -2,10 +2,13 @@
 * plant hydraulics / frozen soils issues. set kmax_aroot_radial_out to near-zero when soils are frozen?
 * restarts. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
 * format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers. 
-* next PRs to deal with:
+* next PRs to deal with (https://github.com/NGEET/fates/projects/7):
     * https://github.com/NGEET/fates/pull/724
     * https://github.com/NGEET/fates/pull/765
     * https://github.com/NGEET/fates/pull/750
+* Longer term PRs:
+    * https://github.com/NGEET/fates/pull/735 -- needs scientific testing and comparison of observations on roughness
+    * Hydraulics PRs. Need more testing and review by others.
 
 
 # Very Old Notes
