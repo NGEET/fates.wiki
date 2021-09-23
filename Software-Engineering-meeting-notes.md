@@ -1,9 +1,13 @@
-## Agenda items for call 2021-09-27
+# September 27, 2021
+
+## Agenda
 - [ ] discuss https://github.com/NGEET/fates/issues/770
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] discuss changing list of `active` history output to include only non-multiplexed variables.
 
-## Call notes 2021-09-20
+# September 20, 2021
+
+## Notes
 * plant hydraulics / frozen soils issues. set kmax_aroot_radial_out to near-zero when soils are frozen?
 * restart tests. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
 * format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers. 
