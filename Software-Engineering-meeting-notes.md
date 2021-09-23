@@ -5,6 +5,8 @@
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] discuss changing list of `active` history output to include only non-multiplexed variables.
 
+## Notes
+
 # September 20, 2021
 
 ## Notes
