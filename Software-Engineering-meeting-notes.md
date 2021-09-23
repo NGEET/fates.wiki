@@ -1,6 +1,7 @@
 ## Agenda items for call 2021-09-27
 - [ ] discuss https://github.com/NGEET/fates/issues/770
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] discuss changing list of `active` history output to include only non-multiplexed variables.
 
 ## Call notes 2021-09-20
 * plant hydraulics / frozen soils issues. set kmax_aroot_radial_out to near-zero when soils are frozen?
