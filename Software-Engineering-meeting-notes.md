@@ -1,6 +1,7 @@
 # September 27, 2021
 
 ## Agenda
+- [ ] discuss tropical frost mortality question from Marcos
 - [ ] discuss https://github.com/NGEET/fates/issues/770
 - [ ] discuss changing list of `active` history output to include only non-multiplexed variables
 - [ ] review plans that resulted from team meetings on hydraulics pull requests, including #746,#766
