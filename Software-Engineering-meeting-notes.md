@@ -1,20 +1,61 @@
 # September 27, 2021
 
 ## Agenda
-- [ ] discuss tropical frost mortality question from Marcos
-- [ ] discuss https://github.com/NGEET/fates/issues/770
-- [ ] discuss changing list of `active` history output to include only non-multiplexed variables
-- [ ] review plans that resulted from team meetings on hydraulics pull requests, including #746,#766
-- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-
+- [x] discuss tropical frost mortality question from Marcos
+- [x] discuss https://github.com/NGEET/fates/issues/770
+- [x] discuss changing list of `active` history output to include only non-multiplexed variables
+- [x] review plans that resulted from team meetings on hydraulics pull requests, including #746,#766
+- [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 ## Notes
+### Tropical frost mortality question from Marcos
+
+- Simulations show a spike in `M8_SCPF`
+  - Possible uninitalized variable?
+  - Appears to be during the first time step only?
+- Charlie: Soil carbon distribution as a related issue
+  - Charlie confirmed on the fly that this is occuring in the first time step across the tropics
+- _Action_: Marcos to open an issue - COMPLETED (https://github.com/NGEET/fates/issues/781)
+### Trimming routine and slamax issue (#770)
+
+- Charlie/Rosie: The intent is to prevent the leaf layers from getting infinitely thin.  Meant to act as a cap.
+- _Action_: Ryan to close issue
+
+### Reduce list of active variables to only non-multiplexed variables
+
+- Rosie: Maybe we should maintain some multiplexed as active since users may be unaware of the fact that we have multiplexed at all.  The sense is that users use the default output as the first way to learn about variables.
+- Charlie: As a related aside, there is a `hist_fexcl1` variable that can be used in user_nl_clm to exclude active variables
+- `scorch_height`, `nplant_scag`, `fuel_amount_ageful` are very large multiplexed
+  - Adrianna to set to `inactive` in her work on [issue 630](https://github.com/NGEET/fates/issues/630)
+- _Action_: Ryan to create an issue to get a discussion going with the wider FATES community
+
+### Review of recent discussions on hydraulics PRs
+
+- 766 includes all commits from 746, so close 746
+- error variable discussion
+  - Marcos suggested adding a flag to check budgets for error threshholds to allow user to set whether or not they want to stop a run
+### History variable refactor discussion
+
+- Do we want to change the disturbance rate outputs from per day to per year?
+  - Charlie/Ryan: per year
+- Leave `FATES_NPATCHES` and similar variables with empty units?
+  - Yes (altenate idea was using `1` but consensus was too confusing)
+- `hlm_hio_ignore_val` versus `0` implementation for `flushval` on fates sites
+  - We need to figure out which bounds in `Flush` routine are fates bounds and which are hlm bounds
+    - Maybe add information to history variable type
+- _Action_: Ryan and Adrianna to talk more about this
+
+### PR project board discussion
+
+- #724 is on hold until CTSM #1275 is integrated
+- Charlie to deconflict #750
+- Greg to review and sign off on #758
 
 # September 20, 2021
 
 ## Notes
 * plant hydraulics / frozen soils issues. set kmax_aroot_radial_out to near-zero when soils are frozen?
 * restart tests. what variables to include?  Probably we should just output all default variabes for more tests if its not too expensive.
-* format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers. 
+* format of SW meetings.  We need to start taking minutes/notes (hence this update), and make open to any interested FATES developers.
 * next PRs to deal with (https://github.com/NGEET/fates/projects/7):
     * https://github.com/NGEET/fates/pull/724
     * https://github.com/NGEET/fates/pull/765
@@ -30,7 +71,7 @@
 
 ## Call notes 2016-07-07
 
-Requirements for CESM2 incorporation:  
+Requirements for CESM2 incorporation:
 * No answer-changing changes to scientifically-supported configurations on CLM svn trunk after Sept. 1
 * No code changes at all after either beginning or middle of November.
 
@@ -53,9 +94,9 @@ Post-September 1 changes
 
 
 
-# # Call notes 06 Apr 2017 
+# # Call notes 06 Apr 2017
 
-## Critical Path(s) 
+## Critical Path(s)
 **Have weekly meeting at 11-12 on Fridays.  Charlie to send invite. **
 
 **For splitting FATES repo**
@@ -64,50 +105,50 @@ Post-September 1 changes
 * Have moratorium on new external pull requests before split.  : DONE
 * One/two more PR's necessary before split - cleaning up issues : in PR #211 (04/14)
 
-**Immediate CESM interface priorities (Ben)**  
-* Merge FATES interface back into CLM svn repository  
-* Ben to initiate code review of CLM branch (svn) with CLM-CMT  
-* Test within CLM etc.  
-* Make FATES external for CLM.  
-* Maybe iterate any required changes back into FATES repo.   
+**Immediate CESM interface priorities (Ben)**
+* Merge FATES interface back into CLM svn repository
+* Ben to initiate code review of CLM branch (svn) with CLM-CMT
+* Test within CLM etc.
+* Make FATES external for CLM.
+* Maybe iterate any required changes back into FATES repo.
 * Add FATES test for aux-CLM. (to make sure CLM doesn't break the interface)
 * Replace use_ed with use_fates
 
 **Other priorities for FATES**
 * Parameter management code (cdl/netcdf conversions)
-* Other outstanding FATES issues! 
+* Other outstanding FATES issues!
 * integer & character reads on parameter interface
 
 **Other pre-release priorities for CESM (Rosie/Ben)**
 * Release date for CESM - non Breckenridge and/or 3 months after science freeze (tbc)
 * Make CLM5-FATES compset in CLM5. (Ben)
-* Test CLM5-FATES compset in CLM5. (rosie) 04/14 waiting for a sensibly integrated branch 
-* Change testing to have a CLM5-FATES test. (Ben) 
+* Test CLM5-FATES compset in CLM5. (rosie) 04/14 waiting for a sensibly integrated branch
+* Change testing to have a CLM5-FATES test. (Ben)
 
 **Priorities for ACME (Ryan)**
 * Pull out code from ACME
-* Link to Gautam interface. 
+* Link to Gautam interface.
 
 **Other**
 * Have weekly meetings at 11MT : 866-740-1260 , 4866724
-* Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion). 
+* Charlie to call in to CLM-CMT meeting (Ben to inform Charlie when there is relevant discussion).
 
 
-# # Call notes 14 Apr 2017 
+# # Call notes 14 Apr 2017
 
 * CESM code freeze: May 17th hard code freeze.   May 1st 'soft' testing deadline.
 * merge conflicts with PHS balance checking: new routines for computerwatermass. Plan for making these changes...
-* ED tests on Cheyenne; going to ignore until the repo split happens. 
+* ED tests on Cheyenne; going to ignore until the repo split happens.
 * progress on critical path since last week.  (see above)
 * Ryan has been working on ACME interface. A mystery person has been 'improving' it.
 * Link to step-by-step for splitting: https://docs.google.com/document/d/1RqbeyyJbyTwR9QO-CrSU0wUKl_fcOqmUii7rTGT5kx8/edit
 * Moved next weeks meeting to thursday 20th 11MDT
 
-# # Call agenda 20 Apr 2017 
+# # Call agenda 20 Apr 2017
 
 * Updates on critical path to splitting repo: ~~(1) PR #211~~ (2) anything else?
-* bugzilla [2445](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2445) - How to deal with the new surface dataset situation in CLM which gives a separate land unit for crops, including generic crop, and always has generic crops... Probable fix is to make the crop_on_own_landunit flag (I forget its name) negative with ED, and change the logic of the negative case to entrain crop area into the nat veg soil in FATES for now.  This will continue to make all the ED test fail (and thus we won't catch any other issues) in CLM until we find a fix. 
-* bugzilla [2442](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2442) - Recap on Cheyenne numCohorts issue. (to be looked at next week?) 
+* bugzilla [2445](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2445) - How to deal with the new surface dataset situation in CLM which gives a separate land unit for crops, including generic crop, and always has generic crops... Probable fix is to make the crop_on_own_landunit flag (I forget its name) negative with ED, and change the logic of the negative case to entrain crop area into the nat veg soil in FATES for now.  This will continue to make all the ED test fail (and thus we won't catch any other issues) in CLM until we find a fix.
+* bugzilla [2442](http://bugs.cgd.ucar.edu/show_bug.cgi?id=2442) - Recap on Cheyenne numCohorts issue. (to be looked at next week?)
 * what we actually discussed:
   * all PRs done. proceeding with repo split
   * bug 2442. still need to figure out if its a pio issue or what
