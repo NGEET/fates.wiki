@@ -5,6 +5,7 @@
 - [x] discuss https://github.com/NGEET/fates/issues/770
 - [x] discuss changing list of `active` history output to include only non-multiplexed variables
 - [x] review plans that resulted from team meetings on hydraulics pull requests, including #746,#766
+- [x] Discuss refactor to the history
 - [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 ## Notes
 ### Tropical frost mortality question from Marcos
