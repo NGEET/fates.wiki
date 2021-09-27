@@ -6,6 +6,7 @@
 - [ ] discuss changing list of `active` history output to include only non-multiplexed variables
 - [ ] review plans that resulted from team meetings on hydraulics pull requests, including #746,#766
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Discuss refactor to the history
 
 ## Notes
 
