@@ -14,8 +14,7 @@ For more information on how to set and use these modes, click on the links in th
 | use_fates_planthydro | true/false        | .false.      | Turns on/off the plant hydrodynamics module |
 | use_fates_ed_st3     | true/false        | .false.      | Turns on/off Static Stand Structure mode |
 | use_fates_ed_prescribed_phys | true/false | .false.     | Turns on/off Prescribed Physiology mode |
-| use_fates_inventory_init | true/false  | .false.        | [Turns on/off initialization from plant inventory 
-data](https://github.com/NGEET/fates/wiki/Model-Initialization-Modes) |
+| use_fates_inventory_init | true/false  | .false.        | [Turns on/off initialization from plant inventory data](https://github.com/NGEET/fates/wiki/Model-Initialization-Modes) |
 | fates_parteh_mode | integer | 1 | [Specifies which plant allocation model to use](https://github.com/NGEET/fates/wiki/PARTEH-Modes) |
 | fates_inventory_ctrl_filename | String (filepath) | blank | When inventory initialization true, points to control file |
 | use_fates_cohort_age_tracking | true/false | .false.     | Turns on/off Cohort age tracking mode |
