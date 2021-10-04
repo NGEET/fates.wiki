@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] quick report back on Western Sydney University updates
 - [ ] updates on [#738](https://github.com/NGEET/fates/pull/738)
 - [ ] discussion/updates of history file refactoring?
 - [ ] SP mode issue discussion: [#785](https://github.com/NGEET/fates/issues/785) and [#782](https://github.com/NGEET/fates/issues/782)
