@@ -4,6 +4,7 @@
 
 - [ ] updates on #738
 - [ ] discussion/updates of history file refactoring?
+- [ ] SP mode issue discussion: #785 and #782
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] audit our issues list https://github.com/NGEET/fates/issues
 
