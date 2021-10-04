@@ -20,7 +20,7 @@ For more information on how to set and use these modes, click on the links in th
 | use_fates_cohort_age_tracking | true/false | .false.     | Turns on/off Cohort age tracking mode |
 | use_fates_fixed_biogeog | true/false | .false. | Turns on/off fixed biogeography mode |
 | use_fates_nocomp | true/false | .false. | Turns on/off no-competition mode |
-| use_fates_sp | true/false | .false. | Turns on/off satellite phenology mode |
+| use_fates_sp | true/false | .false. | [Turns on/off satellite phenology mode](https://github.com/NGEET/fates/wiki/SP-(satellite-phenology)-mode) |
 
 
 
