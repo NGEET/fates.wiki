@@ -1,15 +1,66 @@
+# October 11, 2021
+
+## Agenda
+
 # October 4, 2021
 
 ## Agenda
 
-- [ ] quick report back on Western Sydney University updates
-- [ ] updates on [#738](https://github.com/NGEET/fates/pull/738)
-- [ ] discussion/updates of history file refactoring?
-- [ ] SP mode issue discussion: [#785](https://github.com/NGEET/fates/issues/785) and [#782](https://github.com/NGEET/fates/issues/782)
-- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] audit our issues list https://github.com/NGEET/fates/issues
+- [x] quick report back on Western Sydney University updates
+- [x] updates on [#738](https://github.com/NGEET/fates/pull/738)
+- [x] discussion/updates of history file refactoring?
+- [x] SP mode issue discussion: [#785](https://github.com/NGEET/fates/issues/785) and [#782](https://github.com/NGEET/fates/issues/782)
+- [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [-] audit our issues list https://github.com/NGEET/fates/issues
 
 ## Notes
+
+### Western Sydney Univ updates (DGVM for Australia)
+
+- Greg had quick update on status on WSU postdoc e3sm-fates progress per Assaf.  They are going to run through the tutorial this week.  Questions/issue likely forthcoming in the near future.  No paired programming/walkthough conducted yet.
+
+### Discussion of #738
+
+- Intent is to get b4b results; Ryan reverted `crown_depth` PR update and generated issue [#789](https://github.com/NGEET/fates/issues/789) to achieve this.
+- Question of why `master` is using `crown_depth = min(1.0,height)`; consensus appears to be that this is incorrect.
+- Adrianna suggested using biomass and allometry dataset which has crown depth that we could use to benchmark against
+- Short term plan: switch to using `crown_depth_frac` version of equation.
+  - Marcos offered to provide references to papers on possible parameter settings for this variable
+    - https://esajournals.onlinelibrary.wiley.com/doi/abs/10.1890/0012-9658(2006)87[1289:AOMTST]2.0.CO;2
+
+### History file refactoring
+
+- Discussion of `C13disc_SCPF` using `per mil` as unit
+  - CMIP is the only protocol that uses carbon isotopes which predicated the use of `per mil`
+- _Action_: Adrianna to leave as is an make an issue
+- Testing to be started end of week
+
+### SP mode issues
+
+- 785: grass phenology changes within sp mode
+  - This suggests that something is wrong specifically with grass phenology.  Xiulin continuing to investigate
+  - Ryan suggests we should change the title away from sp mode
+- 782: single pft check
+  - The check is working as intended, but it does raise a question with regards to how users want to run with a subset of the hlm pfts
+    - Consensus appears to be to leave the check as is, but to provide a more detail warning message about the intent of the failure
+    - Ultimately this should be discussed in detail in the technote
+
+### PR project board discussion
+
+- CTSM PR #1275 update
+- #735 is good to go, Ryan to integrate
+- Run testing for #758 and #764
+- Running means (#724) after CTSM #1275
+- Moved #750 to under review due to Charlie's PR to Rosie's branch
+
+### Issue audit
+
+- No audit; ran out of time
+- Jackie highlighted #236 and #772 (Radiation balance check verbose output)
+  - Charlie noted #191 as well
+  - Ryan suggesting that we simply encapsulate all warnings with internal `debug` flag
+  - _Action_ Ryan to create a PR for this
+
 
 # September 27, 2021
 
