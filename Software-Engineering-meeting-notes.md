@@ -2,6 +2,10 @@
 
 ## Agenda
 
+- [] updates on #738
+- [] discussion/updates of history file refactoring
+- [] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+
 ## Notes
 
 # September 27, 2021
