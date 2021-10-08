@@ -1,7 +1,8 @@
 # October 11, 2021
 
 ## Agenda
-- [] what's going on with indenting and whitespace?
+- [ ] what's going on with indenting and whitespace?
+- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 # October 4, 2021
 
