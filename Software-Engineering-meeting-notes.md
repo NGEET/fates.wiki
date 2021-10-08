@@ -1,6 +1,7 @@
 # October 11, 2021
 
 ## Agenda
+- [] what's going on with indenting and whitespace?
 
 # October 4, 2021
 
