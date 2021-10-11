@@ -1,12 +1,64 @@
 # October 11, 2021
 
 ## Agenda
-- [ ] what's going on with indenting and whitespace?
-- [ ] check-in on history refactor
-- [ ] check-in on [#738](https://github.com/NGEET/fates/pull/738) (rooting depth PR)
-- [ ] check-in on [#768](https://github.com/NGEET/fates/pull/768) (nutrient controls on photosynth)
-- [ ] check-in on CTSM [#1275](https://github.com/ESCOMP/CTSM/pull/1275) testing updates and cleanup
-- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] what's going on with indenting and whitespace?
+- [x] check-in on history refactor
+- [x] check-in on [#738](https://github.com/NGEET/fates/pull/738) (rooting depth PR)
+- [x] check-in on [#768](https://github.com/NGEET/fates/pull/768) (nutrient controls on photosynth)
+- [x] check-in on CTSM [#1275](https://github.com/ESCOMP/CTSM/pull/1275) testing updates and cleanup
+- [x] walk-on topics
+- [-] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+
+## Notes
+
+### Indenting and whitespace
+
+Whitespace standardization methodology discussion
+- Do either of the host land models have styleguide?
+  - Adrianna noted that Bill suggests a particular Fortran documentations
+- Current fates styleguide: https://github.com/NGEET/fates/wiki/Coding-Practices-and-Style-Guide
+  - Suggestion to provide examples of IDEs/editors example of how to enable automated compliance
+- _Action_: Create issue for discussion
+
+### History refactor PR check-in
+
+- Testing forthcoming
+- `flushval` discussion
+  - For the time being we are going to stop spawning and destroying sites (ignore) in case where unnecessary
+  - In the future we may need to revisit this for land use/land cover change or similar use cases where we would be spawning/destroying fates sites
+- Discussion of `hio_leaf_md_canopy_si_scls` calculation and updating the long name
+
+### Nutrients controls PR check-in
+
+- Reviews are ongoing with some recent feedback.
+- Qing investigating a different approach to calculate vcmax from leaf carbon without using scaling.
+
+### CTSM 1275 and FATES 738 pull coordination
+
+- [#738](https://github.com/NGEET/fates/pull/738): Ryan wants Rosie to sign off on this before integrating.  Tests look good.
+  - Rosie reviewing changes now
+- [#1275](https://github.com/ESCOMP/CTSM/pull/1275): Held up due to two different test failures
+  - Failure downloading data for `aux_clm` NEON-specific site test.
+    - Create issue and move on is recommendation
+  - `ERP_D_P32X2` fates test failing to RUN due to weird issue
+    - Create issue and move on is recommendation
+
+### Walk-on topics
+
+- Greg: Success with building sp mode enabled cases for e3sm.  Dealing with run failure issue for parameter file.  Assuming this is user error.
+- Adrianna: Should we increase the [character name length](https://github.com/adrifoster/fates/blob/88df2c46c253134c13399ae4b16d484d9f6fb940/main/FatesHistoryVariableType.F90#L28) for fates history variables?
+  - Ryan: We probably need to review this with hlm folks
+- Rosie: Having issue with python settings in Cheyenne.
+  - Charlie noted that this may help solve the issue
+    ```
+    module load ncarenv
+    ncar_pylib
+    ```
+- Rosie: Working on [single pft sp mode issue](https://github.com/NGEET/fates/issues/782)
+
+### PR project board discussion
+
+Skipped since we basically covered the most pressing PRs.
 
 # October 4, 2021
 
