@@ -5,6 +5,7 @@
 - [ ] check-in on history refactor
 - [ ] check-in on [#738](https://github.com/NGEET/fates/pull/738) (rooting depth PR)
 - [ ] check-in on [#768](https://github.com/NGEET/fates/pull/768) (nutrient controls on photosynth)
+- [ ] check-in on CTSM [#1275](https://github.com/ESCOMP/CTSM/pull/1275) testing updates and cleanup
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 # October 4, 2021
