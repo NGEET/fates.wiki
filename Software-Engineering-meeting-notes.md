@@ -7,7 +7,7 @@
 - [x] check-in on [#768](https://github.com/NGEET/fates/pull/768) (nutrient controls on photosynth)
 - [x] check-in on CTSM [#1275](https://github.com/ESCOMP/CTSM/pull/1275) testing updates and cleanup
 - [x] walk-on topics
-- [-] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7 - SKIPPED
 
 ## Notes
 
@@ -24,7 +24,7 @@ Whitespace standardization methodology discussion
 
 - Testing forthcoming
 - `flushval` discussion
-  - For the time being we are going to stop spawning and destroying sites (ignore) in case where unnecessary
+  - For the time being we are going to stop spawning and destroying sites (ignore) in cases where unnecessary
   - In the future we may need to revisit this for land use/land cover change or similar use cases where we would be spawning/destroying fates sites
 - Discussion of `hio_leaf_md_canopy_si_scls` calculation and updating the long name
 
