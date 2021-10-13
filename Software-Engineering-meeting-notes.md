@@ -1,3 +1,8 @@
+# October 18, 2021
+
+## Agenda
+- [ ] E3SM-FATES regression test list status and future update discussion
+
 # October 11, 2021
 
 ## Agenda
