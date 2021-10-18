@@ -1,7 +1,10 @@
 # October 18, 2021
 
 ## Agenda
+- [ ] Thank Greg for taking awesome notes
 - [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
+- [ ] Discuss #792 and report discussion with CTSM software meeting last week
+- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 # October 11, 2021
 
