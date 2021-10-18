@@ -4,6 +4,7 @@
 - [ ] Thank Greg for taking awesome notes
 - [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
 - [ ] Discuss [#792](https://github.com/NGEET/fates/pull/792) and report discussion with CTSM software meeting last week 
+- [ ] Discuss Issue [#794](https://github.com/NGEET/fates/issues/794) that came from PR792
 - [ ] What is integration plan for [#750](https://github.com/NGEET/fates/pull/750)?
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
