@@ -1,11 +1,46 @@
 # October 18, 2021
 
 ## Agenda
-- [ ] Thank Greg for taking awesome notes
+- [x] Thank Greg for taking awesome notes
+- [x] History refactor updates
 - [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
-- [ ] Discuss [#792](https://github.com/NGEET/fates/pull/792) and report discussion with CTSM software meeting last week 
-- [ ] What is integration plan for [#750](https://github.com/NGEET/fates/pull/750)?
-- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Discuss [#792](https://github.com/NGEET/fates/pull/792) and report discussion with CTSM software meeting last week
+- [x] What is integration plan for [#750](https://github.com/NGEET/fates/pull/750)?
+- [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+
+## Notes
+
+### History refactor updates
+- Adrianna presenting the notebook that she has created to run a comparison check on the variables
+- Discussion of consistent `max_diff` error
+  - Current hypothesis is that this is a double versus single precision issue
+- Still need to check a few other categories of variable
+- Requested double check on csv comparison table logic
+  - Current plan is to provide the csv file to public so that users can update their scripts
+
+### Regression testing for E3SM
+- Tabled until we can discuss with E3SM rep
+
+### Logging discussion
+- There was a good discussion during the ctsm software meeting last week about the distinction between warnings
+- Ryan has started developiong a new warning reporting function `FatesWarn`
+  - Prints warning message passed to the function and counts the number of times warnings have been issued
+  - Also can input and index to bin the warnings to a particular group each of which keeps separate counters
+- Aside: Is e3sm seeing solar radiation balance logging?
+
+### Integration plan for stem area index (PR 750)
+- _Action_: Charlie will add comparison check results from using sp mode with and without these fixes
+- _Action_: Rosie to test that the code gives the exact same results as before when I revert the leaf fraction to 1.0
+
+### PR project board discussion
+- PR 724: Greg reviewed ctsm-side and doesn't think we need more review on that side.  Will test this week and coordinate with Erik for integration timing.
+- Ryan created a one-line `IBMfix` for e3sm due to specific issue.  This is on API 16, so we'll need to bring this over to the next api update.
+- Prioritization of "Under Review"
+  - 752 should not be answer changing.  Parameters that govern this PR have already been integrated in a preview tag.  Agreed to move to testing.
+   - _Action_: Greg to test
+
+ ### Walk on issues
+ - Quick overview of issue 794 (solar radiation error handling) to spur future discussion on github
 
 # October 11, 2021
 
