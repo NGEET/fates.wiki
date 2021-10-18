@@ -7,7 +7,7 @@
 - [x] Discuss [#792](https://github.com/NGEET/fates/pull/792) and report discussion with CTSM software meeting last week
 - [x] What is integration plan for [#750](https://github.com/NGEET/fates/pull/750)?
 - [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-
+- [x] Discuss Solar Radiation error Handling Issue [#794](https://github.com/NGEET/fates/issues/794) that came from PR792
 ## Notes
 
 ### History refactor updates
@@ -39,8 +39,8 @@
   - 752 should not be answer changing.  Parameters that govern this PR have already been integrated in a preview tag.  Agreed to move to testing.
    - _Action_: Greg to test
 
- ### Walk on issues
- - Quick overview of issue 794 (solar radiation error handling) to spur future discussion on github
+ ### Discussion solar radiation error handling issue
+ - Quick overview of issue 794 (solar radiation error handling) to spur future discussion on github as we were close to time.
 
 # October 11, 2021
 
