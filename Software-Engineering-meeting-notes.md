@@ -1,6 +1,7 @@
 # October 25, 2021
 
 - [ ] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
+- [ ] ELM-FATES SP mode status update
 - [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
