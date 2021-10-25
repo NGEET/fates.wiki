@@ -1,7 +1,8 @@
 # October 25, 2021
 
+- [ ] ELM-FATES SP mode status update (Greg)
 - [ ] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
-- [ ] ELM-FATES SP mode status update
+- [ ] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
 - [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
 - [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
