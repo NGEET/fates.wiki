@@ -40,8 +40,7 @@
 
 ### Regression test discussion
 
-- Do a review of the regression test list for elm-fates
-  - Add a subset of the fates list that is already covered by
+- Jennifer and Ryan agreed to put together a list of possible tests, and check in with the E3SM team to find out how much testing is reasonable to add to their land developer suite
 - Ryan suggested adding topographic tests that was added recently
 
 ### PR project board review
