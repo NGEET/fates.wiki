@@ -1,16 +1,5 @@
 # October 25, 2021
 
-## Agenda
-
-- [ ] Your agenda item here
-
-## Notes
-### PR project board review
-
-
-***
-# October 25, 2021
-
 - [x] ELM-FATES SP mode status update (Greg)
 - [x] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
 - [x] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
@@ -386,3 +375,18 @@ Post-September 1 changes
     * clean up, use_ed to use_fates
     * add fates/CLM5 compset.  Charlie will discuss what switches ought to be enabled on that compset. then we can test and go from there.
     * Ryan to add a change thread test.
+
+***
+
+# Month dd, yyyy
+
+## Agenda
+
+- [ ] Your agenda item here
+
+## Notes
+
+### PR project board review
+
+
+***
