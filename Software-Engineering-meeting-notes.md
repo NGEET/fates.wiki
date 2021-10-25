@@ -1,11 +1,59 @@
 # October 25, 2021
 
-- [ ] ELM-FATES SP mode status update (Greg)
-- [ ] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
-- [ ] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
-- [ ] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
-- [ ] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+## Agenda
 
+- [ ] Your agenda item here
+
+## Notes
+### PR project board review
+
+
+***
+# October 25, 2021
+
+- [x] ELM-FATES SP mode status update (Greg)
+- [x] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
+- [x] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
+- [x] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
+- [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+-
+
+
+## Notes
+
+### ELM-FATES sp mode update
+- Greg reported that elm-fates versus clm-fates comparison forthcoming.
+- Ryan asked about success of exact restart `ERS` tests with elm-fate spmode.
+  - Greg has not done this yet, but is a good idea to check.  Also relevant to E3SM-FATES regression test list.
+
+### Running means check-in (PR 724)
+
+- Ryan reported differences between main branch and new running means on an f10 grid: https://github.com/NGEET/fates/pull/724#issuecomment-950361105
+  - This was run with fire on
+- Charlie asked to have burned area checked as well
+- Jackie noted that ultimately we should fix the temperature used for fire to be highest and not average, but this update is consistent.
+
+### Radiation error check-in
+- Detailed discussion largely deferred for later review with PR author
+- Charlie noted that it looks something that was committed to the repo last week is introducing the issue.
+- It was noted on the call and [on github](https://github.com/NGEET/fates/issues/794#issuecomment-951245998) that radiation code could benefit from overall refactor
+  - Plan is to first address the issue at hand in this PR without refactoring
+
+### Regression test discussion
+
+- Do a review of the regression test list for elm-fates
+  - Add a subset of the fates list that is already covered by
+- Ryan suggested adding topographic tests that was added recently
+
+### PR project board review
+
+- VAI bin widths (#752) has no new update since last week.
+- Leaf water potential (#736) is currently being updated by Ryan in prep for final testing
+- hlm_pft_map pr (#798) should be bfb
+- #768 dev on hold for the next two weeks per Jennifer
+
+### History refactor check-in
+- Discussion of testing results wrt hydro.  Ryan and Adrianna agreed that a retest should be done.
 
 ***
 
@@ -52,6 +100,8 @@
 
  ### Discussion solar radiation error handling issue
  - Quick overview of issue 794 (solar radiation error handling) to spur future discussion on github as we were close to time.
+
+***
 
 # October 11, 2021
 
@@ -115,6 +165,8 @@ Whitespace standardization methodology discussion
 
 Skipped since we basically covered the most pressing PRs.
 
+***
+
 # October 4, 2021
 
 ## Agenda
@@ -174,7 +226,7 @@ Skipped since we basically covered the most pressing PRs.
   - Ryan suggesting that we simply encapsulate all warnings with internal `debug` flag
   - _Action_ Ryan to create a PR for this
 
-
+***
 # September 27, 2021
 
 ## Agenda
@@ -228,6 +280,7 @@ Skipped since we basically covered the most pressing PRs.
 - Charlie to deconflict #750
 - Greg to review and sign off on #758
 
+***
 # September 20, 2021
 
 ## Notes
@@ -244,7 +297,7 @@ Skipped since we basically covered the most pressing PRs.
     * https://github.com/NGEET/fates/pull/735 -- needs scientific testing and comparison of observations on roughness
     * Hydraulics PRs. Need more testing and review by others. Also remove overlap between some of them as well as changes to caps, multipliers, etc.
 
-
+***
 # Very Old Notes
 
 ## Call notes 2016-07-07
