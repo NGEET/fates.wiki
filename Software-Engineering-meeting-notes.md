@@ -1,7 +1,8 @@
 # November 08, 2021
 
 ## Agenda
-- [ ] Productivity note: checking out [ReviewNB](https://www.reviewnb.com/) (Greg)
+- [ ] Productivity note: version control visualization with [ReviewNB](https://www.reviewnb.com/) (Greg)
+
 ### ReviewNB discussion
 - Greg noticed this in the context of the ctsm-python-gallery PR notification: https://github.com/NCAR/ctsm_python_gallery/pull/37
 
