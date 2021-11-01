@@ -1,16 +1,50 @@
+# November 08, 2021
+
+## Agenda
+- [ ] Productivity note: checking out [ReviewNB](https://www.reviewnb.com/) (Greg)
+### ReviewNB discussion
+- Greg noticed this in the context of the ctsm-python-gallery PR notification: https://github.com/NCAR/ctsm_python_gallery/pull/37
+
+***
+
 # November 01, 2021
 
 ## Agenda
 
-- [ ] History refactor issue: [`hio_mortality_si_pft` returning large number during first time step](https://github.com/NGEET/fates/blob/b622257926506e52096d67de1f4d93a26ae2e555/main/FatesHistoryInterfaceMod.F90#L3002-L3012)
-- [ ] Discussion of elm-fates sp mode comparison to clm-fates sp mode.  [Greg's notebook with comparison of results](https://github.com/glemieux/fates-jupyter/blob/main/spmode/elm-fates/spmode-elm.ipynb).
-- [ ] Productivity note: checking out [ReviewNB](https://www.reviewnb.com/) (Greg)
-- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] History refactor issue: [`hio_mortality_si_pft` returning large number during first time step](https://github.com/NGEET/fates/blob/b622257926506e52096d67de1f4d93a26ae2e555/main/FatesHistoryInterfaceMod.F90#L3002-L3012)
+- [x] Discussion of elm-fates sp mode comparison to clm-fates sp mode.  [Greg's notebook with comparison of results](https://github.com/glemieux/fates-jupyter/blob/main/spmode/elm-fates/spmode-elm.ipynb)
+- [x] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
+- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 ## Notes
 
-### PR project board review
+### Discussion of `hio_mortality_si_pft` output 
+- Adrianna noticed that the `hio_mortality_si_pft` was returning a large variable output for the first time step
+- Removing the call to `update_history_dyn` results in a consistent value between the `hio_mortality_si_pft` output and the `m` value calculations
+  - Ryan noted that there are things that are updated and need to be calculated prior to the call in `init_coldstart`.
+  - `hio_mortality_si_pft` should be zero at the first time step, correct?  
+- Charlie: testing on a grid might be helpful in illuminating (Adrianna currently compiling with single point)
+- Adrianna to start up a ctsm-side branch to help assess possible ctsm-side issue to help resolve the issue
+- This might necessitate a larger refactor that is out of scope of the initial PR.  Some short term suggestions made.
 
+### ELM-FATES SP mode comparison to CLM-FATES SP mode discussion
+- There was general agreement that the fates sp mode seems to be qualitatively consistent between the two host land models
+  - That said, this assumes that the differences are largely due to areas where crops are predominant.
+    - Double checking the host land model runs, crops are indeed turned on for HLM-SP mode (these are off by default for fates sp mode)
+  - How to get a comparison by including crops or excluding crops in the runs?
+    - Rosie noted that Bill or Erik has suggested [modify the code here](https://github.com/ESCOMP/CTSM/blob/01d4cf03eeac00b7d8b99c92cdb41064aeaf1a77/src/utils/clmfates_interfaceMod.F90#L539) to account for the crop landunit.  [This issue](https://github.com/NGEET/fates/issues/760).
+    - Ryan suggested checking to see if a crop-specific LAI exists that could be accounted for in post-processing
+    - Charlie suggested we could possible correlate with albedo variables
+
+### Radiation error check-in (https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
+- Charlie noted that the radiation error was not failing out with the most recent commits
+  - Greg noted that the radiation is blowing up and crashing the run
+  - Charlie will do the experiment to compare to his output previous to Rosie's commits
+
+### PR project board review
+- Ryan making progress on Junyan's PRs
+- Ryan running means still doing some review
+- Try and get #752 integrated this week
 
 ***
 
@@ -18,7 +52,7 @@
 
 - [x] ELM-FATES SP mode status update (Greg)
 - [x] Check-in on Running Means: https://github.com/NGEET/fates/pull/724
-- [x] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
+- [ ] Check-in on [radiation_error issue in PR 750](https://github.com/NGEET/fates/pull/750#issuecomment-950013937)
 - [x] E3SM-FATES regression test list status and future update discussion (in the context of recent [CTSM #1275](https://github.com/ESCOMP/CTSM/pull/1275))
 - [x] weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
