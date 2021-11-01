@@ -1,3 +1,16 @@
+# November 01, 2021
+
+## Agenda
+
+- [ ] Discussion of elm-fates sp mode comparison to clm-fates sp mode.  [Greg's notebook with comparison of results](https://github.com/glemieux/fates-jupyter/blob/main/spmode/elm-fates/spmode-elm.ipynb).
+
+## Notes
+
+### PR project board review
+
+
+***
+
 # October 25, 2021
 
 - [x] ELM-FATES SP mode status update (Greg)
