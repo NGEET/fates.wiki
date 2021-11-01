@@ -4,6 +4,7 @@
 
 - [ ] History refactor issue: [`hio_mortality_si_pft` returning large number during first time step](https://github.com/NGEET/fates/blob/b622257926506e52096d67de1f4d93a26ae2e555/main/FatesHistoryInterfaceMod.F90#L3002-L3012)
 - [ ] Discussion of elm-fates sp mode comparison to clm-fates sp mode.  [Greg's notebook with comparison of results](https://github.com/glemieux/fates-jupyter/blob/main/spmode/elm-fates/spmode-elm.ipynb).
+- [ ] Productivity note: checking out [ReviewNB](https://www.reviewnb.com/) (Greg)
 
 ## Notes
 
