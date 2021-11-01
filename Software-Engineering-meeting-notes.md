@@ -34,7 +34,8 @@
     - Double checking the host land model runs, crops are turned _off_ for HLM-SP mode (`use_crop = .false.`)
       - Note: `create_crop_landunit = .true.` for HLM-SP mode
   - How to get a comparison by including crops or excluding crops in the runs?
-    - Rosie noted that Bill or Erik has suggested [modify the code here](https://github.com/ESCOMP/CTSM/blob/01d4cf03eeac00b7d8b99c92cdb41064aeaf1a77/src/utils/clmfates_interfaceMod.F90#L539) to account for the crop landunit.  [This issue](https://github.com/NGEET/fates/issues/760).
+    - Rosie modified the dataset: she will get Charlie the dataset mod script
+    - See discussion of how to reconcile crops and fates-sp mode in [issue #760](https://github.com/NGEET/fates/issues/760)
     - Ryan suggested checking to see if a crop-specific LAI exists that could be accounted for in post-processing
     - Charlie suggested we could possible correlate with albedo variables
 
