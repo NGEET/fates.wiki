@@ -4,6 +4,7 @@
 - [ ] Productivity note: version control visualization with [ReviewNB](https://www.reviewnb.com/) (Greg)
 - [ ] Final steps for https://github.com/NGEET/fates/pull/750?
 - [ ] Radiation errors uncovered in https://github.com/NGEET/fates/pull/750
+- [ ] Galaxy!
 - [ ] Brief summary of and action plan for new PRs
    - [ ] https://github.com/NGEET/fates/pull/800
    - [ ] https://github.com/NGEET/fates/pull/801
