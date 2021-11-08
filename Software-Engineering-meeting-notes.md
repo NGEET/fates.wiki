@@ -5,6 +5,8 @@
 - [ ] Final steps for https://github.com/NGEET/fates/pull/750?
 - [ ] Radiation errors uncovered in https://github.com/NGEET/fates/pull/750
 - [ ] Brief summary of and action plan for new PRs
+   - [ ] https://github.com/NGEET/fates/pull/800
+   - [ ] https://github.com/NGEET/fates/pull/801
    - [ ] https://github.com/NGEET/fates/pull/802
    - [ ] https://github.com/NGEET/fates/pull/804
    - [ ] https://github.com/NGEET/fates/pull/805
