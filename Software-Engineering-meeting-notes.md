@@ -2,6 +2,12 @@
 
 ## Agenda
 - [ ] Productivity note: version control visualization with [ReviewNB](https://www.reviewnb.com/) (Greg)
+- [ ] Final steps for https://github.com/NGEET/fates/pull/750?
+- [ ] Radiation errors uncovered in https://github.com/NGEET/fates/pull/750
+- [ ] Brief summary of and action plan for new PRs
+   - [ ] https://github.com/NGEET/fates/pull/802
+   - [ ] https://github.com/NGEET/fates/pull/804
+   - [ ] https://github.com/NGEET/fates/pull/805
 
 ### ReviewNB discussion
 - Greg noticed this in the context of the ctsm-python-gallery PR notification: https://github.com/NCAR/ctsm_python_gallery/pull/37
