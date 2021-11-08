@@ -1,20 +1,51 @@
 # November 08, 2021
 
 ## Agenda
-- [ ] Productivity note: version control visualization with [ReviewNB](https://www.reviewnb.com/) (Greg)
-- [ ] Final steps for https://github.com/NGEET/fates/pull/750?
-- [ ] Radiation errors uncovered in https://github.com/NGEET/fates/pull/750
+- [x] Productivity note: version control visualization with [ReviewNB](https://www.reviewnb.com/) (Greg)
+- [x] Final steps for https://github.com/NGEET/fates/pull/750?
+- [x] Radiation errors uncovered in https://github.com/NGEET/fates/pull/750
 - [ ] Brief summary of and action plan for new PRs
    - [ ] https://github.com/NGEET/fates/pull/800
    - [ ] https://github.com/NGEET/fates/pull/801
-   - [ ] https://github.com/NGEET/fates/pull/802
+   - [x] https://github.com/NGEET/fates/pull/802
    - [ ] https://github.com/NGEET/fates/pull/804
-   - [ ] https://github.com/NGEET/fates/pull/805
+   - [x] https://github.com/NGEET/fates/pull/805
+- [x] Walk-on topic: Galaxy clm-fates
 
 ## Notes
 
 ### ReviewNB discussion
+- Diffs and commenting for Juypter notebooks: https://www.reviewnb.com/
 - Greg noticed this in the context of the ctsm-python-gallery PR notification: https://github.com/NCAR/ctsm_python_gallery/pull/37
+
+### Stem area index PR final steps
+- This is good to go; fates-side testing ran with diffs as expected.  
+  - There is a ctsm-side associate PR.  Greg made Erik away and put it on the 'next tag' ctsm board
+  - Greg is waiting on dev062 to integrate before final testing using `aux_clm`
+  
+### Radiation errors uncovered discussion
+- Inhibited second canopy layer test case from Charlie was presented
+  - Abrupt transition seen in rad_error seen here: https://github.com/NGEET/fates/pull/750#issuecomment-961332679
+  - Charlie doesn't think its the onset of n new cohorts or trimming given timing (doesn't occur at end of year)
+- Hypothesis is that lowest leaf layer is partial fraction of a layer.  There was discussion of potential modifications to test the hypothesis.
+- Jackie suggested migrating these results and future discussion to the [existing radiation balance error discussion](https://github.com/NGEET/fates/issues/794) for further discussion
+
+### New PR summaries
+- Deferred discussion of the new PRs that Marcos created as he was unable to attend the meeting
+- Discussion of [history variable refactor PR 802](https://github.com/NGEET/fates/pull/802) zeroing of values
+  - Current recommendation is to add the new `zero_site_hvars` wrapper call to clmfates_interfacemod
+  - Should we address direct variable zeroing in `update_history_dyn` with this PR?
+    - Consensus was to leave this for a future PR.  This idea is addressed in existing issue [#231](https://github.com/NGEET/fates/issues/231#issue-233288846)
+  - CTSM-related: should the companion variables on the ctsm-side align to the new fates units and when?
+  - _Action_: Greg to review companion [CTSM PR 1542](https://github.com/ESCOMP/CTSM/pull/1542).  Ryan to review 802.
+- Discussion of [no-comp logic fixes in PR 805](https://github.com/NGEET/fates/pull/805#discussion_r745083443 and potential future logic update (patch-level versus site level))
+
+### Galaxy clm-fates update
+- PSA posted on fates issues:https://github.com/NGEET/fates/issues/806
+  - _Action_: Greg to ask about future update/trainings in the issue
+  
+### Fun stuff
+- Ryan suggested chiptune (8-bit) background music for fates animations.  Adrianna discussed interests in developing more animations for fates data representation.
 
 ***
 
