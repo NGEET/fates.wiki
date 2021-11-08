@@ -11,6 +11,8 @@
    - [ ] https://github.com/NGEET/fates/pull/804
    - [ ] https://github.com/NGEET/fates/pull/805
 
+## Notes
+
 ### ReviewNB discussion
 - Greg noticed this in the context of the ctsm-python-gallery PR notification: https://github.com/NCAR/ctsm_python_gallery/pull/37
 
