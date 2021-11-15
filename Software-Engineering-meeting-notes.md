@@ -4,6 +4,7 @@
 
 - [ ] Demonstration of Google Colab Allometry Notebook (Ryan)
 - [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+  - [ ] Summary of new PRs in "To do"
 
 ***
 
