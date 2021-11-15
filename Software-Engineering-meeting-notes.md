@@ -1,10 +1,39 @@
+# November 22, 2021
+
+## Agenda
+
+- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+
 # November 15, 2021
 
 ## Agenda
 
-- [ ] Demonstration of Google Colab Allometry Notebook (Ryan)
-- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-  - [ ] Summary of new PRs in "To do"
+- [x] Demonstration of Google Colab Allometry Notebook (Ryan)
+- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+  - [x] Summary of new PRs in "To do"
+
+## Notes
+
+### Google Colab Allometry Notebook
+- Google colab is place to host jupyter notebooks: https://colab.research.google.com/
+- Ryan gave us a step-by-step overview of how he has setup a colab notebook to run functional unit tests for the allometry code
+- Goal: make this user-friendly to allow users to test out alternate parameterizations
+- Compiling on colab allows users to more easily compile fortran, instead of trying to run locally
+- Sharing on google colab seems to still be a work in progress
+
+## PR status board
+- PR 724: in progress, moved back to "Under Review"
+- PR 750/752: waiting on new ctsm dev tag
+- PR 805: needs regression testing
+- PR 802: still needs review, but prioritize for integration after 750/752
+- PR 800/804: bug fixes
+- PR 801: Move to WIP
+- Aside: https://github.com/NGEET/fates/issues/799 noted as location to put future post-api17 updates 
+
+### HLM PR updates
+- _Action_: Greg to draft up the elm-sp mode pull request
+- We also need to get an elm-side fix for PR 750
+- Adrianna noted that Bill is looking to have a meeting to discuss the fates api tagging process
 
 ***
 
