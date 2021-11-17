@@ -33,7 +33,7 @@
 - Aside: https://github.com/NGEET/fates/issues/799 noted as location to put future post-api17 updates 
 
 ### HLM PR updates
-- _Action_: Greg to draft up the elm-sp mode pull request
+- _Action_: Greg to draft up the elm-sp mode pull request - COMPLETE
 - We also need to get an elm-side fix for PR 750
 - Adrianna noted that Bill is looking to have a meeting to discuss the fates api tagging process
 
