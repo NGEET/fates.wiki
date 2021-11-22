@@ -44,8 +44,9 @@
   - Update the issue with the fact that its failing prior to getting to the COMPARE_base_rest now
     - Are the points where the model is failing in the same area or is the failure mode orthogonal to original issue?
 - ctsm nuopc update causing snags in single point builds
-  - Adrianna shared the clm meeting recording where this was telegraphed: https://drive.google.com/file/d/1NtkxyvuOH-dX1SAOU4p-DfMMMKWKuQEG/view
+  - Adrianna shared the clm meeting recording where this was telegraphed
   - Charlie suggested making an issue on fates repo to point to the ctsm relevant PR (Ryan to do this)
+    - DONE: https://github.com/NGEET/fates/issues/814  
   - We should also do some outreach to let people know about this on the fates-side, who might not participate in the clm meetings
 - Project board new column
   - Should we have columns for ctsm and e3sm PRs?
