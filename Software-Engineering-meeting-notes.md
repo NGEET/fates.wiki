@@ -2,6 +2,8 @@
 
 ## Agenda
 
+- [ ] ERS sp mode fix update: https://github.com/ESCOMP/CTSM/issues/1485
+- [ ] ELM-FATES Fractional snow coverage next steps for recent fixes: https://github.com/NGEET/fates/pull/750
 - [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 ***
