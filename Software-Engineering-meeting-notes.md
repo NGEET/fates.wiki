@@ -2,10 +2,50 @@
 
 ## Agenda
 
-- [ ] ERS sp mode fix update: https://github.com/ESCOMP/CTSM/issues/1485
-- [ ] P32x2 issue fix plan: https://github.com/ESCOMP/CTSM/issues/1518
-- [ ] ELM-FATES Fractional snow coverage next steps for recent fixes: https://github.com/NGEET/fates/pull/750
-- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] ERS sp mode fix update: https://github.com/ESCOMP/CTSM/issues/1485
+- [x] P32x2 issue fix plan: https://github.com/ESCOMP/CTSM/issues/1518
+- [x] ELM-FATES Fractional snow coverage next steps for recent fixes: https://github.com/NGEET/fates/pull/750
+- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Walk on issues
+
+## Notes
+
+### ERS sp mode fix update
+- Greg determined when the failure mode switched from COMPARE_base_rest to RUN
+- With Ryan's help, Greg has a test running to check the hypothesis that the changes to `update_hlm_dynamics` is causing the issue.
+  - Assuming this is successful, then move on to assessing original failure mode during the restart comparison
+
+### P32x2 fix plan
+- Greg to test out two hypotheses: 
+  1. Bill's suggestion to isolate code failure with appropriate OpenMP pragmas
+  2. Erik's suggestion to change test to utilize all 36 processors on cheyenne (32 is a suboptimal split and could be causing some issues)
+- Ryan noted that fates by design is typically thread safe
+
+### Fractional snow coverage
+- Jennifer isn't aware of any fractional snow in e3sm
+- When did this get introduced to ctsm?
+  - Charlie found that CLM5 paper (by Dave) seems to intro the concept to ctsm
+
+### Walk on issues
+- FATES-CTSM sp mode plus crops
+  - Rosie is starting to looking into how to handle crops during fates sp mode.
+    - Original method zeroing out crops in data doesn't seem to be working, so Rosie pivoted to trying to appropriately handling crops
+- Global PFT allometry parameterization status
+  - Discussion of allometry parameterization and with whom to coordinate on development
+    - Ryan has a google spreadsheet he's working up to organize the particular people and plans for a given PFT (he'll share this in the near future)
+  - Allometry updates are a high priority after SP mode fixes and fates-sp mode update to e3sm (per Charlie)
+- History refactor status update for the community
+  - Ryan will check in with Adrianna about writing up a fates community email to announce the change
+
+### PR status board
+- Final testing
+  - 752: Charlie to work on variable VAI bin widths now that history refactor is integrated
+- Review
+  - 800 and 804: Marcos ok'd us `git cherry-picking` the relevant commit in 804 to create a new PR
+    - Greg to take this.  Ryan thinks review has been pretty thorough so we can start testing as soon as new PR is ready.
+  - 792: Ryan wants to re-review and see if there are more variables that we should be assessing to report to the log.  Lower priority compared to others tho.  Move into To Do?
+- To Do:
+  - 768: Ryan and Jennifer prioritizing to work on this to bring it to review in the near future.
 
 ***
 
