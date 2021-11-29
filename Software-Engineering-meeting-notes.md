@@ -1,3 +1,13 @@
+# December 06, 2021
+
+## Agenda
+
+
+- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Walk on topics
+
+***
+
 # November 29, 2021
 
 ## Agenda
