@@ -2,7 +2,7 @@ The following table list the FATES API and the corresponding HLM tag associated 
 
 | FATES API      | CTSM Version | E3SM Version | Notes |
 | ----------- | ----------- | ----------- | ----------- |
-| API 19.0.0 | ctsm5.1.dev064, [PR 1542](https://github.com/ESCOMP/CTSM/pull/1542) |  |  |
+| [API 19.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.51.0_api.19.0.0) | [ctsm5.1.dev064](https://github.com/NGEET/fates/releases/tag/sci.1.51.0_api.19.0.0) |  |  |
 | [API 18.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.50.1_api.18.0.0) | [ctsm5.1.dev063](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev063) |  |  |
 | [API 17.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.47.0_api.17.0.0) | [ctsm5.1.dev056](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev056) | [PR 4669](https://github.com/E3SM-Project/E3SM/pull/4669) |  |
 | [API 16.1.0](https://github.com/NGEET/fates/releases/tag/sci.1.46.2_api.16.1.0) | [ctsm5.1.dev046](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev046) |  |  |
