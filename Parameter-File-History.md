@@ -1,11 +1,12 @@
 
-NGEET/fates now tracks the default fates parameter files in their CDL form via git!
+NGEET/fates tracks the default fates parameter files in their CDL form via git!
 
 These files can be found here:
 
 https://github.com/NGEET/fates/tree/master/parameter_files
 
 ---
+### Notes on the file
 
 A short history of the changes to parameter files before they were added to version control is as follows:
 
@@ -16,6 +17,7 @@ There are two ways to get the netcdf version of these files.
 * Download or copy/paste these files, and save with the cdl extension. Then run the ncgen command: ncgen -o `<file>.nc` `file.cdl`
 * Find the file in the NCAR SVN server and download (requires authentication): https://svn-ccsm-inputdata.cgd.ucar.edu/trunk/inputdata/lnd/clm2/paramdata/
 
+---
 
 ### Old versions of the fates parameter files
 (Stopped tracking post API 3)
