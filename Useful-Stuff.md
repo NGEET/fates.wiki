@@ -46,6 +46,8 @@ Some useful scripts are stored and added to the fates tools/ directory.
 [fates/tools/modify_fates_paramfile.py](https://github.com/NGEET/fates/blob/master/tools/modify_fates_paramfile.py) is a python script that allows a user to change the values of specific variables in the FATES parameter file, and optionally generate a new file, or overwrite the existing file.  See comments at the top of the script for usage.
 
 
+[fates/tools/BatchPatchParams.py](https://github.com/NGEET/fates/blob/master/tools/BatchPatchParams.py) works together with an xml file to apply a set of modifications to one parameter file thereby generating a new parameter file, treating the xml file as a patch.  The base (old) and new parameter files are specified in the patch (xml) files.  Examples of the xml patch files can be found in the directory [fates/parameter_files](https://github.com/NGEET/fates/tree/master/parameter_files).
+
 ***
 
 ## Scripts for setting up, compiling, and executing your runs
