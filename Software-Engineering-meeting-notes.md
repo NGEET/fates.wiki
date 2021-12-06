@@ -31,7 +31,7 @@
   - Should we adopt a fates_api branch for e3sm?
     - This might be more palatable if e3sm likes a milestone-based approach
     - This re-introduces the non-trivial task of having to rebase the api branch into master
-      - This might be 
+      - This might be preferred to e3sm given the standard practice of rebasing
 
 ### PR status board
 
