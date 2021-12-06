@@ -2,7 +2,10 @@
 
 ## Agenda
 
-
+- [ ] Plan towards FATES-ELM API 20
+1. API 18: Passing in fates%bc_in(s)%fcansno_pa(:) (Greg contacted ELM team)
+2. API 19: History overhaul (interface call order for zeroing and initializating)
+3. API 20: Running means (required splitting initialization sequence and passing model timestep early)
 - [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Walk on topics
 
