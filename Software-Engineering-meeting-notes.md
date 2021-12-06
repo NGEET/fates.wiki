@@ -2,13 +2,52 @@
 
 ## Agenda
 
-- [ ] Plan towards FATES-ELM API 20
-1. API 18: Passing in fates%bc_in(s)%fcansno_pa(:) (Greg contacted ELM team)
-2. API 19: History overhaul (interface call order for zeroing and initializating)
-3. API 20: Running means (required splitting initialization sequence and passing model timestep early)
-- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Walk on topics
+- [x] Plan towards FATES-ELM API 20
+  1. API 18: Passing in fates%bc_in(s)%fcansno_pa(:) (Greg contacted ELM team)
+  2. API 19: History overhaul (interface call order for zeroing and initializating)
+  3. API 20: Running means (required splitting initialization sequence and passing model timestep early)
+- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Walk on topics
 
+## Notes
+
+### Plan towards FATES-ELM API 20
+
+- API 17 PR under testing and review
+- API 18 conversation kick started.  Short term plan should be very easy and b4b.
+- API 19 should be very straight forward (testmod variables update)
+- We should start a conversion to discuss alternate PR workflows (Charlie)
+  - Should we condense multiple API updates together?  E.G API 18-20
+    - For reference, ctsm folks like API updates to be b4b generally if lumped together.  What does e3sm want?
+  - Should we adopt a fates_api branch for e3sm?
+    - This might be more palatable if e3sm likes a milestone-based approach
+    - This re-introduces the non-trivial task of having to rebase the api branch into master
+      - This might be 
+
+### PR status board
+
+Testing
+  - 752: In progress
+- Under Review:
+  - 766: Ryan to prioritize and work through checklist.  Will ask me and Junyang for review.
+  - 800: Ready and waiting on review.  Ryan self-assigned for review.  
+    - Does not necessarily need to be synchronized with a ctsm-side API, but there are ctsm-side updates that could be rolled into a future PR.
+    - Charlie and Rosie to review as well.
+- To Do
+  - 816: Marcos to test if original issue is fixed with latest tag (running means)
+  - 817: SP mode crops
+    - This is dealing with crop aream, not running like clm crops
+    - Rosie noted that Dave Lawrence stated that crops get shunted into nat veg
+    - Rosie illuminated and fixed bugs wrt order of operations for `init_cohorts`
+  
+### Walk on topics
+  - Marcos to create an issue regarding spitfire and humidity
+  - Anecdotes about modern Fortran and showing FATES to others outside the subject matter
+    - Reference book with Fortran standards author: https://global.oup.com/academic/product/modern-fortran-explained-9780198811893?cc=us&lang=en&#
+  - Discussion about `bstore`
+  - Water use efficiency discussion
+  - Allometry discussion about crown area
+  
 ***
 
 # November 29, 2021
