@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] E3SM Issue [4709](https://github.com/E3SM-Project/E3SM/issues/4709) (Memory Leak)
 - [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Walk on topics
 
