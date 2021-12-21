@@ -2,10 +2,58 @@
 
 ## Agenda
 
-- [ ] E3SM Issue [4709](https://github.com/E3SM-Project/E3SM/issues/4709) (Memory Leak)
-- [ ] Design of a fates output analysis script that is: python, supportable and user-friendly 
 - [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Walk on topics
+
+***
+
+# December 20, 2021
+
+## Agenda
+
+- [x] E3SM Issue [4709](https://github.com/E3SM-Project/E3SM/issues/4709) (Memory Leak)
+- [x] Design of a fates output analysis script that is: python, supportable and user-friendly 
+- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Walk on topics
+
+## Notes
+
+### MEMLEAK issue
+- Ryan and Greg don't recall having seen MEMLEAK in ctsm before; Is there a difference between the hlm tests for this?
+- Ryan is running a single site through Valgrind to assess.
+
+### FATES output analysis script
+- Ryan considers this a replacement for ACRE
+- Ryan asked for some feedback and ideas on what we'd like to see in the way of output analysis script
+  - From a SE standpoint, Greg would like to have rapid plotting to help streamline global plots and regions of interest to asses DIFFs.
+    - Regional plots can be a pain to setup.
+- Justifications for developing an analysis script: Reducing common pain points, particularly for new users
+  - Picking a cartographic plotting library (there are multiple options)
+  - Handling multiplexed dimensions
+    - Charlie started adding support in https://github.com/NCAR/ctsm_python_gallery/blob/master/ctsm_py/fates_xarray_funcs.py
+  - 'Canned' analysis that help educate users about output variables
+    - Have script provide users with list of (non-standard) variables to be added to their case
+  - Handling time conversions, particularly for discrepencies between `cftime` expectation and hlm output reality
+- Script should be fates specific, but hlm agnostic
+- Scripts versus notebooks discussion: should the script be a vehicle for educating users for more complex analyses?
+  - Script should have thorough documentation in code and with user guide.  Perhaps notebooks for replicating the script line by line as tutorial?
+  - Aside: Greg thought [this PyCon presentation](https://youtu.be/t4vKPhjcMZg) on different types of documentation was helpful.
+- Aside: xarray bug to be submitted by Ryan (corruption of netcdf file)
+
+### PR status board
+
+- Variable VAI bins, ctsm-side: https://github.com/ESCOMP/CTSM/pull/1562
+  - After discussion with Erik it was determined we should not integrate with upcoming non-b4b ctsm tag
+    - Erik had already started a draft PR, so we will use this
+  - Additions to the PR: Ryan noted from his script work that a dimension was missing and unit meta data as well
+    - `fates_levelement` needs to be added
+    - need units for some of the definitions (e.g. `fates_levheight`)
+
+***
+
+# December 13, 2021
+
+_Canceled due to AGU_
 
 ***
 
