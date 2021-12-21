@@ -1,14 +1,6 @@
-# December 13, 2021
-
-## Agenda
-
-- [ ] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Walk on topics
-
-***
-
 # December 20, 2021
 
+_Last meeting of the year_
 ## Agenda
 
 - [x] E3SM Issue [4709](https://github.com/E3SM-Project/E3SM/issues/4709) (Memory Leak)
