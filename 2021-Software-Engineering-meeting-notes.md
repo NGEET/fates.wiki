@@ -18,7 +18,6 @@ _Last meeting of the year_
 - Ryan considers this a replacement for ACRE
 - Ryan asked for some feedback and ideas on what we'd like to see in the way of output analysis script
   - From a SE standpoint, Greg would like to have rapid plotting to help streamline global plots and regions of interest to asses DIFFs.
-    - Regional plots can be a pain to setup.
 - Justifications for developing an analysis script: Reducing common pain points, particularly for new users
   - Picking a cartographic plotting library (there are multiple options)
   - Handling multiplexed dimensions
