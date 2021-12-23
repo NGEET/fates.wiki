@@ -2,8 +2,8 @@ The following table list the FATES API and the corresponding HLM tag associated 
 
 | FATES API      | CTSM Version | E3SM Version | Notes |
 | ----------- | ----------- | ----------- | ----------- |
-| [API 20.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.52.0_api.20.0.0) | [ctsm5.1.dev066](https://github.com/NGEET/fates/releases/tag/sci.1.52.0_api.20.0.0) |  | FATES Running Means |
-| [API 19.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.51.0_api.19.0.0) | [ctsm5.1.dev064](https://github.com/NGEET/fates/releases/tag/sci.1.51.0_api.19.0.0) |  | FATES History variable refactor |
+| [API 20.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.52.0_api.20.0.0) | [ctsm5.1.dev066](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev066) |  | FATES Running Means |
+| [API 19.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.51.0_api.19.0.0) | [ctsm5.1.dev064](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev064) |  | FATES History variable refactor |
 | [API 18.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.50.1_api.18.0.0) | [ctsm5.1.dev063](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev063) |  | FATES canopy snow radiation fix |
 | [API 17.0.0](https://github.com/NGEET/fates/releases/tag/sci.1.47.0_api.17.0.0) | [ctsm5.1.dev056](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev056) | [PR 4669](https://github.com/E3SM-Project/E3SM/pull/4669) | FATES satellite phenology mode |
 | [API 16.1.0](https://github.com/NGEET/fates/releases/tag/sci.1.46.2_api.16.1.0) | [ctsm5.1.dev046](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev046) |  | FATES parameter file update |
