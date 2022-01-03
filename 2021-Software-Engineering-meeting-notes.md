@@ -1,3 +1,13 @@
+# January 3, 2022
+
+## Agenda
+
+- [ ] Potential API 18 resolution for E3SM: https://github.com/rgknox/E3SM/commit/4a195ee7adbfefe09939bc4447b32e45004a330f
+- [ ] API changes inbound with updates to #766
+
+***
+
+
 # December 20, 2021
 
 _Last meeting of the year_
