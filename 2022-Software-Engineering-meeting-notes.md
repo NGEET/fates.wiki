@@ -4,6 +4,7 @@
 ## Agenda
 
 - [ ] E3SM FATES API Updates
+  * [ELM-FATES SP mode PR](https://github.com/E3SM-Project/E3SM/pull/4669): meeting tomorrow morning to discuss topounits.
   * This branch, based of of Greg's API 17 Branch: https://github.com/rgknox/E3SM/tree/rgknox/lnd/fates-api20-spmode17-base
   * Potential API 18 resolution for E3SM: https://github.com/rgknox/E3SM/commit/4a195ee7adbfefe09939bc4447b32e45004a330f
 - [ ] API changes inbound with updates to hydraulics [766](https://github.com/NGEET/fates/pull/766)
