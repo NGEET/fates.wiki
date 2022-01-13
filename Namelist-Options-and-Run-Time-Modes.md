@@ -7,7 +7,7 @@ For more information on how to set and use these modes, click on the links in th
 
 | Option               | Type              | Default w/FATES compset | Description |
 | -------------------- |:-----------------:| :------:             |------------:|
-| use_fates            | true/false        | .true.       | Turns on/off fates! (for CTSM this is done by changing the XML variable CLM_BLDNML_OPTS to have "-bgc fates" rather than changing this in the namelist) |
+| use_fates            | true/false        | .true.       | Turns on/off fates! (for CTSM this is done by changing the XML variable CLM_BLDNML_OPTS to have "-bgc fates" rather than changing this in the namelist) Compsets with for example _CLMXX%FATES_ turn this on [XX is for the specific version number) |
 | fates_paramfile      | String (filepath) | default file | path to an alternative netcdf fates parameter file |
 | fates_spitfire_mode  | int 0-4           | 0            | [SPITFIRE fire model](https://github.com/NGEET/fates/wiki/SPITFIRE-Namelist-Options) |
 | use_fates_logging    | true/false        | .false.      | [Turns on/off the logging module](https://github.com/NGEET/fates/wiki/Running-FATES-with-the-selective-logging-module-activated) |
