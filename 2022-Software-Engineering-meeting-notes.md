@@ -6,6 +6,7 @@
 - [ ] [Changing demotion procudure to use `terminate_cohort`](https://github.com/NGEET/fates/pull/829)
 - [ ] Planning CLM-FATES surface roughness science discussion
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
 
 ## Notes
 
