@@ -2,10 +2,18 @@
 
 ## Agenda
 
-- [ ] Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
+- [ ] E3SM FATES API Updates
+- [ ] [Changing demotion procudure to use `terminate_cohort`](https://github.com/NGEET/fates/pull/829)
+- [ ] Planning CLM-FATES surface roughness science discussion
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 
 ## Notes
+
+### E3SM FATES API Updates
+- ELM-FATES sp mode has been integrated
+- Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
+- Update E3SM to FATES API 21 to be submitted in near future
+
 
 ----------
 
