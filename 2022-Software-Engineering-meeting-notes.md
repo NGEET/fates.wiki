@@ -1,3 +1,14 @@
+# January 24, 2022
+
+## Agenda
+
+- [ ] Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+
+## Notes
+
+----------
+
 # January 10, 2022
 
 
