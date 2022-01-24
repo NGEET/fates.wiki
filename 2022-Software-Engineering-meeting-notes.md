@@ -2,26 +2,46 @@
 
 ## Agenda
 
-- [ ] E3SM FATES API Updates
-- [ ] [Changing demotion procudure to use `terminate_cohort`](https://github.com/NGEET/fates/pull/829)
-- [ ] Planning CLM-FATES surface roughness science discussion
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] E3SM FATES API Updates
+- [x] Planning CLM-FATES surface roughness science discussion
+- [x] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
+- Walk-on topics
 
 ## Notes
-
-### E3SM FATES API Updates
-- ELM-FATES sp mode has been integrated
-- Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
-- Update E3SM to FATES API 21 to be submitted in near future
 
 ### Project Board (Pre-meeting synthesis):
 
 - SP mode is now in ELM. (are the ERS fixes in?)
-- Ryan will submit new PR now to E3SM for FATES API 20 (merge in Greg’s Changes)
+- Ryan will submit new PR now to E3SM for FATES API 21 (merge in Greg’s Changes)
 - Picard Hydraulics PR: (needs minor changes: SRL and loop cosmetic fixes in the new Solver) - Greg and I are going to team up on this.  No more review necessary, just implementing review comments
 - Marcos’ allocation algorithm - this is a bug fix PR, so we are prioritizing this now, along with 829 and 828 (Josh’s bug and minor update to calculating TLAI)
+   - Marcos' new capability will eventually need a regression test.
+   - Charlie: Maybe we should add a conservation check on individuals to help catch errors like Josh's mortality crisis?
 
+### E3SM FATES API Updates
+- Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
+   - Jennifer: Doing this will also exercise precipitation downscaling
+   
+### CLM-FATES surface roughness
+- Meier is using Monin-Obukhov
+- Ryan: roughness calculation is an 'emergent' assemblage in fates at the canopy-level (patch) and not tied into pft
+   - Charlie: counter-point that roughness can be based on pft shape (shape of indiv crown)
+   - Ryan: we should do a review of the literature to see if there is a way to do better to use the structural information
+- Jackie was suggesting we have a discussion in a fates science call
+   - The consensus seems to be this would need a dedicated person to explore this issue
+   
+### Facilitating and engaging new users
+- FAQ documentation
+   - Rosie: Perhaps we could create a survey for CLM-LMWG to help populate/refine a FATES FAQ
+   - Greg: In the FAQ it might be helpful to include a "Noteworthy Differences" section to compare the general model type (i.e. versus gap models) and the specific implementation (e.g. versus big-leaf).  [See this example from Julia language docs](https://docs.julialang.org/en/v1/manual/noteworthy-differences/). 
+   - Marcos: We should highlight which hypothesis we can analyze with fates that are difficult in others (e.g. selective logging)
+- Workflows
+   - Jackie: Getting things into ILAMB framework will help
+   - Rosie/Marcos: May have more opportunity to conduct benchmarking using additional workflows
+   - Adrianna: BCI usermods and fates for NEON
+- Training
+   - Jackie: TSS FATES specific tutorial would be helpful, but will need dedicated support
 
 ----------
 
