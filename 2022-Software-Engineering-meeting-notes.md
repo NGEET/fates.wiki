@@ -15,6 +15,13 @@
 - Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
 - Update E3SM to FATES API 21 to be submitted in near future
 
+### Project Board (Pre-meeting synthesis):
+
+- SP mode is now in ELM. (are the ERS fixes in?)
+- Ryan will submit new PR now to E3SM for FATES API 20 (merge in Greg’s Changes)
+- Picard Hydraulics PR: (needs minor changes: SRL and loop cosmetic fixes in the new Solver) - Greg and I are going to team up on this.  No more review necessary, just implementing review comments
+- Marcos’ allocation algorithm - this is a bug fix PR, so we are prioritizing this now, along with 829 and 828 (Josh’s bug and minor update to calculating TLAI)
+
 
 ----------
 
