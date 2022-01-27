@@ -4,7 +4,7 @@
 
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Updates to FATES wiki
-- more details for namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
+- more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
 - convert wiki to a document for easier searching
 - [ ] Create FATES user's guide
 
