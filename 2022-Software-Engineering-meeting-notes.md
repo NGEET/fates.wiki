@@ -2,10 +2,11 @@
 
 ## Agenda
 
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [x] Updates to FATES wiki
-        discuss namelist options page - more details to clarify options and links.
-        convert this to a document for easier searching
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Updates to FATES wiki
+- discuss namelist options page: more details to clarify options and links.
+- convert wiki to a document for easier searching
+- [ ] Create FATES user's guide
 
 - Walk-on topics
 
