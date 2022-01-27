@@ -7,6 +7,7 @@
 - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
 - convert wiki to a document for easier searching
 - [ ] Create FATES user's guide
+- [ ] Confirm function of subset single point for FATES (non-veg units)
 
 - Walk-on topics
 
