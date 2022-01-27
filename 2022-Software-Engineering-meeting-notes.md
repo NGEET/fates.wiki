@@ -1,3 +1,14 @@
+# February 7, 2022
+
+## Agenda
+
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Updates to FATES wiki
+        discuss namelist options page - more details to clarify options and links.
+        convert this to a document for easier searching
+
+- Walk-on topics
+
 # January 24, 2022
 
 ## Agenda
