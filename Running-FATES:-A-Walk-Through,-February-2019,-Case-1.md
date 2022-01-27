@@ -54,7 +54,7 @@ Minor changes to the script, to accommodate your computer/model combination will
 # UNCOMMENT FOR CHEYENNE CESM/CTSM SYSTEM                                                                                                                                                 
 CIME_MODEL=cesm
 MACH=cheyenne
-COMP=I2000Clm50FatesGs
+COMP=I2000Clm50FatesRs
 PROJECT=UCGD0004
 JOB_QUEUE=R4231271
 
