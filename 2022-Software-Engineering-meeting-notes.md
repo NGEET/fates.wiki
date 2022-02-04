@@ -4,13 +4,22 @@
 
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Updates to FATES wiki
-- more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
-- convert wiki to a document for easier searching
+   - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
+   - convert wiki to a document for easier searching
 - [ ] Create FATES user's guide
 - [ ] Confirm function of subset single point for FATES (non-veg units)
-
+- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
 - Walk-on topics
 
+## Notes
+
+### Project Board (Pre-meeting synthesis):
+
+----------
+# January 24, 2022
+_Cancelled due to NCAR LMWG meeting_
+
+----------
 # January 24, 2022
 
 ## Agenda
