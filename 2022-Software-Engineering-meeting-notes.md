@@ -60,9 +60,9 @@
 - Team agreed that zeroing out the lake, urban, glacier and wetland percentages is correct.  Ryan noted that tower sites usually don't consider these things as part of their inventory.
 
 ### Single pft SP mode issue
-- Push on with crops or split out the code and put the fix in?
-   - Or remove param file changes and just repurpose the 
-      - Crop updates are associated with param file only
+- Push on with PR to address crops or split out the code relevant to the order of operations fix?
+   - Greg will test out the latter option
+   - Or we could remove the crop related param file changes and just repurpose the PR as the fix to #728
 
 ### FATES AD Spinup report
 - Ryan noted that investigation on why accelerated decomp is not working with clm-fates is ongoing but slow due to other commitments
