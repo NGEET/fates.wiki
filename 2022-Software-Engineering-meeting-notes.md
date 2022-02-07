@@ -7,7 +7,7 @@
 - [ ] Updates to FATES wiki
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - convert wiki to a document for easier searching
-- [ ] Create FATES user's guide
+- [ ] Create FATES user's guide *JS
 - [ ] Confirm function of subset single point for FATES (non-veg units) *JS
 - [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
 - [ ] FATES AD Spinup report:
