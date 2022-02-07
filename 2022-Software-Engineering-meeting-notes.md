@@ -1,34 +1,73 @@
-# February 7, 2022
+# February 14, 2022
 
 ## Agenda
 
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] FATES-ELM API 21: https://github.com/E3SM-Project/E3SM/pull/4777
 - [ ] Updates to FATES wiki
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - convert wiki to a document for easier searching
-- [ ] Create FATES user's guide *JS
-- [ ] Confirm function of subset single point for FATES (non-veg units) *JS
-- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
-- [ ] FATES AD Spinup report:
+
+## Notes
+
+----------
+
+# February 7, 2022
+
+## Agenda
+
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] FATES-ELM API 21: https://github.com/E3SM-Project/E3SM/pull/4777
+- [ ] Updates to FATES wiki
+   - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
+   - convert wiki to a document for easier searching
+- [x] Create FATES user's guide
+- [x] Confirm function of subset single point for FATES (non-veg units)
+- [x] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
+- [x] FATES AD Spinup report:
    - FATES-ELM is fully functional
    - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): https://github.com/rgknox/ctsm/tree/update_ADfates_histlist
 - Walk-on topics
 
 ## Notes
 
-### Project Board (Pre-meeting synthesis):
+### Project Board (Pre-meeting synthesis)
+- #766/CTSM#1592 - waiting on next ctsm devtag
+   - Ryan will incorporate this into the API 21 FATES-ELM update
+- #831 - do we want to conduct additional science tests for the update optical parameters?
+   - Conduct an assessment using ILAMB 
+      - This spurred discussion about incorporating an ILAMB test for each answer changing PR.  The team agreed that this would be a good practice to adopt.
+      - Adrianna to create an issue to track this and take point on this
+- #800 - Ryan brought up idea to adapt this PR to coordinate the simplified model using parteh
+   - We agreed to push forward with this PR as is and conduct the leaf organ priority 
+- #824 - IBM compiler issues
+   - Greg to attempt to replicate in community, local version of IBM compiler.  Will attempt to get summit account in parallel.
+   - Marcos suggests adding test to check if the pointer is actually allocated/associated prior to the deallocation
+- #825 - Charlie will review
+- #833 - Charlie just submitted this to get nocomp and disturbance working together
+   - Should be ready for review and testing
+- #788 - Still in progress
+- #768 - Jennifer will merge this up to match Ryan's nutrient branch work
+   - Anthony has a paper that is coming out soon that we'd like to use for this hypothesis
 
 ### FATES wiki updates
+- Tabled for next week
 
 ### FATES User's guide
+- Greg will attempt to consolidate the wiki into read-the-docs as a starting point
+- Rosie noted that [CICE consortium README page](https://github.com/CICE-Consortium/CICE#useful-links) is nice and might be good structure to adapt
 
 ### Subset single point function
+- Team agreed that zeroing out the lake, urban, glacier and wetland percentages is correct.  Ryan noted that tower sites usually don't consider these things as part of their inventory.
 
 ### Single pft SP mode issue
-- Is this issue going to be addressed in the context of the [FATES Crop-SP mode PR](https://github.com/NGEET/fates/pull/817)?
+- Push on with crops or split out the code and put the fix in?
+   - Or remove param file changes and just repurpose the 
+      - Crop updates are associated with param file only
 
 ### FATES AD Spinup report
+- Ryan noted that investigation on why accelerated decomp is not working with clm-fates is ongoing but slow due to other commitments
+   - We're not broadcasting the spinup flag when fates is on
+- Charlie volunteered to take a look at this as well
 
 ----------
 # January 24, 2022
