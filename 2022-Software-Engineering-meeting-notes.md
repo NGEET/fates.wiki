@@ -3,6 +3,7 @@
 ## Agenda
 
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] FATES-ELM API 21: https://github.com/E3SM-Project/E3SM/pull/4777
 - [ ] Updates to FATES wiki
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - convert wiki to a document for easier searching
