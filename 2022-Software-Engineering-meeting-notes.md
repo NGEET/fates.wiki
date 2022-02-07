@@ -11,10 +11,11 @@
 - [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash  *JS
 - [ ] FATES AD Spinup report:
    - FATES-ELM is fully functional
-   - FATES-CLM is not functional
+   - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): https://github.com/rgknox/ctsm/tree/update_ADfates_histlist
 - Walk-on topics
 
 ## Notes
+
 
 ### Project Board (Pre-meeting synthesis):
 
