@@ -9,7 +9,7 @@
    - convert wiki to a document for easier searching
 - [ ] Create FATES user's guide
 - [ ] Confirm function of subset single point for FATES (non-veg units) *JS
-- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash  *JS
+- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
 - [ ] FATES AD Spinup report:
    - FATES-ELM is fully functional
    - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): https://github.com/rgknox/ctsm/tree/update_ADfates_histlist
