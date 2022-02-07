@@ -17,8 +17,18 @@
 
 ## Notes
 
-
 ### Project Board (Pre-meeting synthesis):
+
+### FATES wiki updates
+
+### FATES User's guide
+
+### Subset single point function
+
+### Single pft SP mode issue
+- Is this issue going to be addressed in the context of the [FATES Crop-SP mode PR](https://github.com/NGEET/fates/pull/817)?
+
+### FATES AD Spinup report
 
 ----------
 # January 24, 2022
