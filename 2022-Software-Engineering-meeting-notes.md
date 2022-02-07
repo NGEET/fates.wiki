@@ -7,8 +7,11 @@
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - convert wiki to a document for easier searching
 - [ ] Create FATES user's guide
-- [ ] Confirm function of subset single point for FATES (non-veg units)
-- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
+- [ ] Confirm function of subset single point for FATES (non-veg units) *JS
+- [ ] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash  *JS
+- [ ] FATES AD Spinup report:
+   - FATES-ELM is fully functional
+   - FATES-CLM is not functional
 - Walk-on topics
 
 ## Notes
