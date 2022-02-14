@@ -8,7 +8,7 @@
 
 [Namelist Options and Runtime Modes](https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes)
 
-[Notes on the Parameter File](https://github.com/NGEET/fates/wiki/Parameter-File-History)
+[Notes on the Parameter File](https://github.com/NGEET/fates/wiki/Notes-on-the-Parameter-File)
 
 [PARTEH Modes](https://github.com/NGEET/fates/wiki/PARTEH-Modes)
 
