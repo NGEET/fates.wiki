@@ -2,8 +2,8 @@
 
 ## Agenda
 
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Updates to FATES documentation
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Updates to FATES documentation
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
 
@@ -13,18 +13,41 @@
 - #766 Hydro picard ready and waiting on next ctsm tag
 - #833 NoComp + disturbance testing passed as expected
 - #831 optical properties double check in progress
+   - Adrianna [presented ILAMB comparison](https://webext.cgd.ucar.edu/I2000/FATES_SP_2deg/lnd/_build_fates_sp_opt/index.html) between FATES spmode master param file and the new optical parameters
+      - GPP and Upwelling is worse
+      - Adrianna will posted the results link and context for further discussion
+         - This spurred a general discussion on how we want to benchmark with ILAMB going forward
 - #824 Summit account requested
 - #836 frost mortality scheme drafted
+   - Check in with Marius
 
 ### Updates to FATES documentation
 - Namelist options clarification
+   - The links to the different section of the wiki and tech-notes are good.  Just need to expand these to modes that don't have coverage and flesh out some of the ones that currently do as well.
 - Autobuilding of PRs through Read The Docs server enabled on fates-docs and fates-users-guide
    - Integrated with github.  Will block merge button if failing. Notifies defined email list of failure.
 - FATES User's guide
    - Good initial feedback and suggestions.  Greg will transfer this to the NGEET repo once the wiki pages have been converted.
-   - Started up a new page titled "Notable Differences" for comparison against big leaf (and other) models
+   - Started up a new page titled "Notable Differences" for comparison against big leaf (and other) models.
+      - Greg asked for and encouraged contribution to this page.  The focus should be on broad differences, with links to specific documentation for details (i.e. tech-note, clm user's guide, etc.)
+   - Greg to update user's guide configuration to utilize markdown to speed up wiki conversion process
 
-
+### Walk-on topics
+- Discussion of ILAMB specific flux variables for grid cell averaging
+   - Can we conducting the necessary averaging calculation in ILAMB (i.e. post-processing) rather than in the model code?
+      - Per Adrianna, yes this is possible.
+         - ILAMB can conduct a confrontation using a ‘derived’ variable
+         - There are still some calculations that FATES does not currently conduct that might not be derivable.
+      - Charlie noted that this would help avoid divergence between HLMs.
+         - Jackie noted, in support, that ILAMB isn't HLM specific either
+      - Aside: Is it possible to output time-invariant data in just the first timestep?  Charlie thinks CLM can do this.
+         - Adrianna believes so.  Will ask Erik.  Uncertain if this is pulled straight from dataset or passed through model.
+         - Doing this for fates would help cut down on storage for certain things.
+      - Short discussion of using ILAMB as development tool for scientific comparsion between tags
+- Drought decidous flickering issue question wrt #801
+   - Charlie was reminded of the issue working on #833.  Does Marcos' #801 fix this?
+      - Marcos: Unfortunately, no.
+      
 ----------
 
 # February 7, 2022
