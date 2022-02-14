@@ -3,12 +3,27 @@
 ## Agenda
 
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
-- [ ] Updates to FATES wiki
+- [ ] Updates to FATES documentation
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
-   - convert wiki to a document for easier searching
+   - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
 
 ## Notes
+
+### Project Board (Pre-meeting synthesis)
+- #766 Hydro picard ready and waiting on next ctsm tag
+- #833 NoComp + disturbance testing passed as expected
+- #831 optical properties double check in progress
+- #824 Summit account requested
+- #836 frost mortality scheme drafted
+
+### Updates to FATES documentation
+- Namelist options clarification
+- Autobuilding of PRs through Read The Docs server enabled on fates-docs and fates-users-guide
+   - Integrated with github.  Will block merge button if failing. Notifies defined email list of failure.
+- FATES User's guide
+   - Good initial feedback and suggestions.  Greg will transfer this to the NGEET repo once the wiki pages have been converted.
+   - Started up a new page titled "Notable Differences" for comparison against big leaf (and other) models
+
 
 ----------
 
