@@ -1,3 +1,16 @@
+
+# February 21, 2022
+
+## Agenda
+
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Walk-on topics
+## Notes
+
+### Project Board (Pre-meeting synthesis)
+
+----------
+
 # February 14, 2022
 
 ## Agenda
@@ -6,7 +19,7 @@
 - [x] Updates to FATES documentation
    - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
    - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
-
+- [x] Walk-on topics
 ## Notes
 
 ### Project Board (Pre-meeting synthesis)
