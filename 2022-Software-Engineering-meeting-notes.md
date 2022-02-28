@@ -1,13 +1,47 @@
 
-# February 21, 2022
+# February 28, 2022
 
 ## Agenda
 
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Walk-on topics
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Walk-on topics
 ## Notes
 
 ### Project Board (Pre-meeting synthesis)
+- #831 recap
+   - Rosie doesn't believe that the albedo bug she is working on is related to the parameters
+   - Jackie noted that there are differences discussed in the paper between the supplement (which is used by clm) and the averages presented in some of the main tables.  It might be worth reviewing how this affects the ILAMB results. 
+      - Adrianna offered to handle this
+   - Jackie to ask Shawn Serbin to provide his insight into the source paper based on his work
+- #838 update
+   - This generated a discussion on how to mitigate technical debt
+- #788 status update: Jessica noted that she's ready to start testing
+### Walk-on Topics
+- #837 issue status update: Albedo bias (Rosie)
+   - Still seeing high bias with the test case (1x1_brazil)
+   - Comparison to CLM-bigleaf isn't entirely informative given the difference between the way CLM and fates handles this
+   - If stems are removed from fates there is still a high albedo bias
+   - Radiation balance check might be relevant to the testing
+   - Not related to multiple canopy layers as Rosie is testing in SP mode (single canopy layer per patch)
+   - Aside: To enable Issues in github for your personal fork of fates, click the checkbox under "General" section in "Settings" tab.
+- `FATES_FRACTION` rename (Adrianna) 
+   - Discussion about rolling this into an upcoming PR
+- Charlie has a PR bug fix forthcoming 
+- History variable indexing and IO discussion
+   - How much time is taken up by the output calculation and IO
+   - How much time is the hi-freq output taking up in calculation and IO operations?  What about instantiating a flag for setting different levels of output
+      - Charlie to look to see if we have an issue already and bump it up the list.  Otherwise he will
+   - Aside: Is there a better way to setup and allocate fates variables?  Discussion about Adrianna's hashmap idea.
+- Charlie proposed discussing the Thursday fates meeting topic setting/speaker recruiting in this meeting
+   - We gave it a try for this coming Thursday
+      - One topic will be to do a walk through of the User's Guide to advertise it and solict feedback in the form of github issues
+- TSS meeting report back
+
+----------
+
+# February 28, 2022
+
+_No meeting due to President's Day holiday_
 
 ----------
 
