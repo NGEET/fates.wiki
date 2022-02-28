@@ -39,7 +39,7 @@
 
 ----------
 
-# February 28, 2022
+# February 21, 2022
 
 _No meeting due to President's Day holiday_
 
