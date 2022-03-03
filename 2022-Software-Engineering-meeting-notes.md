@@ -1,4 +1,18 @@
+# March 7, 2022
 
+## Agenda
+
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Readthedocs.org membership payment
+- [ ] Walk-on topics
+## Notes
+
+### Project Board (Pre-meeting synthesis)
+
+### Readthedocs.org membership payment
+- Should we reinstate paying for the readthedocs membership to remove community ads?
+
+----------
 # February 28, 2022
 
 ## Agenda
