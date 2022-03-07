@@ -2,6 +2,7 @@
 
 ## Agenda
 
+- [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Readthedocs.org membership payment
 - [ ] Walk-on topics
