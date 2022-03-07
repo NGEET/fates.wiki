@@ -4,7 +4,7 @@
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Diffusion radiation optical angle granularity
+- [ ] Diffusion radiation angle granularity
 - [ ] Readthedocs.org membership payment
 - [ ] Walk-on topics
 ## Notes
