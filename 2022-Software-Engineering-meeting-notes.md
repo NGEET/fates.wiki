@@ -5,6 +5,7 @@
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Diffusion radiation angle granularity
+- [ ] Re-visit respiration issues: https://github.com/NGEET/fates/issues/729
 - [ ] Readthedocs.org membership payment
 - [ ] Walk-on topics
 ## Notes
