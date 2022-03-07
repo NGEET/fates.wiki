@@ -2,18 +2,57 @@
 
 ## Agenda
 
-- [ ] FATES meeting topics and presenters
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Diffusion radiation angle granularity
-- [ ] Re-visit respiration issues: https://github.com/NGEET/fates/issues/729
-- [ ] Readthedocs.org membership payment
-- [ ] Walk-on topics
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Diffusion radiation angle granularity
+- [x] Re-visit respiration issues: https://github.com/NGEET/fates/issues/729
+- [x] Readthedocs.org membership payment
+- [x] Walk-on topics
 ## Notes
+
+### FATES meeting topics and presenters
+- Adrianna: volunteered to present allometry work for next meeting
+- Marcos: maybe Adam could present reproduction work.  Charlie to reach out.
 
 ### Project Board (Pre-meeting synthesis)
 
+
+
+# March 14, 2022
+
+## Agenda
+
+- [ ] FATES meeting topics and presenters
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Walk-on topics
+## Notes
+
+### FATES meeting topics and presenters
+
+### Project Board (Pre-meeting synthesis)
+
+----------
+### Diffusion radiation angle granularity
+- Issue #841 to be included in future PR.  Discussion delayed until later date.
+
+### Re-visit respiration issues
+- Ryan suggested making this a topic for a future FATES meeting. 
+   - Review Shinwan's view on the topic
+
 ### Readthedocs.org membership payment
 - Should we reinstate paying for the readthedocs membership to remove community ads?
+   - Consensus is yes, pay to remove the ads.  
+
+### Walk-on topics
+- Adrianna: Scientific unit tests
+   - Would they help illuminate specific issues, e.g. radiation balance issues?
+   - How do we know to set for the module level inputs?  E.g. Dummy cohorts/pacthes?
+      - Charlie: MAAT (Anthony) test bed (R scripts) useful here?
+   - Ryan has some stuff built up, e.g. for allometry.
+   - Greg: For infrastructure code might be worth it to keep an eye on interactive fortran project: https://lfortran.org/
+- Ryan: Should we spend time moving to a different radiation model instead of Norman?
+   - Would be a significant effort.
+   - Jackie: Is there benefit from adopting some of two-stream (clm) model concepts?  
 
 ----------
 # February 28, 2022
