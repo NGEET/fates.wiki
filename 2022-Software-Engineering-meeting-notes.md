@@ -1,3 +1,18 @@
+# March 14, 2022
+
+## Agenda
+
+- [ ] FATES meeting topics and presenters
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Walk-on topics
+## Notes
+
+### FATES meeting topics and presenters
+
+### Project Board (Pre-meeting synthesis)
+
+----------
+
 # March 7, 2022
 
 ## Agenda
@@ -15,23 +30,22 @@
 - Marcos: maybe Adam could present reproduction work.  Charlie to reach out.
 
 ### Project Board (Pre-meeting synthesis)
+- #831: coming in next with a minor api change ctsm PR
+   - Last time we update the parameter file was API 16.1
+   - Jessica asked how to incorporate parameter file update for her #788
+      - Ryan pointed to issue #799 that will get its own PR soon
+- #824: Summit request denied.  Emailed ORNL for explaination.
+- E3SM #4777 needs to be brought upto API 22 now.  Ryan to work on it soon.
+- #800: Review and testing this week.  Ryan to handle.
+- #825: Email sent to Shijie to confirm the plan from [last comment](https://github.com/NGEET/fates/pull/825#issuecomment-1048301710).
+   - Will need porting of e3sm changes to ctsm side change to provide testing.
+- #788: Jessica is implementing a reviewer request which is resulting in the code breaking due to a weird bug.
+   - Failure at ~70 years.  Restarting from that point allows run to continue for another decade or so before another repeat failure.
+      - Maybe memory leak or un-initialized variables?
+- #801: Drought deciduous needs to be brought up to date
+- #768: Jennifer has a few other parameters to add to issue #799
+   - Ryan and Jennifer to connect offline to scope out the necessary refactor 
 
-
-
-# March 14, 2022
-
-## Agenda
-
-- [ ] FATES meeting topics and presenters
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Walk-on topics
-## Notes
-
-### FATES meeting topics and presenters
-
-### Project Board (Pre-meeting synthesis)
-
-----------
 ### Diffusion radiation angle granularity
 - Issue #841 to be included in future PR.  Discussion delayed until later date.
 
