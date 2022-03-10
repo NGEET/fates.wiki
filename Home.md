@@ -13,15 +13,29 @@ Scripting involved in testing, automation and generation of run-time environment
 
 [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/)
 
-***
+## Meeting notes
 
-## References:
+[2022 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes)
 
+[2021 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2021-Software-Engineering-meeting-notes)
+
+## Host land model links
+
+[FATES API and Host Land Model compatibility table](https://github.com/NGEET/fates/wiki/Table-of-FATES-API-and-HLM-STATUS)
+
+[E3SM Github Repository](https://github.com/E3SM-Project/E3SM/)
+
+[CTSM Github Repository](https://github.com/ESCOMP/ctsm)
+
+[CTSM documentation](https://escomp.github.io/ctsm-docs/versions/master/html/index.html)
+
+[CIME documentation](http://esmci.github.io/cime/versions/master/html/index.html)
+
+
+## References
 
 [Moorcroft et al. 2001. Ecological Monographs, 74:557-586](http://dx.doi.org/10.1890/0012-9615(2001)071[0557:AMFSVD]2.0.CO;2).
 
 [Hurtt et al. 2002. PNAS, 99:1389-1394](http://dx.doi.org/10.1073/pnas.012249999).
 
 [Fisher et al. 2015. GMD, Geosci. Model Dev., 8:3593-3619](https://www.geosci-model-dev.net/8/3593/2015/gmd-8-3593-2015.pdf).
-
-[CLM(ED) tech note](https://drive.google.com/file/d/1waflKlIGKj127hDAiN7b-X0N-HBZdMEE/view?usp=sharing)
