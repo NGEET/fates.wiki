@@ -1,16 +1,48 @@
-# March 14, 2022
+# March 21, 2022
 
 ## Agenda
-
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7 (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
 - [ ] Walk-on topics
 
+----------
+# March 14, 2022
+## Agenda
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7 (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
+- [x] Walk-on topics
+
 ## Notes
 
 ### FATES meeting topics and presenters
+- Charlie to reach out to Adam about FATES meeting on March 31
 
 ### Project Board (Pre-meeting synthesis)
+
+- CTSM #1681 going through re-test
+- E3SM #4777 under review
+- #825 next steps being discussed via email
+- #800 discussion
+   - This PR is tripping the LAI explosion issue (#844) at year 16
+      - Master branch does not show the issue
+   - Should we proceed as normal and integrate (PR is passing regression tests)?
+   - Charlie: How do we explore the hypothesis that the PR is just unlucky?
+      - Increase number of leaf layers until it passes the long case test
+      - Ryan: Has a test that is running to cap the LAI
+   - slamax provenance
+      - Elise 
+   - Nominally tree should trim to reduce lai
+   - Charlie: This is a long standing problem
+      - CLM4 creataceous runs was getting huge lai as well
+      - Allowing leaves thiness to approac infinty is problematic and allows much higher LAI
+   - Charlie: Sergei and Elena use a memory term similar to what Ryan is proposing
+   - Ryan to run sensitivty analysis to assess how this is performing
+      - Code update is based on Greg's PR #828.  We will likely expand the scope of that PR to include this.
+- #788: Jessie is having issues getting Lawrencium and the nuopc update
+- #768: Jennifer and Ryan to meet after this meeting to discuss next steps
+
+## Walk-on topics
+- #843: Adrianna to make change and test
 
 ----------
 
@@ -28,7 +60,7 @@
 
 ### FATES meeting topics and presenters
 - Adrianna: volunteered to present allometry work for next meeting
-- Marcos: maybe Adam could present reproduction work.  Charlie to reach out.
+- Marcos: maybe Adam could present reproduction work in two weeks.  Charlie to reach out.
 
 ### Project Board (Pre-meeting synthesis)
 - #831: coming in next with a minor api change ctsm PR
