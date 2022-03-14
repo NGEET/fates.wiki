@@ -4,6 +4,7 @@
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+* focus on #800 and #828 
 - [ ] Walk-on topics
 ## Notes
 
