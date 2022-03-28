@@ -9,7 +9,14 @@
 ### FATES meeting topics and presenters
 
 ### Project Board (Pre-meeting synthesis)
-
+- #847: Greg to integrate (and update baselines)
+- #800: Ryan running some additional test cases at Charlie's request (increase LAI capacity)
+- #825: Ryan to double check units and Greg to deconflict.  Ask Jennifer about potential review meeting.  
+   - This could use more documentation in the code.
+   - Review of the harvesting logic.
+- #828: Merge in Ryan's branch and continue discussions about LAI calculations.  Get review.
+- #824: Greg has access to Summit now.  Will attempt to replicate issue this week.
+- #788: Check in with Jessica the issues she has been seeing.
 
 ----------
 # March 21, 2022
