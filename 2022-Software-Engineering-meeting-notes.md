@@ -3,25 +3,70 @@
 ## Agenda
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Unit check for soil matric potential (Marcos)
 - [ ] Walk-on topics
 
-### FATES meeting topics and presenters
+## Notes
 
+### FATES meeting topics and presenters
+  
 ### Project Board (Pre-meeting synthesis)
-- #847: Greg to integrate (and update baselines)
-- #800: Ryan running some additional test cases at Charlie's request (increase LAI capacity)
-- #825: Ryan to double check units and Greg to deconflict.  Ask Jennifer about potential review meeting.  
-   - This could use more documentation in the code.
-   - Review of the harvesting logic.
-- #828: Merge in Ryan's branch and continue discussions about LAI calculations.  Get review.
-- #824: Greg has access to Summit now.  Will attempt to replicate issue this week.
-- #788: Check in with Jessica the issues she has been seeing.
 
 ----------
+
+# March 28, 2022
+
+## Agenda
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Unit check for soil matric potential (Marcos)
+- [ ] Walk-on topics
+
+## Notes
+
+### FATES meeting topics and presenters
+- Adam is interested, but declined due to schedule conflicts
+- Current plan is to hold office hours this week
+- Potential future talks ideas:
+   - PPE plans from Adrianna
+   - Norway group: Rosie to follow-up.
+   - ED2 improvements for comparison: Marcos to follow-up.
+   - Ask Peter to give LULC status update: Jackie to follow-up.
+   
+### Project Board (Pre-meeting synthesis)
+- #847: Greg to integrate (and update baselines)
+- #800: Ryan running some additional test cases by increasing LAI capacity allowable
+- #825: Ryan to double check units and Greg to deconflict
+   - Discussion of the harvesting logic
+      - Job of the host to tell FATES to harvest
+      - ELM wants to read in smoothed
+         - We asked Shijie to make it agnostic
+      - Eventually FATES will allow HLM to dictate harvesting everyday
+         - We need an update to the disturbance code to allow all types in a given day to
+      - Next steps: Continue discussion on the github thread
+         - Why does ELM want smoothing?
+         - Should we give a time bounds for the harvesting interval?
+            - CTSM crop model does something similar
+         - Review the output of the updates?
+- #828: Merge in Ryan's branch commits to remove unnecessary LAI and continue discussions about LAI calculation method
+   - Methodolgy of assessing what is in canopy 'above' for future PR
+      - Currently looking at instantaneous LAI
+      - Ryan suggesting a time-averaging idea
+- #824: Greg has access to Summit now.  Will attempt to replicate issue this week.
+- #801: Status update on work to date
+   - What are the user controllable parameters that the community would like to see?
+      - Related: Jessica and Marcos have updates as well (see issue #799)
+   - This PR will be superseded by a rebased version of the PR branch
+- #788: Check in with Jessica the issues she has been seeing
+
+### Unit check for soil metric potential
+- Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
+
+
+----------
+
 # March 21, 2022
 
-*Canceled: No pressing topics to discuss*
+*Canceled: No pressing topics to discuss and some members out on vacation.*
 
 ----------
 # March 14, 2022
@@ -74,6 +119,7 @@
 - [x] Re-visit respiration issues: https://github.com/NGEET/fates/issues/729
 - [x] Readthedocs.org membership payment
 - [x] Walk-on topics
+
 ## Notes
 
 ### FATES meeting topics and presenters
