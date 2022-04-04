@@ -3,7 +3,7 @@
 ## Agenda
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] CESM3 meeting preview
+
 - [ ] Walk-on topics
 
 ## Notes
@@ -18,23 +18,39 @@
 # April 4, 2022
 
 ## Agenda
-- [ ] FATES meeting topics and presenters
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] CESM3 meeting preview
 - [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
-- [ ] CTSM software meeting reporting ask from Erik
+- [ ] CTSM software meeting FATES reporting ask from Erik
 - [ ] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
+- Team brainstormed a number of individuals.  Ryan will email out potential list to include Charlie and Rosie to get there feedback.
+- Discussed using the dedicated 
   
 ### Project Board (Pre-meeting synthesis)
 - #847: Integrated and tagged
 - #800: Marcos to remove out-of-scope phenology-code from the PR
 - #825: Greg deconflicted and Shijie merged.  Need to continue discussions; Ryan sent email to coordinate time.
+   - 
 - #CTSM 1643: Added to board.  This needs a FATES-side PR.
-- #788: Get status update
+- #788: Jessica is working through canopy too full errors.  
 
+### CESM3 meeting preview discussion
+- What sort of a roadmap do we want to see 
+- Tolerance level for CLM to FATES differences
+
+### CTSM software meeting FATES reporting
+
+
+### Walk-on topics
+- CTSM training (May 25 and 26, 9am to noon)
+   - Some discussion on how we can support this for FATES training
+   - Overlaps with DOE ESS PI meeting
+- 
 ----------
 
 # March 28, 2022
@@ -43,7 +59,6 @@
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [x] Unit check for soil matric potential (Marcos)
-- [ ] Walk-on topics
 
 ## Notes
 
