@@ -4,6 +4,7 @@
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] CESM3/CTSM6 meeting preview (https://github.com/ESCOMP/CTSM/wiki/CTSM6-development-plans)
+- [ ] Reporting updates and coordinating with E3SM/CTSM (Re Erik Kluzek's "What's up with FATES?" query)
 - [ ] Walk-on topics
 
 ## Notes
