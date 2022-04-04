@@ -1,8 +1,9 @@
-# March 28, 2022
+# April 11, 2022
 
 ## Agenda
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] CESM3 meeting preview
 - [ ] Walk-on topics
 
 ## Notes
@@ -10,6 +11,29 @@
 ### FATES meeting topics and presenters
   
 ### Project Board (Pre-meeting synthesis)
+
+
+----------
+
+# April 4, 2022
+
+## Agenda
+- [ ] FATES meeting topics and presenters
+- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
+- [ ] CTSM software meeting reporting ask from Erik
+- [ ] Walk-on topics
+
+## Notes
+
+### FATES meeting topics and presenters
+  
+### Project Board (Pre-meeting synthesis)
+- #847: Integrated and tagged
+- #800: Marcos to remove out-of-scope phenology-code from the PR
+- #825: Greg deconflicted and Shijie merged.  Need to continue discussions; Ryan sent email to coordinate time.
+- #CTSM 1643: Added to board.  This needs a FATES-side PR.
+- #788: Get status update
 
 ----------
 
@@ -46,7 +70,6 @@
          - Why does ELM want smoothing?
          - Should we give a time bounds for the harvesting interval?
             - CTSM crop model does something similar
-         - Review the output of the updates?
 - #828: Merge in Ryan's branch commits to remove unnecessary LAI and continue discussions about LAI calculation method
    - Methodolgy of assessing what is in canopy 'above' for future PR
       - Currently looking at instantaneous LAI
@@ -56,7 +79,6 @@
    - What are the user controllable parameters that the community would like to see?
       - Related: Jessica and Marcos have updates as well (see issue #799)
    - This PR will be superseded by a rebased version of the PR branch
-- #788: Check in with Jessica the issues she has been seeing
 
 ### Unit check for soil metric potential
 - Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
