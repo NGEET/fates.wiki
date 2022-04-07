@@ -10,6 +10,13 @@
 ## Notes
 
 ### FATES meeting topics and presenters
+- #800 - ID of answer changing parts of the code are still in progress.  
+- #850 (CTSM#1643) -  CTSM side is under active review.
+- #849 - Ryan to check in with author about scope of tests if any.
+   - Ask Brad to review
+   - Potentially, conduct a unit test "sanity check" against the previous range of values.
+- #851 - Feedback provided regarding transpiration error
+- #769 - Ryan looking towards working on this in near future
   
 ### Project Board (Pre-meeting synthesis)
 
@@ -44,9 +51,9 @@
 
 ### CTSM software meeting FATES reporting 
 
-- Related: Greg floated the idea of a broad quarterly FATES newsletter?
+- Related: Greg floated the idea of a broad quarterly FATES newsletter.  Received 
 - Related to CESM3 discussion
-- Related: E3SM methodology?
+- Related: E3SM methodology for tracking tasks to larger goals?  Using Atlassian tools.
 - Adrianna and Jackie: User's stories, Agile framework, Epochs & Initiatives, clickup
 - Use this meeting to frame the report backs for the upcoming ctsm
 
