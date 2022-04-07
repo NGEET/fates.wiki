@@ -3,7 +3,8 @@
 ## Agenda
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-
+- [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
+- [ ] SIF discussion
 - [ ] Walk-on topics
 
 ## Notes
@@ -20,37 +21,41 @@
 ## Agenda
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] CESM3 meeting preview
-- [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
-- [ ] CTSM software meeting FATES reporting ask from Erik
-- [ ] Walk-on topics
+- [x] CESM3/CTSM6 meeting preview (https://github.com/ESCOMP/CTSM/wiki/CTSM6-development-plans)
+- [x] Reporting updates and coordinating with E3SM/CTSM (Re Erik Kluzek's "What's up with FATES?" query)
+- [x] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
 - Team brainstormed a number of individuals.  Ryan will email out potential list to include Charlie and Rosie to get there feedback.
-- Discussed using the dedicated 
+- Discussed using the dedicated time to access as focus conversation topics that might not be of interest to everyone
   
 ### Project Board (Pre-meeting synthesis)
 - #847: Integrated and tagged
 - #800: Marcos to remove out-of-scope phenology-code from the PR
 - #825: Greg deconflicted and Shijie merged.  Need to continue discussions; Ryan sent email to coordinate time.
-   - 
 - #CTSM 1643: Added to board.  This needs a FATES-side PR.
 - #788: Jessica is working through canopy too full errors.  
 
 ### CESM3 meeting preview discussion
-- What sort of a roadmap do we want to see 
-- Tolerance level for CLM to FATES differences
+- Team asked Adrianna and Jackie for throughts on FATES within the context of CESM3
+   - This conversation segued into the FATES updates question from Erik (see below)
 
-### CTSM software meeting FATES reporting
+### CTSM software meeting FATES reporting 
 
+- Related: Greg floated the idea of a broad quarterly FATES newsletter?
+- Related to CESM3 discussion
+- Related: E3SM methodology?
+- Adrianna and Jackie: User's stories, Agile framework, Epochs & Initiatives, clickup
+- Use this meeting to frame the report backs for the upcoming ctsm
 
 ### Walk-on topics
 - CTSM training (May 25 and 26, 9am to noon)
    - Some discussion on how we can support this for FATES training
    - Overlaps with DOE ESS PI meeting
-- 
+
+
 ----------
 
 # March 28, 2022
