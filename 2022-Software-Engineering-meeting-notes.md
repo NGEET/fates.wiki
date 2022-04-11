@@ -10,6 +10,9 @@
 ## Notes
 
 ### FATES meeting topics and presenters
+
+  
+### Project Board (Pre-meeting synthesis)
 - #800 - ID of answer changing parts of the code are still in progress.  
 - #850 (CTSM#1643) -  CTSM side is under active review.
 - #849 - Ryan to check in with author about scope of tests if any.
@@ -17,9 +20,6 @@
    - Potentially, conduct a unit test "sanity check" against the previous range of values.
 - #851 - Feedback provided regarding transpiration error
 - #769 - Ryan looking towards working on this in near future
-  
-### Project Board (Pre-meeting synthesis)
-
 
 ----------
 
