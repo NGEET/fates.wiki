@@ -4,7 +4,25 @@
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
+- [ ] Informal poll: ctsm-fates single point mini-tutorial interest
+- [ ] Walk-on topics
+
+## Notes
+
+### FATES meeting topics and presenters
+ 
+### Project Board (Pre-meeting synthesis)
+
+### Walk-on topics
+
+----------
+
+# April 11, 2022
+
+## Agenda
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
 - [ ] SIF discussion
 - [ ] Walk-on topics
 
@@ -12,16 +30,59 @@
 
 ### FATES meeting topics and presenters
 
-- #800 - ID of answer changing parts of the code are still in progress.  
-- #850 (CTSM#1643) -  CTSM side is under active review.
+Adrianna will present this week
+Jackie feedback:
+- Heard back from Sean Serbin
+   - Wants to give a talk in the Fall about SW site
+- Gordon agreed to give talk on multi-layer canopy work
+   - Will discuss with Ryan; Marcos will participate in discussion as well
+   - Not available until mid-May at the earliest
+- Jennifer asking after focused land cover, land use model discussion.
+   - Planning still in process via email.  
+      - Jackie will check with folks on NCAR side
+      - From E3SM: Alan, Shijie, maybe Ben
+   - Tentatively schedule for Thursday May 12
+- Rosie sent out email on Mar 28 for Hui to present 4 weeks (i.e Apr 28)
+
+Action item: Create a calendar or spreadsheet to populate the list of presenters
+  
+### Project Board (Pre-meeting synthesis)
+
+- #800 - ID of answer changing parts of the code are still in progress
+   - Aside: Charlie asking if we've ever done the check to see what if any impact small noise in initial conditions has on output
+   - Ryan and Marcos recommending splitting this PR into answer chaning and non-answer changing sections
+      - Will need additional reviewers
+- #850 (CTSM #1643) -  CTSM side is under active review.
 - #849 - Ryan to check in with author about scope of tests if any.
    - Ask Brad to review
    - Potentially, conduct a unit test "sanity check" against the previous range of values.
 - #851 - Feedback provided regarding transpiration error
+   - Team would like to have further discussion with Chongang 
+- #584 - Active crownfire starting back up.  Greg, Jackie and Sam to discuss tomorrow
+   - Feedback portion is not yet complete
 - #769 - Ryan looking towards working on this in near future
-  
-### Project Board (Pre-meeting synthesis)
+- #788 - Still working on canopy too full issues.  Greg to help debug.  
+   - Things taking too long, seems like its in the promotion/demotion scheme
+      - Using the default scheme from the BCI parameter files.  
+         - Charlie recommends trying to use the opposite issue
+   
+### Parameter file update
 
+- 12 new parameters not inluding another minimum of 4 parameters forthcoming from Jennifer
+- Ryan to create PR list 
+- Discussion on when to add parameter
+   - At minimum, new parameter shouldn't change answers without out some sort of discussion
+   - Add section to develper's guide to for style guide on parameter file
+   - Add user's guide section that discusses good first steps
+      - Add to reference section additional meta-data for parameter file.  Will require curation
+- How can we buffer a new user with what are relevant parameters
+
+### SIF discussion
+- Relevant to Gordron/Ryan/Marcos discussion above  
+- We need to have a higher-level discussion about radiation prior to this.  Tabled for later. 
+
+### Walk-on topics
+- No topics
 
 ----------
 
