@@ -1,6 +1,7 @@
 # April 11, 2022
 
 ## Agenda
+
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
@@ -10,6 +11,7 @@
 ## Notes
 
 ### FATES meeting topics and presenters
+
 - #800 - ID of answer changing parts of the code are still in progress.  
 - #850 (CTSM#1643) -  CTSM side is under active review.
 - #849 - Ryan to check in with author about scope of tests if any.
