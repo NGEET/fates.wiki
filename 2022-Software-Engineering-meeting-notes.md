@@ -4,7 +4,7 @@
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Performance and timing discussion
+- [ ] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
 - [ ] Walk-on topics
 
 ## Notes
