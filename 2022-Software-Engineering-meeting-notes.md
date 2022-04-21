@@ -99,7 +99,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ### FATES meeting topics and presenters
 - Team brainstormed a number of individuals.  Ryan will email out potential list to include Charlie and Rosie to get there feedback.
-- Discussed using the dedicated time to access as focus conversation topics that might not be of interest to everyone
+- Discussed using the dedicated fates Thursday time to access as focus conversation topics that might not be of interest to everyone
   
 ### Project Board (Pre-meeting synthesis)
 - #847: Integrated and tagged
@@ -121,6 +121,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - Use this meeting to frame the report backs for the upcoming ctsm
 
 ### Walk-on topics
+
 - CTSM training (May 25 and 26, 9am to noon)
    - Some discussion on how we can support this for FATES training
    - Overlaps with DOE ESS PI meeting
