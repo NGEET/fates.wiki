@@ -1,10 +1,10 @@
-# April 18, 2022
+# April 25, 2022
 
 ## Agenda
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Informal poll: ctsm-fates single point mini-tutorial interest
+- [ ] Performance and timing discussion
 - [ ] Walk-on topics
 
 ## Notes
@@ -13,7 +13,17 @@
  
 ### Project Board (Pre-meeting synthesis)
 
+### Performance and timing discussion
+
+- Discussion of fates timing in general and fates-sp mode specifically.  Based on notes from Brian and calculation
+   - Review output from Will's run
+
 ### Walk-on topics
+
+----------
+
+# April 18, 2022
+
 
 ----------
 
