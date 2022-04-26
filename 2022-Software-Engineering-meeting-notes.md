@@ -10,15 +10,56 @@
 ## Notes
 
 ### FATES meeting topics and presenters
- 
+
+- Hui Tang still on docket for this week
+- Charlie started list for future meeting planning
 ### Project Board (Pre-meeting synthesis)
+
+- MIMICS coupling completed with ctsm5.1.dev091
+- #792 Logging is ready for testing
+- Ryan to start working on PR to wrangle the next paramfile update: https://github.com/NGEET/fates/issues/799
+- Harvest carbon status request from Jennifer
+   - Jackie: we were talking about discussing this within the broader LULC discussion
+      - Jackie will send out email this week to get the discussion going
+      - Charlie doesn't want use regular fates meeting (so find different date than May 12 idea)
 
 ### Performance and timing discussion
 
 - Discussion of fates timing in general and fates-sp mode specifically.  Based on notes from Brian and calculation
-   - Review output from Will's run
-
+   - Issue: https://github.com/NGEET/fates/issues/859
+   - Was run on a 1 degree grid resolution
+- Charlie: In fates-sp mode should we not run soil bgc?
+   - Erik: I think we can turn this off?
+   - Charlie: is dyn_subgrid supposed to be on as well?
+      - David: yes, it can be on regardless of soil bgc
+- Charlie: hifrq_hist update
+   - cost is remapping from cohort to ecosystem level every time step
+   - Ryan: split into two groups site level and cohort level; add logic to select one or the other
+   - Charlie: Break up associate statement and add `if use_fates_sp` logic
+   - David: Why is this expensive for fates-sp if there is only one cohort per patch?
+- David: is this the bulk of fates cost?  What about timing regular fates?
+   - Adrianna: can we add timing to fates?
+      - Ryan/Greg: yes we should be able to do this (`perf_mod`)
+         - Erik: this should be the same from elm and clm
+   - Dave will run f45 for non-sp mode comparison
+- Next steps
+   - Jackie: Make issue and make sub issues
+      - Ryan to file issue for fates wrap hifrq refactor
+   - BGS shutoff
+      - Ryan: edbgc wrappers need to be dealt with in clm_drv   
+      
 ### Walk-on topics
+
+- Nitrogen coupling of ctsm-fates 
+   - David: identified as main deliverable for CESM3.  What resources do we have for this?
+   - Ryan: Will need pair programming; estimating half-year of implementation
+      - Very difficult to estimate
+      - Rosie: Mechanics versus tuning 
+         - David: Just asking about mechanics
+      - Ryan: elm required a bunch of cleanup to facilitate this
+         - EDBGC dyn file doesn't exist in elm
+         - 
+
 
 ----------
 
