@@ -1,46 +1,17 @@
-# May 2, 2022
+# May 9, 2022
 
 ## Agenda
-
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Notes/Issues with NUOPC/ESMF requirements
 - [ ] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
-- [ ] Recent isues and prioritization
+- [ ] Issue prioritization
 - [ ] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
-
-- List update status
-
-### Project Board (Pre-meeting synthesis)
-
-- Quick updates:
-   - Recent integrations: Logging clean up (729) integrated
-   - 1643: mimics fates testing ongoing
-   - Smaller PRs prioritize for this week: 828, 849, 854, 856
-   - 788: Crown damage module moved to review
-      - Jessica created ctsm branch
-   - 857: Sam likely getting back to working on active crownfire this week
-- 851: Discussions with Chongang?
-- 825: LULC discussion set for May 13
-   - Email discussion resulted in consensus
-   - API branch needs PR (or incorporate into 862, see below)
-- 862: Parameter file updates
-   - Some discussion on what will go in, but Ryan getting feedback
-   - Ryan's questions:
-      1. Do we want max cohorts per patch or use as hardcoded constant (https://github.com/NGEET/fates/issues/853)
-      2. Should we do a deep dive on organizing how we name things (i.e. ground lables)?
-      3. Should we add Shijie and Jessie's API changes?
    
-
-### NUOPC/ESMF issues
-
-- Ryan working on BCI case script update
-- lobata running nuopc, but still needs some "tidying" up
-   - Minor ctsm bug discovered during implementation: https://github.com/ESCOMP/CTSM/issues/1729#issuecomment-1113892112
+### Project Board (Pre-meeting synthesis)
 
 ### Performance and timing update
 
@@ -51,13 +22,89 @@
    - High-frequecy output: https://github.com/NGEET/fates/issues/860
 - Greg to test elm-fates use of `perf_mod` timing calls
 
-### Recent issues and prioritization
+### Issues prioritization
 
+- Issue prioritization board:
+   - Example: ctsm high-priority issue board: https://github.com/ESCOMP/CTSM/projects/25
 - FATES-SP debug on issue: https://github.com/NGEET/fates/issues/861
 - E3SM no comp on by default: https://github.com/E3SM-Project/E3SM/issues/4869
-- Related: Should we start an issue prioritization board?
-   - Example: ctsm high-priority issue board: https://github.com/ESCOMP/CTSM/projects/25
 
+----------
+
+# May 2, 2022
+
+## Agenda
+
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Notes/Issues with NUOPC/ESMF requirements
+- [x] Walk-on topics
+
+## Notes
+
+### FATES meeting topics and presenters
+
+- List update status
+   - Shawn Serbin willl present on May 12
+   
+### Project Board (Pre-meeting synthesis)
+
+- Quick updates:
+   - Recent integrations: Logging clean up (729) integrated
+   - 1643: mimics fates testing ongoing
+   - Smaller PRs prioritize for this week: 828, 849, 854, 856
+   - 788: Crown damage module moved to review
+      - Jessica created ctsm branch
+   - 857: Sam likely getting back to working on active crownfire this week
+- 851: Discussions with Chongang
+   - Greg to reach out to Chongang via the email for the task list that I missed
+- 825: LULC discussion set for Friday May 13
+   - Email discussion resulted in consensus
+   - API branch needs PR (or incorporate into 862, see below)
+- 862: Parameter file updates
+   - Some discussion on what will go in, but Ryan getting feedback
+   - Ryan's questions:
+      1. Do we want max cohorts per patch or use as hardcoded constant (https://github.com/NGEET/fates/issues/853)
+         - clm needs a max some we need to have something to pass it
+         - Rosie: Instead of max cohorts per patch do max cohorts per pft?
+            - I.e. pft specific parameter.  Charlie remembering that we were worried it was too complex a change.
+            - Rosie: Just do a check instead of putting in parameter file
+      2. Should we do a deep dive on organizing how we name things (i.e. ground lables)?
+         - E.g. fates_fire_crowndepth -> fates_allom_fire_crowndepth
+            - Also discussed what things should be switched
+         - Make sure to include a transformation list
+         - Jackie: Should we have a larger, long-term discussion about what to remove?
+            - I.e. what was added for development, but now given tuning and hypothesis outcomes could be removed?
+            - Greg: Should we start an issue to discuss this?
+            - Ryan: Noted that this relates to determining what things we allow in a parameter file in the first place
+         - Marcos: semi-deciduous parameter dependency on hypothesis
+         - Jessie: Number of damage bin to default to be changed to 2
+            - Charlie: what about adding a meta-data note stating what this is used for?
+         - Add another attribute for meta-data
+            - Naming: `Mode` or `use case`
+            - Adrianna: What about adding an attribute to the variable to identify the grouping (in lieu of in the name)?
+               - Consensus is that we should do both meta-data and namespacing
+            - Jackie/Adrianna/Greg: have a `stable/development` attribute?
+            - Perhap we could also include other information like hlm
+            - Add an entry into the user's guide in coordination with run modes
+      3. Should we add Shijie and Jessie's API changes?
+         - 862 and eventual ctsm api needs to come in before 788 and 825
+         - Adrianna: Offered to standardizing unit descriptions.  Ryan to let her know when ready and then she will update.
+         - Consensus is that its probably ok as long as the amount of work for each API isn't too large 
+- Related: 
+
+### NUOPC/ESMF issues
+
+- Ryan working on BCI case script update
+- lobata running nuopc, but still needs some "tidying" up
+   - Minor ctsm bug discovered during implementation: https://github.com/ESCOMP/CTSM/issues/1729#issuecomment-1113892112
+- Adrianna: regional needs a work around
+   - CSEG has a project board to handle the MCT migration issues
+
+### Walk-on Topics
+
+- CLM meeting: CTSM tutorial discussion
+   - It may also have a discussion of surface roughness length
 
 ----------
 
@@ -127,6 +174,7 @@
 ----------
 
 # April 18, 2022
+
 
 
 ----------
