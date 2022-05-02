@@ -5,24 +5,61 @@
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] Notes/Issues with NUOPC/ESMF requirements
+- [ ] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
+- [ ] Recent isues and prioritization
 - [ ] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
 
+- List update status
 
 ### Project Board (Pre-meeting synthesis)
-- #825: LULC discussion update?
-- #862: Parameter file updates
+
+- Quick updates:
+   - Recent integrations: Logging clean up (729) integrated
+   - 1643: mimics fates testing ongoing
+   - Smaller PRs prioritize for this week: 828, 849, 854, 856
+   - 788: Crown damage module moved to review
+      - Jessica created ctsm branch
+   - 857: Sam likely getting back to working on active crownfire this week
+- 851: Discussions with Chongang?
+- 825: LULC discussion set for May 13
+   - Email discussion resulted in consensus
+   - API branch needs PR (or incorporate into 862, see below)
+- 862: Parameter file updates
    - Some discussion on what will go in, but Ryan getting feedback
    - Ryan's questions:
       1. Do we want max cohorts per patch or use as hardcoded constant?
       2. Should we do a deep dive on organizing how we name things (i.e. ground lables)?
       3. Should we add Shijie and Jessie's API changes?
-- #788: Crown damage module moved to review
-- Smaller PRs prioritize for this week: 828, 849, 854, 856
-- 851: Discussions with Chongang?
+   
+
+### NUOPC/ESMF issues
+
+- Ryan working on BCI case script update
+- lobata running nuopc, but still needs some "tidying" up
+   - Minor ctsm bug discovered during implementation: https://github.com/ESCOMP/CTSM/issues/1729#issuecomment-1113892112
+
+### Performance and timing update
+
+- David updated issue with fates-nocomp versus bgc updates
+- Erik started 1723: First pass at fates-sp with BGC started
+- Related issues
+   - Reducing fates-sp mode output: https://github.com/NGEET/fates/issues/855
+   - High-frequecy output: https://github.com/NGEET/fates/issues/860
+- Greg to test elm-fates use of `perf_mod` timing calls
+
+### Recent issues and prioritization
+
+- FATES-SP debug on issue: https://github.com/NGEET/fates/issues/861
+- E3SM no comp on by default: https://github.com/E3SM-Project/E3SM/issues/4869
+- Related: Should we start an issue prioritization board?
+   - Example: ctsm high-priority issue board: https://github.com/ESCOMP/CTSM/projects/25
+
+
+----------
 
 # April 25, 2022
 
