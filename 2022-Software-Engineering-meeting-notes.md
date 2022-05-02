@@ -1,11 +1,36 @@
-# April 25, 2022
+# May 2, 2022
 
 ## Agenda
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
 - [ ] Walk-on topics
+
+## Notes
+
+### FATES meeting topics and presenters
+
+
+### Project Board (Pre-meeting synthesis)
+- #825: LULC discussion update?
+- #862: Parameter file updates
+   - Some discussion on what will go in, but Ryan getting feedback
+   - Ryan's questions:
+      1. Do we want max cohorts per patch or use as hardcoded constant?
+      2. Should we do a deep dive on organizing how we name things (i.e. ground lables)?
+      3. Should we add Shijie and Jessie's API changes?
+- #788: Crown damage module moved to review
+- Smaller PRs prioritize for this week: 828, 849, 854, 856
+- 851: Discussions with Chongang?
+
+# April 25, 2022
+
+## Agenda
+
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
+- [x] Walk-on topics
 
 ## Notes
 
@@ -108,7 +133,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
    - Ask Brad to review
    - Potentially, conduct a unit test "sanity check" against the previous range of values.
 - #851 - Feedback provided regarding transpiration error
-   - Team would like to have further discussion with Chongang 
+   - Team would like to have further discussion with Chongang
 - #584 - Active crownfire starting back up.  Greg, Jackie and Sam to discuss tomorrow
    - Feedback portion is not yet complete
 - #769 - Ryan looking towards working on this in near future
