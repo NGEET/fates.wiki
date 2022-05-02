@@ -31,7 +31,7 @@
 - 862: Parameter file updates
    - Some discussion on what will go in, but Ryan getting feedback
    - Ryan's questions:
-      1. Do we want max cohorts per patch or use as hardcoded constant?
+      1. Do we want max cohorts per patch or use as hardcoded constant (https://github.com/NGEET/fates/issues/853)
       2. Should we do a deep dive on organizing how we name things (i.e. ground lables)?
       3. Should we add Shijie and Jessie's API changes?
    
