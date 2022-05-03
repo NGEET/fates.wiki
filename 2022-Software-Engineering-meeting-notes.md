@@ -1,27 +1,29 @@
 # May 9, 2022
 
 ## Agenda
+
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
-- [ ] Issue prioritization
+- [ ] NGEET Github projects (beta) trial
 - [ ] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
    
-### Project Board (Pre-meeting synthesis)
+### PR status board (Pre-meeting synthesis)
 
-### Performance and timing update
+### NGEET github projects
 
-- David updated issue with fates-nocomp versus bgc updates
-- Erik started 1723: First pass at fates-sp with BGC started
-- Related issues
-   - Reducing fates-sp mode output: https://github.com/NGEET/fates/issues/855
-   - High-frequecy output: https://github.com/NGEET/fates/issues/860
-- Greg to test elm-fates use of `perf_mod` timing calls
+- FATES performance project: https://github.com/orgs/NGEET/projects/2
+   - Purpose: Organize related issues and PRs into common view across organizations and repositories
+      - performance issue came out of ctsm training effort that spawned a discussion culiminating in two main tasks (so far): hifrq history update and fates-sp mode not in soilbgc
 
+- FATES issue board: https://github.com/orgs/NGEET/projects/1
+   - Purpose: Provide location to triage all FATES-related issues
+      - Segragation of issues that are mainly discussion topics, issues that are requests for features, etc
+      - Impetus was to setup a board similar to PR status for high-priority issues that we could review in this meeting
+         - Perhaps review only monthly?
 ### Issues prioritization
 
 - Issue prioritization board:
