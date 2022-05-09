@@ -5,7 +5,7 @@
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
 - [ ] NGEET Github projects (beta) trial
-- [ ] Parameter file format (API) change tool demo/feedback
+- [ ] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
 - [ ] Walk-on topics
 
 ## Notes
