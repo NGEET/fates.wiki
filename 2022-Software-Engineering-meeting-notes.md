@@ -2,19 +2,19 @@
 
 ## Agenda
 
-- [ ] FATES meeting topics and presenters
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [ ] Upcoming meetings
-- [ ] NGEET Github projects (beta) trial
-- [ ] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
-- [ ] Machine updates
-- [ ] Walk-on topics
+- [x] FATES meeting topics and presenters
+- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Upcoming meetings
+- [x] NGEET Github projects (beta) trial
+- [x] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
+- [x] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
 
 - Shawn Serbin to present this week
+- Marcos to follow up with Xuanlie about doing June fates meeting
    
 ### PR status board (Pre-meeting synthesis)
 
@@ -24,28 +24,52 @@
  
 ### Upcoming meetings
 
-- HLM-FATES meeting: Thursday 1PM PST
-- LULCC meeting: Friday 9AM PST
-
-### Machine updates
-
-- LBL IT looking into ESMF installation and support
+- HLM-FATES meeting: Thursday 1PM PST/2PM MST
+   - Agenda preview
+      - Plan for long term coupling HLM-FATES
+         - Process duplication (radiative transfer/albedo, roughness length and displacement height, photosynthesis, hydraulics)
+         - What is being passed from FATES to HLM and how is HLM using this?
+         - Case study: Roughness length and displacement height 
+      - Additional features: BVOC and dry dep, CLM-FATES nutrients, LCLUC
+      - Broader context:
+         - Where processes are duplicated (radiative transfer/albedo, roughness length, displacement height, photosynthesis, stomatal conductance, hydraulics)
+         - What is being passed from FATES to HLM and how is HLM using this? (e.g. albedo) 
+- LULCC meeting: Friday 9AM PST/10AM MST
+   - Agenda preview
+      - Cover Ryan's email thread on harvesting rates
+      - Discussion of Shijie's mass based harvesting: https://github.com/NGEET/fates/issues/869
+      - Ryan suggesting assessment of where we are and what needs to happen
+         - Asked Marcos if he could overview ed2 development history
+         - Charlie: What needs to be done to facilitate full global landuse CMIPs-like scenario?  Charlie believes Peter is key for this.
+      - For future meeting:
+         - Bill Sacks: linking dynamic land use
 
 ### NGEET github projects
 
 - FATES performance project: https://github.com/orgs/NGEET/projects/2
    - Purpose: Organize related issues and PRs into common view across organizations and repositories
       - performance issue came out of ctsm training effort that spawned a discussion culiminating in two main tasks (so far): hifrq history update and fates-sp mode not in soilbgc
-
 - FATES issue board: https://github.com/orgs/NGEET/projects/1
    - Purpose: Provide location to triage all FATES-related issues
       - Segragation of issues that are mainly discussion topics, issues that are requests for features, etc
       - Impetus was to setup a board similar to PR status for high-priority issues that we could review in this meeting
          - Perhaps review only monthly?
+- Questions:
+   - Charlie: should we convert the existing repo-level?
+      - Greg: 
          
 ### Parameter file change tool demo
 
-- Discuss PR 862 in this context
+- Ryan has developed a tool to facilitate updates to be included in PR 862.
+   - Uses xml to categorize type of change (e.g. variable add, variable change, etc)
+   - Includes update to 
+- Jennifer: do we want to have a prefix for each parameter?
+   - Ryan: some things aren't directly associated with a specific module
+
+### Walk-on topics
+
+- LBL IT looking into ESMF installation and support
+
 
 ----------
 
@@ -193,7 +217,7 @@
 
 # April 18, 2022
 
-
+*Greg out sick: no notes recorded*
 
 ----------
 
