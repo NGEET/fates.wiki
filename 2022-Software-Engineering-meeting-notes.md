@@ -3,8 +3,8 @@
 ## Agenda
 
 - [ ] FATES meeting topics and presenters
-- [ ] Upcoming meetings
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Upcoming meetings
 - [ ] NGEET Github projects (beta) trial
 - [ ] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
 - [ ] Machine updates
