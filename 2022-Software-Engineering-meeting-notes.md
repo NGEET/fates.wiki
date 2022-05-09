@@ -4,6 +4,8 @@
 
 - [ ] FATES meeting topics and presenters
 - [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Upcoming meetings
+- [ ] Machine updates
 - [ ] NGEET Github projects (beta) trial
 - [ ] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
 - [ ] Walk-on topics
@@ -11,8 +13,23 @@
 ## Notes
 
 ### FATES meeting topics and presenters
+
+- Shawn Serbin to present this week
    
 ### PR status board (Pre-meeting synthesis)
+
+- 800 Carbon allocation bug fix: Marcos has closed and transfered to separate PRs
+- 862 Param file update: we will discuss this in later agenda
+- Erik merged ctsm pr to run fates-sp without soilbgc
+ 
+### Upcoming meetings
+
+- HLM-FATES meeting: Thursday 1PM PST
+- LULCC meeting: Friday 9AM PST
+
+### Machine updates
+
+- LBL IT looking into ESMF installation and support
 
 ### NGEET github projects
 
@@ -25,12 +42,10 @@
       - Segragation of issues that are mainly discussion topics, issues that are requests for features, etc
       - Impetus was to setup a board similar to PR status for high-priority issues that we could review in this meeting
          - Perhaps review only monthly?
-### Issues prioritization
+         
+### Parameter file change tool demo
 
-- Issue prioritization board:
-   - Example: ctsm high-priority issue board: https://github.com/ESCOMP/CTSM/projects/25
-- FATES-SP debug on issue: https://github.com/NGEET/fates/issues/861
-- E3SM no comp on by default: https://github.com/E3SM-Project/E3SM/issues/4869
+- Discuss PR 862 in this context
 
 ----------
 
@@ -48,7 +63,7 @@
 ### FATES meeting topics and presenters
 
 - List update status
-   - Shawn Serbin willl present on May 12
+   - Shawn Serbin will present on May 12
    
 ### Project Board (Pre-meeting synthesis)
 
