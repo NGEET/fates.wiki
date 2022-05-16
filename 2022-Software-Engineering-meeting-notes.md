@@ -2,19 +2,46 @@
 
 ## Agenda
 
-- [ ] FATES meeting topics and presenters
-- [ ] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [ ] Upcoming meetings
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [ ] FATES LULCC meeting recap and new board
+- [ ] HLM-FATES meeting recap
 - [ ] Walk-on topics
 
 ## Notes
 
-### FATES meeting topics and presenters
+### Upcoming meetings
 
-  
+- Next FATES meeting: Thursday May 26 1100 PST
+  - Topic/Presenter: 
+- Gridcell-to-gridcell seed dispersal discussion: Friday May 20 1530 PST
+- CLM meeting: Thursday May 19 1200 PST
+- CA FATES meeting: Thursday May 19 1300 PST
+- Note: E3SM meeting last week was canceled.
+
 ### PR status board (Pre-meeting synthesis)
+
+- Crown fire (857):
+- Parameter file (862) updates
+  - Ryan updated the PR with the script discussed last week
+  - [List of prefixes](https://github.com/NGEET/fates/pull/862#issuecomment-1126322353) in the PR comment available for review
+  - [Link to the google sheet with parameter name updates](https://github.com/NGEET/fates/pull/862#issuecomment-1126322353)
+
+### FATES LULCC recap and new board
+
+- Post-meeting recap:
+  - One action item prioritized from meeting: [CTSM issue 1046](https://github.com/ESCOMP/CTSM/issues/1046)
+  - Jennifer to synthesize meeting notes
+- Board started to transfer from fates board to organization beta project
+  - Currently in private mode.  Jennifer and Greg have admin access.  
+    - Other people to add?
+  - Aside: organization-level beta projects provide more control over board access
+  
+### HLM-FATES meeting recap
 
 
 ### Walk-on topics
+
 
 ----------
 
@@ -23,7 +50,7 @@
 ## Agenda
 
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Upcoming meetings
 - [x] NGEET Github projects (beta) trial
 - [x] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
@@ -35,61 +62,60 @@
 
 - Shawn Serbin to present this week
 - Marcos to follow up with Xuanlie about doing June fates meeting
-   
+
 ### PR status board (Pre-meeting synthesis)
 
 - 800 Carbon allocation bug fix: Marcos has closed and transfered to separate PRs
 - 862 Param file update: we will discuss this in later agenda
 - Erik merged ctsm pr to run fates-sp without soilbgc
- 
+
 ### Upcoming meetings
 
 - HLM-FATES meeting: Thursday 1PM PST/2PM MST
-   - Agenda preview
-      - Plan for long term coupling HLM-FATES
-         - Process duplication (radiative transfer/albedo, roughness length and displacement height, photosynthesis, hydraulics)
-         - What is being passed from FATES to HLM and how is HLM using this?
-         - Case study: Roughness length and displacement height 
-      - Additional features: BVOC and dry dep, CLM-FATES nutrients, LCLUC
-      - Broader context:
-         - Where processes are duplicated (radiative transfer/albedo, roughness length, displacement height, photosynthesis, stomatal conductance, hydraulics)
-         - What is being passed from FATES to HLM and how is HLM using this? (e.g. albedo) 
+  - Agenda preview
+    - Plan for long term coupling HLM-FATES
+      - Process duplication (radiative transfer/albedo, roughness length and displacement height, photosynthesis, hydraulics)
+      - What is being passed from FATES to HLM and how is HLM using this?
+      - Case study: Roughness length and displacement height
+    - Additional features: BVOC and dry dep, CLM-FATES nutrients, LCLUC
+    - Broader context:
+      - Where processes are duplicated (radiative transfer/albedo, roughness length, displacement height, photosynthesis, stomatal conductance, hydraulics)
+      - What is being passed from FATES to HLM and how is HLM using this? (e.g. albedo)
 - LULCC meeting: Friday 9AM PST/10AM MST
-   - Agenda preview
-      - Cover Ryan's email thread on harvesting rates
-      - Discussion of Shijie's mass based harvesting: https://github.com/NGEET/fates/issues/869
-      - Ryan suggesting assessment of where we are and what needs to happen
-         - Asked Marcos if he could overview ed2 development history
-         - Charlie: What needs to be done to facilitate full global landuse CMIPs-like scenario?  Charlie believes Peter is key for this.
-      - For future meeting:
-         - Bill Sacks: linking dynamic land use
+  - Agenda preview
+    - Cover Ryan's email thread on harvesting rates
+    - Discussion of Shijie's mass based harvesting: <https://github.com/NGEET/fates/issues/869>
+    - Ryan suggesting assessment of where we are and what needs to happen
+      - Asked Marcos if he could overview ed2 development history
+      - Charlie: What needs to be done to facilitate full global landuse CMIPs-like scenario?  Charlie believes Peter is key for this.
+    - For future meeting:
+      - Bill Sacks: linking dynamic land use
 
 ### NGEET github projects
 
-- FATES performance project: https://github.com/orgs/NGEET/projects/2
-   - Purpose: Organize related issues and PRs into common view across organizations and repositories
-      - performance issue came out of ctsm training effort that spawned a discussion culiminating in two main tasks (so far): hifrq history update and fates-sp mode not in soilbgc
-- FATES issue board: https://github.com/orgs/NGEET/projects/1
-   - Purpose: Provide location to triage all FATES-related issues
-      - Segragation of issues that are mainly discussion topics, issues that are requests for features, etc
-      - Impetus was to setup a board similar to PR status for high-priority issues that we could review in this meeting
-         - Perhaps review only monthly?
+- FATES performance project: <https://github.com/orgs/NGEET/projects/2>
+  - Purpose: Organize related issues and PRs into common view across organizations and repositories
+    - performance issue came out of ctsm training effort that spawned a discussion culiminating in two main tasks (so far): hifrq history update and fates-sp mode not in soilbgc
+- FATES issue board: <https://github.com/orgs/NGEET/projects/1>
+  - Purpose: Provide location to triage all FATES-related issues
+    - Segragation of issues that are mainly discussion topics, issues that are requests for features, etc
+    - Impetus was to setup a board similar to PR status for high-priority issues that we could review in this meeting
+      - Perhaps review only monthly?
 - Questions:
-   - Charlie: should we convert the existing repo-level?
-      - Greg: 
-         
+  - Charlie: should we convert the existing repo-level?
+    - Greg:
+
 ### Parameter file change tool demo
 
 - Ryan has developed a tool to facilitate updates to be included in PR 862.
-   - Uses xml to categorize type of change (e.g. variable add, variable change, etc)
-   - Includes update to 
+  - Uses xml to categorize type of change (e.g. variable add, variable change, etc)
+  - Includes update to
 - Jennifer: do we want to have a prefix for each parameter?
-   - Ryan: some things aren't directly associated with a specific module
+  - Ryan: some things aren't directly associated with a specific module
 
 ### Walk-on topics
 
 - LBL IT looking into ESMF installation and support
-
 
 ----------
 
@@ -98,7 +124,7 @@
 ## Agenda
 
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Notes/Issues with NUOPC/ESMF requirements
 - [x] Walk-on topics
 
@@ -107,26 +133,26 @@
 ### FATES meeting topics and presenters
 
 - List update status
-   - Shawn Serbin will present on May 12
-   
+  - Shawn Serbin will present on May 12
+
 ### Project Board (Pre-meeting synthesis)
 
 - Quick updates:
-   - Recent integrations: Logging clean up (729) integrated
-   - 1643: mimics fates testing ongoing
-   - Smaller PRs prioritize for this week: 828, 849, 854, 856
-   - 788: Crown damage module moved to review
-      - Jessica created ctsm branch
-   - 857: Sam likely getting back to working on active crownfire this week
+  - Recent integrations: Logging clean up (729) integrated
+  - 1643: mimics fates testing ongoing
+  - Smaller PRs prioritize for this week: 828, 849, 854, 856
+  - 788: Crown damage module moved to review
+    - Jessica created ctsm branch
+  - 857: Sam likely getting back to working on active crownfire this week
 - 851: Discussions with Chongang
-   - Greg to reach out to Chongang via the email for the task list that I missed
+  - Greg to reach out to Chongang via the email for the task list that I missed
 - 825: LULC discussion set for Friday May 13
-   - Email discussion resulted in consensus
-   - API branch needs PR (or incorporate into 862, see below)
+  - Email discussion resulted in consensus
+  - API branch needs PR (or incorporate into 862, see below)
 - 862: Parameter file updates
-   - Some discussion on what will go in, but Ryan getting feedback
-   - Ryan's questions:
-      1. Do we want max cohorts per patch or use as hardcoded constant (https://github.com/NGEET/fates/issues/853)
+  - Some discussion on what will go in, but Ryan getting feedback
+  - Ryan's questions:
+      1. Do we want max cohorts per patch or use as hardcoded constant (<https://github.com/NGEET/fates/issues/853>)
          - clm needs a max some we need to have something to pass it
          - Rosie: Instead of max cohorts per patch do max cohorts per pft?
             - I.e. pft specific parameter.  Charlie remembering that we were worried it was too complex a change.
@@ -152,21 +178,21 @@
       3. Should we add Shijie and Jessie's API changes?
          - 862 and eventual ctsm api needs to come in before 788 and 825
          - Adrianna: Offered to standardizing unit descriptions.  Ryan to let her know when ready and then she will update.
-         - Consensus is that its probably ok as long as the amount of work for each API isn't too large 
-- Related: 
+         - Consensus is that its probably ok as long as the amount of work for each API isn't too large
+- Related:
 
 ### NUOPC/ESMF issues
 
 - Ryan working on BCI case script update
 - lobata running nuopc, but still needs some "tidying" up
-   - Minor ctsm bug discovered during implementation: https://github.com/ESCOMP/CTSM/issues/1729#issuecomment-1113892112
+  - Minor ctsm bug discovered during implementation: <https://github.com/ESCOMP/CTSM/issues/1729#issuecomment-1113892112>
 - Adrianna: regional needs a work around
-   - CSEG has a project board to handle the MCT migration issues
+  - CSEG has a project board to handle the MCT migration issues
 
 ### Walk-on Topics
 
 - CLM meeting: CTSM tutorial discussion
-   - It may also have a discussion of surface roughness length
+  - It may also have a discussion of surface roughness length
 
 ----------
 
@@ -175,8 +201,8 @@
 ## Agenda
 
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [x] Performance and timing discussion: https://github.com/NGEET/fates/issues/859
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [x] Performance and timing discussion: <https://github.com/NGEET/fates/issues/859>
 - [x] Walk-on topics
 
 ## Notes
@@ -185,53 +211,53 @@
 
 - Hui Tang still on docket for this week
 - Charlie started list for future meeting planning
+
 ### Project Board (Pre-meeting synthesis)
 
 - MIMICS coupling completed with ctsm5.1.dev091
 - #792 Logging is ready for testing
-- Ryan to start working on PR to wrangle the next paramfile update: https://github.com/NGEET/fates/issues/799
+- Ryan to start working on PR to wrangle the next paramfile update: <https://github.com/NGEET/fates/issues/799>
 - Harvest carbon status request from Jennifer
-   - Jackie: we were talking about discussing this within the broader LULC discussion
-      - Jackie will send out email this week to get the discussion going
-      - Charlie doesn't want use regular fates meeting (so find different date than May 12 idea)
+  - Jackie: we were talking about discussing this within the broader LULC discussion
+    - Jackie will send out email this week to get the discussion going
+    - Charlie doesn't want use regular fates meeting (so find different date than May 12 idea)
 
 ### Performance and timing discussion
 
 - Discussion of fates timing in general and fates-sp mode specifically.  Based on notes from Brian and calculation
-   - Issue: https://github.com/NGEET/fates/issues/859
-   - Was run on a 1 degree grid resolution
+  - Issue: <https://github.com/NGEET/fates/issues/859>
+  - Was run on a 1 degree grid resolution
 - Charlie: In fates-sp mode should we not run soil bgc?
-   - Erik: I think we can turn this off?
-   - Charlie: is dyn_subgrid supposed to be on as well?
-      - David: yes, it can be on regardless of soil bgc
+  - Erik: I think we can turn this off?
+  - Charlie: is dyn_subgrid supposed to be on as well?
+    - David: yes, it can be on regardless of soil bgc
 - Charlie: hifrq_hist update
-   - cost is remapping from cohort to ecosystem level every time step
-   - Ryan: split into two groups site level and cohort level; add logic to select one or the other
-   - Charlie: Break up associate statement and add `if use_fates_sp` logic
-   - David: Why is this expensive for fates-sp if there is only one cohort per patch?
+  - cost is remapping from cohort to ecosystem level every time step
+  - Ryan: split into two groups site level and cohort level; add logic to select one or the other
+  - Charlie: Break up associate statement and add `if use_fates_sp` logic
+  - David: Why is this expensive for fates-sp if there is only one cohort per patch?
 - David: is this the bulk of fates cost?  What about timing regular fates?
-   - Adrianna: can we add timing to fates?
-      - Ryan/Greg: yes we should be able to do this (`perf_mod`)
-         - Erik: this should be the same from elm and clm
-   - Dave will run f45 for non-sp mode comparison
+  - Adrianna: can we add timing to fates?
+    - Ryan/Greg: yes we should be able to do this (`perf_mod`)
+      - Erik: this should be the same from elm and clm
+  - Dave will run f45 for non-sp mode comparison
 - Next steps
-   - Jackie: Make issue and make sub issues
-      - Ryan to file issue for fates wrap hifrq refactor
-   - BGS shutoff
-      - Ryan: edbgc wrappers need to be dealt with in clm_drv   
-      
+  - Jackie: Make issue and make sub issues
+    - Ryan to file issue for fates wrap hifrq refactor
+  - BGS shutoff
+    - Ryan: edbgc wrappers need to be dealt with in clm_drv
+
 ### Walk-on topics
 
-- Nitrogen coupling of ctsm-fates 
-   - David: identified as main deliverable for CESM3.  What resources do we have for this?
-   - Ryan: Will need pair programming; estimating half-year of implementation
-      - Very difficult to estimate
-      - Rosie: Mechanics versus tuning 
-         - David: Just asking about mechanics
-      - Ryan: elm required a bunch of cleanup to facilitate this
-         - EDBGC dyn file doesn't exist in elm
-         - 
-
+- Nitrogen coupling of ctsm-fates
+  - David: identified as main deliverable for CESM3.  What resources do we have for this?
+  - Ryan: Will need pair programming; estimating half-year of implementation
+    - Very difficult to estimate
+    - Rosie: Mechanics versus tuning
+      - David: Just asking about mechanics
+    - Ryan: elm required a bunch of cleanup to facilitate this
+      - EDBGC dyn file doesn't exist in elm
+      -
 
 ----------
 
@@ -244,9 +270,10 @@
 # April 11, 2022
 
 ## Agenda
+
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [x] Start working on parameter file update PR: see https://github.com/NGEET/fates/issues/799
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [x] Start working on parameter file update PR: see <https://github.com/NGEET/fates/issues/799>
 - [ ] SIF discussion
 - [ ] Walk-on topics
 
@@ -256,16 +283,17 @@
 
 Adrianna will present this week
 Jackie feedback:
+
 - Heard back from Sean Serbin
-   - Wants to give a talk in the Fall about SW site
+  - Wants to give a talk in the Fall about SW site
 - Gordon agreed to give talk on multi-layer canopy work
-   - Will discuss with Ryan; Marcos will participate in discussion as well
-   - Not available until mid-May at the earliest
+  - Will discuss with Ryan; Marcos will participate in discussion as well
+  - Not available until mid-May at the earliest
 - Jennifer asking after focused land cover, land use model discussion.
-   - Planning still in process via email.  
-      - Jackie will check with folks on NCAR side
-      - From E3SM: Alan, Shijie, maybe Ben
-   - Tentatively schedule for Thursday May 12
+  - Planning still in process via email.  
+    - Jackie will check with folks on NCAR side
+    - From E3SM: Alan, Shijie, maybe Ben
+  - Tentatively schedule for Thursday May 12
 - Rosie sent out email on Mar 28 for Hui to present 4 weeks (i.e Apr 28)
 
 Action item: Create a calendar or spreadsheet to populate the list of presenters
@@ -273,39 +301,41 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ### Project Board (Pre-meeting synthesis)
 
 - #800 - ID of answer changing parts of the code are still in progress
-   - Aside: Charlie asking if we've ever done the check to see what if any impact small noise in initial conditions has on output
-   - Ryan and Marcos recommending splitting this PR into answer chaning and non-answer changing sections
-      - Will need additional reviewers
+  - Aside: Charlie asking if we've ever done the check to see what if any impact small noise in initial conditions has on output
+  - Ryan and Marcos recommending splitting this PR into answer chaning and non-answer changing sections
+    - Will need additional reviewers
 - #850 (CTSM #1643) -  CTSM side is under active review.
 - #849 - Ryan to check in with author about scope of tests if any.
-   - Ask Brad to review
-   - Potentially, conduct a unit test "sanity check" against the previous range of values.
+  - Ask Brad to review
+  - Potentially, conduct a unit test "sanity check" against the previous range of values.
 - #851 - Feedback provided regarding transpiration error
-   - Team would like to have further discussion with Chongang
+  - Team would like to have further discussion with Chongang
 - #584 - Active crownfire starting back up.  Greg, Jackie and Sam to discuss tomorrow
-   - Feedback portion is not yet complete
+  - Feedback portion is not yet complete
 - #769 - Ryan looking towards working on this in near future
 - #788 - Still working on canopy too full issues.  Greg to help debug.  
-   - Things taking too long, seems like its in the promotion/demotion scheme
-      - Using the default scheme from the BCI parameter files.  
-         - Charlie recommends trying to use the opposite issue
-   
+  - Things taking too long, seems like its in the promotion/demotion scheme
+    - Using the default scheme from the BCI parameter files.  
+      - Charlie recommends trying to use the opposite issue
+
 ### Parameter file update
 
 - 12 new parameters not inluding another minimum of 4 parameters forthcoming from Jennifer
-- Ryan to create PR list 
+- Ryan to create PR list
 - Discussion on when to add parameter
-   - At minimum, new parameter shouldn't change answers without out some sort of discussion
-   - Add section to develper's guide to for style guide on parameter file
-   - Add user's guide section that discusses good first steps
-      - Add to reference section additional meta-data for parameter file.  Will require curation
+  - At minimum, new parameter shouldn't change answers without out some sort of discussion
+  - Add section to develper's guide to for style guide on parameter file
+  - Add user's guide section that discusses good first steps
+    - Add to reference section additional meta-data for parameter file.  Will require curation
 - How can we buffer a new user with what are relevant parameters
 
 ### SIF discussion
+
 - Relevant to Gordron/Ryan/Marcos discussion above  
-- We need to have a higher-level discussion about radiation prior to this.  Tabled for later. 
+- We need to have a higher-level discussion about radiation prior to this.  Tabled for later.
 
 ### Walk-on topics
+
 - No topics
 
 ----------
@@ -313,19 +343,22 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 # April 4, 2022
 
 ## Agenda
+
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [x] CESM3/CTSM6 meeting preview (https://github.com/ESCOMP/CTSM/wiki/CTSM6-development-plans)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [x] CESM3/CTSM6 meeting preview (<https://github.com/ESCOMP/CTSM/wiki/CTSM6-development-plans>)
 - [x] Reporting updates and coordinating with E3SM/CTSM (Re Erik Kluzek's "What's up with FATES?" query)
 - [x] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
+
 - Team brainstormed a number of individuals.  Ryan will email out potential list to include Charlie and Rosie to get there feedback.
 - Discussed using the dedicated fates Thursday time to access as focus conversation topics that might not be of interest to everyone
   
 ### Project Board (Pre-meeting synthesis)
+
 - #847: Integrated and tagged
 - #800: Marcos to remove out-of-scope phenology-code from the PR
 - #825: Greg deconflicted and Shijie merged.  Need to continue discussions; Ryan sent email to coordinate time.
@@ -333,12 +366,13 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #788: Jessica is working through canopy too full errors.  
 
 ### CESM3 meeting preview discussion
+
 - Team asked Adrianna and Jackie for throughts on FATES within the context of CESM3
-   - This conversation segued into the FATES updates question from Erik (see below)
+  - This conversation segued into the FATES updates question from Erik (see below)
 
-### CTSM software meeting FATES reporting 
+### CTSM software meeting FATES reporting
 
-- Related: Greg floated the idea of a broad quarterly FATES newsletter.  Received 
+- Related: Greg floated the idea of a broad quarterly FATES newsletter.  Received
 - Related to CESM3 discussion
 - Related: E3SM methodology for tracking tasks to larger goals?  Using Atlassian tools.
 - Adrianna and Jackie: User's stories, Agile framework, Epochs & Initiatives, clickup
@@ -347,57 +381,59 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ### Walk-on topics
 
 - CTSM training (May 25 and 26, 9am to noon)
-   - Some discussion on how we can support this for FATES training
-   - Overlaps with DOE ESS PI meeting
-
+  - Some discussion on how we can support this for FATES training
+  - Overlaps with DOE ESS PI meeting
 
 ----------
 
 # March 28, 2022
 
 ## Agenda
+
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Unit check for soil matric potential (Marcos)
 
 ## Notes
 
 ### FATES meeting topics and presenters
+
 - Adam is interested, but declined due to schedule conflicts
 - Current plan is to hold office hours this week
 - Potential future talks ideas:
-   - PPE plans from Adrianna
-   - Norway group: Rosie to follow-up.
-   - ED2 improvements for comparison: Marcos to follow-up.
-   - Ask Peter to give LULC status update: Jackie to follow-up.
-   
+  - PPE plans from Adrianna
+  - Norway group: Rosie to follow-up.
+  - ED2 improvements for comparison: Marcos to follow-up.
+  - Ask Peter to give LULC status update: Jackie to follow-up.
+
 ### Project Board (Pre-meeting synthesis)
+
 - #847: Greg to integrate (and update baselines)
 - #800: Ryan running some additional test cases by increasing LAI capacity allowable
 - #825: Ryan to double check units and Greg to deconflict
-   - Discussion of the harvesting logic
-      - Job of the host to tell FATES to harvest
-      - ELM wants to read in smoothed
-         - We asked Shijie to make it agnostic
-      - Eventually FATES will allow HLM to dictate harvesting everyday
-         - We need an update to the disturbance code to allow all types in a given day to
-      - Next steps: Continue discussion on the github thread
-         - Why does ELM want smoothing?
-         - Should we give a time bounds for the harvesting interval?
-            - CTSM crop model does something similar
+  - Discussion of the harvesting logic
+    - Job of the host to tell FATES to harvest
+    - ELM wants to read in smoothed
+      - We asked Shijie to make it agnostic
+    - Eventually FATES will allow HLM to dictate harvesting everyday
+      - We need an update to the disturbance code to allow all types in a given day to
+    - Next steps: Continue discussion on the github thread
+      - Why does ELM want smoothing?
+      - Should we give a time bounds for the harvesting interval?
+        - CTSM crop model does something similar
 - #828: Merge in Ryan's branch commits to remove unnecessary LAI and continue discussions about LAI calculation method
-   - Methodolgy of assessing what is in canopy 'above' for future PR
-      - Currently looking at instantaneous LAI
-      - Ryan suggesting a time-averaging idea
+  - Methodolgy of assessing what is in canopy 'above' for future PR
+    - Currently looking at instantaneous LAI
+    - Ryan suggesting a time-averaging idea
 - #824: Greg has access to Summit now.  Will attempt to replicate issue this week.
 - #801: Status update on work to date
-   - What are the user controllable parameters that the community would like to see?
-      - Related: Jessica and Marcos have updates as well (see issue #799)
-   - This PR will be superseded by a rebased version of the PR branch
+  - What are the user controllable parameters that the community would like to see?
+    - Related: Jessica and Marcos have updates as well (see issue #799)
+  - This PR will be superseded by a rebased version of the PR branch
 
 ### Unit check for soil metric potential
-- Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
 
+- Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
 
 ----------
 
@@ -406,15 +442,19 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 *Canceled: No pressing topics to discuss and some members out on vacation.*
 
 ----------
+
 # March 14, 2022
+
 ## Agenda
+
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7 (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
 - [x] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
+
 - Charlie to reach out to Adam about FATES meeting on March 31
 
 ### Project Board (Pre-meeting synthesis)
@@ -423,25 +463,26 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - E3SM #4777 under review
 - #825 next steps being discussed via email
 - #800 discussion
-   - This PR is tripping the LAI explosion issue (#844) at year 16
-      - Master branch does not show the issue
-   - Should we proceed as normal and integrate (PR is passing regression tests)?
-   - Charlie: How do we explore the hypothesis that the PR is just unlucky?
-      - Increase number of leaf layers until it passes the long case test
-      - Ryan: Has a test that is running to cap the LAI
-   - slamax provenance
-      - Elise 
-   - Nominally tree should trim to reduce lai
-   - Charlie: This is a long standing problem
-      - CLM4 creataceous runs was getting huge lai as well
-      - Allowing leaves thiness to approac infinty is problematic and allows much higher LAI
-   - Charlie: Sergei and Elena use a memory term similar to what Ryan is proposing
-   - Ryan to run sensitivty analysis to assess how this is performing
-      - Code update is based on Greg's PR #828.  We will likely expand the scope of that PR to include this.
+  - This PR is tripping the LAI explosion issue (#844) at year 16
+    - Master branch does not show the issue
+  - Should we proceed as normal and integrate (PR is passing regression tests)?
+  - Charlie: How do we explore the hypothesis that the PR is just unlucky?
+    - Increase number of leaf layers until it passes the long case test
+    - Ryan: Has a test that is running to cap the LAI
+  - slamax provenance
+    - Elise
+  - Nominally tree should trim to reduce lai
+  - Charlie: This is a long standing problem
+    - CLM4 creataceous runs was getting huge lai as well
+    - Allowing leaves thiness to approac infinty is problematic and allows much higher LAI
+  - Charlie: Sergei and Elena use a memory term similar to what Ryan is proposing
+  - Ryan to run sensitivty analysis to assess how this is performing
+    - Code update is based on Greg's PR #828.  We will likely expand the scope of that PR to include this.
 - #788: Jessie is having issues getting Lawrencium and the nuopc update
 - #768: Jennifer and Ryan to meet after this meeting to discuss next steps
 
 ## Walk-on topics
+
 - #843: Adrianna to make change and test
 
 ----------
@@ -451,101 +492,112 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ## Agenda
 
 - [x] FATES meeting topics and presenters
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Diffusion radiation angle granularity
-- [x] Re-visit respiration issues: https://github.com/NGEET/fates/issues/729
+- [x] Re-visit respiration issues: <https://github.com/NGEET/fates/issues/729>
 - [x] Readthedocs.org membership payment
 - [x] Walk-on topics
 
 ## Notes
 
 ### FATES meeting topics and presenters
+
 - Adrianna: volunteered to present allometry work for next meeting
 - Marcos: maybe Adam could present reproduction work in two weeks.  Charlie to reach out.
 
 ### Project Board (Pre-meeting synthesis)
+
 - #831: coming in next with a minor api change ctsm PR
-   - Last time we update the parameter file was API 16.1
-   - Jessica asked how to incorporate parameter file update for her #788
-      - Ryan pointed to issue #799 that will get its own PR soon
+  - Last time we update the parameter file was API 16.1
+  - Jessica asked how to incorporate parameter file update for her #788
+    - Ryan pointed to issue #799 that will get its own PR soon
 - #824: Summit request denied.  Emailed ORNL for explaination.
 - E3SM #4777 needs to be brought upto API 22 now.  Ryan to work on it soon.
 - #800: Review and testing this week.  Ryan to handle.
 - #825: Email sent to Shijie to confirm the plan from [last comment](https://github.com/NGEET/fates/pull/825#issuecomment-1048301710).
-   - Will need porting of e3sm changes to ctsm side change to provide testing.
+  - Will need porting of e3sm changes to ctsm side change to provide testing.
 - #788: Jessica is implementing a reviewer request which is resulting in the code breaking due to a weird bug.
-   - Failure at ~70 years.  Restarting from that point allows run to continue for another decade or so before another repeat failure.
-      - Maybe memory leak or un-initialized variables?
+  - Failure at ~70 years.  Restarting from that point allows run to continue for another decade or so before another repeat failure.
+    - Maybe memory leak or un-initialized variables?
 - #801: Drought deciduous needs to be brought up to date
 - #768: Jennifer has a few other parameters to add to issue #799
-   - Ryan and Jennifer to connect offline to scope out the necessary refactor 
+  - Ryan and Jennifer to connect offline to scope out the necessary refactor
 
 ### Diffusion radiation angle granularity
+
 - Issue #841 to be included in future PR.  Discussion delayed until later date.
 
 ### Re-visit respiration issues
-- Ryan suggested making this a topic for a future FATES meeting. 
-   - Review Shinwan's view on the topic
+
+- Ryan suggested making this a topic for a future FATES meeting.
+  - Review Shinwan's view on the topic
 
 ### Readthedocs.org membership payment
+
 - Should we reinstate paying for the readthedocs membership to remove community ads?
-   - Consensus is yes, pay to remove the ads.  
+  - Consensus is yes, pay to remove the ads.  
 
 ### Walk-on topics
+
 - Adrianna: Scientific unit tests
-   - Would they help illuminate specific issues, e.g. radiation balance issues?
-   - How do we know to set for the module level inputs?  E.g. Dummy cohorts/pacthes?
-      - Charlie: MAAT (Anthony) test bed (R scripts) useful here?
-   - Ryan has some stuff built up, e.g. for allometry.
-   - Greg: For infrastructure code might be worth it to keep an eye on interactive fortran project: https://lfortran.org/
+  - Would they help illuminate specific issues, e.g. radiation balance issues?
+  - How do we know to set for the module level inputs?  E.g. Dummy cohorts/pacthes?
+    - Charlie: MAAT (Anthony) test bed (R scripts) useful here?
+  - Ryan has some stuff built up, e.g. for allometry.
+  - Greg: For infrastructure code might be worth it to keep an eye on interactive fortran project: <https://lfortran.org/>
 - Ryan: Should we spend time moving to a different radiation model instead of Norman?
-   - Would be a significant effort.
-   - Jackie: Is there benefit from adopting some of two-stream (clm) model concepts?  
+  - Would be a significant effort.
+  - Jackie: Is there benefit from adopting some of two-stream (clm) model concepts?  
 
 ----------
+
 # February 28, 2022
 
 ## Agenda
 
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk-on topics
+
 ## Notes
 
 ### Project Board (Pre-meeting synthesis)
+
 - #831 recap
-   - Rosie doesn't believe that the albedo bug she is working on is related to the parameters
-   - Jackie noted that there are differences discussed in the paper between the supplement (which is used by clm) and the averages presented in some of the main tables.  It might be worth reviewing how this affects the ILAMB results. 
-      - Adrianna offered to handle this
-   - Jackie to ask Shawn Serbin to provide his insight into the source paper based on his work
+  - Rosie doesn't believe that the albedo bug she is working on is related to the parameters
+  - Jackie noted that there are differences discussed in the paper between the supplement (which is used by clm) and the averages presented in some of the main tables.  It might be worth reviewing how this affects the ILAMB results.
+    - Adrianna offered to handle this
+  - Jackie to ask Shawn Serbin to provide his insight into the source paper based on his work
 - #838 update
-   - This generated a discussion on how to mitigate technical debt
+  - This generated a discussion on how to mitigate technical debt
 - #788 status update: Jessica noted that she's ready to start testing
+
 ### Walk-on Topics
+
 - #837 issue status update: Albedo bias (Rosie)
-   - Still seeing high bias with the test case (1x1_brazil)
-   - Comparison to CLM-bigleaf isn't entirely informative given the difference between the way CLM and fates handles this
-   - If stems are removed from fates there is still a high albedo bias
-   - Radiation balance check might be relevant to the testing
-   - Not related to multiple canopy layers as Rosie is testing in SP mode (single canopy layer per patch)
-   - Aside: To enable Issues in github for your personal fork of fates, click the checkbox under "General" section in "Settings" tab.
-- `FATES_FRACTION` rename (Adrianna) 
-   - Discussion about rolling this into an upcoming PR
-- Charlie has a PR bug fix forthcoming 
+  - Still seeing high bias with the test case (1x1_brazil)
+  - Comparison to CLM-bigleaf isn't entirely informative given the difference between the way CLM and fates handles this
+  - If stems are removed from fates there is still a high albedo bias
+  - Radiation balance check might be relevant to the testing
+  - Not related to multiple canopy layers as Rosie is testing in SP mode (single canopy layer per patch)
+  - Aside: To enable Issues in github for your personal fork of fates, click the checkbox under "General" section in "Settings" tab.
+- `FATES_FRACTION` rename (Adrianna)
+  - Discussion about rolling this into an upcoming PR
+- Charlie has a PR bug fix forthcoming
 - History variable indexing and IO discussion
-   - How much time is taken up by the output calculation and IO
-   - How much time is the hi-freq output taking up in calculation and IO operations?  What about instantiating a flag for setting different levels of output
-      - Charlie to look to see if we have an issue already and bump it up the list.  Otherwise he will
-   - Aside: Is there a better way to setup and allocate fates variables?  Discussion about Adrianna's hashmap idea.
+  - How much time is taken up by the output calculation and IO
+  - How much time is the hi-freq output taking up in calculation and IO operations?  What about instantiating a flag for setting different levels of output
+    - Charlie to look to see if we have an issue already and bump it up the list.  Otherwise he will
+  - Aside: Is there a better way to setup and allocate fates variables?  Discussion about Adrianna's hashmap idea.
 - Charlie proposed discussing the Thursday fates meeting topic setting/speaker recruiting in this meeting
-   - We gave it a try for this coming Thursday
-      - One topic will be to do a walk through of the User's Guide to advertise it and solict feedback in the form of github issues
+  - We gave it a try for this coming Thursday
+    - One topic will be to do a walk through of the User's Guide to advertise it and solict feedback in the form of github issues
 - TSS meeting report back
 
 ----------
 
 # February 21, 2022
 
-_No meeting due to President's Day holiday_
+*No meeting due to President's Day holiday*
 
 ----------
 
@@ -553,122 +605,134 @@ _No meeting due to President's Day holiday_
 
 ## Agenda
 
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Updates to FATES documentation
-   - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
-   - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
+  - more details to clarify namelist options: <https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes>
+  - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
 - [x] Walk-on topics
+
 ## Notes
 
 ### Project Board (Pre-meeting synthesis)
+
 - #766 Hydro picard ready and waiting on next ctsm tag
 - #833 NoComp + disturbance testing passed as expected
 - #831 optical properties double check in progress
-   - Adrianna [presented ILAMB comparison](https://webext.cgd.ucar.edu/I2000/FATES_SP_2deg/lnd/_build_fates_sp_opt/index.html) between FATES spmode master param file and the new optical parameters
-      - GPP and Upwelling is worse
-      - Adrianna will posted the results link and context for further discussion
-         - This spurred a general discussion on how we want to benchmark with ILAMB going forward
+  - Adrianna [presented ILAMB comparison](https://webext.cgd.ucar.edu/I2000/FATES_SP_2deg/lnd/_build_fates_sp_opt/index.html) between FATES spmode master param file and the new optical parameters
+    - GPP and Upwelling is worse
+    - Adrianna will posted the results link and context for further discussion
+      - This spurred a general discussion on how we want to benchmark with ILAMB going forward
 - #824 Summit account requested
 - #836 frost mortality scheme drafted
-   - Check in with Marius
+  - Check in with Marius
 
 ### Updates to FATES documentation
+
 - Namelist options clarification
-   - The links to the different section of the wiki and tech-notes are good.  Just need to expand these to modes that don't have coverage and flesh out some of the ones that currently do as well.
+  - The links to the different section of the wiki and tech-notes are good.  Just need to expand these to modes that don't have coverage and flesh out some of the ones that currently do as well.
 - Autobuilding of PRs through Read The Docs server enabled on fates-docs and fates-users-guide
-   - Integrated with github.  Will block merge button if failing. Notifies defined email list of failure.
+  - Integrated with github.  Will block merge button if failing. Notifies defined email list of failure.
 - FATES User's guide
-   - Good initial feedback and suggestions.  Greg will transfer this to the NGEET repo once the wiki pages have been converted.
-   - Started up a new page titled "Notable Differences" for comparison against big leaf (and other) models.
-      - Greg asked for and encouraged contribution to this page.  The focus should be on broad differences, with links to specific documentation for details (i.e. tech-note, clm user's guide, etc.)
-   - Greg to update user's guide configuration to utilize markdown to speed up wiki conversion process
+  - Good initial feedback and suggestions.  Greg will transfer this to the NGEET repo once the wiki pages have been converted.
+  - Started up a new page titled "Notable Differences" for comparison against big leaf (and other) models.
+    - Greg asked for and encouraged contribution to this page.  The focus should be on broad differences, with links to specific documentation for details (i.e. tech-note, clm user's guide, etc.)
+  - Greg to update user's guide configuration to utilize markdown to speed up wiki conversion process
 
 ### Walk-on topics
+
 - Discussion of ILAMB specific flux variables for grid cell averaging
-   - Can we conducting the necessary averaging calculation in ILAMB (i.e. post-processing) rather than in the model code?
-      - Per Adrianna, yes this is possible.
-         - ILAMB can conduct a confrontation using a ‘derived’ variable
-         - There are still some calculations that FATES does not currently conduct that might not be derivable.
-      - Charlie noted that this would help avoid divergence between HLMs.
-         - Jackie noted, in support, that ILAMB isn't HLM specific either
-      - Aside: Is it possible to output time-invariant data in just the first timestep?  Charlie thinks CLM can do this.
-         - Adrianna believes so.  Will ask Erik.  Uncertain if this is pulled straight from dataset or passed through model.
-         - Doing this for fates would help cut down on storage for certain things.
-      - Short discussion of using ILAMB as development tool for scientific comparsion between tags
+  - Can we conducting the necessary averaging calculation in ILAMB (i.e. post-processing) rather than in the model code?
+    - Per Adrianna, yes this is possible.
+      - ILAMB can conduct a confrontation using a ‘derived’ variable
+      - There are still some calculations that FATES does not currently conduct that might not be derivable.
+    - Charlie noted that this would help avoid divergence between HLMs.
+      - Jackie noted, in support, that ILAMB isn't HLM specific either
+    - Aside: Is it possible to output time-invariant data in just the first timestep?  Charlie thinks CLM can do this.
+      - Adrianna believes so.  Will ask Erik.  Uncertain if this is pulled straight from dataset or passed through model.
+      - Doing this for fates would help cut down on storage for certain things.
+    - Short discussion of using ILAMB as development tool for scientific comparsion between tags
 - Drought decidous flickering issue question wrt #801
-   - Charlie was reminded of the issue working on #833.  Does Marcos' #801 fix this?
-      - Marcos: Unfortunately, no.
-      
+  - Charlie was reminded of the issue working on #833.  Does Marcos' #801 fix this?
+    - Marcos: Unfortunately, no.
+
 ----------
 
 # February 7, 2022
 
 ## Agenda
 
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
-- [x] FATES-ELM API 21: https://github.com/E3SM-Project/E3SM/pull/4777
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [x] FATES-ELM API 21: <https://github.com/E3SM-Project/E3SM/pull/4777>
 - [ ] Updates to FATES wiki
-   - more details to clarify namelist options: https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes
-   - convert wiki to a document for easier searching
+  - more details to clarify namelist options: <https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes>
+  - convert wiki to a document for easier searching
 - [x] Create FATES user's guide
 - [x] Confirm function of subset single point for FATES (non-veg units)
 - [x] [Single pft sp mode issue](https://github.com/NGEET/fates/issues/782) rehash
 - [x] FATES AD Spinup report:
-   - FATES-ELM is fully functional
-   - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): https://github.com/rgknox/ctsm/tree/update_ADfates_histlist
+  - FATES-ELM is fully functional
+  - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): <https://github.com/rgknox/ctsm/tree/update_ADfates_histlist>
 - Walk-on topics
 
 ## Notes
 
 ### Project Board (Pre-meeting synthesis)
+
 - #766/CTSM#1592 - waiting on next ctsm devtag
-   - Ryan will incorporate this into the API 21 FATES-ELM update
+  - Ryan will incorporate this into the API 21 FATES-ELM update
 - #831 - do we want to conduct additional science tests for the update optical parameters?
-   - Conduct an assessment using ILAMB 
-      - This spurred discussion about incorporating an ILAMB test for each answer changing PR.  The team agreed that this would be a good practice to adopt.
-      - Adrianna to create an issue to track this and take point on this
+  - Conduct an assessment using ILAMB
+    - This spurred discussion about incorporating an ILAMB test for each answer changing PR.  The team agreed that this would be a good practice to adopt.
+    - Adrianna to create an issue to track this and take point on this
 - #800 - Ryan brought up idea to adapt this PR to coordinate the simplified model using parteh
-   - We agreed to push forward with this PR as is and conduct the leaf organ priority 
+  - We agreed to push forward with this PR as is and conduct the leaf organ priority
 - #824 - IBM compiler issues
-   - Greg to attempt to replicate in community, local version of IBM compiler.  Will attempt to get summit account in parallel.
-   - Marcos suggests adding test to check if the pointer is actually allocated/associated prior to the deallocation
+  - Greg to attempt to replicate in community, local version of IBM compiler.  Will attempt to get summit account in parallel.
+  - Marcos suggests adding test to check if the pointer is actually allocated/associated prior to the deallocation
 - #825 - Charlie will review
 - #833 - Charlie just submitted this to get nocomp and disturbance working together
-   - Should be ready for review and testing
+  - Should be ready for review and testing
 - #788 - Still in progress
 - #768 - Jennifer will merge this up to match Ryan's nutrient branch work
-   - Anthony has a paper that is coming out soon that we'd like to use for this hypothesis
+  - Anthony has a paper that is coming out soon that we'd like to use for this hypothesis
 
 ### FATES wiki updates
+
 - Tabled for next week
 
 ### FATES User's guide
+
 - Greg will attempt to consolidate the wiki into read-the-docs as a starting point
 - Rosie noted that [CICE consortium README page](https://github.com/CICE-Consortium/CICE#useful-links) is nice and might be good structure to adapt
 
 ### Subset single point function
+
 - Team agreed that zeroing out the lake, urban, glacier and wetland percentages is correct.  Ryan noted that tower sites usually don't consider these things as part of their inventory.
 
 ### Single pft SP mode issue
+
 - Push on with PR to address crops or split out the code relevant to the order of operations fix?
-   - Greg will test out the latter option
-   - Or we could remove the crop related param file changes and just repurpose the PR as the fix to #728
+  - Greg will test out the latter option
+  - Or we could remove the crop related param file changes and just repurpose the PR as the fix to #728
 
 ### FATES AD Spinup report
+
 - Ryan noted that investigation on why accelerated decomp is not working with clm-fates is ongoing but slow due to other commitments
-   - We're not broadcasting the spinup flag when fates is on
+  - We're not broadcasting the spinup flag when fates is on
 - Charlie volunteered to take a look at this as well
 
 ----------
+
 # January 24, 2022
-_Cancelled due to NCAR LMWG meeting_
+*Cancelled due to NCAR LMWG meeting*
 
 ----------
+
 # January 24, 2022
 
 ## Agenda
 
-- [x] Weekly synthesis of the PR Status Board: https://github.com/NGEET/fates/projects/7
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] E3SM FATES API Updates
 - [x] Planning CLM-FATES surface roughness science discussion
 - [x] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
@@ -676,79 +740,87 @@ _Cancelled due to NCAR LMWG meeting_
 
 ## Notes
 
-### Project Board (Pre-meeting synthesis):
+### Project Board (Pre-meeting synthesis)
 
 - SP mode is now in ELM. (are the ERS fixes in?)
 - Ryan will submit new PR now to E3SM for FATES API 21 (merge in Greg’s Changes)
 - Picard Hydraulics PR: (needs minor changes: SRL and loop cosmetic fixes in the new Solver) - Greg and I are going to team up on this.  No more review necessary, just implementing review comments
 - Marcos’ allocation algorithm - this is a bug fix PR, so we are prioritizing this now, along with 829 and 828 (Josh’s bug and minor update to calculating TLAI)
-   - Marcos' new capability will eventually need a regression test.
-   - Charlie: Maybe we should add a conservation check on individuals to help catch errors like Josh's mortality crisis?
+  - Marcos' new capability will eventually need a regression test.
+  - Charlie: Maybe we should add a conservation check on individuals to help catch errors like Josh's mortality crisis?
 
 ### E3SM FATES API Updates
+
 - Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
-   - Jennifer: Doing this will also exercise precipitation downscaling
-   
+  - Jennifer: Doing this will also exercise precipitation downscaling
+
 ### CLM-FATES surface roughness
+
 - Meier is using Monin-Obukhov
 - Ryan: roughness calculation is an 'emergent' assemblage in fates at the canopy-level (patch) and not tied into pft
-   - Charlie: counter-point that roughness can be based on pft shape (shape of indiv crown)
-   - Ryan: we should do a review of the literature to see if there is a way to do better to use the structural information
+  - Charlie: counter-point that roughness can be based on pft shape (shape of indiv crown)
+  - Ryan: we should do a review of the literature to see if there is a way to do better to use the structural information
 - Jackie was suggesting we have a discussion in a fates science call
-   - The consensus seems to be this would need a dedicated person to explore this issue
-   
+  - The consensus seems to be this would need a dedicated person to explore this issue
+
 ### Facilitating and engaging new users
+
 - FAQ documentation
-   - Rosie: Perhaps we could create a survey for CLM-LMWG to help populate/refine a FATES FAQ
-   - Greg: In the FAQ it might be helpful to include a "Noteworthy Differences" section to compare the general model type (i.e. versus gap models) and the specific implementation (e.g. versus big-leaf).  [See this example from Julia language docs](https://docs.julialang.org/en/v1/manual/noteworthy-differences/). 
-   - Marcos: We should highlight which hypothesis we can analyze with fates that are difficult in others (e.g. selective logging)
+  - Rosie: Perhaps we could create a survey for CLM-LMWG to help populate/refine a FATES FAQ
+  - Greg: In the FAQ it might be helpful to include a "Noteworthy Differences" section to compare the general model type (i.e. versus gap models) and the specific implementation (e.g. versus big-leaf).  [See this example from Julia language docs](https://docs.julialang.org/en/v1/manual/noteworthy-differences/).
+  - Marcos: We should highlight which hypothesis we can analyze with fates that are difficult in others (e.g. selective logging)
 - Workflows
-   - Jackie: Getting things into ILAMB framework will help
-   - Rosie/Marcos: May have more opportunity to conduct benchmarking using additional workflows
-   - Adrianna: BCI usermods and fates for NEON
+  - Jackie: Getting things into ILAMB framework will help
+  - Rosie/Marcos: May have more opportunity to conduct benchmarking using additional workflows
+  - Adrianna: BCI usermods and fates for NEON
 - Training
-   - Jackie: TSS FATES specific tutorial would be helpful, but will need dedicated support
+  - Jackie: TSS FATES specific tutorial would be helpful, but will need dedicated support
 
 ----------
 
 # January 10, 2022
 
-
 ## Agenda
 
 - [x] E3SM FATES API Updates
-  * [ELM-FATES SP mode PR](https://github.com/E3SM-Project/E3SM/pull/4669): meeting tomorrow morning to discuss topounits.
-  * This branch, based of of Greg's API 17 Branch: https://github.com/rgknox/E3SM/tree/rgknox/lnd/fates-api20-spmode17-base
-  * Potential API 18 resolution for E3SM: https://github.com/rgknox/E3SM/commit/4a195ee7adbfefe09939bc4447b32e45004a330f
+  - [ELM-FATES SP mode PR](https://github.com/E3SM-Project/E3SM/pull/4669): meeting tomorrow morning to discuss topounits.
+  - This branch, based of of Greg's API 17 Branch: <https://github.com/rgknox/E3SM/tree/rgknox/lnd/fates-api20-spmode17-base>
+  - Potential API 18 resolution for E3SM: <https://github.com/rgknox/E3SM/commit/4a195ee7adbfefe09939bc4447b32e45004a330f>
 - [x] API changes inbound with updates to hydraulics [766](https://github.com/NGEET/fates/pull/766)
-  * E3SM changes here: https://github.com/rgknox/E3SM/tree/rgknox/lnd/fates-hydroapi-api20-base
-  * CTSM changes here: https://github.com/rgknox/ctsm/tree/fates_hydro_hist
-  * Switches from ground layers to soil layers for fates "_SL" variables
-  * Removes "patch" level definitions in history and restart, they are not used and misleading
-- [x] Weekly review of the PR Status Board: https://github.com/NGEET/fates/projects/7
+  - E3SM changes here: <https://github.com/rgknox/E3SM/tree/rgknox/lnd/fates-hydroapi-api20-base>
+  - CTSM changes here: <https://github.com/rgknox/ctsm/tree/fates_hydro_hist>
+  - Switches from ground layers to soil layers for fates "_SL" variables
+  - Removes "patch" level definitions in history and restart, they are not used and misleading
+- [x] Weekly review of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk on topics
 
 ## Notes
 
 ### E3SM FATES API Updates
+
 - Junyan is going to be doing simulations in the Chesapeake bay region for fates hydro and will want to use sp mode as well
-- Updating to API 20: 
-   - Ryan adopted a method for how elm calculates snow fraction for the `bc_in%fcansno`
-   - Charlie: ctsm folks wrote a paper when they updated the canopy snow cover.
-      - Ryan to write email asking about this.
+- Updating to API 20:
+  - Ryan adopted a method for how elm calculates snow fraction for the `bc_in%fcansno`
+  - Charlie: ctsm folks wrote a paper when they updated the canopy snow cover.
+    - Ryan to write email asking about this.
+
 ### API changes inbound with updates to hydraulics
+
 - Ryan updated the group on hydraulics update.  CTSM side update has been approved by Greg
+
 ### PR status board
+
 - [Facilitate crops in SP mode](https://github.com/NGEET/fates/pull/817): Rosie to address Bill's questions.
 - [Drought deciduous phenology update](https://github.com/NGEET/fates/pull/801): still in development
 - [Shorten cohort memory array](https://github.com/NGEET/fates/pull/769)
-   - Adrianna/Ryan: for a future task, it might be good to do an audit of what cohort level variables we shouldn't be carrying at that 'level'.
-      - Adrianna recalled an issue she had seen in the gap model she had worked with where this was contributed to performance issues.
+  - Adrianna/Ryan: for a future task, it might be good to do an audit of what cohort level variables we shouldn't be carrying at that 'level'.
+    - Adrianna recalled an issue she had seen in the gap model she had worked with where this was contributed to performance issues.
 
 ### Walk on topics
+
 - FATES ILAMB support discussion
-   - We discussed having an audit of what we currently pass to the hlm (prognostic versus diagnostic)
-      - What additional values do we need/want to send to be included for ILAMB?
-   - Adrianna and Ryan to team up after LMWG meeting (Jan 31 to Feb 4) to work on this
-      
+  - We discussed having an audit of what we currently pass to the hlm (prognostic versus diagnostic)
+    - What additional values do we need/want to send to be included for ILAMB?
+  - Adrianna and Ryan to team up after LMWG meeting (Jan 31 to Feb 4) to work on this
+
 ***
