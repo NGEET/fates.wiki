@@ -14,7 +14,7 @@
 
 - Next FATES meeting: Thursday May 26 1100 PST
   - Cancelled due to ESS meeting and CTSM training
-  - June 9 presenter: 
+  - June 9 presenter: Xiangtao Xu
 - Gridcell-to-gridcell seed dispersal discussion: Friday May 20 1530 PST
 - CLM meeting: Thursday May 19 1200 PST
 - CA FATES meeting: Thursday May 19 1300 PST
