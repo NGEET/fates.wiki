@@ -4,7 +4,7 @@
 
 - [ ] Upcoming meetings
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
-- [ ] FATES LULCC meeting recap and new board
+- [ ] FATES LULCC meeting recap
 - [ ] HLM-FATES meeting recap
 - [ ] Walk-on topics
 
@@ -13,7 +13,9 @@
 ### Upcoming meetings
 
 - Next FATES meeting: Thursday May 26 1100 PST
-  - Topic/Presenter: 
+  - Topic/Presenter: Cancelled
+   - ESS meeting and CESM training
+  - Shintao
 - Gridcell-to-gridcell seed dispersal discussion: Friday May 20 1530 PST
 - CLM meeting: Thursday May 19 1200 PST
 - CA FATES meeting: Thursday May 19 1300 PST
@@ -21,27 +23,55 @@
 
 ### PR status board (Pre-meeting synthesis)
 
-- Crown fire (857):
+- Cheyenne down last week so no regression testing conducted
+- Crown damage: Minji added a new parameter
+   - Still need reviews
+- Crown fire (857): lots of discussion and testing
+   - Functionality testing shows it is working, but still needs to be assessed for correctness
 - Parameter file (862) updates
   - Ryan updated the PR with the script discussed last week
   - [List of prefixes](https://github.com/NGEET/fates/pull/862#issuecomment-1126322353) in the PR comment available for review
+    - Charlie talked with Ryan last week about the list
   - [Link to the google sheet with parameter name updates](https://github.com/NGEET/fates/pull/862#issuecomment-1126322353)
+    - Requested that meeting members review these
+- Carbon harvest (825): post-LULCC impact?
+   - We decided that the harvesting rates could be decided by the fates side just needs review.
+   - Check that we need a ctsm side PR
 
 ### FATES LULCC recap and new board
 
 - Post-meeting recap:
+  - FATES LULCC V1 discussion and presentation by Shijie
   - One action item prioritized from meeting: [CTSM issue 1046](https://github.com/ESCOMP/CTSM/issues/1046)
   - Jennifer to synthesize meeting notes
+    - Will send out 
 - Board started to transfer from fates board to organization beta project
   - Currently in private mode.  Jennifer and Greg have admin access.  
     - Other people to add?
   - Aside: organization-level beta projects provide more control over board access
-  
+- Jackie to talk to the Lawrences to conduct a set of complimentary cases to Shijie's presentation
+
 ### HLM-FATES meeting recap
 
+- Outcome: it would be worthwhile to talk about surface roughness
+  - Until there is a person identified it is on the backburner
+  - Adrianna states she will do some review into the issue
+  - Specific topics to be discussed in clm or fates meetings (i.e. not a regular recurring meeting)
+- Related: FATES topics for [CESM workshop](https://www.cesm.ucar.edu/events/workshops/2022/files/2022-cesm-workshop-agenda.pdf)
+  - Will sent out email this morning encouraging participation
+  - Jackie suggesting that Shijie present his LU work
+  - Charlie will be out for the workshop
+  - Rosie: Calibration cascade presentation
+  - Highlights presentation idea
+    - Adrianna, Jackie, Jessica, Marcos
+      - Charlie will query CA fates attendees
+  - Format will be the standard setup.  Agenda is very preliminary and flexible.
+    - Adrianna: FATES single point tutorial?
 
 ### Walk-on topics
 
+- Cori issue: PIO errors
+   - Jessica talked to Noel who is looking into it
 
 ----------
 
