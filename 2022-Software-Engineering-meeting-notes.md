@@ -1,3 +1,37 @@
+# May 23, 2022
+
+## Agenda
+
+- [ ] Upcoming meetings
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [ ] Gridcell-to-gridcell meeting recap
+- [ ] Issue triage discussion items
+- [ ] Walk-on topics
+
+## Notes
+
+### Upcoming meetings
+
+- Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
+
+### PR status board (Pre-meeting synthesis)
+
+### Gridcell-to-gridcell meeting recap
+
+### Issue triage discussion items
+
+- Charlie, Greg, and Ryan walked through the issue board last week to triage and prioritize
+  - Will conduct this as a regular every-other month meeting
+- Items to discuss
+  - [303](https://github.com/NGEET/fates/issues/303)
+  - [311](https://github.com/NGEET/fates/issues/311)
+  - [312](https://github.com/NGEET/fates/issues/312)
+  - [342](https://github.com/NGEET/fates/issues/342)
+
+### Walk-on topics
+
+----------
+
 # May 16, 2022
 
 ## Agenda
@@ -286,6 +320,7 @@
       - David: Just asking about mechanics
     - Ryan: elm required a bunch of cleanup to facilitate this
       - EDBGC dyn file doesn't exist in elm
+
       -
 
 ----------
@@ -753,6 +788,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ----------
 
 # January 24, 2022
+
 *Cancelled due to NCAR LMWG meeting*
 
 ----------
