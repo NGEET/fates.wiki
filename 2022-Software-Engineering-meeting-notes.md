@@ -13,11 +13,21 @@
 
 ### Upcoming meetings
 
-- Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
+- No FATES meeting this week due to ESS PI meeting
+  - Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
 
 ### PR status board (Pre-meeting synthesis)
 
-### Gridcell-to-gridcell meeting recap
+- canopy_layer_tlai fix (828): testing complete, but looking into why some `1x1_brazil` tests are b4b and others are not (on the first output step)
+  - New issue discovered related to ctsm5.1.dev095: https://github.com/ESCOMP/CTSM/issues/1764
+- crown damage (788): Greg to review this week
+- parameter file update (862): ctsm-side pr ([1766](https://github.com/ESCOMP/CTSM/pull/1766)) created
+
+### Gridcell-to-gridcell seed dispersal meeting recap
+
+- Yanlan presented an overview of the work to date
+- Greg to develop improvements on the grid2grid code (current code based on Sam's prognostic beetles code)
+- Charlie, Greg, Jennifer and Yanlan to start meeting every other week to track progress and discuss
 
 ### Issue triage discussion items
 
@@ -28,7 +38,8 @@
   - [311](https://github.com/NGEET/fates/issues/311)
   - [312](https://github.com/NGEET/fates/issues/312)
   - [342](https://github.com/NGEET/fates/issues/342)
-
+  - [861](https://github.com/NGEET/fates/issues/861)
+  
 ### Walk-on topics
 
 ----------
