@@ -2,12 +2,12 @@
 
 ## Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
-- [ ] Gridcell-to-gridcell meeting recap (5 min)
-- [ ] https://github.com/ESCOMP/CTSM/pull/1766 (5-10 min)
-- [ ] Issue triage discussion items (excess time)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
+- [x] Gridcell-to-gridcell meeting recap (5 min)
+- [x] https://github.com/ESCOMP/CTSM/pull/1766 (5-10 min)
+- [x] Issue triage discussion items (excess time)
+- [x] Walk-on topics
 
 ## Notes
 
@@ -15,6 +15,7 @@
 
 - No FATES meeting this week due to ESS PI meeting
   - Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
+- Aside: Charlie will be on vacation June 9-21
 
 ### PR status board (Pre-meeting synthesis)
 
@@ -27,20 +28,37 @@
 
 - Yanlan presented an overview of the work to date
 - Greg to develop improvements on the grid2grid code (current code based on Sam's prognostic beetles code)
+  - Ryan asked if the changes would be applicable to other grid2grid spread disturbances
+    - Yes, but performance will likely be an issue for the current land model pe layout scheme for fast disturbances (e.g. fire)
 - Charlie, Greg, Jennifer and Yanlan to start meeting every other week to track progress and discuss
+
+### fates patch count controls (pr 1766) feedback request
+
+- Companion to https://github.com/NGEET/fates/pull/862
+- Allows fates to dictate number of natveg patches.  Also incorporates updatest to handle cfts.
+  - Greg asked how this might work with Rosie's PR https://github.com/NGEET/fates/pull/817
+  - Ryan to review
+- Erik, Greg and Ryan to have meeting to discuss tomorrow
+- Related: what other dynamic fates + fates-sp mode combinations might be of interest?  Moving from fates global flags to per column flag.
+  - Ryan suggested running dynamic fates for non-crop pfts, but fates-sp for crops
+  - Charlie also suggested regional dynamic fates, with everywhere else being fates-sp
 
 ### Issue triage discussion items
 
 - Charlie, Greg, and Ryan walked through the issue board last week to triage and prioritize
-  - Will conduct this as a regular every-other month meeting
+  - We will conduct this as a regular every-other month meeting
 - Items to discuss
-  - [303](https://github.com/NGEET/fates/issues/303)
-  - [311](https://github.com/NGEET/fates/issues/311)
-  - [312](https://github.com/NGEET/fates/issues/312)
-  - [342](https://github.com/NGEET/fates/issues/342)
-  - [861](https://github.com/NGEET/fates/issues/861)
+  - [303](https://github.com/NGEET/fates/issues/303) - postponed for future discussion with Rosie
+  - [311](https://github.com/NGEET/fates/issues/311) - closed and transferred to fates-users-guide issue
+  - [312](https://github.com/NGEET/fates/issues/312) - still valid future goal, left open
+  - [342](https://github.com/NGEET/fates/issues/342) - postponed for future discussion with Rosie
+  - [861](https://github.com/NGEET/fates/issues/861) - move forward with proposed fix
   
 ### Walk-on topics
+
+- [No woody pft check on treefall disturbance](https://github.com/NGEET/fates/blob/55d40f1836c08f36a4d1ce237075323d8dda81d9/biogeochem/EDPatchDynamicsMod.F90#L288-L290)?
+  - Charlie ran into this when assessing California fire results.  This means grasses will have impact on treefall disturbance rates.  Should this be the case?
+  - Marcos noted that there had been similar discussions about this in the past.  Somewhat of a philosophical debate.
 
 ----------
 
