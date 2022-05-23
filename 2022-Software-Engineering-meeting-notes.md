@@ -3,9 +3,9 @@
 ## Agenda
 
 - [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
 - [ ] Gridcell-to-gridcell meeting recap (5 min)
-- [ ] https://github.com/ESCOMP/CTSM/pull/1766 (5 min)
+- [ ] https://github.com/ESCOMP/CTSM/pull/1766 (5-10 min)
 - [ ] Issue triage discussion items (excess time)
 - [ ] Walk-on topics
 
