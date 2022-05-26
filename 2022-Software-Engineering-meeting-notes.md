@@ -1,3 +1,21 @@
+# June 06, 2022
+
+## Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
+- [ ] Walk-on topics
+
+## Notes
+
+### Upcoming meetings
+
+- Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
+
+### PR status board (Pre-meeting synthesis)
+
+----------
+
 # May 30, 2022
 
 *No meeting due to federal holiday.*
