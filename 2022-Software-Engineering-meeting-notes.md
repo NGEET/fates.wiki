@@ -1,3 +1,9 @@
+# May 30, 2022
+
+*No meeting due to federal holiday.*
+
+----------
+
 # May 23, 2022
 
 ## Agenda
