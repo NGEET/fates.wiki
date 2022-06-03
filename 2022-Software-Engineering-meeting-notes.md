@@ -4,6 +4,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
+- [ ] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
 - [ ] Walk-on topics
 
 ## Notes
