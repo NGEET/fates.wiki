@@ -17,11 +17,16 @@
   
 ### PR status board (Pre-meeting synthesis)
 
-- #800 b4b PRs all integrated into single fates tag
-  - #863 Carbon allocation bug to be integrated in near future
-- #862 parameter file final review underway
-- #854/CTSM#1515 to be integrated after #862 and CTSM#1771
-- #788 crown damage module deconflicted but not yet merge back to PR branch
+- Completed
+  - #800 b4b PRs all integrated into single fates tag
+    - #863 Carbon allocation bug to be integrated in near future
+- In progress
+  - #862 parameter file under review
+    - Ryan still trying to find non-b4b cause
+  - #854/CTSM#1515 to be integrated after #862 and CTSM#1771
+  - #788 crown damage module deconflicted but not yet merge back to PR branch
+- Up next (this week)
+  - Carbon flux fix (#863) and mortality carbon flux pft update (#856)
 
 ### Grass mortality disturbance discussion
 
