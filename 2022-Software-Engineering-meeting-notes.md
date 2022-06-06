@@ -2,18 +2,23 @@
 
 ## Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
+- [x] Walk-on topics
 
 ## Notes
 
 ### Upcoming meetings
 
-- Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
-- DS4E meeting: Monday June 16 1200 PST
+- FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
+  - Marcos to moderate as Charlie will be out due to vacation
+  - Next meeting: Marcos offering to discuss defining pfts based on trait values
+    - A number of people working on similar things, so maybe a good topic to get updates
+- DS4E meeting: Monday June 13 1200 PST
   - Alternate time for FATES software meeting?
+    - Marcos to attend the DS4E meeting and report back at next fates software meeting.  As such, regular fates software meeting time will be held
+    - Adrianna, Jackie, and Charlie will be absent as well due to CESM workshop and vacation, respectively  
   
 ### PR status board (Pre-meeting synthesis)
 
@@ -27,8 +32,40 @@
   - #788 crown damage module deconflicted but not yet merge back to PR branch
 - Up next (this week)
   - Carbon flux fix (#863) and mortality carbon flux pft update (#856)
+    - Charlie notes that we should check that the length of the new history variables
 
 ### Grass mortality disturbance discussion
+
+- Charlie confirmed this is a problem and [has a PR fix in](https://github.com/NGEET/fates/pull/873)
+  - This came up in the context of the California fire work
+  - Aside: parallel disturbance [#875](https://github.com/NGEET/fates/pull/875) was not investigated in this context yet
+- The PR fix results in grasses can not cause canopy opening disturbances
+  - `fates_mortality_disturbance_fraction` only applies to shrubs and trees now
+  - Only disturbance with regards to grasses is due to fire (or future grass specific disturbances: e.g. grazing)
+- Related: some discussion about size of tree in creating a gap
+  - [Marcos] degree of disturbance versus binary gap/no gap
+  - currently fates only considers things in the canopy contributing to treefall mortality
+  - Hank Shugart lab mentioned by Jennifer and Jackie with regard to potential future project
+- Decision: Move forward or further specific case tests?
+  - Marcos to discuss
+  
+### Walk-on topics
+
+- Tom Powell email discussion: respiration parameter is off by an order of magnitude when tuning for Panama
+  - Marcos thinks we should revisit the `fates_base_mr_20` to make sure units are correct (`gC/gN/s`)
+  - Ryan seeing similar issue with root respiration
+    - Charlie and Jackie noted that lack of root data is likely causing a large amount of uncertainty
+      - Thus it is a scientific result worth highlighting
+    - FRED data set has good respiration data and has been workign to get BCI data included
+      - Perhaps it has root respiration data now?
+    - Also check out https://daac.ornl.gov/SOILS/guides/SRDB_V5.html
+      - Ben Bond-Lamberty is associated with this
+- CESM Workshop
+  - Marcos to supply a summary slide
+  - Charlie to supply reduced complexity slide
+  - Jackie will run the compiled slide deck past everyone that contributed
+- [Ryan] FATES hydraulics V2 coming soon
+  - Includes fine roots biomass as prognostic variable (see ESS PI meeting slides for details)
 
 ----------
 
