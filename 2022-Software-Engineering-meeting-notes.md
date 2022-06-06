@@ -3,7 +3,7 @@
 ## Agenda
 
 - [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [ ] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
 - [ ] Walk-on topics
 
@@ -12,8 +12,18 @@
 ### Upcoming meetings
 
 - Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
-
+- DS4E meeting: Monday June 16 1200 PST
+  - Alternate time for FATES software meeting?
+  
 ### PR status board (Pre-meeting synthesis)
+
+- #800 b4b PRs all integrated into single fates tag
+  - #863 Carbon allocation bug to be integrated in near future
+- #862 parameter file final review underway
+- #854/CTSM#1515 to be integrated after #862 and CTSM#1771
+- #788 crown damage module deconflicted but not yet merge back to PR branch
+
+### Grass mortality disturbance discussion
 
 ----------
 
