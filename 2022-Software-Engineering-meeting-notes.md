@@ -1,3 +1,44 @@
+# June 20, 2022
+
+## Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] FATES crop discussion
+- [ ] Walk-on topics
+
+## Notes
+
+### Upcoming meetings
+  
+### PR status board (Pre-meeting synthesis)
+
+### FATES crop discussion
+
+- Discuss/develop fates/bgc/crop/sp matrix
+- How should fates handle 78 pft surface dataset?
+- WIP PR: https://github.com/NGEET/fates/pull/817
+- Related issues:
+  - https://github.com/NGEET/fates/issues/173
+  - https://github.com/NGEET/fates/issues/760
+
+----------
+# June 13, 2022
+
+## Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+## Notes
+
+### Upcoming meetings
+  
+### PR status board (Pre-meeting synthesis)
+
+----------
+
 # June 06, 2022
 
 ## Agenda
