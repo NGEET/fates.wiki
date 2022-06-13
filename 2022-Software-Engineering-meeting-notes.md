@@ -1,11 +1,35 @@
-# This week's meeting
+# Current week meeting
+
+## June 13, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+  
+### PR status board (Pre-meeting synthesis)
+
+### Walk-on topics
+
+----------
+
+# Upcoming meetings
+
+## June 20, 2022
+
+*No meeting today in observation of Juneteenth federal holiday*
+
+----------
 ## June 27, 2022
 
 ### Agenda
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] ~~FATES crop discussion~~ (pushing back when more people are available)
+- [ ] FATES crop discussion
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -23,37 +47,16 @@
 
 ----------
 
-# June 20, 2022
+# Previous meetings
 
-*No meeting today in observation of Juneteenth federal holiday*
+## June 06, 2022
 
-----------
-# June 13, 2022
-
-## Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Walk-on topics
-
-## Notes
-
-### Upcoming meetings
-  
-### PR status board (Pre-meeting synthesis)
-
-----------
-
-# June 06, 2022
-
-## Agenda
+### Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
 - [x] Walk-on topics
-
-## Notes
 
 ### Upcoming meetings
 
@@ -115,15 +118,15 @@
 
 ----------
 
-# May 30, 2022
+## May 30, 2022
 
 *No meeting due to federal holiday.*
 
 ----------
 
-# May 23, 2022
+## May 23, 2022
 
-## Agenda
+### Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
@@ -131,8 +134,6 @@
 - [x] https://github.com/ESCOMP/CTSM/pull/1766 (5-10 min)
 - [x] Issue triage discussion items (excess time)
 - [x] Walk-on topics
-
-## Notes
 
 ### Upcoming meetings
 
@@ -185,17 +186,15 @@
 
 ----------
 
-# May 16, 2022
+## May 16, 2022
 
-## Agenda
+### Agenda
 
 - [x] Upcoming meetings
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] FATES LULCC meeting recap
 - [x] HLM-FATES meeting recap
 - [x] Walk-on topics
-
-## Notes
 
 ### Upcoming meetings
 
@@ -261,9 +260,9 @@
 
 ----------
 
-# May 9, 2022
+## May 9, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -271,8 +270,6 @@
 - [x] NGEET Github projects (beta) trial
 - [x] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -335,16 +332,14 @@
 
 ----------
 
-# May 2, 2022
+## May 2, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Notes/Issues with NUOPC/ESMF requirements
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -412,16 +407,14 @@
 
 ----------
 
-# April 25, 2022
+## April 25, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Performance and timing discussion: <https://github.com/NGEET/fates/issues/859>
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -478,23 +471,21 @@
 
 ----------
 
-# April 18, 2022
+## April 18, 2022
 
 *Greg out sick: no notes recorded*
 
 ----------
 
-# April 11, 2022
+## April 11, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Start working on parameter file update PR: see <https://github.com/NGEET/fates/issues/799>
 - [ ] SIF discussion
 - [ ] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -557,17 +548,15 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# April 4, 2022
+## April 4, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] CESM3/CTSM6 meeting preview (<https://github.com/ESCOMP/CTSM/wiki/CTSM6-development-plans>)
 - [x] Reporting updates and coordinating with E3SM/CTSM (Re Erik Kluzek's "What's up with FATES?" query)
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -603,15 +592,13 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# March 28, 2022
+## March 28, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Unit check for soil matric potential (Marcos)
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -654,21 +641,19 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# March 21, 2022
+## March 21, 2022
 
 *Canceled: No pressing topics to discuss and some members out on vacation.*
 
 ----------
 
-# March 14, 2022
+## March 14, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -704,9 +689,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# March 7, 2022
+## March 7, 2022
 
-## Agenda
+### Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -714,8 +699,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - [x] Re-visit respiration issues: <https://github.com/NGEET/fates/issues/729>
 - [x] Readthedocs.org membership payment
 - [x] Walk-on topics
-
-## Notes
 
 ### FATES meeting topics and presenters
 
@@ -768,14 +751,12 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# February 28, 2022
+## February 28, 2022
 
-## Agenda
+### Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk-on topics
-
-## Notes
 
 ### Project Board (Pre-meeting synthesis)
 
@@ -812,23 +793,21 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# February 21, 2022
+## February 21, 2022
 
 *No meeting due to President's Day holiday*
 
 ----------
 
-# February 14, 2022
+## February 14, 2022
 
-## Agenda
+### Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Updates to FATES documentation
   - more details to clarify namelist options: <https://github.com/NGEET/fates/wiki/Namelist-Options-and-Run-Time-Modes>
   - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
 - [x] Walk-on topics
-
-## Notes
 
 ### Project Board (Pre-meeting synthesis)
 
@@ -874,9 +853,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# February 7, 2022
+## February 7, 2022
 
-## Agenda
+### Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] FATES-ELM API 21: <https://github.com/E3SM-Project/E3SM/pull/4777>
@@ -890,8 +869,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - FATES-ELM is fully functional
   - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): <https://github.com/rgknox/ctsm/tree/update_ADfates_histlist>
 - Walk-on topics
-
-## Notes
 
 ### Project Board (Pre-meeting synthesis)
 
@@ -940,23 +917,21 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# January 24, 2022
+## January 24, 2022
 
 *Cancelled due to NCAR LMWG meeting*
 
 ----------
 
-# January 24, 2022
+## January 24, 2022
 
-## Agenda
+### Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] E3SM FATES API Updates
 - [x] Planning CLM-FATES surface roughness science discussion
 - [x] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
 - Walk-on topics
-
-## Notes
 
 ### Project Board (Pre-meeting synthesis)
 
@@ -996,9 +971,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 ----------
 
-# January 10, 2022
+## January 10, 2022
 
-## Agenda
+### Agenda
 
 - [x] E3SM FATES API Updates
   - [ELM-FATES SP mode PR](https://github.com/E3SM-Project/E3SM/pull/4669): meeting tomorrow morning to discuss topounits.
@@ -1011,8 +986,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Removes "patch" level definitions in history and restart, they are not used and misleading
 - [x] Weekly review of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk on topics
-
-## Notes
 
 ### E3SM FATES API Updates
 
