@@ -14,7 +14,8 @@
 - CESM Workshop this week: https://www.cesm.ucar.edu/events/workshops/2022/
   - No CTSM-FATES standup, CTSM software, or CLM meeting this week
 - E3SM Land/Energy NGD Monthly meeting canceled
-- No FATES software meeting next week (June 20th): Juneteenth holiday
+- No FATES software meeting next week (Monday June 20th): Juneteenth holiday
+  - Next meeting Monday June 27, 2022
   
 ### PR status board (Pre-meeting synthesis)
 
