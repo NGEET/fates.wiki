@@ -4,9 +4,9 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
@@ -14,18 +14,36 @@
 - CESM Workshop this week: https://www.cesm.ucar.edu/events/workshops/2022/
   - No CTSM-FATES standup, CTSM software, or CLM meeting this week
 - E3SM Land/Energy NGD Monthly meeting canceled
+  - Rosie asked where the notes meetings are held
 - No FATES software meeting next week (Monday June 20th): Juneteenth holiday
-  - Next meeting Monday June 27, 2022
+  - Next meeting: Monday June 27, 2022
   
 ### PR status board (Pre-meeting synthesis)
 
 - #862/CTSM#1766 (patch count api update): Review in progress
+  - Dry deposition discussion to be held between Erik and Ryan this week
+    - Recommendation is to leave the dry deposition update for a future PR
+  - Dynamic stoichiometry question [Ryan]: leaf-only or other organs in the future?
 - #863 (carbon allocation bug fix): Review complete, testing in progress
 - #856 (pft dimension mortality carbon fluxes): on deck
 
 ### Walk-on topics
 
-----------
+- [Greg] E3SM software-centric meeting?
+  - This came up in the context of Greg forgetting E3SM PR protocols and standards
+  - Would be good to get heads up on upcoming infrastructure changes or impacts to elm
+  - [Jennifer] agrees and recommends reaching out to Rob if there is a regular meeting  
+- [Ryan] Next meeting main discussion will be on fates and crops
+  - Ryan reported that Charlie would like to be able to collapse the crops into either C3 or C4
+    - Some crop pfts are associated with irrigated or not irrigated
+    - [Rosie] has anyone tried to have fates running with crops on a different landunit?  Ryan is not sure.
+    - [Greg] Erik has an action item to develop a matrix of the options for running fates/crops.  This will be presented at the June 27 fates software meeting.
+    - [Ryan] elm-fates crop coordination
+      - [Jennifer] ELM crop model is based on CLM4.5 and being conducted by Beth Drewzniak
+        - Eva L is working on crop in elm as well using the FAN model
+        - Phase 3 proposals being worked on currently, crops will be a part of this.
+        - We should reach follow up on this
+  ----------
 
 # Upcoming meetings
 
