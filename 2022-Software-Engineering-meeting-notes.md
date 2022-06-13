@@ -36,13 +36,13 @@
 - [Ryan] Next meeting main discussion will be on fates and crops
   - Ryan reported that Charlie would like to be able to collapse the crops into either C3 or C4
     - Some crop pfts are associated with irrigated or not irrigated
-    - [Rosie] has anyone tried to have fates running with crops on a different landunit?  Ryan is not sure.
-    - [Greg] Erik has an action item to develop a matrix of the options for running fates/crops.  This will be presented at the June 27 fates software meeting.
-    - [Ryan] elm-fates crop coordination
-      - [Jennifer] ELM crop model is based on CLM4.5 and being conducted by Beth Drewzniak
-        - Eva L is working on crop in elm as well using the FAN model
-        - Phase 3 proposals being worked on currently, crops will be a part of this.
-        - We should reach follow up on this
+  - [Rosie] has anyone tried to have fates running with crops on a different landunit?  Ryan is not sure.
+  - [Greg] Erik has an action item to develop a matrix of the options for running fates/crops.  This will be presented at the June 27 fates software meeting.
+  - [Ryan] elm-fates crop coordination
+    - [Jennifer] ELM crop model is based on CLM4.5 and being conducted by Beth Drewzniak
+      - Eva L is working on crop in elm as well using the FAN model
+      - Phase 3 proposals being worked on currently, crops will be a part of this.
+      - We should reach follow up on this
   ----------
 
 # Upcoming meetings
