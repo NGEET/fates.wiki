@@ -1,13 +1,12 @@
-# June 20, 2022
+# This week's meeting
+## June 27, 2022
 
-## Agenda
+### Agenda
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [ ] FATES crop discussion
 - [ ] Walk-on topics
-
-## Notes
 
 ### Upcoming meetings
   
@@ -21,6 +20,12 @@
 - Related issues:
   - https://github.com/NGEET/fates/issues/173
   - https://github.com/NGEET/fates/issues/760
+
+----------
+
+# June 20, 2022
+
+*No meeting today in observation of Juneteenth federal holiday*
 
 ----------
 # June 13, 2022
