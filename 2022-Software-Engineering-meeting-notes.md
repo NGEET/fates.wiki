@@ -9,8 +9,18 @@
 - [ ] Walk-on topics
 
 ### Upcoming meetings
+
+- FATES meeting: Thursday June 23 1100 PST, Marcos presenting
+- CESM Workshop this week: https://www.cesm.ucar.edu/events/workshops/2022/
+  - No CTSM-FATES standup, CTSM software, or CLM meeting this week
+- E3SM Land/Energy NGD Monthly meeting canceled
+- No FATES software meeting next week (June 20th): Juneteenth holiday
   
 ### PR status board (Pre-meeting synthesis)
+
+- #862/CTSM#1766 (patch count api update): Review in progress
+- #863 (carbon allocation bug fix): Review complete, testing in progress
+- #856 (pft dimension mortality carbon fluxes): on deck
 
 ### Walk-on topics
 
