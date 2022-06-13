@@ -22,7 +22,6 @@
 
 *No meeting today in observation of Juneteenth federal holiday*
 
-----------
 ## June 27, 2022
 
 ### Agenda
@@ -116,13 +115,9 @@
 - [Ryan] FATES hydraulics V2 coming soon
   - Includes fine roots biomass as prognostic variable (see ESS PI meeting slides for details)
 
-----------
-
 ## May 30, 2022
 
 *No meeting due to federal holiday.*
-
-----------
 
 ## May 23, 2022
 
@@ -183,8 +178,6 @@
 - [No woody pft check on treefall disturbance](https://github.com/NGEET/fates/blob/55d40f1836c08f36a4d1ce237075323d8dda81d9/biogeochem/EDPatchDynamicsMod.F90#L288-L290)?
   - Charlie ran into this when assessing California fire results.  This means grasses will have impact on treefall disturbance rates.  Should this be the case?
   - Marcos noted that there had been similar discussions about this in the past.  Somewhat of a philosophical debate.
-
-----------
 
 ## May 16, 2022
 
@@ -258,8 +251,6 @@
 - Cori issue: PIO errors
   - Jessica talked to Noel who is looking into it
 
-----------
-
 ## May 9, 2022
 
 ### Agenda
@@ -329,8 +320,6 @@
 ### Walk-on topics
 
 - LBL IT looking into ESMF installation and support
-
-----------
 
 ## May 2, 2022
 
@@ -405,8 +394,6 @@
 - CLM meeting: CTSM tutorial discussion
   - It may also have a discussion of surface roughness length
 
-----------
-
 ## April 25, 2022
 
 ### Agenda
@@ -467,15 +454,9 @@
     - Ryan: elm required a bunch of cleanup to facilitate this
       - EDBGC dyn file doesn't exist in elm
 
-      -
-
-----------
-
 ## April 18, 2022
 
-*Greg out sick: no notes recorded*
-
-----------
+*No notes recorded*
 
 ## April 11, 2022
 
@@ -546,8 +527,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 - No topics
 
-----------
-
 ## April 4, 2022
 
 ### Agenda
@@ -589,8 +568,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - CTSM training (May 25 and 26, 9am to noon)
   - Some discussion on how we can support this for FATES training
   - Overlaps with DOE ESS PI meeting
-
-----------
 
 ## March 28, 2022
 
@@ -639,13 +616,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 
 - Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
 
-----------
-
 ## March 21, 2022
 
 *Canceled: No pressing topics to discuss and some members out on vacation.*
-
-----------
 
 ## March 14, 2022
 
@@ -686,8 +659,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ## Walk-on topics
 
 - #843: Adrianna to make change and test
-
-----------
 
 ## March 7, 2022
 
@@ -749,8 +720,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Would be a significant effort.
   - Jackie: Is there benefit from adopting some of two-stream (clm) model concepts?  
 
-----------
-
 ## February 28, 2022
 
 ### Agenda
@@ -791,13 +760,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - One topic will be to do a walk through of the User's Guide to advertise it and solict feedback in the form of github issues
 - TSS meeting report back
 
-----------
-
 ## February 21, 2022
 
 *No meeting due to President's Day holiday*
-
-----------
 
 ## February 14, 2022
 
@@ -850,8 +815,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - Drought decidous flickering issue question wrt #801
   - Charlie was reminded of the issue working on #833.  Does Marcos' #801 fix this?
     - Marcos: Unfortunately, no.
-
-----------
 
 ## February 7, 2022
 
@@ -915,13 +878,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - We're not broadcasting the spinup flag when fates is on
 - Charlie volunteered to take a look at this as well
 
-----------
-
 ## January 24, 2022
 
 *Cancelled due to NCAR LMWG meeting*
-
-----------
 
 ## January 24, 2022
 
@@ -968,8 +927,6 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Adrianna: BCI usermods and fates for NEON
 - Training
   - Jackie: TSS FATES specific tutorial would be helpful, but will need dedicated support
-
-----------
 
 ## January 10, 2022
 
