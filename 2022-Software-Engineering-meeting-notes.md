@@ -4,7 +4,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] FATES crop discussion
+- [ ] ~~FATES crop discussion~~
 - [ ] Walk-on topics
 
 ## Notes
