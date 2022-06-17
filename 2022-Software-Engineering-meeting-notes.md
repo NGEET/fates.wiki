@@ -1,5 +1,39 @@
 # Current week meeting
 
+## June 20, 2022
+
+*No meeting today in observation of Juneteenth federal holiday*
+
+  ----------
+
+# Upcoming meetings
+
+## June 27, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] FATES crop discussion
+- [ ] Walk-on topics
+
+### Upcoming meetings
+  
+### PR status board (Pre-meeting synthesis)
+
+### FATES crop discussion
+
+- Discuss/develop fates/bgc/crop/sp matrix
+- How should fates handle 78 pft surface dataset?
+- WIP PR: https://github.com/NGEET/fates/pull/817
+- Related issues:
+  - https://github.com/NGEET/fates/issues/173
+  - https://github.com/NGEET/fates/issues/760
+
+----------
+
+# Previous meetings
+
 ## June 13, 2022
 
 ### Agenda
@@ -42,40 +76,7 @@
     - [Jennifer] ELM crop model is based on CLM4.5 and being conducted by Beth Drewniak
       - Eva Lieungh is working on crop in elm as well using the FAN model
       - Phase 3 proposals being worked on currently, crops will be a part of this.
-      - We should reach follow up on this
-  ----------
-
-# Upcoming meetings
-
-## June 20, 2022
-
-*No meeting today in observation of Juneteenth federal holiday*
-
-## June 27, 2022
-
-### Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] FATES crop discussion
-- [ ] Walk-on topics
-
-### Upcoming meetings
-  
-### PR status board (Pre-meeting synthesis)
-
-### FATES crop discussion
-
-- Discuss/develop fates/bgc/crop/sp matrix
-- How should fates handle 78 pft surface dataset?
-- WIP PR: https://github.com/NGEET/fates/pull/817
-- Related issues:
-  - https://github.com/NGEET/fates/issues/173
-  - https://github.com/NGEET/fates/issues/760
-
-----------
-
-# Previous meetings
+      - Jennifer will follow up on this to provide status update for June 27 meeting
 
 ## June 06, 2022
 
