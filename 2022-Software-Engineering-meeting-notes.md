@@ -1,13 +1,5 @@
 # Current week meeting
 
-## June 20, 2022
-
-*No meeting today in observation of Juneteenth federal holiday*
-
-  ----------
-
-# Upcoming meetings
-
 ## June 27, 2022
 
 ### Agenda
@@ -18,8 +10,12 @@
 - [ ] Walk-on topics
 
 ### Upcoming meetings
+
+- FATES meeting: Thursday July 07, presenter TBD
   
 ### PR status board (Pre-meeting synthesis)
+
+- #825 (Carbon Harvest) up next for integration
 
 ### FATES crop discussion
 
@@ -32,7 +28,27 @@
 
 ----------
 
+# Upcoming meetings
+
+## July 04, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+### PR status board (Pre-meeting synthesis)
+
+----------
+
 # Previous meetings
+
+## June 20, 2022
+
+*No meeting today in observation of Juneteenth federal holiday*
 
 ## June 13, 2022
 
