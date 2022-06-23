@@ -32,6 +32,10 @@
 
 ## July 04, 2022
 
+*No meeting today due to July 4th federal holiday*
+
+## July 11, 2022
+
 ### Agenda
 
 - [ ] Upcoming meetings (5 min)
