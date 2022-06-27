@@ -4,10 +4,18 @@
 
 ### Agenda
 
+- [ ] FATES crop discussion
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] FATES crop discussion
 - [ ] Walk-on topics
+
+### FATES crop discussion
+
+- How should fates handle 78 pft surface dataset?
+- WIP PR: https://github.com/NGEET/fates/pull/817
+- Related issues:
+  - https://github.com/NGEET/fates/issues/173
+  - https://github.com/NGEET/fates/issues/760
 
 ### Upcoming meetings
 
@@ -15,16 +23,13 @@
   
 ### PR status board (Pre-meeting synthesis)
 
-- #825 (Carbon Harvest) up next for integration
-
-### FATES crop discussion
-
-- Discuss/develop fates/bgc/crop/sp matrix
-- How should fates handle 78 pft surface dataset?
-- WIP PR: https://github.com/NGEET/fates/pull/817
-- Related issues:
-  - https://github.com/NGEET/fates/issues/173
-  - https://github.com/NGEET/fates/issues/760
+- #825 (Carbon Harvest) integrated
+  - E3SM#5043 created as WIP, needs some cleanup
+- #854/CTSM#1515 (small history update and cleanup) on deck after next CTSM tag
+- #875 (Parallel disturbance) testing this week
+- #788 (Crown damage) Ryan to deconflict and review
+- #873 (Grass treefall) on deck for testing
+- #840 (taper function) Ryan and Chongang discussing via email
 
 ----------
 
