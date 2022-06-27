@@ -4,10 +4,10 @@
 
 ### Agenda
 
-- [ ] FATES crop discussion
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Walk-on topics
+- [x] FATES crop discussion
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Walk-on topics
 
 ### FATES crop discussion
 
@@ -17,9 +17,63 @@
   - https://github.com/NGEET/fates/issues/173
   - https://github.com/NGEET/fates/issues/760
 
+- [Erik] Should hlm handle crops on different land unit?
+  - i.e. using another instance of fates (not on nat veg land unit)
+  - In clm, each crop is on its on land unit to avoid water competition
+  - Harder to change a land unit since its a set area
+- [Ryan] additional water and mineral source for crop?
+  - [Erik] so each crop has it own land unit, which has its own water and mineral source
+  - There are irrigated off/on, fertalized/non-fetalized pft types
+- [Charlie] How does this compare to hillslope case?  Fates should work with hillslope
+  - [Erik] Hillslopes are on the column level, not land unit
+- [Marcos] exchange of seeds?
+  - Likely not between crops, but would want on hillslope
+- [Ryan] does elm crop each have there own individual land unit?
+  - [Jennifer] Single generic crop own its own unit, no dynamic landunit (i.e. change in area)
+    - only 10 crop types
+    - Gautam was working on dynamic landunits at one point, but has been de-prioritized
+    - There are two perennial bio-energy crops
+    - Proposal for Phase 3 is in progress, unsure if dynamic land unit is included
+- [Ryan] does clm have dynamic land units?
+  - [Erik] need to check
+  - Is a desired feature going forward
+- [Ryan] Do we want fates to handle crops?
+  - [Charlie] yes, but simplified
+  - [Erik] bgc-crop + fates nat veg is a ctsm goal
+    - [Charlie] What is the clm long-term support for bgc-crop?
+  - [Jennifer] Maybe we can anologize to bgc/fates nutrients?
+    - HLM has existing strength with BGC, Fates with dynamic nutrients; each work together
+- [Ryan] Would like to see document with path forward and options
+- [Jackie] Note that clm side crop model is transitioning to Champagne-Urbana external (?)
+  - ApSim: https://www.apsim.info/
+  - What does it need from clm?
+- [Ryan] Will an external fates-crop model be supported on HLM side?  We need to have discussion with project management.
+  - ELM will be focusing on its own crop model
+  - CLM will be transitioning to APSiM
+- [Charlie] What are the immediate practical challenges?
+  - [Ryan] We are almost at compatibility for fates-sp/crop runs
+  - PFT collapse option?
+    - Fates side or clm side?
+      - clm collapses to 1 (maybe 2) pfts, passes to fates on nat veg land unit
+      - [Erik] param file coordinated for both HLMs?
+        - [Charlie] Yes, but calibration cascade may necessitate fates parameter file divergence between HLMs
+- Action: fates-crops pathway document
+  - [Ryan] should include representative from all elm, clm, fates
+  - [Erik] Volunteered to start work on CLM-fates document
+- [Marcos] Agro-forestry (silviculture) and orchards
+  - [Jackie] Tree plantations don't exist in clm yet (someone did a palm-oil one, but not incorporated)
+- fates may be overkill for grass crops
+  - [Charlie] counter argument needs to be able to successfully model grass dominance for fates
+  - [Jackie] APSIM dictates when actions happen, doesn't 'grow' crops
+    - Use fates for growth, APSIM for irrigation/harvest/etc
+- Action: create 78 pft fates parameter file to test
+
 ### Upcoming meetings
 
 - FATES meeting: Thursday July 07, presenter TBD
+  - Jackie is out of town.  Charlie semi-out of town.
+  - Adrianna wants to talk about surface roughness, but would like a small-focused meeting
+  - Charlie will decide on office hours or cancel (Ryan will be around for office hours)
   
 ### PR status board (Pre-meeting synthesis)
 
@@ -29,7 +83,14 @@
 - #875 (Parallel disturbance) testing this week
 - #788 (Crown damage) Ryan to deconflict and review
 - #873 (Grass treefall) on deck for testing
+  - Marcos had a followup with Paul
+    - Violates the idea that patches are not geographically represented
+    - Marcos to start up email thread to facilitate discussion
+    - Treefall rate should have a preferential location to occur
+    - [Jackie] size of plant dictates size of disturbance (i.e. tiny trees)
+      - [Adrianna] [FORMIND](https://formind.org/wp-content/uploads/2015/12/FORMIND_Handbook.pdf) does this
 - #840 (taper function) Ryan and Chongang discussing via email
+- [#880](https://formind.org/wp-content/uploads/2015/12/FORMIND_Handbook.pdf) (nutrient dynamics) massive pr; needs review
 
 ----------
 
@@ -45,11 +106,16 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] MEGAN discussion
 - [ ] Walk-on topics
 
 ### Upcoming meetings
 
 ### PR status board (Pre-meeting synthesis)
+
+### MEGAN discussion
+
+- BVOCs and dry deposition
 
 ----------
 
