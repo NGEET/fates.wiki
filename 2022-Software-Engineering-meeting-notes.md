@@ -1,5 +1,35 @@
 # Current week meeting
 
+## July 04, 2022
+
+*No meeting today due to July 4th federal holiday*
+
+----------
+
+# Upcoming meetings
+
+
+## July 11, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] MEGAN discussion
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+### PR status board (Pre-meeting synthesis)
+
+### MEGAN discussion
+
+- BVOCs and dry deposition
+
+----------
+
+# Previous meetings
+
 ## June 27, 2022
 
 ### Agenda
@@ -91,35 +121,6 @@
       - [Adrianna] [FORMIND](https://formind.org/wp-content/uploads/2015/12/FORMIND_Handbook.pdf) does this
 - #840 (taper function) Ryan and Chongang discussing via email
 - [#880](https://formind.org/wp-content/uploads/2015/12/FORMIND_Handbook.pdf) (nutrient dynamics) massive pr; needs review
-
-----------
-
-# Upcoming meetings
-
-## July 04, 2022
-
-*No meeting today due to July 4th federal holiday*
-
-## July 11, 2022
-
-### Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] MEGAN discussion
-- [ ] Walk-on topics
-
-### Upcoming meetings
-
-### PR status board (Pre-meeting synthesis)
-
-### MEGAN discussion
-
-- BVOCs and dry deposition
-
-----------
-
-# Previous meetings
 
 ## June 20, 2022
 
