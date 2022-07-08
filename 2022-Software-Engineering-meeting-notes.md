@@ -1,14 +1,5 @@
 # Current week meeting
 
-## July 04, 2022
-
-*No meeting today due to July 4th federal holiday*
-
-----------
-
-# Upcoming meetings
-
-
 ## July 11, 2022
 
 ### Agenda
@@ -28,7 +19,16 @@
 
 ----------
 
+# Next meetings
+
+
+----------
+
 # Previous meetings
+
+## July 04, 2022
+
+*No meeting today due to July 4th federal holiday*
 
 ## June 27, 2022
 
