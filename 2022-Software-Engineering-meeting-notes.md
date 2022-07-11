@@ -6,7 +6,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] MEGAN discussion
+- [ ] MEGAN discussion update (Jackie)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -17,15 +17,15 @@
 
 - #854/CTSM#1515 (history update/satphen cleanup): waiting on cime tag update coming in with future ctsm tag
   - Fixed `errh20` initialization error and added `lobata` to machine configurations
-- #875 (paralle disturbance): 10 year, f10 run; needs history output review
+- #875 (paralle disturbance): patch fusion error
 - #873 (treefall): Testing this week.  Follow up with Marcos and Charlie email discussion
 - #788 (crown damage): Ryan and Jessica working together to reorganize to simplify order of operations
-- #849 (taper function): Email discussion wrapped up.  Final review and testing this week.
+- #849 (taper function): Email discussion wrapped up.  Testing this week.
 - #880 (nutrient dynamics): reviewers reqeuested
 
-### MEGAN discussion
+### MEGAN discussion update
 
-- BVOCs and dry deposition
+- https://github.com/NGEET/fates/issues/879
 
 ----------
 
