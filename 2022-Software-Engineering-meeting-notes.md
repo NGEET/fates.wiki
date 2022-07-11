@@ -12,20 +12,41 @@
 ### Upcoming meetings
 
 - FATES meeting: Thursday July 21, presenter TBD
+  - Office hours and general module development (nuopc, recent feature addition, future plans)
+  - Solicit future presentations
+- Land model working group conference, Oxford
+  - Rosie is on organizing committee
+  - Many people from FATES community are going
 
 ### PR status board (Pre-meeting synthesis)
 
 - #854/CTSM#1515 (history update/satphen cleanup): waiting on cime tag update coming in with future ctsm tag
   - Fixed `errh20` initialization error and added `lobata` to machine configurations
-- #875 (paralle disturbance): patch fusion error
-- #873 (treefall): Testing this week.  Follow up with Marcos and Charlie email discussion
+- #875 (parallel disturbance): patch fusion error *on master* discovered during long-term testing
+  - Greg running another long-term test on an older api to help determine timeframe
+  - Implement and test Ryan's suggested fix
+- #873 (treefall): Testing this week.  Follow up with Marcos and Charlie email discussion with Paul
+  - Jackie to run changes with her case to test this week
+  - Trees-only runs shouldn't change answers (this is specific to grasses)
 - #788 (crown damage): Ryan and Jessica working together to reorganize to simplify order of operations
 - #849 (taper function): Email discussion wrapped up.  Testing this week.
 - #880 (nutrient dynamics): reviewers reqeuested
+  - Ryan to do a conflict resolution and merge
 
 ### MEGAN discussion update
 
-- https://github.com/NGEET/fates/issues/879
+- Relevant issues:
+  - https://github.com/ESCOMP/CTSM/issues/115
+  - https://github.com/NGEET/fates/issues/879
+- MEGAN brings in vegetation properties for chemical emmissions
+  - MEGAN has 6 broad pfts (VOCs are at species level)
+- Charlie: Does hlm read in MEGAN-index file for information?
+  - Yes, there is a MEGAN mapping
+- Beyond fates-sp mode, there needs to be a science discussion of how to represent this in the model
+- New version of MEGAN is coming in the near future
+  - Aside: MEGAN is calculating PAR, but should be recieving PAR
+- Short term: Erik's path forward
+  - Long term: needs MEGAN-FATES champion
 
 ----------
 
