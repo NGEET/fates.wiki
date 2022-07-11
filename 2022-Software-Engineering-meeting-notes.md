@@ -11,7 +11,17 @@
 
 ### Upcoming meetings
 
+- FATES meeting: Thursday July 21, presenter TBD
+
 ### PR status board (Pre-meeting synthesis)
+
+- #854/CTSM#1515 (history update/satphen cleanup): waiting on cime tag update coming in with future ctsm tag
+  - Fixed `errh20` initialization error and added `lobata` to machine configurations
+- #875 (paralle disturbance): 10 year, f10 run; needs history output review
+- #873 (treefall): Testing this week.  Follow up with Marcos and Charlie email discussion
+- #788 (crown damage): Ryan and Jessica working together to reorganize to simplify order of operations
+- #849 (taper function): Email discussion wrapped up.  Final review and testing this week.
+- #880 (nutrient dynamics): reviewers reqeuested
 
 ### MEGAN discussion
 
@@ -21,6 +31,17 @@
 
 # Next meetings
 
+## July 18, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+### PR status board (Pre-meeting synthesis)
 
 ----------
 
