@@ -865,7 +865,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 ### Re-visit respiration issues
 
 - Ryan suggested making this a topic for a future FATES meeting.
-  - Review Shinwan's view on the topic
+  - Review Xinyuan's view on the topic
 
 ### Readthedocs.org membership payment
 
