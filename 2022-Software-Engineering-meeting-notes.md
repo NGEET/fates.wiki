@@ -1,5 +1,37 @@
 # Current week meeting
 
+## July 18, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+### PR status board (Pre-meeting synthesis)
+
+----------
+
+# Next meetings
+
+## July 25, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+### PR status board (Pre-meeting synthesis)
+
+----------
+
+# Previous meetings
+
 ## July 11, 2022
 
 ### Agenda
@@ -47,26 +79,6 @@
   - Aside: MEGAN is calculating PAR, but should be recieving PAR
 - Short term: Erik's path forward
   - Long term: needs MEGAN-FATES champion
-
-----------
-
-# Next meetings
-
-## July 18, 2022
-
-### Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Walk-on topics
-
-### Upcoming meetings
-
-### PR status board (Pre-meeting synthesis)
-
-----------
-
-# Previous meetings
 
 ## July 04, 2022
 
