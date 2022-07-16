@@ -18,16 +18,6 @@
 
 ## July 25, 2022
 
-### Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Walk-on topics
-
-### Upcoming meetings
-
-### PR status board (Pre-meeting synthesis)
-
 ----------
 
 # Previous meetings
