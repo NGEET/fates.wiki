@@ -10,15 +10,42 @@
 
 ### Upcoming meetings
 
+- FATES meeting: Thursday July 21, no presenter
+  - General module development discussion (nuopc, recent feature addition, future plans)
+    - Adrianna will update on MCT/NUOPC
+    - Summarize the last half-year of updates
+      - Utilize slides that were presented to program management team
+      - Minimum criteria is a PR has been created
+      - Charlie to develop first draft of list to notify authors
+  - Solicit future presentations
+- FATES meeting: Thursday August 04, presenter TBD
+
 ### PR status board (Pre-meeting synthesis)
 
 - CTSM#1515 (cleanup and minor API fixes): to be integrated today
   - Ryan fixed missing crown damage initialization
   - #854 (fates_fraction) integrated
-- #788 (crown damage): Ryan's update complete; needs blessing from Jessica
+- #849 (taper function): numerical precision issue with restart
+  - Lesson learned discussion on evaluating intermediate calculations
+    - Marcos noted they saw this in ED with fusions that had very large order of magnitude differences.  This shouldn't be an issue with high precision fates.
+  - Question of concern: is this really a restart issue or a reproducability/stability issue?
+    - Ryan noted a perturbation analysis would be interesting for this and help determine one way or the other.
+  - Consensus is fix is optimized and correct
+- #873 (treefall)
+  - Jackie ran this and started to review the results.  Does not look dramatically different.
+  - Charlie noted that youngest patches will likely show the differences, but may be subtle
+  - Non-disturbance mortality should be adjusted.  Charlie confirmed with Ryan that [this is the relevant code](https://github.com/NGEET/fates/blob/master/biogeochem/EDMortalityFunctionsMod.F90#L282-L284).
+- #788 (crown damage): Ryan's update complete; needs review and blessing from Jessica
 - #880 (nutrient dynamics) deconflict forthcoming
 - E3SM#5043 (Harvest Carbon API): deconflict and code cleanup started
+  - Future ctsm api update is required to enable this in clm-fates
+    - Ryan reported discussion about this.  Noted that fates circumvents the clm product subroutine currently and this needs to be taken into account.  Non-trivial API update.
 - #824 (IBM deallocation): start investigation later this week
+
+### Walk-on topics
+
+- Marcos report back on Colombia conference trip
+- 
 
 ----------
 
