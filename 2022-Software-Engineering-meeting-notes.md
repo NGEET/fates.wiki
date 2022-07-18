@@ -17,8 +17,8 @@
   - #854 (fates_fraction) integrated
 - #788 (crown damage): Ryan's update complete; needs blessing from Jessica
 - #880 (nutrient dynamics) deconflict forthcoming
-- E3SM#5043 (Harvest Carbon API): deconflict and code cleanup to be done this week
-- #824 (IBm deallocation): start investigation later this week
+- E3SM#5043 (Harvest Carbon API): deconflict and code cleanup started
+- #824 (IBM deallocation): start investigation later this week
 
 ----------
 
