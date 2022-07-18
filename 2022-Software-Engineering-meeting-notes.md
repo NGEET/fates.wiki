@@ -12,6 +12,14 @@
 
 ### PR status board (Pre-meeting synthesis)
 
+- CTSM#1515 (cleanup and minor API fixes) `aux_clm` fates test caught missing crown damage initialization
+  - Simple fates PR forthcoming with fix to be integrated today
+  - #854 (fates_fraction) integrated
+- #788 (crown damage): Ryan's update complete; needs blessing from Jessica
+- #880 (nutrient dynamics) deconflict forthcoming
+- E3SM#5043 (Harvest Carbon API): deconflict and code cleanup to be done this week
+- #824 (IBm deallocation): start investigation later this week
+
 ----------
 
 # Next meetings
