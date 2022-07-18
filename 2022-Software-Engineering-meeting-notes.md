@@ -12,8 +12,8 @@
 
 ### PR status board (Pre-meeting synthesis)
 
-- CTSM#1515 (cleanup and minor API fixes) `aux_clm` fates test caught missing crown damage initialization
-  - Simple fates PR forthcoming with fix to be integrated today
+- CTSM#1515 (cleanup and minor API fixes): to be integrated today
+  - Ryan fixed missing crown damage initialization
   - #854 (fates_fraction) integrated
 - #788 (crown damage): Ryan's update complete; needs blessing from Jessica
 - #880 (nutrient dynamics) deconflict forthcoming
