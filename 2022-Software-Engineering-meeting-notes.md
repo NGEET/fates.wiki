@@ -15,10 +15,10 @@
 
 ### PR status board (Pre-meeting synthesis)
 
-- #873 (treefall): regression tests run; diffs look reasonable
-- #880 (nutrient dynamics) deconflict TBD
+- #873 (grass fall): regression tests run; diffs look reasonable
 - E3SM#5092: API24 submitted
   - This should be integrated prior to E3SM#5043 (Harvest Carbon API)
+- #788 (crown damage): Jessica to review Ryan's updates this week
 
 ----------
 
@@ -61,7 +61,7 @@
   - Question of concern: is this really a restart issue or a reproducability/stability issue?
     - Ryan noted a perturbation analysis would be interesting for this and help determine one way or the other.
   - Consensus is fix is optimized and correct
-- #873 (treefall)
+- #873 (grass fall)
   - Jackie ran this and started to review the results.  Does not look dramatically different.
   - Charlie noted that youngest patches will likely show the differences, but may be subtle
   - Non-disturbance mortality should be adjusted.  Charlie confirmed with Ryan that [this is the relevant code](https://github.com/NGEET/fates/blob/master/biogeochem/EDMortalityFunctionsMod.F90#L282-L284).
