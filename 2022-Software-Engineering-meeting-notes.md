@@ -4,24 +4,56 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Tree mortality workshop report back by Jessica
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Tree mortality workshop report back by Jessica
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - FATES meeting: Thursday August 04, presenter TBD
+  - Jackie is out of town next week
+  - Determination of presenter postponed for now
 
 ### PR status board (Pre-meeting synthesis)
 
 - #873 (grass fall): regression tests run; diffs look reasonable
+  - Jackie tested against her case
+    - 100 years, broad scale tests over South America
+    - Subtle difference reduces the over area of grasses and changes the fire intensity.
+  - This has implications for systems where fire is not going to happen
+    - Non-tree items are part of seccesional pathways
+    - As we move to model as we below ground processes
+    - Recommend testing for implication on patch dynamics where there is no fire
+      - We need mechanisms other that mortality to implement for grass disturbance
+        - Aside: Charlie noted Zachary's latest work on grass mortality issue affect on fire via litter debris pool
+        - This brings up discussion of woody versus non-woody handling in the model
+          - ED2: implemented "lignified" fraction pft parameter which shunted fractions to specific debris
+  - Jackie will update PR with results and concerns for further discussion
 - E3SM#5092: API24 submitted
   - This should be integrated prior to E3SM#5043 (Harvest Carbon API)
 - #788 (crown damage): Jessica to review Ryan's updates this week
 
 ### Tree mortality workshop report back
 
+- Networks of forest plots
+- Reprsentatives from 8 different networks
+- Very open, 4 days of discussion
+- Two main items to report:
+  1. Map of best estimates of mortality metrics from ground data is goal that workshop set
+    - Any paper from this have first author as consortium of groups (groups broken down by workflow)
+    - Training and capacity-building for global south is major focus
+      - Jessica will be involved in the analysis/modelling training
+  2. Forest ecologist wanted an "accessible" version of fates (GUI, laptop)
+    - Site-specific setup (for non-supported sites)
+    - Stuart Davies considering applying to https://impactchallenge.withgoogle.com/climate2022
+    - Containerized version of ctsm discussion
+      - Polly will be using it to run single point simulations
+      - Post-processing for visualization is the bulk of cost (not model runs) on AWS
+      - Automation subsetting of data has been discussed by Bryan
+    - NEON project sounds similar to this
+      - Processing of site-specific MET data is the hard part of this and would benefit from a grant
+      - Includes a GUI and was geared to users who don't want to/have access to a terminal.  Very simple.
 
 ----------
 
