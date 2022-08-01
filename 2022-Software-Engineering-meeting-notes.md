@@ -1,5 +1,35 @@
 # Current week meeting
 
+## August 01, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- FATES meeting: Thursday August 04, presenter TBD
+
+### PR status board (Pre-meeting synthesis)
+
+- #873 (grassfall) - Jackie provided results and feedback on concerns.
+- E3SM#5092 (API24) - testing complete; waiting on HLM approval
+- E3SM#5043 (Harvest Carbon) - develop fates-specific testmod and test this week
+- #880 (nutrient dynamics) - Oscillating dynamics addressed.  Deconflict forthcoming.
+- #769 (cohort memory) - This is on-deck to be brought into To Do.
+
+----------
+
+# Next meeting
+
+## August 08, 2022
+
+----------
+
+# Previous meetings
+
 ## July 25, 2022
 
 ### Agenda
@@ -54,16 +84,6 @@
     - NEON project sounds similar to this
       - Processing of site-specific MET data is the hard part of this and would benefit from a grant
       - Includes a GUI and was geared to users who don't want to/have access to a terminal.  Very simple.
-
-----------
-
-# Next meeting
-
-## August 01, 2022
-
-----------
-
-# Previous meetings
 
 ## July 18, 2022
 
