@@ -6,7 +6,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Dimensions "creep" https://github.com/ESCOMP/CTSM/blob/master/src/main/histFileMod.F90#L2446-L2471
+- [ ] Dimensions "creep" https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev105/src/main/histFileMod.F90#L2446-L2471
 - [ ] Walk-on topics
 
 ### Upcoming meetings
