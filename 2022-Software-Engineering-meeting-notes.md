@@ -4,22 +4,47 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Dimensions "creep" https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev105/src/main/histFileMod.F90#L2446-L2471
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Dimensions "creep" https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev105/src/main/histFileMod.F90#L2446-L2471
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - FATES meeting: Thursday August 04, presenter TBD
-
+  - Cancelling due to people being out on vacation
+  
 ### PR status board (Pre-meeting synthesis)
 
-- #873 (grassfall) - Jackie provided results and feedback on concerns.
+- #873 (grassfall) - Jackie provided results and comments detailing her concerns
+  - Hold off until Jackie comes back from vacation next week to come to consensus on next steps
 - E3SM#5092 (API24) - testing complete; waiting on HLM approval
 - E3SM#5043 (Harvest Carbon) - develop fates-specific testmod and test this week
+- #788 (Crown damage)
+  - Jessica is continuing to analyze the differences
+  - Finalizing set of new variable dimensions to add
+- #877 (lai variables) - Marcos to review this week as this overlaps with his work
 - #880 (nutrient dynamics) - Oscillating dynamics addressed.  Deconflict forthcoming.
-- #769 (cohort memory) - This is on-deck to be brought into To Do.
+  - Root proportionality timescale adjustment helps to dampen the "wave" dynamic.  Currently set to one year long timescale.
+- #769 (cohort memory) - This is on-deck to be brought into To Do
+  - Two variables combined are utilizing a lot of memory relative to all other cohort variables
+  
+### Dimensions "creep" discussion
+
+- We currently have 23 multiplexed dimensions.  Do we want to add anything or is there pruning that could happen?
+- What's the cost of writing out the coordinate?
+  - This should only be set during initialization.  This may only be an issue with a highly targeted, slimmed-down ensemble of single point cases.
+  - Coordinates are written out on everyfile.  We could explore only writing out to the first file.
+    - Takes up 16kB per file
+  - Do user's actually look at the dimension map outputs or do people look at the code to check the mapping?
+    - Likely depends on people who develop versus new user's
+    - Marcos and Jennifer do look at these, although only as a check; i.e. they don't need it for every file
+- NETCDF offers options for size of integer, if we wanted to save space.  
+
+### Walk-on topics
+
+- Report back on E3SM-FATES LBL meeting
+- Greg will be out on vacation from Friday through Wednesday
 
 ----------
 
