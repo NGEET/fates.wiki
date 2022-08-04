@@ -1,5 +1,32 @@
 # Current week meeting
 
+## August 08, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] [PR 873 (grassfall) discussion](https://github.com/NGEET/fates/pull/873)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- FATES meeting: Thursday August 18, presenter TBD
+
+### PR status board (Pre-meeting synthesis)
+
+### PR 873 Grassfall discussion
+
+----------
+
+# Next meeting
+
+## August 15, 2022
+
+----------
+
+# Previous meetings
+
 ## August 01, 2022
 
 ### Agenda
@@ -45,16 +72,6 @@
 
 - Report back on E3SM-FATES LBL meeting
 - Greg will be out on vacation from Friday through Wednesday
-
-----------
-
-# Next meeting
-
-## August 08, 2022
-
-----------
-
-# Previous meetings
 
 ## July 25, 2022
 
