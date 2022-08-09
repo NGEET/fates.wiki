@@ -4,18 +4,23 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] [PR 873 (grassfall) discussion](https://github.com/NGEET/fates/pull/873)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] [PR 873 (grassfall) discussion](https://github.com/NGEET/fates/pull/873)
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - FATES meeting: Thursday August 18, presenter TBD
 
-### PR status board (Pre-meeting synthesis)
+### PR status board (No pre-meeting synthesis today)
+
+The LAI and memory PR has been cleared for take-off
+Ryan needs to fix his refactors to the crown damage PR
 
 ### PR 873 Grassfall discussion
+
+Discussion went into topics of how non-fire disturbance would potentially affect grass heterogeneity.  Considered having a pft-specific parameter for disturbance fraction, but group thought maybe it would become a slippery slope that would require more knowledge of disturbance type and grow in scope.  Also discussion about refining the patch fusion algorithm to handle grasses better, perhaps by including a fuel score to the comparison metric, or by tweaking the existing agb score.
 
 ----------
 
