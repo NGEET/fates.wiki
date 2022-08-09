@@ -15,7 +15,7 @@
 
 ### PR status board (No pre-meeting synthesis today)
 
-The LAI and memory PR has been cleared for take-off
+The LAI and memory PR has been cleared for take-off. 
 Ryan needs to fix his refactors to the crown damage PR
 
 ### PR 873 Grassfall discussion
