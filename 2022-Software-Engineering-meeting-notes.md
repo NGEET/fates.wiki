@@ -1,5 +1,35 @@
 # Current week meeting
 
+## August 15, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Cori retirement and Perlmutter allocations
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- FATES meeting: Thursday August 18, presenter TBD
+
+### PR status board (No pre-meeting synthesis today)
+
+### Cori retirement and Perlmutter allocations
+
+- Per the most recent NERSC weekly email, Cori "will be retired at the end of this allocation year".
+- "AY2023 Allocations will be the topic of the next NUG Monthly Meeting, on August 18".
+
+----------
+
+# Next meeting
+
+## August 22, 2022
+
+----------
+
+# Previous meetings
+
 ## August 08, 2022
 
 ### Agenda
@@ -21,16 +51,6 @@ Ryan needs to fix his refactors to the crown damage PR
 ### PR 873 Grassfall discussion
 
 Discussion went into topics of how non-fire disturbance would potentially affect grass heterogeneity.  Considered having a pft-specific parameter for disturbance fraction, but group thought maybe it would become a slippery slope that would require more knowledge of disturbance type and grow in scope.  Also discussion about refining the patch fusion algorithm to handle grasses better, perhaps by including a fuel score to the comparison metric, or by tweaking the existing agb score.
-
-----------
-
-# Next meeting
-
-## August 15, 2022
-
-----------
-
-# Previous meetings
 
 ## August 01, 2022
 
