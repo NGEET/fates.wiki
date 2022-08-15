@@ -15,6 +15,9 @@
 
 ### PR status board (No pre-meeting synthesis today)
 
+- #873 (grassfall): On deck to be integrated
+- #887 (laimemory): Testing started
+
 ### Cori retirement and Perlmutter allocations
 
 - Per the most recent NERSC weekly email, Cori "will be retired at the end of this allocation year".
@@ -45,7 +48,7 @@
 
 ### PR status board (No pre-meeting synthesis today)
 
-The LAI and memory PR has been cleared for take-off. 
+The LAI and memory PR has been cleared for take-off.
 Ryan needs to fix his refactors to the crown damage PR
 
 ### PR 873 Grassfall discussion
