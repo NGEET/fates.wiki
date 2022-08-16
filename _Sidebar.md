@@ -12,6 +12,7 @@
 [2021 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2021-Software-Engineering-meeting-notes)
 
 ### FATES modeling
+[Upcoming schedule](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
 
 [2020 notes](https://github.com/NGEET/fates/wiki/FATES-modeling-call-notes)
 

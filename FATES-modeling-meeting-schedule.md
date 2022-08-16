@@ -1,8 +1,8 @@
 2022 
 
-18th August: 
+18th August: Visualization discussion
 
-1st September: 
+1st September: Tentative: Anthony Walker
 
 15th September: LSM summit
 
