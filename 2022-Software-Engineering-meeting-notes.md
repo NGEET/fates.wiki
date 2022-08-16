@@ -11,7 +11,7 @@
 
 ### Upcoming meetings
 
-- FATES meeting: Thursday August 18, presenter TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 18
   - Anthony contacted by Charlie.  He will present September 1.
   - Adrianna and Charlie to present this week.
 
