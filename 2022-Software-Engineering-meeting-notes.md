@@ -4,24 +4,47 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Cori retirement and Perlmutter allocations
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Cori retirement and Perlmutter allocations
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - FATES meeting: Thursday August 18, presenter TBD
+  - Anthony contacted by Charlie.  He will present September 1.
+  - Adrianna and Charlie to present this week.
 
 ### PR status board (No pre-meeting synthesis today)
 
 - #873 (grassfall): On deck to be integrated
 - #887 (laimemory): Testing started
+- E3SM PRs in queue to be integrated
+- Zacharcy has a PR on the CWD fix coming soon
 
 ### Cori retirement and Perlmutter allocations
 
 - Per the most recent NERSC weekly email, Cori "will be retired at the end of this allocation year".
 - "AY2023 Allocations will be the topic of the next NUG Monthly Meeting, on August 18".
+- Greg to reach out to Noel to get insight into Perlmutter readiness with e3sm
+
+### Walk on topics
+
+- Marcos: Feedback on CLM-FATES NSF proposal rejection lesson learned
+  - It might be wise for use to standardize the way that the we name the model relative to the features available
+    - Make it obvious for non-fates modelers that a specific configuration is being used, but is not a special branch or fork of the model.
+      - I.e. just say "FATES using the hydro configuration" instead of "FATES-hydro".
+- Jackie
+  - Grass dynamics talk suggestion
+  - Kumar (NASA) 2022 paper: https://www.nature.com/articles/s41598-022-05130-0
+    - Recommend reviewing the paper and potential talk for NGEE-T presentation
+- Rosie
+  - New hire working on NorESM starting up soon
+  - ML driven calibration casacade for Schmidt foundation grant
+    - A lot of barriers to institution participation
+      - Charlie: for foundation work you need approvals up to deputy director level
+- Amsterdam conference
+  - 4 people from LBL fates attending
 
 ----------
 
