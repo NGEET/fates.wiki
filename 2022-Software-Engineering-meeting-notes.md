@@ -1,5 +1,55 @@
 # Current week meeting
 
+## August 22, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Cori retirement and Perlmutter followup
+- [ ] Exact restart issue and test coverage discussion
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
+  - Anthony to present September 1.
+
+### PR status board (No pre-meeting synthesis today)
+
+- #887 (laimemory): Satellite phenology global test not bfb with baseline.  Greg and Ryan to assess.
+- #788 (crown damage): Ryan to return to this soon.
+- #891 (Grass CWD): Zachary created PR.  Jackie reviewed.  More reviewers?
+- #880 (nutrient dynamics): work ongoing
+- fates-docs#30: Junyan added fates-hydro section.  Ryan tapped for review.
+
+### Cori retirement and Perlmutter followup
+
+- Greg sent out email about successful use of perlmutter
+- Noel Keen is point of contact for the machine
+- Login node mirrors cori, so transition was nearly seamless
+
+### Exact restart (ERS) issue and test coverage
+
+- Charlie found evidence that his cases are not restarting exactly
+- Investigation
+  - Greg found that other testmods are failing long-term (one year or greater) tests
+  - Ryan and Greg investigated canopy trim timing as a possibility this morning.
+  - Testing progressively simpler cases for restart on going
+    - SatPhen passes 1 year ERS
+- Take away: adding more long term tests to the fates suite is probably warrented
+  - We had been assuming that the one long term ers issue test was specific to a testmod
+
+----------
+
+# Next meeting
+
+## August 29, 2022
+
+----------
+
+# Previous meetings
+
 ## August 15, 2022
 
 ### Agenda
@@ -45,16 +95,6 @@
       - Charlie: for foundation work you need approvals up to deputy director level
 - Amsterdam conference
   - 4 people from LBL fates attending
-
-----------
-
-# Next meeting
-
-## August 22, 2022
-
-----------
-
-# Previous meetings
 
 ## August 08, 2022
 
