@@ -13,7 +13,9 @@
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
-  - Anthony to present September 1.
+  - Ryan and Charlie to follow up with Anthony about presenting September 1.  
+  - Jackie suggested Thomas Bytnerowicz who attended the cesm tutorial recently
+    - Charlie to reach out to him via email thread from a few months ago
 
 ### PR status board (No pre-meeting synthesis today)
 
@@ -32,6 +34,10 @@
 ### Exact restart (ERS) issue and test coverage
 
 - Charlie found evidence that his cases are not restarting exactly
+  - 2 potential issues:
+    - non-exact restart when started during the same time of year, but difference is not terribly meaningful scientifically
+    - very different restart when started at different time of year
+      - Jennifer has seen something like this before due to deciduous timing being off during restart
 - Investigation
   - Greg found that other testmods are failing long-term (one year or greater) tests
   - Ryan and Greg investigated canopy trim timing as a possibility this morning.
@@ -39,6 +45,9 @@
     - SatPhen passes 1 year ERS
 - Take away: adding more long term tests to the fates suite is probably warrented
   - We had been assuming that the one long term ers issue test was specific to a testmod
+  - Greg: should we have a very long (100+ year) test that we run occasionally?
+    - Charlie notes that would be good for testing effects of parameterization
+    - What about ilamb automation?  Adrianna has looked into this in the past.  Hard part is automating output analysis (pass/fail)
 
 ----------
 
