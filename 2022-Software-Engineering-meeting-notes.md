@@ -1,14 +1,45 @@
 # Current week meeting
 
-## August 22, 2022
+## August 29, 2022
 
 ### Agenda
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Cori retirement and Perlmutter followup
-- [ ] Exact restart issue and test coverage discussion
+- [ ] Revisiting the use of github "discussions" tab
 - [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
+
+### PR status board (No pre-meeting synthesis today)
+
+### Revisiting gitub "disucussions" tab
+
+- ctsm software group decided to give github discussions a try intenally
+  - archiving open-ended issues that are actually discussions
+  - tagging "answers"
+
+----------
+
+# Next meeting
+
+## September 05, 2022
+
+----------
+
+# Previous meetings
+
+## August 22, 2022
+
+### Agenda
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Cori retirement and Perlmutter followup
+- [x] Exact restart issue and test coverage discussion
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
@@ -48,16 +79,6 @@
   - Greg: should we have a very long (100+ year) test that we run occasionally?
     - Charlie notes that would be good for testing effects of parameterization
     - What about ilamb automation?  Adrianna has looked into this in the past.  Hard part is automating output analysis (pass/fail)
-
-----------
-
-# Next meeting
-
-## August 29, 2022
-
-----------
-
-# Previous meetings
 
 ## August 15, 2022
 
