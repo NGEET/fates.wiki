@@ -6,20 +6,34 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] PR 891 [grass fire discussion](https://github.com/NGEET/fates/pull/891#issuecomment-1227750863)
 - [ ] Revisiting the use of github "discussions" tab
 - [ ] Walk-on topics
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
+  - Confirmation of Anthony presenting?
 
-### PR status board (No pre-meeting synthesis today)
+### PR status board (pre-meeting synthesis today)
+
+- E3SM#5094 (lobata configuration): merged to E3SM `next` branch
+- #892 (height metrics): On deck for review and test
+- fates-docs#30: Greg to fix documentation formatting
+  - Ryan started up [mathjax issue on fates-doc repo](https://github.com/NGEET/fates-docs/issues/31)
+- E3SM#5106 (C-based harvest): Ask Shijie to restore machine config and test file changes to master
+- #851 (hydro stability) Greg revived old email thread to check status
+- #891 (grass pft): review ongoing (see agenda item)
+
+### PR 891 grass fire discussion
+
+- Should [items raised](https://github.com/NGEET/fates/pull/891#issuecomment-1226601006) become new issues?  Are they within scope of the PR?
 
 ### Revisiting gitub "disucussions" tab
 
-- ctsm software group decided to give github discussions a try intenally
+- ctsm software group decided to give [github discussions a try](https://github.com/ESCOMP/CTSM/discussions)
   - archiving open-ended issues that are actually discussions
-  - tagging "answers"
+  - converting issues that are questions and tagging "answers"
 
 ----------
 
@@ -48,7 +62,7 @@
   - Jackie suggested Thomas Bytnerowicz who attended the cesm tutorial recently
     - Charlie to reach out to him via email thread from a few months ago
 
-### PR status board (No pre-meeting synthesis today)
+### PR status board (pre-meeting synthesis today)
 
 - #887 (laimemory): Satellite phenology global test not bfb with baseline.  Greg and Ryan to assess.
 - #788 (crown damage): Ryan to return to this soon.
