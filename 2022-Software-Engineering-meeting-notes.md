@@ -34,6 +34,8 @@
 - ctsm software group decided to give [github discussions a try](https://github.com/ESCOMP/CTSM/discussions)
   - archiving open-ended issues that are actually discussions
   - converting issues that are questions and tagging "answers"
+- Do we want to give this a try with fates repo as well?
+  - [Partial list of potential discussion issues for conversion](https://github.com/NGEET/fates/labels/discussion)
 
 ----------
 
