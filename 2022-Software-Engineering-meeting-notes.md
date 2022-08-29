@@ -4,23 +4,29 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] PR 891 [grass fire discussion](https://github.com/NGEET/fates/pull/891#issuecomment-1227750863)
-- [ ] Revisiting the use of github "discussions" tab
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] PR 891 [grass fire discussion](https://github.com/NGEET/fates/pull/891#issuecomment-1227750863)
+- [x] Revisiting the use of github "discussions" tab
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
-  - Confirmation of Anthony presenting?
+  - Anthony confirmed to present
+- Next meeting (Sep 15): office hours
+  - Ryan to send out annoucement and be in charge
+  - Next meeting after that (Sep 29): canceled due to NGEET all hands
+- Next fates software meeting (Monday September 5) canceled due to labor day
 
 ### PR status board (pre-meeting synthesis today)
 
-- E3SM#5094 (lobata configuration): merged to E3SM `next` branch
+- E3SM#5094 (lobata configuration): integrated
+- E3SM#5092 (fates api 24): approved
 - #892 (height metrics): On deck for review and test
 - fates-docs#30: Greg to fix documentation formatting
   - Ryan started up [mathjax issue on fates-doc repo](https://github.com/NGEET/fates-docs/issues/31)
+  - Chonggang and Brad made aware
 - E3SM#5106 (C-based harvest): Ask Shijie to restore machine config and test file changes to master
 - #851 (hydro stability) Greg revived old email thread to check status
 - #891 (grass pft): review ongoing (see agenda item)
@@ -28,6 +34,8 @@
 ### PR 891 grass fire discussion
 
 - Should [items raised](https://github.com/NGEET/fates/pull/891#issuecomment-1226601006) become new issues?  Are they within scope of the PR?
+- Ryan suggesting add graceful failure to the code
+- Wait for feedback from Zachary
 
 ### Revisiting gitub "disucussions" tab
 
@@ -36,6 +44,8 @@
   - converting issues that are questions and tagging "answers"
 - Do we want to give this a try with fates repo as well?
   - [Partial list of potential discussion issues for conversion](https://github.com/NGEET/fates/labels/discussion)
+- Related: Charlie suggested directing people in Slack to this since Slack isn't archived
+- Add links to the CTSM/E3SM github Discussions and CESM forums
 
 ----------
 
