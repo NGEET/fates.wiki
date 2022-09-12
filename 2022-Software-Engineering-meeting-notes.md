@@ -6,8 +6,8 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Machine update
-- [ ] ERS issue update
+- [ ] Machine updates
+- [ ] [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -19,16 +19,17 @@
 ### PR status board (pre-meeting synthesis today)
 
 - 887 (laimemory): PR split to determine non-b4b factor is underway
-- 
+- 888/E3SM#5106 (C-based harvest): Cleanup underway
+- 880 (nutrient dynamics): move to WIP
 
 ### Machine updates
 
 - Cori retirement date announced: Jan 17, 2023
 - Lawrencium: Perl XML::LibXML dependency removed for some reason.  LBL IT asking that it be locally installed with `cpan`.
 
-### ERS issue update4
+### [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
 
-- Problem appears to be due to yearly net uptake not being carried over during the restart.
+- Part of the problem is due to yearly net uptake not being carried over during the restart.
 
 ----------
 
