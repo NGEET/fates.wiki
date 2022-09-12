@@ -1,5 +1,49 @@
 # Current week meeting
 
+## September 12, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Machine update
+- [ ] ERS issue update
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 15
+  - Office hours
+  - Sep 29 meeting: canceled due to NGEET all hands
+
+### PR status board (pre-meeting synthesis today)
+
+- 887 (laimemory): PR split to determine non-b4b factor is underway
+- 
+
+### Machine updates
+
+- Cori retirement date announced: Jan 17, 2023
+- Lawrencium: Perl XML::LibXML dependency removed for some reason.  LBL IT asking that it be locally installed with `cpan`.
+
+### ERS issue update4
+
+- Problem appears to be due to yearly net uptake not being carried over during the restart.
+
+----------
+
+# Next meeting
+
+## September 19, 2022
+
+----------
+
+# Previous meetings
+
+## September 05, 2022
+
+*No meeting due to Federal holiday*
+
 ## August 29, 2022
 
 ### Agenda
@@ -46,17 +90,6 @@
   - [Partial list of potential discussion issues for conversion](https://github.com/NGEET/fates/labels/discussion)
 - Related: Charlie suggested directing people in Slack to this since Slack isn't archived
 - Add links to the CTSM/E3SM github Discussions and CESM forums
-
-----------
-
-# Next meeting
-
-## September 05, 2022
-
-----------
-
-# Previous meetings
-
 ## August 22, 2022
 
 ### Agenda
