@@ -4,11 +4,11 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Machine updates
-- [ ] [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Machine updates
+- [x] [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
@@ -19,8 +19,10 @@
 ### PR status board (pre-meeting synthesis today)
 
 - 887 (laimemory): PR split to determine non-b4b factor is underway
+   - Why is it that satphen mode is not b4b?  
+      - Reviewing the `UpdateCohortLAI` routine suggests that we should move `sai` inside the sp mode check.
 - 888/E3SM#5106 (C-based harvest): Cleanup underway
-- 880 (nutrient dynamics): move to WIP
+- 880 (nutrient dynamics): moved to WIP
 
 ### Machine updates
 
@@ -30,6 +32,17 @@
 ### [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
 
 - Part of the problem is due to yearly net uptake not being carried over during the restart.
+
+### Walk on topics
+
+- Ryan: Double slash issue causing still exists?  
+   - Ryan re-discovered that including a double slash in the caseroot definition for your script can cause a build failure.
+   - Error message is not very informative.  Ryan to discuss with CIME folks.
+- Jessica:  Demographic Benchmarking (DBEN) quick update
+   - Jessica to send out scheduling email when Charlie and Jennifer get back.
+   - Some discussion about starting a NGEET project board for coordinating this effort.
+      - Ryan suggested potentially using OSF.io
+   - What sort of tooling do we have through ctsm, that we need for e3sm?  Particularly with regard to setting up new sites that would be part of this project.
 
 ----------
 
