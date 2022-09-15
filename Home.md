@@ -6,3 +6,7 @@ This repository houses the development of the Functionally Assembled Terrestrial
 Core model code is primarily written using modern Fortran (90+)
 
 Scripting involved in testing, automation and generation of run-time environments may include Perl, Bash, Csh, Python, and perhaps others
+
+## Documentation
+
+For more information on the FATES model, see our [User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) and [technical documentation](https://fates-docs.readthedocs.io/en/latest/index.html).  Please submit any questions you may have to the [FATES Github Discussions board](https://github.com/NGEET/fates/discussions).
