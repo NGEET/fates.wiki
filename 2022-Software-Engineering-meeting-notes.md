@@ -1,5 +1,31 @@
 # Current week meeting
 
+## September 19, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 29
+  - canceled due to NGEET all hands
+
+### PR status board (pre-meeting synthesis today)
+
+
+----------
+
+# Next meeting
+
+## September 26, 2022
+
+----------
+
+# Previous meetings
+
 ## September 12, 2022
 
 ### Agenda
@@ -43,17 +69,7 @@
    - Some discussion about starting a NGEET project board for coordinating this effort.
       - Ryan suggested potentially using OSF.io
    - What sort of tooling do we have through ctsm, that we need for e3sm?  Particularly with regard to setting up new sites that would be part of this project.
-
-----------
-
-# Next meeting
-
-## September 19, 2022
-
-----------
-
-# Previous meetings
-
+   
 ## September 05, 2022
 
 *No meeting due to Federal holiday*
