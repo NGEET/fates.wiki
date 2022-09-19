@@ -6,6 +6,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Global calibration and parameter discussion (Charlie)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -15,6 +16,19 @@
 
 ### PR status board (pre-meeting synthesis today)
 
+- Integrated
+  - 887 (laimemory), fates-users-guide#16/#18 (cleanup and link to Discussions)
+
+- Updated
+  - CTSM#1849/1827 (test updates): combining both PRs, testing complete
+  - 904 (readme): removes out of date info and adds link to Discussions
+  - fates-docs#30 (fates-hydro section): formatting fix in progress
+  - E3SM#5106 (c-harvest): Cleanup complete, needs testing
+    - 888 (c-harvest): needs deconflict and testing
+    
+### Global calibration and parameter discussion
+
+- How to conduct/update the combined science and software testing workflow for updating the numbers in the default parameter file?
 
 ----------
 
