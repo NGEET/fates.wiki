@@ -6,7 +6,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] ERS issue update (Greg)
+- [ ] Latest issues
 - [ ] Global calibration and parameter discussion (Charlie)
 - [ ] Walk-on topics
 
@@ -20,6 +20,7 @@
 
 - Integrated
   - 887 (laimemory), fates-users-guide#16/#18 (cleanup and link to Discussions)
+    - Issue [#899](https://github.com/NGEET/fates/issues/899) created from PR #887
 
 - Updated
   - CTSM#1849/1827 (test updates): combining both PRs, testing complete
@@ -28,10 +29,16 @@
   - E3SM#5106 (c-harvest): Cleanup complete, needs testing
     - 888 (c-harvest): needs deconflict and testing
     
-### ERS Issue Update
+### Latest issues
 
-- Naive implementation of `year_net_uptake` to restart file resolves issue.
-- More complex update using individual variables for each leaf layer does not seem to work.  
+- Updated
+  - ERS issue
+    - Naive implementation of `year_net_uptake` to restart file resolves issue.
+    - More complex update using individual variables for each leaf layer does not seem to work.  
+- New
+  - [901 (fast/slow radiation)](https://github.com/NGEET/fates/issues/901)
+  - [889 (fleaf sensitivity)](https://github.com/NGEET/fates/issues/899)
+  - [900 (seed bank)](https://github.com/NGEET/fates/issues/900)
 
 ### Global calibration and parameter discussion
 
