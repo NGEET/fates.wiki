@@ -4,17 +4,20 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Latest issues
-- [ ] Global calibration and parameter discussion (Charlie)
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [x] Latest issues
+- [x] Global calibration and parameter discussion (Charlie)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 29
   - canceled due to NGEET all hands
+  - Rosie suggested Tristan Quaife for potential future talk
 - NGEE-Tropics Annual All-hands meeting: Tuesday, Sep 27 - Thursday, Sep 29
+- FATES Software Meeting: Monday September 26
+  - Consensus was to cancel this meeting as Ryan and Jackie will be in transit for NGEET all hands
 
 ### PR status board (pre-meeting synthesis today)
 
@@ -23,6 +26,7 @@
     - Issue [#899](https://github.com/NGEET/fates/issues/899) created from PR #887
 
 - Updated
+  - 788 (crown damage): Ryan and Jessica have made progress.  Regression testing soon
   - CTSM#1849/1827 (test updates): combining both PRs, testing complete
   - 904 (readme): removes out of date info and adds link to Discussions
   - fates-docs#30 (fates-hydro section): formatting fix in progress
@@ -42,7 +46,24 @@
 
 ### Global calibration and parameter discussion
 
-- How to conduct/update the combined science and software testing workflow for updating the numbers in the default parameter file?
+- Prompt: How to conduct/update the combined science and software testing workflow for updating the numbers in the default parameter file?
+- What does the division of labor look like?
+- When do we change the default parameter file?
+  - What is the basis for the current parameters?  Inherited big leaf CLM parameters.
+    - How do we handle clm/elm parameter divergence?
+- Workflow
+  - Ryan advocating for using the xml patch file and scripts that he's got working
+  - Where do we share our work before publicly releasing?  OSF.io, Google Drive?
+    - Collecting the instructions for how to do this as well.
+  - How will workflow diverge to account for differences in hlm for calibration approach?
+    - Adrianna to present PPE workflow (Katie and Daniel)
+      - Source: https://github.com/djk2120/CLM5PPE
+        - Submission script: https://github.com/djk2120/CLM5PPE/blob/master/jobscripts/run_ens.sh
+  - What's the effect of regional versus global benchmarking?
+- There is a request to have Jennifer and Jessie present ILAMB comparision results
+- Move from "default" to set of specific testing sets?
+  - Or maybe we should change to "base" (in conjunction with xml patch files)
+- Start a discussion for this in Github?
 
 ----------
 
