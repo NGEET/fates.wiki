@@ -32,7 +32,7 @@
 ### Latest issues
 
 - Updated
-  - ERS issue
+  - [897 (ERS issue)](https://github.com/NGEET/fates/issues/897)
     - Naive implementation of `year_net_uptake` to restart file resolves issue.
     - More complex update using individual variables for each leaf layer does not seem to work.  
 - New
