@@ -6,6 +6,7 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] ERS issue update (Greg)
 - [ ] Global calibration and parameter discussion (Charlie)
 - [ ] Walk-on topics
 
@@ -13,6 +14,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 29
   - canceled due to NGEET all hands
+- NGEE-Tropics Annual All-hands meeting: Tuesday, Sep 27 - Thursday, Sep 29
 
 ### PR status board (pre-meeting synthesis today)
 
@@ -26,6 +28,11 @@
   - E3SM#5106 (c-harvest): Cleanup complete, needs testing
     - 888 (c-harvest): needs deconflict and testing
     
+### ERS Issue Update
+
+- Naive implementation of `year_net_uptake` to restart file resolves issue.
+- More complex update using individual variables for each leaf layer does not seem to work.  
+
 ### Global calibration and parameter discussion
 
 - How to conduct/update the combined science and software testing workflow for updating the numbers in the default parameter file?
