@@ -71,6 +71,29 @@
 
 ## September 26, 2022
 
+*Canceled due to members travelling for NGEE-Tropics Annual All-hands meeting*
+
+
+## October 03, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
+- [ ] Latest issues
+- [ ] Project coordination and OSF.io demo (Greg)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+
+### PR status board (pre-meeting synthesis today)
+
+
+### Project coordination and OSF.io demo
+
+
 ----------
 
 # Previous meetings
