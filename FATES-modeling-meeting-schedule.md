@@ -12,7 +12,7 @@
 
 27th October: 
 
-10th November: 
+10th November: Tristan Quaife
 
 24th November: Thanksgiving
 
