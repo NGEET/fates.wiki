@@ -37,17 +37,23 @@
 
 ### NGEET Annual All-Hands review
 
-- Executive committee
+- Executive committee report back
   1. Global runs, coupled simulations and calibration
-    - Ryan is concerned about still needing reasonable
+    - Ryan is concerned about still needing reasonable MET data
     - Coupled implies global
+    - Use of RRM
     - E3SM is hopeful that 10km grid will provide reasonable amazon rainfall
     - Performance timing concerns.  Revisiting coupled E3SM-FATES runs is of interest.
-  2. 
+  2. Need more people to do regional runs
+    - Set milestones for simulations
+    - Basin-wide scale was essential, hydro, nutrients and disturbance linked
+      - Linking damage with fire mortality
   3. More outreach and tutorial (Maria U?)
+    - Goal: DEI: capacity building at institution outside the US
     - Consistent with Jessica and Stuart discussions during Cartehana meetings
-    - Similar to the NGEE-Arctic model to field tutorial that Shawn is leading
-    - Funding?  
+      - Similar to the NGEE-Arctic model to field tutorial that Shawn is leading
+        - This was brought up in exec committee as successful example
+    - Funding discussion?  
 - Other topics
   - Patch level soil columns
 
@@ -91,10 +97,13 @@
 
 ## October 10, 2022
 
+- [ ] NGEET Executive committee report back (Jackie)
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Walk-on topics
+
+### NGEET executive committee report back
 
 ### Upcoming meetings
 
