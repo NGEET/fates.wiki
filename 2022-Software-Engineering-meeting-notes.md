@@ -34,6 +34,7 @@
 - Updated
 - New
   - [908 (`area_pft` bareground)](https://github.com/NGEET/fates/issues/908)
+  - [911 (tveg24 ers issue)](https://github.com/NGEET/fates/issues/911)
 
 ### NGEET Annual All-Hands review
 
