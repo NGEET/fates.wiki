@@ -1,5 +1,82 @@
 # Current week meeting
 
+## October 03, 2022
+
+### Agenda
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] NGEET Annual All-Hands review
+- [ ] Project coordination and OSF.io demo
+- [ ] Google X invitation
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [fates-docs/30 (hydro section)](https://github.com/NGEET/fates-docs/pull/30)
+- Updated
+  - [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888): deconflicted
+- New
+  - [910 (Grass H2O balance error fix)](https://github.com/NGEET/fates/pull/910)
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+  - [908 (`area_pft` bareground)](https://github.com/NGEET/fates/issues/908)
+
+### NGEET Annual All-Hands review
+
+### Project coordination and OSF.io demo
+
+- Greg demo'd OSF.io to Adrianna and Jessica
+
+### Google X invitation
+
+- Jennifer was contacted by Google X employee to present FATES modelling work at Alphabet-wide climate talk series
+  - Jennifer recommended Ryan and Greg
+- Respond back with questions about talk
+
+----------
+
+# Next meeting
+
+## October 10, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+----------
+
+# Previous meetings
+
+## September 26, 2022
+
+*Canceled due to members travelling for NGEE-Tropics Annual All-hands meeting*
+
 ## September 19, 2022
 
 ### Agenda
@@ -64,40 +141,6 @@
 - Move from "default" to set of specific testing sets?
   - Or maybe we should change to "base" (in conjunction with xml patch files)
 - Start a discussion for this in Github?
-
-----------
-
-# Next meeting
-
-## September 26, 2022
-
-*Canceled due to members travelling for NGEE-Tropics Annual All-hands meeting*
-
-
-## October 03, 2022
-
-### Agenda
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
-- [ ] Latest issues
-- [ ] Project coordination and OSF.io demo (Greg)
-- [ ] Walk-on topics
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
-
-### PR status board (pre-meeting synthesis today)
-
-
-### Project coordination and OSF.io demo
-
-
-----------
-
-# Previous meetings
-
 ## September 12, 2022
 
 ### Agenda
