@@ -4,17 +4,19 @@
 
 ### Agenda
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] NGEET Annual All-Hands review
-- [ ] Project coordination and OSF.io demo
-- [ ] Google X invitation
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] NGEET Annual All-Hands review
+- [x] Project coordination and OSF.io demo
+- [x] Google X invitation
 - [ ] Walk-on topics
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+  - Evan Gora.  Send reminder next week.
+  - Communicate that we are remphesizing global calibration
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
@@ -24,6 +26,8 @@
   - [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888): deconflicted
 - New
   - [910 (Grass H2O balance error fix)](https://github.com/NGEET/fates/pull/910)
+    - Ryan provided some initial feedback as there is some code that is anciallary to the actual fix
+    - Related: Xuilin is working on grass allometry that could update the `12sap_vol_donate_frac` and thus be a new parameter file update
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
@@ -33,17 +37,53 @@
 
 ### NGEET Annual All-Hands review
 
+- Executive committee
+  1. Global runs, coupled simulations and calibration
+    - Ryan is concerned about still needing reasonable
+    - Coupled implies global
+    - E3SM is hopeful that 10km grid will provide reasonable amazon rainfall
+    - Performance timing concerns.  Revisiting coupled E3SM-FATES runs is of interest.
+  2. 
+  3. More outreach and tutorial (Maria U?)
+    - Consistent with Jessica and Stuart discussions during Cartehana meetings
+    - Similar to the NGEE-Arctic model to field tutorial that Shawn is leading
+    - Funding?  
+- Other topics
+  - Patch level soil columns
 
 ### Project coordination and OSF.io demo
 
-- Discussion of where to host Jennifer's parameter file
+- Discussion of Jennifer's parameter file and where to host
+  - Ryan would like to pre-process into xml patch format
+    - helps distill the salient differences and param file name changes
+    - Jessica succesfully used tool to convert Jennifer's global file
+  - Jennifer
+    - Two and a half files
+      - General improvement to global distributions.  Small tweaks to a few params using sensitivity analysis (SLA, Wood density, etc)
+        - Jessica used to benchmark with ILAMB and confirmed improved
+      - Alaska boreal single site using neural network
+        - Also the global + boreal updates
+    - Ryan: protection?
+      - Boreal should be internal only until publication
+      - Global ok to be public
+  - Charlie: Regional specific cases versus global baseline
+    - Workflow for integrating regional results into global baseline?
+      - This is likely to happen more often
+      - Do we want a pull request to the param file?
+      - Global calibration workflow
+        - Another descriptive layer to describe the way runs were done
+        - Way to store all parameter files and configurations that we used for these
+  - Hosting plan DBEN github repository
 - Greg demo'd OSF.io to Adrianna and Jessica
 
 ### [Google X](https://x.company) invitation
 
 - Jennifer was contacted by Google X employee to present FATES modelling work at Alphabet-wide climate talk series
-  - Jennifer recommended Ryan and Greg
+  - Jennifer recommended Ryan and Greg since mostly general software experience with ecosystem modelling
 - Respond back with questions about talk
+  - Audience?  Who else is in the series?
+    - Setup time to talk on a call.  
+  - Sounds like an existing series.  There are existing time slots.
 
 ----------
 
