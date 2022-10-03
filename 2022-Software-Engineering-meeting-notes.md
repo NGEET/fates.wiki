@@ -33,11 +33,13 @@
 
 ### NGEET Annual All-Hands review
 
+
 ### Project coordination and OSF.io demo
 
+- Discussion of where to host Jennifer's parameter file
 - Greg demo'd OSF.io to Adrianna and Jessica
 
-### Google X invitation
+### [Google X](https://x.company) invitation
 
 - Jennifer was contacted by Google X employee to present FATES modelling work at Alphabet-wide climate talk series
   - Jennifer recommended Ryan and Greg
