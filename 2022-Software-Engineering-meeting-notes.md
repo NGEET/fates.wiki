@@ -42,9 +42,10 @@
   1. Global runs, coupled simulations and calibration
     - Ryan is concerned about still needing reasonable MET data
     - Coupled implies global
-    - Use of RRM
+    - Use of Regionaly Refined Mesh may be an important feature for FATES-E3SM
     - E3SM is hopeful that 10km grid will provide reasonable amazon rainfall
-    - Performance timing concerns.  Revisiting coupled E3SM-FATES runs is of interest.
+    - E3SM team has inquired about FATES performance timing. (Recalled that Dave L reported ~6x slowdown on earlier versions of fates compared to big-leaf clm). 
+ Revisiting coupled E3SM-FATES runs is of interest.
   2. Need more people to do regional runs
     - Set milestones for simulations
     - Basin-wide scale was essential, hydro, nutrients and disturbance linked
@@ -55,11 +56,12 @@
       - Similar to the NGEE-Arctic model to field tutorial that Shawn is leading
         - This was brought up in exec committee as successful example
     - Funding discussion?  
+    - Discussed the current status of containerization, and how that might be useful for reaching out to new users
 - Other topics
   - Patch level soil columns
 
 ### Project coordination and OSF.io demo
-
+- During house-keeping, we will mention during the FATES meeting that we have a group effort underway to perform calibrations and 
 - Discussion of Jennifer's parameter file and where to host
   - Ryan would like to pre-process into xml patch format
     - helps distill the salient differences and param file name changes
@@ -70,9 +72,7 @@
         - Jessica used to benchmark with ILAMB and confirmed improved
       - Alaska boreal single site using neural network
         - Also the global + boreal updates
-    - Ryan: protection?
-      - Boreal should be internal only until publication
-      - Global ok to be public
+    - Discussed Jennifer's parameterization.  Some parameters such as SLA, wood density and others can be released into public versions as soon as ready. Other parameterizations, specifically Boreal parameterizations, are not ready for public release
   - Charlie: Regional specific cases versus global baseline
     - Workflow for integrating regional results into global baseline?
       - This is likely to happen more often
