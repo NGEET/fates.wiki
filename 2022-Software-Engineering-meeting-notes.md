@@ -1,5 +1,64 @@
 # Current week meeting
 
+## October 10, 2022
+
+- [ ] NGEET Executive committee report back (Jackie)
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Google X invite
+- [ ] Walk-on topics
+
+### NGEET executive committee report back
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### Google X invite
+
+
+----------
+
+# Next meeting
+
+## October 17, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+----------
+
+# Previous meetings
+
 ## October 03, 2022
 
 ### Agenda
@@ -91,40 +150,6 @@
   - Audience?  Who else is in the series?
     - Setup time to talk on a call.  
   - Sounds like an existing series.  There are existing time slots.
-
-----------
-
-# Next meeting
-
-## October 10, 2022
-
-- [ ] NGEET Executive committee report back (Jackie)
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Walk-on topics
-
-### NGEET executive committee report back
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
-
-### [PR status board](https://github.com/NGEET/fates/projects/7)
-
-- Integrated
-- Updated
-- New
-
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
-
-- Updated
-- New
-
-----------
-
-# Previous meetings
-
 ## September 26, 2022
 
 *Canceled due to members travelling for NGEE-Tropics Annual All-hands meeting*
