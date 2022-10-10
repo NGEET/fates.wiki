@@ -2,18 +2,18 @@
 
 ## October 10, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Google X invite update
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] NGEET Executive committee report back (Jackie, 5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Google X invite update
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] NGEET Executive committee report back (Jackie, 5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
   - Thursday October 27 TBD
-    - Marcos will miss thiss
+    - Marcos will miss this
     - Rosie suggested we communicate that we are emphesizing global calibration
 - Related: [NGEE-Arctic ModEx workshop and meeting](https://ngee-arctic.ornl.gov/modex): October 17-19
   - "Field to Model" workshop by Shawn Serbin and others utilizing containerized ELM using [OLMT](https://github.com/dmricciuto/OLMT/)
@@ -38,7 +38,7 @@
   - [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106): Ryan started review
   - 891 (Grass PFT), 888 (C-based harvest), 788 (Crown damage) review updates?
     - 888: Charlie and Jen have been discussing with Shijie via email.  Updates forthcoming from Shijie
-    - 788
+    - 788: testing on going
 - New:
   - [914 (ERS b4b tveg)](https://github.com/NGEET/fates/pull/914)
     - needs final review
@@ -55,16 +55,19 @@
 - Updated: None
 - New
   - [915 (`patchno` refactor)](https://github.com/NGEET/fates/issues/915): inconsistency in code; needs refactor
+    - Related: Rosie and Charlie agreed with Greg's proposal to review refactoring patch data structure to remove inclusion of zeroth patch.  This would help avoid potential issues that PR 914 addresses.
+      - Greg to draft design and send out for review
 - Aside: github actions testout on Greg's personal repo.  This will be implemented to update the issue triage board in near future.
-
-### NGEET executive committee report back (Jackie)
 
 ### Walk-on topics
 
 - Jennifer: typo in temp freezing mortality tolerance.  Found durings boreal forest runs.  See email thread.
   - Quick fix: update parameter.  All agree.  Long-term fix: use Marius' code that references his publication.
   - Ryan: put prototype workflow on agenda for next week including these modifications
-- Rosie: Adding CISIRO employee to fates software meeting.  Will be working on calibration cascade stuff.
+- Rosie: Adding CSIRO employee to fates software meeting.  Will be working on calibration cascade stuff.
+
+### NGEET executive committee report back (Jackie)
+- Deferred due to time
 
 ----------
 
