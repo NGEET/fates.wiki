@@ -2,32 +2,48 @@
 
 ## October 10, 2022
 
-- [ ] NGEET Executive committee report back (Jackie)
 - [ ] Upcoming meetings (5 min)
+- [ ] Google X invite update
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Google X invite
+- [ ] NGEET Executive committee report back (Jackie, 5-10 min)
 - [ ] Walk-on topics
 
-### NGEET executive committee report back
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
+  - Reminder: Rosie suggested we communicate that we are emphesizing global calibration
+  - Thursday October 27 TBD
+
+### [Google X invite](https://docs.google.com/document/d/1kFhVWOz7-YXTHDpgoLh0W09jCFt2kRLwpJMPwqLxv5U/edit?usp=sharing)
+
+- Ryan and Greg met with Greg Bronevetsky from Google X last week
+- What dates and who to present?
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
-- Integrated
-- Updated
-- New
+- Integrated: None
+- Updated:
+  - [E3SM#5106 ()](https://github.com/E3SM-Project/E3SM/pull/5106): Ryan started review
+  - 891 (Grass PFT), 888 (C-based harvest), 788 (Crown damage) review updates?
+- New:
+  - [914 (ERS tveg b4b tveg)](https://github.com/NGEET/fates/pull/914)
+    - needs final review
+    - fates tests pass b4b
+  - [916 (XML patch)](https://github.com/NGEET/fates/pull/916)
+  - [CTSM#1865 (Frost mort)](https://github.com/ESCOMP/CTSM/pull/1865): WIP
+    - HLM-side to [836](https://github.com/NGEET/fates/pull/836)
+ 
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
-- Updated
+- Updated: None
 - New
+  - [915 (`patchno` refactor)](https://github.com/NGEET/fates/issues/915): inconsistency in code; needs refactor
+- Aside: github actions testout on Greg's personal repo.  This will be implemented to update the issue triage board in near future.
 
-### Google X invite
-
+### NGEET executive committee report back (Jackie)
 
 ----------
 
@@ -75,7 +91,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
   - Evan Gora.  Send reminder next week.
-  - Communicate that we are remphesizing global calibration
+  - Rosie suggested we communicate that we are remphesizing global calibration
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
