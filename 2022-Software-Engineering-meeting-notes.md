@@ -9,12 +9,13 @@
 - [ ] NGEET Executive committee report back (Jackie, 5-10 min)
 - [ ] Walk-on topics
 
-
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
   - Reminder: Rosie suggested we communicate that we are emphesizing global calibration
   - Thursday October 27 TBD
+- Related: [NGEE-Arctic ModEx workshop and meeting](https://ngee-arctic.ornl.gov/modex): October 17-19
+  - "Field to Model" workshop by Shawn Serbin and others utilizing containerized ELM using [OLMT](https://github.com/dmricciuto/OLMT/)
 
 ### [Google X invite](https://docs.google.com/document/d/1kFhVWOz7-YXTHDpgoLh0W09jCFt2kRLwpJMPwqLxv5U/edit?usp=sharing)
 
