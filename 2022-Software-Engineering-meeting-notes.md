@@ -26,7 +26,7 @@
 
 - Integrated: None
 - Updated:
-  - [E3SM#5106 ()](https://github.com/E3SM-Project/E3SM/pull/5106): Ryan started review
+  - [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106): Ryan started review
   - 891 (Grass PFT), 888 (C-based harvest), 788 (Crown damage) review updates?
 - New:
   - [914 (ERS tveg b4b tveg)](https://github.com/NGEET/fates/pull/914)
