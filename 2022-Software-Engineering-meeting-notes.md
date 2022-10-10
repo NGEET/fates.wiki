@@ -12,15 +12,24 @@
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
-  - Reminder: Rosie suggested we communicate that we are emphesizing global calibration
   - Thursday October 27 TBD
+    - Marcos will miss thiss
+    - Rosie suggested we communicate that we are emphesizing global calibration
 - Related: [NGEE-Arctic ModEx workshop and meeting](https://ngee-arctic.ornl.gov/modex): October 17-19
   - "Field to Model" workshop by Shawn Serbin and others utilizing containerized ELM using [OLMT](https://github.com/dmricciuto/OLMT/)
+  - Jennifer has been using OLMT for site parameterization, pre-industrial spin up
+    - Rosie and Jennifer agree that we should bring it up with an option
 
 ### [Google X invite](https://docs.google.com/document/d/1kFhVWOz7-YXTHDpgoLh0W09jCFt2kRLwpJMPwqLxv5U/edit?usp=sharing)
 
 - Ryan and Greg met with Greg Bronevetsky from Google X last week
 - What dates and who to present?
+- Rosie suggested getting ML figure from the Oxford talk that happened recently
+- Main concern is time commitment
+- Dec 13 is during AGU.  Pick Jan 31 date
+- Greg to reach out LBL folks for advice on preparation
+- Ryan to come up with proposal outline slide deck.  3-4 topics, no more.
+- Reach out to google contacts for more insight as well
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
@@ -28,14 +37,18 @@
 - Updated:
   - [E3SM#5106 (C-based harvests)](https://github.com/E3SM-Project/E3SM/pull/5106): Ryan started review
   - 891 (Grass PFT), 888 (C-based harvest), 788 (Crown damage) review updates?
+    - 888: Charlie and Jen have been discussing with Shijie via email.  Updates forthcoming from Shijie
+    - 788
 - New:
-  - [914 (ERS tveg b4b tveg)](https://github.com/NGEET/fates/pull/914)
+  - [914 (ERS b4b tveg)](https://github.com/NGEET/fates/pull/914)
     - needs final review
     - fates tests pass b4b
   - [916 (XML patch)](https://github.com/NGEET/fates/pull/916)
+    - Postpone this discussion to next week
   - [CTSM#1865 (Frost mort)](https://github.com/ESCOMP/CTSM/pull/1865): WIP
     - HLM-side to [836](https://github.com/NGEET/fates/pull/836)
- 
+    - Marius is moving to MET norway soon.  Permafrost project.
+      - We should get him to give a refresher "talk" to the ctsm side
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
@@ -45,6 +58,13 @@
 - Aside: github actions testout on Greg's personal repo.  This will be implemented to update the issue triage board in near future.
 
 ### NGEET executive committee report back (Jackie)
+
+### Walk-on topics
+
+- Jennifer: typo in temp freezing mortality tolerance.  Found durings boreal forest runs.  See email thread.
+  - Quick fix: update parameter.  All agree.  Long-term fix: use Marius' code that references his publication.
+  - Ryan: put prototype workflow on agenda for next week including these modifications
+- Rosie: Adding CISIRO employee to fates software meeting.  Will be working on calibration cascade stuff.
 
 ----------
 
@@ -71,6 +91,10 @@
 
 - Updated
 - New
+
+### XML patch file workflow demo
+
+###
 
 ----------
 
