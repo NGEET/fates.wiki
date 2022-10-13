@@ -8,7 +8,7 @@
 - [ ] MCT deprecation update
 - CTSM board for [dropping MCT](https://github.com/orgs/ESCOMP/projects/2/views/12)
 - regional subsetting is final piece
-- there are two regional subset methods [CTSM_1513 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) & [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
+- there are two regional subset methods [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) & [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
 - testing MCT dropped after regional subset is complete, MCT functionality uncertain 
 - [ ] XML patch file workflow demo
 - [ ] Walk-on topics
