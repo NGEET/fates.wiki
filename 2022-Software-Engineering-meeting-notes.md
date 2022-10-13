@@ -1,5 +1,65 @@
 # Current week meeting
 
+## October 17, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] MCT deprecation update
+- [ ] XML patch file workflow demo
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### MCT deprecation update
+
+- Only two more issues to resolve per [project board](https://github.com/orgs/ESCOMP/projects/2/views/12)
+
+### XML patch file workflow demo
+
+----------
+
+# Next meeting
+
+## October 24, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+----------
+
+# Previous meetings
+
 ## October 10, 2022
 
 - [x] Upcoming meetings (5 min)
@@ -68,41 +128,6 @@
 
 ### NGEET executive committee report back (Jackie)
 - Deferred due to time
-
-----------
-
-# Next meeting
-
-## October 17, 2022
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Walk-on topics
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
-
-### [PR status board](https://github.com/NGEET/fates/projects/7)
-
-- Integrated
-- Updated
-- New
-
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
-
-- Updated
-- New
-
-### XML patch file workflow demo
-
-###
-
-----------
-
-# Previous meetings
-
 ## October 03, 2022
 
 ### Agenda
