@@ -16,6 +16,6 @@
 
 24th November: Thanksgiving
 
-8th December: 
+8th December: Xinyuan Wei
 
 22nd December: 
