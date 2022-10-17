@@ -2,12 +2,12 @@
 
 ## October 17, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Lawrencium perl library re-installed (Greg)
-- [ ] MCT deprecation update (Jackie)
-- [ ] [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo (Ryan)
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Lawrencium perl library re-installed (Greg)
+- [x] MCT deprecation update (Jackie)
+- [x] [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo (Ryan)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -40,6 +40,21 @@
 - testing MCT dropped after regional subset is complete, MCT functionality uncertain 
 
 ### [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo
+
+- Rosie: should we get rid of the "clonal" in the reproduction param name?
+  - Jackie noted that `fates_recruit_seed_dbh_repro_threshol`
+- Proposal: create archive to save the previous defaults and the xml patch file
+  - Allow people to replicate parameter file from previous version
+  - Rosie: how to do pull request workflow?
+    - Work through the proposed workflow and then create PR
+  - Charlie: filename format proposal discussion
+    - datestamp prior any suffix to allow for ease of sorting
+    - Marcos: include a fates tag to correlate as well
+    - Consensus seems to be note to include descriptive suffixes.  Just use notes section in the xml file.
+  - History meta data in default?
+    - Consensus is that we shouldn't update the history meta data in the default cdl file
+- Testing protocol?
+  - Submit PR and conduct ilamb analysis in the PR.  Discuss results due to the param file update therein.
 
 ----------
 
