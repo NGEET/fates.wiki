@@ -5,8 +5,9 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] XML patch file workflow demo (https://github.com/NGEET/fates/pull/916)
-- [ ] MCT deprecation update
+- [ ] Lawrencium perl library re-installed (Greg)
+- [ ] MCT deprecation update (Jackie)
+- [ ] [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo (Ryan)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
@@ -16,13 +17,20 @@
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
+  - [914 (ERS b4b tveg)](https://github.com/NGEET/fates/pull/914)
+  - [917 (girhub automation)](https://github.com/NGEET/fates/pull/917)
+  - [CTSM#1849 & 1827 (fates test updates)](https://github.com/ESCOMP/CTSM/pull/1849)
 - Updated
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
 - New
+  - No new PRs
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
-- Updated
 - New
+  - [918 (lawrencium config update)](https://github.com/NGEET/fates/issues/918)
+  - [919 (lai grass too big)](https://github.com/NGEET/fates/issues/919)
+- Updated
 
 ### MCT deprecation update
 
@@ -31,7 +39,7 @@
 - there are two regional subset methods [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) & [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
 - testing MCT dropped after regional subset is complete, MCT functionality uncertain 
 
-### XML patch file workflow demo
+### [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo
 
 ----------
 
