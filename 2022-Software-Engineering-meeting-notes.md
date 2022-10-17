@@ -5,8 +5,8 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] XML patch file workflow demo (https://github.com/NGEET/fates/pull/916)
 - [ ] MCT deprecation update
-- [ ] XML patch file workflow demo
 - [ ] Walk-on topics
 
 ### Upcoming meetings
