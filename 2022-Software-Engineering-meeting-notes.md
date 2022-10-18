@@ -42,7 +42,7 @@
 ### [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo
 
 - Rosie: should we get rid of the "clonal" in the reproduction param name?
-  - Jackie noted that `fates_recruit_seed_dbh_repro_threshol`
+  - Jackie noted that `fates_recruit_seed_dbh_repro_threshold`
 - Proposal: create archive to save the previous defaults and the xml patch file
   - Allow people to replicate parameter file from previous version
   - Rosie: how to do pull request workflow?
