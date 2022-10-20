@@ -18,7 +18,7 @@
 
 - Integrated
   - [914 (ERS b4b tveg)](https://github.com/NGEET/fates/pull/914)
-  - [917 (girhub automation)](https://github.com/NGEET/fates/pull/917)
+  - [917 (github automation)](https://github.com/NGEET/fates/pull/917)
   - [CTSM#1849 & 1827 (fates test updates)](https://github.com/ESCOMP/CTSM/pull/1849)
 - Updated
   - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
