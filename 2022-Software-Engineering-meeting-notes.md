@@ -2,17 +2,23 @@
 
 ## October 24, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Nutrient coupling thoughts - filters and allocations (5 min)
-- [ ] Possibility of having higher order history output in CLM and ELM, abandon multiplexing? Getting goahead and work scoping on the three models?
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Nutrient coupling thoughts - filters and allocations (5 min)
+- [x] Possibility of having higher order history output in CLM and ELM, abandon multiplexing? Getting goahead and work scoping on the three models?
+- [x] Walk-on topics
+
+### Attendance
+
+- Charlie, Jennifer, Jessie, Marcos, Greg, Jackie, Kjetl, Rosie, Ryan
+- Kjetl (CICERO) joining the meeting for the first time!
 
 ### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
   - Office hours
+  - 10th November: Tristan Quaife
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
@@ -22,6 +28,7 @@
 - New
   - [921 (parameter file updates)](https://github.com/NGEET/fates/pull/921)
   - [926 (add mort/prod abg fluxes)](https://github.com/NGEET/fates/pull/926)
+    - spawned new issue 927 (see below)
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
@@ -29,6 +36,39 @@
 - New
   - [922 (fusion speedup)](https://github.com/NGEET/fates/issues/922)
   - [927 (history diag refactor)](https://github.com/NGEET/fates/issues/927)
+    - This is really a resurruction of item 3 from [630](https://github.com/NGEET/fates/issues/630)
+    - Charlie seems to think this is worthwhile
+    - Ryan notes that its currently med priority given Greg and his workload.
+
+### Nutrients
+
+  - Ryan noted that he'll be focusing on getting his manuscript out for the next few weeks
+  - [Discussion about ctsm filter updates for fates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
+
+### Multiplexing discussion
+
+- This came out of an email discussion between Erik and Ryan (within the context of PR [880](https://github.com/NGEET/fates/pull/880))
+- ELM amenable to this change?
+  - Jen: There is work going on to change the IO for exascale, so this might be worth discussing within this context
+- Does the group think this is worth pursuing at this point?
+  - Worth followup discussion with CLM and ELM folks
+
+### Walk-on topics
+
+- Calibration progress
+  - Charlie noted that we had wanted to have weekly updates on the calibration progress (Added to agenda template)
+  - Jessie to upload Adrianna's scripts (both original form for Cheyenne and modified for Compy)
+  - Rosie: work is ongoing
+  - Kjetl and Rosie: [ISIMIP](https://www.isimip.org)
+    - Impact focus
+    - Uses CMIP output, but bias corrected.  Daily mean output.  Quite a lot of reprocessing before using in land models
+    - Some discussion of overlap in scope
+  - Ryan to look through notes from discussion with Keith to see if CLM-side works
+    - Works on ELM side, but not sure if CLM side is working
+  - Ryan: tropical pfts calibration
+    - Marcos: planning to go back to this in Nov due to AGU goal
+      - Charlie: we should have a discussion about supporting this within the context NGEET RFA3 meeting
+  - Communications: point people to the repo where this work is ongoing.  Not ready yet for a progress update to the larger community.
 
 ----------
 
@@ -39,11 +79,15 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Calibration progress report (5-10 min)
 - [ ] Walk-on topics
+
+### Attendance
+
 
 ### Upcoming meetings
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
