@@ -16,7 +16,7 @@
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
-- Integrated
+- Integrated: none
 - Updated
   - [788 (crown damage)](https://github.com/NGEET/fates/pull/788): testing underway
 - New
@@ -25,7 +25,7 @@
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
-- Updated
+- Updated: none
 - New
   - [922 (fusion speedup)](https://github.com/NGEET/fates/issues/922)
   - [927 (history diag refactor)](https://github.com/NGEET/fates/issues/927)
