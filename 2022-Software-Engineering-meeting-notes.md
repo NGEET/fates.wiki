@@ -5,6 +5,7 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Nutrient coupling thoughts - filters and allocations (2 min)
 - [ ] Possibility of having higher order history output in CLM and ELM, abandon multiplexing? Getting goahead and work scoping on the three models?
 - [ ] Walk-on topics
 
