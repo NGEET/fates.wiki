@@ -8,6 +8,27 @@
 - [ ] Possibility of having higher order history output in CLM and ELM, abandon multiplexing? Getting goahead and work scoping on the three models?
 - [ ] Walk-on topics
 
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
+  - Office hours
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+  - [788 (crown damage)](https://github.com/NGEET/fates/pull/788): testing underway
+- New
+  - [921 (parameter file updates)](https://github.com/NGEET/fates/pull/921)
+  - [926 (add mort/prod abg fluxes)](https://github.com/NGEET/fates/pull/926)
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+  - [922 (fusion speedup)](https://github.com/NGEET/fates/issues/922)
+  - [927 (history diag refactor)](https://github.com/NGEET/fates/issues/927)
+
 ----------
 
 # Next meeting
