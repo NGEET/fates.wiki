@@ -1,5 +1,78 @@
 # Current week meeting
 
+## October 31, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Calibration progress update (5-10 min)
+- [ ] Filtering discussion
+- [ ] Walk-on topics
+
+### Attendance
+
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### Calibration progress update
+
+### Filtering discussion
+
+- [Discussion came up in the context for nutrient updates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
+  - [Updated filter map concept](https://docs.google.com/spreadsheets/d/1GHu8gEDWAjPJCI1Afyt2IQOaQujh-G9_p2HbMEFiBoU/edit)
+- Enabling future use cases:
+  - running fates along side big-leaf clm/elm
+  - [running fates in different modes regionally depending on geographic location](https://github.com/glemieux/E3SM/issues/13)
+
+----------
+
+# Next meeting
+
+## November 07, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Calibration progress update (5-10 min)
+- [ ] Walk-on topics
+
+### Attendance
+
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### Calibration progress update
+
+----------
+
+# Previous meetings
+
 ## October 24, 2022
 
 - [x] Upcoming meetings (5 min)
@@ -43,7 +116,7 @@
 ### Nutrients
 
   - Ryan noted that he'll be focusing on getting his manuscript out for the next few weeks
-  - [Discussion about ctsm filter updates for fates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
+  - [Discussion about ctsm filter updates for fates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493) noted but not discussed
 
 ### Multiplexing discussion
 
@@ -69,40 +142,6 @@
     - Marcos: planning to go back to this in Nov due to AGU goal
       - Charlie: we should have a discussion about supporting this within the context NGEET RFA3 meeting
   - Communications: point people to the repo where this work is ongoing.  Not ready yet for a progress update to the larger community.
-
-----------
-
-# Next meeting
-
-## October 31, 2022
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Calibration progress report (5-10 min)
-- [ ] Walk-on topics
-
-### Attendance
-
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
-
-### [PR status board](https://github.com/NGEET/fates/projects/7)
-
-- Integrated
-- Updated
-- New
-
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
-
-- Updated
-- New
-
-----------
-
-# Previous meetings
 
 ## October 17, 2022
 
