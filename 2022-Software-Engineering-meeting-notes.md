@@ -26,6 +26,7 @@
 
 - Updated
 - New
+  - [CTSM#1879 (FATES Accelerated Decomp)](https://github.com/ESCOMP/CTSM/issues/1879)
 
 ### Calibration progress update
 
