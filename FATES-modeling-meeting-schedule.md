@@ -10,7 +10,7 @@
 
 13th October: Evan Gora
 
-27th October: 
+27th October: Office Hours
 
 10th November: Tristan Quaife
 
