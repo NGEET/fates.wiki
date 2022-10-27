@@ -36,7 +36,7 @@
   - MCT failure with CESM tags, but not yet in CTSM
   - likely fail with next externals update, this is weeks to a month out per Erik
 - Region subset
-  - there may be a completed python version [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
+  - [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735) might get completed python version 
     - Negin working on this again, but maybe Teagan King to take it up
   - [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) 
     - depends on CIME for modules see [Bill comments in 1884](https://github.com/ESCOMP/CTSM/pull/1884)
