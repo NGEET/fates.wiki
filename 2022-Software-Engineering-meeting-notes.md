@@ -34,7 +34,8 @@
 ### MCT - update on end date & region subset
 - MCT
   - MCT failure with CESM tags, but not yet in CTSM
-  - likely fail with next externals update, this is weeks to a month out per Erik
+  - CTSM MCT likely fail with next externals update
+    - next externals update weeks to a month out per Erik
 - Region subset
   - [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735) might get completed python version 
     - Negin working on this again, but maybe Teagan King to take it up
