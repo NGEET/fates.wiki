@@ -7,6 +7,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
+- [ ] MCT - update on end date & region subset
 - [ ] Filtering discussion
 - [ ] Walk-on topics
 
@@ -34,6 +35,20 @@
   - [CTSM#1879 (FATES Accelerated Decomp)](https://github.com/ESCOMP/CTSM/issues/1879)
 
 ### Calibration progress update
+
+### MCT - update on end date & region subset
+- MCT
+  - MCT failure with CESM tags, but not yet in CTSM
+  - CTSM MCT likely fail with next externals update
+    - next externals update weeks to a month out per Erik
+- Region subset
+  - [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735) might get completed python version 
+    - Negin working on this again, but maybe Teagan King to take it up
+  - [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) 
+    - depends on CIME for modules see [Bill comments in PR1884](https://github.com/ESCOMP/CTSM/pull/1884)
+    - nco and esmf modules not loaded with the stand alone tool
+    - so two-line method not long-term solution
+
 
 ### Filtering discussion
 
