@@ -3,7 +3,7 @@
 ## October 31, 2022
 
 - [ ] Upcoming meetings (5 min)
-- [ ] Discussions section
+- [ ] Discussion section progress
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
@@ -18,7 +18,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
 
-### Discussion section
+### Discussion section progress
 
 - An uptick in new questions and engagement.  Many thanks to those taking the time to answer questions.
 
