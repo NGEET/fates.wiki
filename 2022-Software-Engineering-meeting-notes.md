@@ -25,6 +25,7 @@
   - https://github.com/NGEET/fates/discussions/920#discussioncomment-4021434
       - Prioritize [851 (hydro stability)](https://github.com/NGEET/fates/pull/851)?
 
+### Calibration progress update
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
@@ -42,8 +43,6 @@
 - Updated: none
 - New:
   - [CTSM#1887 (gnu MCT failure)](https://github.com/ESCOMP/CTSM/issues/1887#issuecomment-1295665202)
-
-### Calibration progress update
 
 ### MCT - update on end date & region subset
 - MCT
