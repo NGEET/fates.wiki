@@ -24,15 +24,18 @@
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
-- Integrated
 - Updated
-- New
+  - [788 (crown damage)](https://github.com/NGEET/fates/pull/788): ready to integrate
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880): under review, one approval
+  - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888): under review
+  - [891 (grass pfts)](https://github.com/NGEET/fates/pull/891): under review, new updates
+  - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916): tested, changes suggested
+- New: none
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+### [Latest issues](https://github.com/NGEET/fates/issues)
 
-- Updated
-- New
-  - [CTSM#1879 (FATES Accelerated Decomp)](https://github.com/ESCOMP/CTSM/issues/1879)
+- Updated: none
+- New: none
 
 ### Calibration progress update
 
