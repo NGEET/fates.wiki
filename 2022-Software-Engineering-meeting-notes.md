@@ -21,12 +21,17 @@
 ### Discussion section progress
 
 - An uptick in new questions and engagement.  Many thanks to those taking the time to answer questions.
+  - https://github.com/NGEET/fates/discussions/928
+  - https://github.com/NGEET/fates/discussions/920#discussioncomment-4021434
+      - Prioritize [851 (hydro stability)](https://github.com/NGEET/fates/pull/851)?
+
 
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Updated
   - [788 (crown damage)](https://github.com/NGEET/fates/pull/788): ready to integrate
   - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880): under review, one approval
+    - Related: elm-fates running fast (@2000years/day, single-site, local machine)
   - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888): under review
   - [891 (grass pfts)](https://github.com/NGEET/fates/pull/891): under review, new updates
   - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916): tested, changes suggested
@@ -35,7 +40,8 @@
 ### [Latest issues](https://github.com/NGEET/fates/issues)
 
 - Updated: none
-- New: none
+- New:
+  - [CTSM#1887 (gnu MCT failure)](https://github.com/ESCOMP/CTSM/issues/1887#issuecomment-1295665202)
 
 ### Calibration progress update
 
