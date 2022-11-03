@@ -77,6 +77,7 @@
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
 - [ ] Walk-on topics
+  - [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879)
 
 ### Attendance
 
@@ -97,6 +98,15 @@
 - New
 
 ### Calibration progress update
+
+### HLM bedrock depth
+ - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
+ - create a discussion on FATES side?
+ - set to default off. Should it be on?
+ - FATES has roots in active layer
+ - FATES has depth to soil and thaw depth from HLM
+ - w/ shallow bedrock ALT should not be lower than bedrock
+
 
 ----------
 
