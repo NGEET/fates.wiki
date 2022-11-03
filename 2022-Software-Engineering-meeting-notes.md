@@ -78,6 +78,7 @@
 - [ ] Calibration progress update (5-10 min)
 - [ ] Walk-on topics
   - [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879)
+  - python regional subset is working! Jackie to test new PR
 
 ### Attendance
 
