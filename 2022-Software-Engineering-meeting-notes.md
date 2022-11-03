@@ -1,18 +1,89 @@
 # Current week meeting
 
-## October 31, 2022
+## November 07, 2022
 
 - [ ] Upcoming meetings (5 min)
-- [ ] Discussion section progress
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
-- [ ] MCT - update on end date & region subset
-- [ ] Filtering discussion
+- [ ] [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879)
+- [ ] python regional subset is working! Jackie to test new PR
+- [ ] Walk-on topics
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### Calibration progress update
+
+### HLM bedrock depth
+ - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
+ - create a discussion on FATES side?
+ - set to default off. Should it be on?
+ - FATES has roots in active layer
+ - FATES has depth to soil and thaw depth from HLM
+ - w/ shallow bedrock ALT should not be lower than bedrock
+
+----------
+
+# Next meeting
+
+## November 14, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Calibration progress update (5-10 min)
 - [ ] Walk-on topics
 
 ### Attendance
 
+
+### Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+  - 24 November: Thanksgiving holiday
+  - 8th December: Xinyuan Wei
+  - No further meetings in 2022
+
+### [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+
+- Updated
+- New
+
+### Calibration progress update
+
+----------
+
+# Previous meetings
+
+## October 31, 2022
+
+- [x] Upcoming meetings (5 min)
+- [x] Discussion section progress
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Calibration progress update (5-10 min)
+- [x] MCT - update on end date & region subset
+- [x] Filtering discussion
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
@@ -56,8 +127,7 @@
     - depends on CIME for modules see [Bill comments in PR1884](https://github.com/ESCOMP/CTSM/pull/1884)
     - nco and esmf modules not loaded with the stand alone tool
     - so two-line method not long-term solution
-
-
+    
 ### Filtering discussion
 
 - [Discussion came up in the context for nutrient updates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
@@ -65,54 +135,6 @@
 - Enabling future use cases:
   - running fates along side big-leaf clm/elm
   - [running fates in different modes regionally depending on geographic location](https://github.com/glemieux/E3SM/issues/13)
-
-----------
-
-# Next meeting
-
-## November 07, 2022
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Calibration progress update (5-10 min)
-- [ ] Walk-on topics
-  - [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879)
-  - python regional subset is working! Jackie to test new PR
-
-### Attendance
-
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
-
-### [PR status board](https://github.com/NGEET/fates/projects/7)
-
-- Integrated
-- Updated
-- New
-
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
-
-- Updated
-- New
-
-### Calibration progress update
-
-### HLM bedrock depth
- - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
- - create a discussion on FATES side?
- - set to default off. Should it be on?
- - FATES has roots in active layer
- - FATES has depth to soil and thaw depth from HLM
- - w/ shallow bedrock ALT should not be lower than bedrock
-
-
-----------
-
-# Previous meetings
-
 ## October 24, 2022
 
 - [x] Upcoming meetings (5 min)
