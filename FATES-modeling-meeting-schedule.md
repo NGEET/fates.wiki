@@ -18,4 +18,4 @@
 
 8th December: Xinyuan Wei
 
-22nd December: 
+22nd December: Cancelled
