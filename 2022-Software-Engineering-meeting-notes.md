@@ -42,8 +42,6 @@
  
  ### Crop anthropogenic land use labels
 
-# Previous meetings
-
 ## October 31, 2022
 
 - [x] Upcoming meetings (5 min)
