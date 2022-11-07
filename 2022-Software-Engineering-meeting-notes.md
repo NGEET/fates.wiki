@@ -1,4 +1,3 @@
-# Current week meeting
 
 ## November 07, 2022
 
@@ -20,13 +19,14 @@
 ### [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
+  - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916)
+  - [788 (crown damage)](https://github.com/NGEET/fates/pull/788)
 - Updated
 - New
 
 ### [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
-- Updated
-- New
+- New: none
 
 ### Calibration progress update
 
@@ -41,43 +41,6 @@
  - w/ shallow bedrock ALT should not be lower than bedrock
  
  ### Crop anthropogenic land use labels
-
-----------
-
-# Next meeting
-
-## November 14, 2022
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Calibration progress update (5-10 min)
-- [ ] Walk-on topics
-
-### Attendance
-
-
-### Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
-  - 24 November: Thanksgiving holiday
-  - 8th December: Xinyuan Wei
-  - No further meetings in 2022
-
-### [PR status board](https://github.com/NGEET/fates/projects/7)
-
-- Integrated
-- Updated
-- New
-
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
-
-- Updated
-- New
-
-### Calibration progress update
-
-----------
 
 # Previous meetings
 
