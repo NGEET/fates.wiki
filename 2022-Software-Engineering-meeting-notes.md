@@ -1,16 +1,16 @@
 
 # November 07, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Calibration progress update (5-10 min)
-- [ ] python regional subset is working! Jackie to test new PR (Jackie)
-- [ ] [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879) (Ryan)
-- [ ] HLM bedrock depth (Ryan, Jackie)
-- [ ] Crop anthropogenic land use labels (Rosie)
-- [ ] Respiration and productivity (Jessie)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Calibration progress update (5-10 min)
+- [x] python regional subset is working! Jackie to test new PR (Jackie)
+- [x] [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879) (Ryan)
+- [x] HLM bedrock depth (Ryan, Jackie)
+- [x] Crop anthropogenic land use labels (Rosie)
+- [x] Respiration and productivity (Jessie)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
@@ -27,20 +27,60 @@
 ## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - New: none
+- Ryan had offline discussions via email with Hanlin.  Encouraged them to update the relevant discussions.
 
 ## Calibration progress update
 
+- Rosie: ILAMB working on ensembles inside Jupyter
+  - ILAMB is not really well setup for ensembles.  Rosie is considering just grabbing output nc and replicating graphics instead of using native ILAMB graphics.
+  - Change in albedo with bin-width updates
+    - Thin layers and no clumping reduces the bias
+      - What assumptions are being made for the LAI input data during its generation?  How does this impact our considerations of clumping?
+    - Reminder: There is no native fates albedo output.  Post calculate via ratio of upwelling and downwelling radiation
+
+## Regional subsetting tool update
+
+- Jackie: Negin has updated tool PR.  Jackie has yet to test.  Should be integrated soon.
+  - Aside: There was some concern on ctsm side about using dask.  Charlie noted that xarray uses dask.
+
 ## AD spin-up
 
+- Keith and Ryan have been revisiting this
+  - Some bugs still to be fixed
+    - We're not MPI broadcasting flags
+    - Some of the namelist building scripts need to be updated
+  - Discussion about total system carbon differences
+  
 ## HLM bedrock depth
- - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
- - create a discussion on FATES side?
- - set to default off. Should it be on?
- - FATES has roots in active layer
- - FATES has depth to soil and thaw depth from HLM
- - w/ shallow bedrock ALT should not be lower than bedrock
- 
+
+- [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
+- create a discussion on FATES side?
+- FATES has roots in active layer
+- FATES has depth to soil and thaw depth from HLM
+- w/ shallow bedrock ALT should not be lower than bedrock
+- set to default off. Should it be on?
+  - Erik recommended to Katie to try turning on with FATES run.  Jackie to check in with her.
+  - Consensus is that is should be on by default
+    - This is important for considering with calibrations!
+    - Rosie will test out turning this on as well
+
 ## Crop anthropogenic land use labels
+
+- Discussion impetus: Grazing on pasture in CLM5 or FATES for Mongolia project (Matvey Debolskiy)
+  - Ryan: Do we need disturbance logic to enable transitions into/out of crop/pasture?
+    - Charlie: currently assuming outcome of harvest is secondary lands, but we could change this (we aren't reading in transitions matrix yet)
+  - Jackie: Dave Lawrence and Bill Sacks have been discussing something associated with a crop update.  Jackie will pass along the details of this.  We should come together about this in the future.
+
+## Respiration and productivity
+
+- ILAMB showing respiration low biased, but forest geo dben productivity looks high
+  - Both update growth respiration rates and new model (Atkins) from Charlie tested
+    - Increasing respiration rates shows better results, but new model probably should be utilized
+      - New model includes new parameters that would need to be included into calibration
+      
+## Walk on
+
+- Add e3sm specific discussion line every other week
 
 # October 31, 2022
 
