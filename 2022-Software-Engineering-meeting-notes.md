@@ -1,5 +1,5 @@
 
-## November 07, 2022
+# November 07, 2022
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -12,11 +12,11 @@
 - [ ] Respiration and productivity (Jessie)
 - [ ] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
   - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916)
@@ -24,15 +24,15 @@
 - Updated
 - New
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - New: none
 
-### Calibration progress update
+## Calibration progress update
 
-### AD spin-up
+## AD spin-up
 
-### HLM bedrock depth
+## HLM bedrock depth
  - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
  - create a discussion on FATES side?
  - set to default off. Should it be on?
@@ -40,9 +40,9 @@
  - FATES has depth to soil and thaw depth from HLM
  - w/ shallow bedrock ALT should not be lower than bedrock
  
- ### Crop anthropogenic land use labels
+## Crop anthropogenic land use labels
 
-## October 31, 2022
+# October 31, 2022
 
 - [x] Upcoming meetings (5 min)
 - [x] Discussion section progress
@@ -53,20 +53,20 @@
 - [x] Filtering discussion
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday November 10, Tristan Quaife
 
-### Discussion section progress
+## Discussion section progress
 
 - An uptick in new questions and engagement.  Many thanks to those taking the time to answer questions.
   - https://github.com/NGEET/fates/discussions/928
   - https://github.com/NGEET/fates/discussions/920#discussioncomment-4021434
       - Prioritize [851 (hydro stability)](https://github.com/NGEET/fates/pull/851)?
 
-### Calibration progress update
+## Calibration progress update
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Updated
   - [788 (crown damage)](https://github.com/NGEET/fates/pull/788): ready to integrate
@@ -77,13 +77,13 @@
   - [916 (batchpatchparams)](https://github.com/NGEET/fates/pull/916): tested, changes suggested
 - New: none
 
-### [Latest issues](https://github.com/NGEET/fates/issues)
+## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - Updated: none
 - New:
   - [CTSM#1887 (gnu MCT failure)](https://github.com/ESCOMP/CTSM/issues/1887#issuecomment-1295665202)
 
-### MCT - update on end date & region subset
+## MCT - update on end date & region subset
 - MCT
   - MCT failure with CESM tags, but not yet in CTSM
   - CTSM MCT likely fail with next externals update
@@ -96,14 +96,14 @@
     - nco and esmf modules not loaded with the stand alone tool
     - so two-line method not long-term solution
     
-### Filtering discussion
+## Filtering discussion
 
 - [Discussion came up in the context for nutrient updates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493)
   - [Updated filter map concept](https://docs.google.com/spreadsheets/d/1GHu8gEDWAjPJCI1Afyt2IQOaQujh-G9_p2HbMEFiBoU/edit)
 - Enabling future use cases:
   - running fates along side big-leaf clm/elm
   - [running fates in different modes regionally depending on geographic location](https://github.com/glemieux/E3SM/issues/13)
-## October 24, 2022
+# October 24, 2022
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -112,18 +112,18 @@
 - [x] Possibility of having higher order history output in CLM and ELM, abandon multiplexing? Getting goahead and work scoping on the three models?
 - [x] Walk-on topics
 
-### Attendance
+## Attendance
 
 - Charlie, Jennifer, Jessie, Marcos, Greg, Jackie, Kjetl, Rosie, Ryan
 - Kjetl (CICERO) joining the meeting for the first time!
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
   - Office hours
   - 10th November: Tristan Quaife
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated: none
 - Updated
@@ -133,7 +133,7 @@
   - [926 (add mort/prod abg fluxes)](https://github.com/NGEET/fates/pull/926)
     - spawned new issue 927 (see below)
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - Updated: none
 - New
@@ -143,12 +143,12 @@
     - Charlie seems to think this is worthwhile
     - Ryan notes that its currently med priority given Greg and his workload.
 
-### Nutrients
+## Nutrients
 
   - Ryan noted that he'll be focusing on getting his manuscript out for the next few weeks
   - [Discussion about ctsm filter updates for fates](https://github.com/ESCOMP/CTSM/issues/1046#issuecomment-1287097493) noted but not discussed
 
-### Multiplexing discussion
+## Multiplexing discussion
 
 - This came out of an email discussion between Erik and Ryan (within the context of PR [880](https://github.com/NGEET/fates/pull/880))
 - ELM amenable to this change?
@@ -156,7 +156,7 @@
 - Does the group think this is worth pursuing at this point?
   - Worth followup discussion with CLM and ELM folks
 
-### Walk-on topics
+## Walk-on topics
 
 - Calibration progress
   - Charlie noted that we had wanted to have weekly updates on the calibration progress (Added to agenda template)
@@ -173,7 +173,7 @@
       - Charlie: we should have a discussion about supporting this within the context NGEET RFA3 meeting
   - Communications: point people to the repo where this work is ongoing.  Not ready yet for a progress update to the larger community.
 
-## October 17, 2022
+# October 17, 2022
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -183,11 +183,11 @@
 - [x] [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo (Ryan)
 - [ ] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 27
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
   - [914 (ERS b4b tveg)](https://github.com/NGEET/fates/pull/914)
@@ -198,21 +198,21 @@
 - New
   - No new PRs
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - New
   - [918 (lawrencium config update)](https://github.com/NGEET/fates/issues/918)
   - [919 (lai grass too big)](https://github.com/NGEET/fates/issues/919)
 - Updated
 
-### MCT deprecation update
+## MCT deprecation update
 
 - CTSM board for [dropping MCT](https://github.com/orgs/ESCOMP/projects/2/views/12)
 - regional subsetting is final piece
 - there are two regional subset methods [CTSM_1773 two line](https://github.com/ESCOMP/CTSM/issues/1773#issuecomment-1163432584) & [CTSM_PR1735 python](https://github.com/ESCOMP/CTSM/pull/1735)
 - testing MCT dropped after regional subset is complete, MCT functionality uncertain 
 
-### [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo
+## [XML patch file]((https://github.com/NGEET/fates/pull/916)) workflow demo
 
 - Rosie: should we get rid of the "clonal" in the reproduction param name?
   - Jackie noted that `fates_recruit_seed_dbh_repro_threshold`
@@ -230,7 +230,7 @@
   - Submit PR and conduct ilamb analysis in the PR.  Discuss results due to the param file update therein.
 
 
-## October 10, 2022
+# October 10, 2022
 
 - [x] Upcoming meetings (5 min)
 - [x] Google X invite update
@@ -239,7 +239,7 @@
 - [x] NGEET Executive committee report back (Jackie, 5-10 min)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
   - Thursday October 27 TBD
@@ -250,7 +250,7 @@
   - Jennifer has been using OLMT for site parameterization, pre-industrial spin up
     - Rosie and Jennifer agree that we should bring it up with an option
 
-### [Google X invite](https://docs.google.com/document/d/1kFhVWOz7-YXTHDpgoLh0W09jCFt2kRLwpJMPwqLxv5U/edit?usp=sharing)
+## [Google X invite](https://docs.google.com/document/d/1kFhVWOz7-YXTHDpgoLh0W09jCFt2kRLwpJMPwqLxv5U/edit?usp=sharing)
 
 - Ryan and Greg met with Greg Bronevetsky from Google X last week
 - What dates and who to present?
@@ -261,7 +261,7 @@
 - Ryan to come up with proposal outline slide deck.  3-4 topics, no more.
 - Reach out to google contacts for more insight as well
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated: None
 - Updated:
@@ -280,7 +280,7 @@
     - Marius is moving to MET norway soon.  Permafrost project.
       - We should get him to give a refresher "talk" to the ctsm side
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - Updated: None
 - New
@@ -289,18 +289,18 @@
       - Greg to draft design and send out for review
 - Aside: github actions testout on Greg's personal repo.  This will be implemented to update the issue triage board in near future.
 
-### Walk-on topics
+## Walk-on topics
 
 - Jennifer: typo in temp freezing mortality tolerance.  Found durings boreal forest runs.  See email thread.
   - Quick fix: update parameter.  All agree.  Long-term fix: use Marius' code that references his publication.
   - Ryan: put prototype workflow on agenda for next week including these modifications
 - Rosie: Adding CSIRO employee to fates software meeting.  Will be working on calibration cascade stuff.
 
-### NGEET executive committee report back (Jackie)
+## NGEET executive committee report back (Jackie)
 - Deferred due to time
-## October 03, 2022
+# October 03, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -310,13 +310,13 @@
 - [x] Google X invitation
 - [ ] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 13
   - Evan Gora.  Send reminder next week.
   - Rosie suggested we communicate that we are remphesizing global calibration
 
-### [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
   - [fates-docs/30 (hydro section)](https://github.com/NGEET/fates-docs/pull/30)
@@ -327,14 +327,14 @@
     - Ryan provided some initial feedback as there is some code that is anciallary to the actual fix
     - Related: Xuilin is working on grass allometry that could update the `12sap_vol_donate_frac` and thus be a new parameter file update
 
-### [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/orgs/NGEET/projects/1)
 
 - Updated
 - New
   - [908 (`area_pft` bareground)](https://github.com/NGEET/fates/issues/908)
   - [911 (tveg24 ers issue)](https://github.com/NGEET/fates/issues/911)
 
-### NGEET Annual All-Hands review
+## NGEET Annual All-Hands review
 
 - Executive committee report back
   1. Global runs, coupled simulations and calibration
@@ -358,7 +358,7 @@
 - Other topics
   - Patch level soil columns
 
-### Project coordination and OSF.io demo
+## Project coordination and OSF.io demo
 - During house-keeping, we will mention during the FATES meeting that we have a group effort underway to perform calibrations and 
 - Discussion of Jennifer's parameter file and where to host
   - Ryan would like to pre-process into xml patch format
@@ -381,7 +381,7 @@
   - Hosting plan DBEN github repository
 - Greg demo'd OSF.io to Adrianna and Jessica
 
-### [Google X](https://x.company) invitation
+## [Google X](https://x.company) invitation
 
 - Jennifer was contacted by Google X employee to present FATES modelling work at Alphabet-wide climate talk series
   - Jennifer recommended Ryan and Greg since mostly general software experience with ecosystem modelling
@@ -389,13 +389,13 @@
   - Audience?  Who else is in the series?
     - Setup time to talk on a call.  
   - Sounds like an existing series.  There are existing time slots.
-## September 26, 2022
+# September 26, 2022
 
 *Canceled due to members travelling for NGEE-Tropics Annual All-hands meeting*
 
-## September 19, 2022
+# September 19, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
@@ -403,7 +403,7 @@
 - [x] Global calibration and parameter discussion (Charlie)
 - [ ] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 29
   - canceled due to NGEET all hands
@@ -412,7 +412,7 @@
 - FATES Software Meeting: Monday September 26
   - Consensus was to cancel this meeting as Ryan and Jackie will be in transit for NGEET all hands
 
-### PR status board (pre-meeting synthesis today)
+## PR status board (pre-meeting synthesis today)
 
 - Integrated
   - 887 (laimemory), fates-users-guide#16/#18 (cleanup and link to Discussions)
@@ -426,7 +426,7 @@
   - E3SM#5106 (c-harvest): Cleanup complete, needs testing
     - 888 (c-harvest): needs deconflict and testing
     
-### Latest issues
+## Latest issues
 
 - Updated
   - [897 (ERS issue)](https://github.com/NGEET/fates/issues/897)
@@ -437,7 +437,7 @@
   - [889 (fleaf sensitivity)](https://github.com/NGEET/fates/issues/899)
   - [900 (seed bank)](https://github.com/NGEET/fates/issues/900)
 
-### Global calibration and parameter discussion
+## Global calibration and parameter discussion
 
 - Prompt: How to conduct/update the combined science and software testing workflow for updating the numbers in the default parameter file?
 - What does the division of labor look like?
@@ -457,9 +457,9 @@
 - Move from "default" to set of specific testing sets?
   - Or maybe we should change to "base" (in conjunction with xml patch files)
 - Start a discussion for this in Github?
-## September 12, 2022
+# September 12, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
@@ -467,13 +467,13 @@
 - [x] [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 15
   - Office hours
   - Sep 29 meeting: canceled due to NGEET all hands
 
-### PR status board (pre-meeting synthesis today)
+## PR status board (pre-meeting synthesis today)
 
 - 887 (laimemory): PR split to determine non-b4b factor is underway
    - Why is it that satphen mode is not b4b?  
@@ -481,16 +481,16 @@
 - 888/E3SM#5106 (C-based harvest): Cleanup underway
 - 880 (nutrient dynamics): moved to WIP
 
-### Machine updates
+## Machine updates
 
 - Cori retirement date announced: Jan 17, 2023
 - Lawrencium: Perl XML::LibXML dependency removed for some reason.  LBL IT asking that it be locally installed with `cpan`.
 
-### [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
+## [ERS issue 897 update](https://github.com/NGEET/fates/issues/897)
 
 - Part of the problem is due to yearly net uptake not being carried over during the restart.
 
-### Walk on topics
+## Walk on topics
 
 - Ryan: Double slash issue causing still exists?  
    - Ryan re-discovered that including a double slash in the caseroot definition for your script can cause a build failure.
@@ -501,13 +501,13 @@
       - Ryan suggested potentially using OSF.io
    - What sort of tooling do we have through ctsm, that we need for e3sm?  Particularly with regard to setting up new sites that would be part of this project.
    
-## September 05, 2022
+# September 05, 2022
 
 *No meeting due to Federal holiday*
 
-## August 29, 2022
+# August 29, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
@@ -515,7 +515,7 @@
 - [x] Revisiting the use of github "discussions" tab
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
   - Anthony confirmed to present
@@ -524,7 +524,7 @@
   - Next meeting after that (Sep 29): canceled due to NGEET all hands
 - Next fates software meeting (Monday September 5) canceled due to labor day
 
-### PR status board (pre-meeting synthesis today)
+## PR status board (pre-meeting synthesis today)
 
 - E3SM#5094 (lobata configuration): integrated
 - E3SM#5092 (fates api 24): approved
@@ -536,13 +536,13 @@
 - #851 (hydro stability) Greg revived old email thread to check status
 - #891 (grass pft): review ongoing (see agenda item)
 
-### PR 891 grass fire discussion
+## PR 891 grass fire discussion
 
 - Should [items raised](https://github.com/NGEET/fates/pull/891#issuecomment-1226601006) become new issues?  Are they within scope of the PR?
 - Ryan suggesting add graceful failure to the code
 - Wait for feedback from Zachary
 
-### Revisiting gitub "disucussions" tab
+## Revisiting gitub "disucussions" tab
 
 - ctsm software group decided to give [github discussions a try](https://github.com/ESCOMP/CTSM/discussions)
   - archiving open-ended issues that are actually discussions
@@ -551,9 +551,9 @@
   - [Partial list of potential discussion issues for conversion](https://github.com/NGEET/fates/labels/discussion)
 - Related: Charlie suggested directing people in Slack to this since Slack isn't archived
 - Add links to the CTSM/E3SM github Discussions and CESM forums
-## August 22, 2022
+# August 22, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
@@ -561,14 +561,14 @@
 - [x] Exact restart issue and test coverage discussion
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 01
   - Ryan and Charlie to follow up with Anthony about presenting September 1.  
   - Jackie suggested Thomas Bytnerowicz who attended the cesm tutorial recently
     - Charlie to reach out to him via email thread from a few months ago
 
-### PR status board (pre-meeting synthesis today)
+## PR status board (pre-meeting synthesis today)
 
 - #887 (laimemory): Satellite phenology global test not bfb with baseline.  Greg and Ryan to assess.
 - #788 (crown damage): Ryan to return to this soon.
@@ -576,13 +576,13 @@
 - #880 (nutrient dynamics): work ongoing
 - fates-docs#30: Junyan added fates-hydro section.  Ryan tapped for review.
 
-### Cori retirement and Perlmutter followup
+## Cori retirement and Perlmutter followup
 
 - Greg sent out email about successful use of perlmutter
 - Noel Keen is point of contact for the machine
 - Login node mirrors cori, so transition was nearly seamless
 
-### Exact restart (ERS) issue and test coverage
+## Exact restart (ERS) issue and test coverage
 
 - Charlie found evidence that his cases are not restarting exactly
   - 2 potential issues:
@@ -600,35 +600,35 @@
     - Charlie notes that would be good for testing effects of parameterization
     - What about ilamb automation?  Adrianna has looked into this in the past.  Hard part is automating output analysis (pass/fail)
 
-## August 15, 2022
+# August 15, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Cori retirement and Perlmutter allocations
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 18
   - Anthony contacted by Charlie.  He will present September 1.
   - Adrianna and Charlie to present this week.
 
-### PR status board (No pre-meeting synthesis today)
+## PR status board (No pre-meeting synthesis today)
 
 - #873 (grassfall): On deck to be integrated
 - #887 (laimemory): Testing started
 - E3SM PRs in queue to be integrated
 - Zacharcy has a PR on the CWD fix coming soon
 
-### Cori retirement and Perlmutter allocations
+## Cori retirement and Perlmutter allocations
 
 - Per the most recent NERSC weekly email, Cori "will be retired at the end of this allocation year".
 - "AY2023 Allocations will be the topic of the next NUG Monthly Meeting, on August 18".
 - Greg to reach out to Noel to get insight into Perlmutter readiness with e3sm
 
-### Walk on topics
+## Walk on topics
 
 - Marcos: Feedback on CLM-FATES NSF proposal rejection lesson learned
   - It might be wise for use to standardize the way that the we name the model relative to the features available
@@ -646,43 +646,43 @@
 - Amsterdam conference
   - 4 people from LBL fates attending
 
-## August 08, 2022
+# August 08, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] [PR 873 (grassfall) discussion](https://github.com/NGEET/fates/pull/873)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday August 18, presenter TBD
 
-### PR status board (No pre-meeting synthesis today)
+## PR status board (No pre-meeting synthesis today)
 
 The LAI and memory PR has been cleared for take-off.
 Ryan needs to fix his refactors to the crown damage PR
 
-### PR 873 Grassfall discussion
+## PR 873 Grassfall discussion
 
 Discussion went into topics of how non-fire disturbance would potentially affect grass heterogeneity.  Considered having a pft-specific parameter for disturbance fraction, but group thought maybe it would become a slippery slope that would require more knowledge of disturbance type and grow in scope.  Also discussion about refining the patch fusion algorithm to handle grasses better, perhaps by including a fuel score to the comparison metric, or by tweaking the existing agb score.
 
-## August 01, 2022
+# August 01, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Dimensions "creep" https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev105/src/main/histFileMod.F90#L2446-L2471
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday August 04, presenter TBD
   - Cancelling due to people being out on vacation
   
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - #873 (grassfall) - Jackie provided results and comments detailing her concerns
   - Hold off until Jackie comes back from vacation next week to come to consensus on next steps
@@ -697,7 +697,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - #769 (cohort memory) - This is on-deck to be brought into To Do
   - Two variables combined are utilizing a lot of memory relative to all other cohort variables
   
-### Dimensions "creep" discussion
+## Dimensions "creep" discussion
 
 - We currently have 23 multiplexed dimensions.  Do we want to add anything or is there pruning that could happen?
 - What's the cost of writing out the coordinate?
@@ -709,27 +709,27 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Marcos and Jennifer do look at these, although only as a check; i.e. they don't need it for every file
 - NETCDF offers options for size of integer, if we wanted to save space.  
 
-### Walk-on topics
+## Walk-on topics
 
 - Report back on E3SM-FATES LBL meeting
 - Greg will be out on vacation from Friday through Wednesday
 
-## July 25, 2022
+# July 25, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Tree mortality workshop report back by Jessica
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday August 04, presenter TBD
   - Jackie is out of town next week
   - Determination of presenter postponed for now
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - #873 (grass fall): regression tests run; diffs look reasonable
   - Jackie tested against her case
@@ -748,7 +748,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - This should be integrated prior to E3SM#5043 (Harvest Carbon API)
 - #788 (crown damage): Jessica to review Ryan's updates this week
 
-### Tree mortality workshop report back
+## Tree mortality workshop report back
 
 - Networks of forest plots
 - Reprsentatives from 8 different networks
@@ -769,15 +769,15 @@ Discussion went into topics of how non-fire disturbance would potentially affect
       - Processing of site-specific MET data is the hard part of this and would benefit from a grant
       - Includes a GUI and was geared to users who don't want to/have access to a terminal.  Very simple.
 
-## July 18, 2022
+# July 18, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday July 21, no presenter
   - General module development discussion (nuopc, recent feature addition, future plans)
@@ -789,7 +789,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Solicit future presentations
 - FATES meeting: Thursday August 04, presenter TBD
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - CTSM#1515 (cleanup and minor API fixes): to be integrated today
   - Ryan fixed missing crown damage initialization
@@ -811,20 +811,20 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Ryan reported discussion about this.  Noted that fates circumvents the clm product subroutine currently and this needs to be taken into account.  Non-trivial API update.
 - #824 (IBM deallocation): start investigation later this week
 
-### Walk-on topics
+## Walk-on topics
 
 - Marcos report back on Colombia conference trip
 
-## July 11, 2022
+# July 11, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] MEGAN discussion update (Jackie)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday July 21, presenter TBD
   - Office hours and general module development (nuopc, recent feature addition, future plans)
@@ -833,7 +833,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Rosie is on organizing committee
   - Many people from FATES community are going
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - #854/CTSM#1515 (history update/satphen cleanup): waiting on cime tag update coming in with future ctsm tag
   - Fixed `errh20` initialization error and added `lobata` to machine configurations
@@ -848,7 +848,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - #880 (nutrient dynamics): reviewers reqeuested
   - Ryan to do a conflict resolution and merge
 
-### MEGAN discussion update
+## MEGAN discussion update
 
 - Relevant issues:
   - https://github.com/ESCOMP/CTSM/issues/115
@@ -863,20 +863,20 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - Short term: Erik's path forward
   - Long term: needs MEGAN-FATES champion
 
-## July 04, 2022
+# July 04, 2022
 
 *No meeting today due to July 4th federal holiday*
 
-## June 27, 2022
+# June 27, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES crop discussion
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Walk-on topics
 
-### FATES crop discussion
+## FATES crop discussion
 
 - How should fates handle 78 pft surface dataset?
 - WIP PR: https://github.com/NGEET/fates/pull/817
@@ -935,14 +935,14 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Use fates for growth, APSIM for irrigation/harvest/etc
 - Action: create 78 pft fates parameter file to test
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday July 07, presenter TBD
   - Jackie is out of town.  Charlie semi-out of town.
   - Adrianna wants to talk about surface roughness, but would like a small-focused meeting
   - Charlie will decide on office hours or cancel (Ryan will be around for office hours)
   
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - #825 (Carbon Harvest) integrated
   - E3SM#5043 created as WIP, needs some cleanup
@@ -959,19 +959,19 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - #840 (taper function) Ryan and Chongang discussing via email
 - [#880](https://formind.org/wp-content/uploads/2015/12/FORMIND_Handbook.pdf) (nutrient dynamics) massive pr; needs review
 
-## June 20, 2022
+# June 20, 2022
 
 *No meeting today in observation of Juneteenth federal holiday*
 
-## June 13, 2022
+# June 13, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday June 23 1100 PST, Marcos presenting
 - CESM Workshop this week: https://www.cesm.ucar.edu/events/workshops/2022/
@@ -981,7 +981,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - No FATES software meeting next week (Monday June 20th): Juneteenth holiday
   - Next meeting: Monday June 27, 2022
   
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - #862/CTSM#1766 (patch count api update): Review in progress
   - Dry deposition discussion to be held between Erik and Ryan this week
@@ -990,7 +990,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - #863 (carbon allocation bug fix): Review complete, testing in progress
 - #856 (pft dimension mortality carbon fluxes): on deck
 
-### Walk-on topics
+## Walk-on topics
 
 - [Greg] E3SM software-centric meeting?
   - This came up in the context of Greg forgetting E3SM PR protocols and standards
@@ -1007,16 +1007,16 @@ Discussion went into topics of how non-fire disturbance would potentially affect
       - Phase 3 proposals being worked on currently, crops will be a part of this.
       - Jennifer will follow up on this to provide status update for June 27 meeting
 
-## June 06, 2022
+# June 06, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10 min)
 - [x] [Grass mortality disturbance PR discussion](https://github.com/NGEET/fates/pull/873)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
   - Marcos to moderate as Charlie will be out due to vacation
@@ -1027,7 +1027,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Marcos to attend the DS4E meeting and report back at next fates software meeting.  As such, regular fates software meeting time will be held
     - Adrianna, Jackie, and Charlie will be absent as well due to CESM workshop and vacation, respectively  
   
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - Completed
   - #800 b4b PRs all integrated into single fates tag
@@ -1041,7 +1041,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Carbon flux fix (#863) and mortality carbon flux pft update (#856)
     - Charlie notes that we should check that the length of the new history variables
 
-### Grass mortality disturbance discussion
+## Grass mortality disturbance discussion
 
 - Charlie confirmed this is a problem and [has a PR fix in](https://github.com/NGEET/fates/pull/873)
   - This came up in the context of the California fire work
@@ -1056,7 +1056,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - Decision: Move forward or further specific case tests?
   - Marcos to discuss
   
-### Walk-on topics
+## Walk-on topics
 
 - Tom Powell email discussion: respiration parameter is off by an order of magnitude when tuning for Panama
   - Marcos thinks we should revisit the `fates_base_mr_20` to make sure units are correct (`gC/gN/s`)
@@ -1074,13 +1074,13 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - [Ryan] FATES hydraulics V2 coming soon
   - Includes fine roots biomass as prognostic variable (see ESS PI meeting slides for details)
 
-## May 30, 2022
+# May 30, 2022
 
 *No meeting due to federal holiday.*
 
-## May 23, 2022
+# May 23, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (5-10)
@@ -1089,20 +1089,20 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - [x] Issue triage discussion items (excess time)
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - No FATES meeting this week due to ESS PI meeting
   - Next FATES meeting: Thursday June 9 1100 PST, Xiangtao Xu presenting
 - Aside: Charlie will be on vacation June 9-21
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - canopy_layer_tlai fix (828): testing complete, but looking into why some `1x1_brazil` tests are b4b and others are not (on the first output step)
   - New issue discovered related to ctsm5.1.dev095: https://github.com/ESCOMP/CTSM/issues/1764
 - crown damage (788): Greg to review this week
 - parameter file update (862): ctsm-side pr ([1766](https://github.com/ESCOMP/CTSM/pull/1766)) created
 
-### Gridcell-to-gridcell seed dispersal meeting recap
+## Gridcell-to-gridcell seed dispersal meeting recap
 
 - Yanlan presented an overview of the work to date
 - Greg to develop improvements on the grid2grid code (current code based on Sam's prognostic beetles code)
@@ -1110,7 +1110,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Yes, but performance will likely be an issue for the current land model pe layout scheme for fast disturbances (e.g. fire)
 - Charlie, Greg, Jennifer and Yanlan to start meeting every other week to track progress and discuss
 
-### fates patch count controls (pr 1766) feedback request
+## fates patch count controls (pr 1766) feedback request
 
 - Companion to https://github.com/NGEET/fates/pull/862
 - Allows fates to dictate number of natveg patches.  Also incorporates updatest to handle cfts.
@@ -1121,7 +1121,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Ryan suggested running dynamic fates for non-crop pfts, but fates-sp for crops
   - Charlie also suggested regional dynamic fates, with everywhere else being fates-sp
 
-### Issue triage discussion items
+## Issue triage discussion items
 
 - Charlie, Greg, and Ryan walked through the issue board last week to triage and prioritize
   - We will conduct this as a regular every-other month meeting
@@ -1132,15 +1132,15 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - [342](https://github.com/NGEET/fates/issues/342) - postponed for future discussion with Rosie
   - [861](https://github.com/NGEET/fates/issues/861) - move forward with proposed fix
   
-### Walk-on topics
+## Walk-on topics
 
 - [No woody pft check on treefall disturbance](https://github.com/NGEET/fates/blob/55d40f1836c08f36a4d1ce237075323d8dda81d9/biogeochem/EDPatchDynamicsMod.F90#L288-L290)?
   - Charlie ran into this when assessing California fire results.  This means grasses will have impact on treefall disturbance rates.  Should this be the case?
   - Marcos noted that there had been similar discussions about this in the past.  Somewhat of a philosophical debate.
 
-## May 16, 2022
+# May 16, 2022
 
-### Agenda
+## Agenda
 
 - [x] Upcoming meetings
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -1148,7 +1148,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - [x] HLM-FATES meeting recap
 - [x] Walk-on topics
 
-### Upcoming meetings
+## Upcoming meetings
 
 - Next FATES meeting: Thursday May 26 1100 PST
   - Cancelled due to ESS meeting and CTSM training
@@ -1158,7 +1158,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - CA FATES meeting: Thursday May 19 1300 PST
 - Note: E3SM meeting last week was canceled.
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - Cheyenne down last week so no regression testing conducted
 - Crown damage: added a new parameter and noted in the PR
@@ -1175,7 +1175,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - We decided that the harvesting rates could be decided by the fates side just needs review.
   - Check that we need a ctsm side PR
 
-### FATES LULCC recap and new board
+## FATES LULCC recap and new board
 
 - Post-meeting recap:
   - FATES LULCC V1 discussion and presentation by Shijie
@@ -1188,7 +1188,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Jennifer suggested using the notes as starting point to update project board
 - Jackie to talk to the Lawrences to conduct a set of complimentary cases to Shijie's presentation
 
-### HLM-FATES meeting recap
+## HLM-FATES meeting recap
 
 - Outcome: it would be worthwhile to talk about surface roughness
   - Until there is a person identified it is on the backburner
@@ -1205,14 +1205,14 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Format will be the standard setup.  Agenda is very preliminary and flexible.
     - Adrianna: FATES single point tutorial?
 
-### Walk-on topics
+## Walk-on topics
 
 - Cori issue: PIO errors
   - Jessica talked to Noel who is looking into it
 
-## May 9, 2022
+# May 9, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -1221,18 +1221,18 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - [x] Parameter file format (API) change tool demo/feedback, see [862](https://github.com/NGEET/fates/pull/862)
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Shawn Serbin to present this week
 - Marcos to follow up with Xuanlie about doing June fates meeting
 
-### PR status board (Pre-meeting synthesis)
+## PR status board (Pre-meeting synthesis)
 
 - 800 Carbon allocation bug fix: Marcos has closed and transfered to separate PRs
 - 862 Param file update: we will discuss this in later agenda
 - Erik merged ctsm pr to run fates-sp without soilbgc
 
-### Upcoming meetings
+## Upcoming meetings
 
 - HLM-FATES meeting: Thursday 1PM PST/2PM MST
   - Agenda preview
@@ -1254,7 +1254,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - For future meeting:
       - Bill Sacks: linking dynamic land use
 
-### NGEET github projects
+## NGEET github projects
 
 - FATES performance project: <https://github.com/orgs/NGEET/projects/2>
   - Purpose: Organize related issues and PRs into common view across organizations and repositories
@@ -1268,7 +1268,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - Charlie: should we convert the existing repo-level?
     - Greg:
 
-### Parameter file change tool demo
+## Parameter file change tool demo
 
 - Ryan has developed a tool to facilitate updates to be included in PR 862.
   - Uses xml to categorize type of change (e.g. variable add, variable change, etc)
@@ -1276,25 +1276,25 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - Jennifer: do we want to have a prefix for each parameter?
   - Ryan: some things aren't directly associated with a specific module
 
-### Walk-on topics
+## Walk-on topics
 
 - LBL IT looking into ESMF installation and support
 
-## May 2, 2022
+# May 2, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Notes/Issues with NUOPC/ESMF requirements
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - List update status
   - Shawn Serbin will present on May 12
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - Quick updates:
   - Recent integrations: Logging clean up (729) integrated
@@ -1340,7 +1340,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
          - Consensus is that its probably ok as long as the amount of work for each API isn't too large
 - Related:
 
-### NUOPC/ESMF issues
+## NUOPC/ESMF issues
 
 - Ryan working on BCI case script update
 - lobata running nuopc, but still needs some "tidying" up
@@ -1348,26 +1348,26 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - Adrianna: regional needs a work around
   - CSEG has a project board to handle the MCT migration issues
 
-### Walk-on Topics
+## Walk-on Topics
 
 - CLM meeting: CTSM tutorial discussion
   - It may also have a discussion of surface roughness length
 
-## April 25, 2022
+# April 25, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Performance and timing discussion: <https://github.com/NGEET/fates/issues/859>
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Hui Tang still on docket for this week
 - Charlie started list for future meeting planning
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - MIMICS coupling completed with ctsm5.1.dev091
 - #792 Logging is ready for testing
@@ -1377,7 +1377,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Jackie will send out email this week to get the discussion going
     - Charlie doesn't want use regular fates meeting (so find different date than May 12 idea)
 
-### Performance and timing discussion
+## Performance and timing discussion
 
 - Discussion of fates timing in general and fates-sp mode specifically.  Based on notes from Brian and calculation
   - Issue: <https://github.com/NGEET/fates/issues/859>
@@ -1402,7 +1402,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
   - BGS shutoff
     - Ryan: edbgc wrappers need to be dealt with in clm_drv
 
-### Walk-on topics
+## Walk-on topics
 
 - Nitrogen coupling of ctsm-fates
   - David: identified as main deliverable for CESM3.  What resources do we have for this?
@@ -1413,13 +1413,13 @@ Discussion went into topics of how non-fire disturbance would potentially affect
     - Ryan: elm required a bunch of cleanup to facilitate this
       - EDBGC dyn file doesn't exist in elm
 
-## April 18, 2022
+# April 18, 2022
 
 *No notes recorded*
 
-## April 11, 2022
+# April 11, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -1427,7 +1427,7 @@ Discussion went into topics of how non-fire disturbance would potentially affect
 - [ ] SIF discussion
 - [ ] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 Adrianna will present this week
 Jackie feedback:
@@ -1446,7 +1446,7 @@ Jackie feedback:
 
 Action item: Create a calendar or spreadsheet to populate the list of presenters
   
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #800 - ID of answer changing parts of the code are still in progress
   - Aside: Charlie asking if we've ever done the check to see what if any impact small noise in initial conditions has on output
@@ -1466,7 +1466,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - Using the default scheme from the BCI parameter files.  
       - Charlie recommends trying to use the opposite issue
 
-### Parameter file update
+## Parameter file update
 
 - 12 new parameters not inluding another minimum of 4 parameters forthcoming from Jennifer
 - Ryan to create PR list
@@ -1477,18 +1477,18 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - Add to reference section additional meta-data for parameter file.  Will require curation
 - How can we buffer a new user with what are relevant parameters
 
-### SIF discussion
+## SIF discussion
 
 - Relevant to Gordron/Ryan/Marcos discussion above  
 - We need to have a higher-level discussion about radiation prior to this.  Tabled for later.
 
-### Walk-on topics
+## Walk-on topics
 
 - No topics
 
-## April 4, 2022
+# April 4, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -1496,12 +1496,12 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - [x] Reporting updates and coordinating with E3SM/CTSM (Re Erik Kluzek's "What's up with FATES?" query)
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Team brainstormed a number of individuals.  Ryan will email out potential list to include Charlie and Rosie to get there feedback.
 - Discussed using the dedicated fates Thursday time to access as focus conversation topics that might not be of interest to everyone
   
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #847: Integrated and tagged
 - #800: Marcos to remove out-of-scope phenology-code from the PR
@@ -1509,12 +1509,12 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #CTSM 1643: Added to board.  This needs a FATES-side PR.
 - #788: Jessica is working through canopy too full errors.  
 
-### CESM3 meeting preview discussion
+## CESM3 meeting preview discussion
 
 - Team asked Adrianna and Jackie for throughts on FATES within the context of CESM3
   - This conversation segued into the FATES updates question from Erik (see below)
 
-### CTSM software meeting FATES reporting
+## CTSM software meeting FATES reporting
 
 - Related: Greg floated the idea of a broad quarterly FATES newsletter.  Received
 - Related to CESM3 discussion
@@ -1522,21 +1522,21 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - Adrianna and Jackie: User's stories, Agile framework, Epochs & Initiatives, clickup
 - Use this meeting to frame the report backs for the upcoming ctsm
 
-### Walk-on topics
+## Walk-on topics
 
 - CTSM training (May 25 and 26, 9am to noon)
   - Some discussion on how we can support this for FATES training
   - Overlaps with DOE ESS PI meeting
 
-## March 28, 2022
+# March 28, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Unit check for soil matric potential (Marcos)
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Adam is interested, but declined due to schedule conflicts
 - Current plan is to hold office hours this week
@@ -1546,7 +1546,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - ED2 improvements for comparison: Marcos to follow-up.
   - Ask Peter to give LULC status update: Jackie to follow-up.
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #847: Greg to integrate (and update baselines)
 - #800: Ryan running some additional test cases by increasing LAI capacity allowable
@@ -1571,27 +1571,27 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - Related: Jessica and Marcos have updates as well (see issue #799)
   - This PR will be superseded by a rebased version of the PR branch
 
-### Unit check for soil metric potential
+## Unit check for soil metric potential
 
 - Marcos wanted to check on the [output units](https://github.com/NGEET/fates/blob/master/main/FatesHistoryInterfaceMod.F90#L6908-L6912)
 
-## March 21, 2022
+# March 21, 2022
 
 *Canceled: No pressing topics to discuss and some members out on vacation.*
 
-## March 14, 2022
+# March 14, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7> (focus on [800](https://github.com/NGEET/fates/pull/800) and [828](https://github.com/NGEET/fates/pull/828))
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Charlie to reach out to Adam about FATES meeting on March 31
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - CTSM #1681 going through re-test
 - E3SM #4777 under review
@@ -1615,13 +1615,13 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #788: Jessie is having issues getting Lawrencium and the nuopc update
 - #768: Jennifer and Ryan to meet after this meeting to discuss next steps
 
-## Walk-on topics
+# Walk-on topics
 
 - #843: Adrianna to make change and test
 
-## March 7, 2022
+# March 7, 2022
 
-### Agenda
+## Agenda
 
 - [x] FATES meeting topics and presenters
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
@@ -1630,12 +1630,12 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - [x] Readthedocs.org membership payment
 - [x] Walk-on topics
 
-### FATES meeting topics and presenters
+## FATES meeting topics and presenters
 
 - Adrianna: volunteered to present allometry work for next meeting
 - Marcos: maybe Adam could present reproduction work in two weeks.  Charlie to reach out.
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #831: coming in next with a minor api change ctsm PR
   - Last time we update the parameter file was API 16.1
@@ -1653,21 +1653,21 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #768: Jennifer has a few other parameters to add to issue #799
   - Ryan and Jennifer to connect offline to scope out the necessary refactor
 
-### Diffusion radiation angle granularity
+## Diffusion radiation angle granularity
 
 - Issue #841 to be included in future PR.  Discussion delayed until later date.
 
-### Re-visit respiration issues
+## Re-visit respiration issues
 
 - Ryan suggested making this a topic for a future FATES meeting.
   - Review Xinyuan's view on the topic
 
-### Readthedocs.org membership payment
+## Readthedocs.org membership payment
 
 - Should we reinstate paying for the readthedocs membership to remove community ads?
   - Consensus is yes, pay to remove the ads.  
 
-### Walk-on topics
+## Walk-on topics
 
 - Adrianna: Scientific unit tests
   - Would they help illuminate specific issues, e.g. radiation balance issues?
@@ -1679,14 +1679,14 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Would be a significant effort.
   - Jackie: Is there benefit from adopting some of two-stream (clm) model concepts?  
 
-## February 28, 2022
+# February 28, 2022
 
-### Agenda
+## Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk-on topics
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #831 recap
   - Rosie doesn't believe that the albedo bug she is working on is related to the parameters
@@ -1697,7 +1697,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - This generated a discussion on how to mitigate technical debt
 - #788 status update: Jessica noted that she's ready to start testing
 
-### Walk-on Topics
+## Walk-on Topics
 
 - #837 issue status update: Albedo bias (Rosie)
   - Still seeing high bias with the test case (1x1_brazil)
@@ -1719,13 +1719,13 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - One topic will be to do a walk through of the User's Guide to advertise it and solict feedback in the form of github issues
 - TSS meeting report back
 
-## February 21, 2022
+# February 21, 2022
 
 *No meeting due to President's Day holiday*
 
-## February 14, 2022
+# February 14, 2022
 
-### Agenda
+## Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Updates to FATES documentation
@@ -1733,7 +1733,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) preview
 - [x] Walk-on topics
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #766 Hydro picard ready and waiting on next ctsm tag
 - #833 NoComp + disturbance testing passed as expected
@@ -1746,7 +1746,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #836 frost mortality scheme drafted
   - Check in with Marius
 
-### Updates to FATES documentation
+## Updates to FATES documentation
 
 - Namelist options clarification
   - The links to the different section of the wiki and tech-notes are good.  Just need to expand these to modes that don't have coverage and flesh out some of the ones that currently do as well.
@@ -1758,7 +1758,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
     - Greg asked for and encouraged contribution to this page.  The focus should be on broad differences, with links to specific documentation for details (i.e. tech-note, clm user's guide, etc.)
   - Greg to update user's guide configuration to utilize markdown to speed up wiki conversion process
 
-### Walk-on topics
+## Walk-on topics
 
 - Discussion of ILAMB specific flux variables for grid cell averaging
   - Can we conducting the necessary averaging calculation in ILAMB (i.e. post-processing) rather than in the model code?
@@ -1775,9 +1775,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Charlie was reminded of the issue working on #833.  Does Marcos' #801 fix this?
     - Marcos: Unfortunately, no.
 
-## February 7, 2022
+# February 7, 2022
 
-### Agenda
+## Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] FATES-ELM API 21: <https://github.com/E3SM-Project/E3SM/pull/4777>
@@ -1792,7 +1792,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - FATES-CLM is not functional (Ryan, Keith and Erik have been investigating): <https://github.com/rgknox/ctsm/tree/update_ADfates_histlist>
 - Walk-on topics
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - #766/CTSM#1592 - waiting on next ctsm devtag
   - Ryan will incorporate this into the API 21 FATES-ELM update
@@ -1812,38 +1812,38 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - #768 - Jennifer will merge this up to match Ryan's nutrient branch work
   - Anthony has a paper that is coming out soon that we'd like to use for this hypothesis
 
-### FATES wiki updates
+## FATES wiki updates
 
 - Tabled for next week
 
-### FATES User's guide
+## FATES User's guide
 
 - Greg will attempt to consolidate the wiki into read-the-docs as a starting point
 - Rosie noted that [CICE consortium README page](https://github.com/CICE-Consortium/CICE#useful-links) is nice and might be good structure to adapt
 
-### Subset single point function
+## Subset single point function
 
 - Team agreed that zeroing out the lake, urban, glacier and wetland percentages is correct.  Ryan noted that tower sites usually don't consider these things as part of their inventory.
 
-### Single pft SP mode issue
+## Single pft SP mode issue
 
 - Push on with PR to address crops or split out the code relevant to the order of operations fix?
   - Greg will test out the latter option
   - Or we could remove the crop related param file changes and just repurpose the PR as the fix to #728
 
-### FATES AD Spinup report
+## FATES AD Spinup report
 
 - Ryan noted that investigation on why accelerated decomp is not working with clm-fates is ongoing but slow due to other commitments
   - We're not broadcasting the spinup flag when fates is on
 - Charlie volunteered to take a look at this as well
 
-## January 24, 2022
+# January 24, 2022
 
 *Cancelled due to NCAR LMWG meeting*
 
-## January 24, 2022
+# January 24, 2022
 
-### Agenda
+## Agenda
 
 - [x] Weekly synthesis of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] E3SM FATES API Updates
@@ -1851,7 +1851,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - [x] Discuss ways to facilitate new user simulations and generate more scientifically supported configurations
 - Walk-on topics
 
-### Project Board (Pre-meeting synthesis)
+## Project Board (Pre-meeting synthesis)
 
 - SP mode is now in ELM. (are the ERS fixes in?)
 - Ryan will submit new PR now to E3SM for FATES API 21 (merge in Greg’s Changes)
@@ -1860,12 +1860,12 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Marcos' new capability will eventually need a regression test.
   - Charlie: Maybe we should add a conservation check on individuals to help catch errors like Josh's mortality crisis?
 
-### E3SM FATES API Updates
+## E3SM FATES API Updates
 
 - Ryan and Greg are working with Teklu to add an E3SM-FATES-TOPO test on the 4x5
   - Jennifer: Doing this will also exercise precipitation downscaling
 
-### CLM-FATES surface roughness
+## CLM-FATES surface roughness
 
 - Meier is using Monin-Obukhov
 - Ryan: roughness calculation is an 'emergent' assemblage in fates at the canopy-level (patch) and not tied into pft
@@ -1874,7 +1874,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - Jackie was suggesting we have a discussion in a fates science call
   - The consensus seems to be this would need a dedicated person to explore this issue
 
-### Facilitating and engaging new users
+## Facilitating and engaging new users
 
 - FAQ documentation
   - Rosie: Perhaps we could create a survey for CLM-LMWG to help populate/refine a FATES FAQ
@@ -1887,9 +1887,9 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - Training
   - Jackie: TSS FATES specific tutorial would be helpful, but will need dedicated support
 
-## January 10, 2022
+# January 10, 2022
 
-### Agenda
+## Agenda
 
 - [x] E3SM FATES API Updates
   - [ELM-FATES SP mode PR](https://github.com/E3SM-Project/E3SM/pull/4669): meeting tomorrow morning to discuss topounits.
@@ -1903,7 +1903,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
 - [x] Weekly review of the PR Status Board: <https://github.com/NGEET/fates/projects/7>
 - [x] Walk on topics
 
-### E3SM FATES API Updates
+## E3SM FATES API Updates
 
 - Junyan is going to be doing simulations in the Chesapeake bay region for fates hydro and will want to use sp mode as well
 - Updating to API 20:
@@ -1911,11 +1911,11 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Charlie: ctsm folks wrote a paper when they updated the canopy snow cover.
     - Ryan to write email asking about this.
 
-### API changes inbound with updates to hydraulics
+## API changes inbound with updates to hydraulics
 
 - Ryan updated the group on hydraulics update.  CTSM side update has been approved by Greg
 
-### PR status board
+## PR status board
 
 - [Facilitate crops in SP mode](https://github.com/NGEET/fates/pull/817): Rosie to address Bill's questions.
 - [Drought deciduous phenology update](https://github.com/NGEET/fates/pull/801): still in development
@@ -1923,7 +1923,7 @@ Action item: Create a calendar or spreadsheet to populate the list of presenters
   - Adrianna/Ryan: for a future task, it might be good to do an audit of what cohort level variables we shouldn't be carrying at that 'level'.
     - Adrianna recalled an issue she had seen in the gap model she had worked with where this was contributed to performance issues.
 
-### Walk on topics
+## Walk on topics
 
 - FATES ILAMB support discussion
   - We discussed having an audit of what we currently pass to the hlm (prognostic versus diagnostic)
