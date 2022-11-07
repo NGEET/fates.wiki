@@ -10,6 +10,7 @@
 - [ ] [AD spin-up](https://github.com/ESCOMP/CTSM/issues/1879) (Ryan)
 - [ ] HLM bedrock depth (Ryan, Jackie)
 - [ ] Crop anthropogenic land use labels (Rosie)
+- [ ] Respiration and productivity (Jessie)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
