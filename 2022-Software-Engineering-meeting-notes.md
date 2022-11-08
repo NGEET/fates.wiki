@@ -42,6 +42,7 @@
 
 - Jackie: Negin has updated tool PR.  Jackie has yet to test.  Should be integrated soon.
   - Aside: There was some concern on ctsm side about using dask.  Charlie noted that xarray uses dask.
+  - [subsetting regions PR](https://github.com/ESCOMP/CTSM/pull/1892#issuecomment-1306407100) for testing
 
 ## AD spin-up
 
