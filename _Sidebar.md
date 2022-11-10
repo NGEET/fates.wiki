@@ -4,7 +4,7 @@
 
 [FATES User's Guide](https://fates-users-guide.readthedocs.io/en/latest/)
 
-[FATES Developer's Guide](https://fates-users-guide.readthedocs.io/en/latest/developer/developer-guide.html
+[FATES Developer's Guide](https://fates-users-guide.readthedocs.io/en/latest/developer/developer-guide.html)
 
 ## Meetings
 ### Software Engineering
