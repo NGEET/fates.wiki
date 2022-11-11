@@ -29,10 +29,10 @@
 - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
 - Katie test w/ FATES is success w/ recognize change in depth to bedrock
 - close old issue [Use_bedrock error](https://github.com/NGEET/fates/issues/732)?
-- Rosie tests?
+- Rosie tests? 
 - testing in ELM?
-- change will impact roots in active layer and ALT
-- Do we shift to HLM use_bedrock=true (previous was = false)
+- Do we shift to HLM use_bedrock=true (previous was = false) 
+  - change will impact roots in active layer and ALT
 - Create a discussion on FATES side?
 - This is important for considering with calibrations!
 
