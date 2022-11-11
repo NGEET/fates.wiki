@@ -31,7 +31,7 @@
 - close old issue [Use_bedrock error](https://github.com/NGEET/fates/issues/732)?
 - Rosie tests? 
 - testing in ELM?
-- Do we shift to HLM use_bedrock=true (previous was = false) 
+- Do we update to HLM use_bedrock=.true. ? (was =.false.) 
   - change will impact roots in active layer and ALT
 - Create a discussion on FATES side?
 - This is important for considering with calibrations!
