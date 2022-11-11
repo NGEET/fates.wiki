@@ -37,7 +37,7 @@
 - This is important for considering with calibrations!
 
 ## Pasture LU development meeting (Jackie, Rosie)
-- time for group discussion set by poll
+- time for group discussion being set by poll
 - meantime check pasture discussion thread [pasture dev](https://github.com/NGEET/fates/discussions/936)
 
 # November 07, 2022
