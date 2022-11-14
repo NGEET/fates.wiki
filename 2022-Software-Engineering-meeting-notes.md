@@ -1,12 +1,43 @@
-# November 14, 2022
+# November 21, 2022
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
-- [ ] HLM use_bedrock (Jackie)
-- [ ] Pasture LU development meeting (Jackie, Rosie)
+- [ ] Pasture LU tasks discussion (Rosie, Jackie)
+- [ ] Recap of Tristan's DA talk (Ryan)
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
+- CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
+
+## [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- New
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- Updated
+- New
+
+## [Pasture LU tasks discussion](https://github.com/NGEET/fates/discussions/936)
+
+## Recap of Tristan's DA presentation
+
+
+# November 14, 2022
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Calibration progress update (5-10 min)
+- [x] HLM use_bedrock (Jackie)
+- [x] Pasture LU development meeting (Jackie, Rosie)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
@@ -59,7 +90,7 @@
 
 ## Walk-on topics
  
-- Recap of Tristan's talk (Ryan)
+- Recap of Tristan's talk (Ryan) - deferred
 
 # November 07, 2022
 
