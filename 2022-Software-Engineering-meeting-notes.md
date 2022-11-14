@@ -17,11 +17,14 @@
 
 - Updated
   - [891 (grass pft)](https://github.com/NGEET/fates/pull/891)
-    - Zachary updated.  Jackie made minor updates and approved
+    - Zachary updated.  Jackie made minor updates and approved.  Start regression testing today.
   - [921 (parameter defaults)](https://github.com/NGEET/fates/pull/921)
-    - Rosie approved.  Jennifer requesting one change.
+    - Rosie approved.  Jennifer requesting one change.  Ryan found minor issue to worked.
   - [888 (C-based harvest)](https://github.com/NGEET/fates/pull/888)
     - Needs deconflict help?  Check with Shijie.
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
+    - Review feedback incorporated.  Ready to test.
+  - add hydro and marcos investigation
 - New
   - [939 (SatPhen crown damage bug fix)](https://github.com/NGEET/fates/pull/939)
   - [931 (Atkins model)](https://github.com/NGEET/fates/pull/931)
