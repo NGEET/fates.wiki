@@ -39,7 +39,7 @@
 
 ## Calibration progress update
 
-## HLM use_bedrock
+## HLM `use_bedrock` (Jackie)
 
 - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
 - Katie test w/ FATES is success w/ recognize change in depth to bedrock
@@ -56,6 +56,10 @@
 - time for group discussion being set by poll
   - Discussion kicked off earlier this morning (8AM PST).  Next discussion during CLM meeting, December 1
 - meantime check pasture discussion thread [pasture dev](https://github.com/NGEET/fates/discussions/936)
+
+## Walk-on topics
+ 
+- Recap of Tristan's talk (Ryan)
 
 # November 07, 2022
 
