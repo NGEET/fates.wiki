@@ -14,14 +14,24 @@
 
 ## [PR status board](https://github.com/NGEET/fates/projects/7)
 
-- Integrated
 - Updated
+  - [891 (grass pft)](https://github.com/NGEET/fates/pull/891)
+    - Zachary updated.  Jackie made minor updates and approved
+  - [921 (parameter defaults)](https://github.com/NGEET/fates/pull/921)
+    - Rosie approved.  Jennifer requesting one change.
+  - [888 (C-based harvest)](https://github.com/NGEET/fates/pull/888)
+    - Needs deconflict help?  Check with Shijie.
 - New
+  - [939 (SatPhen crown damage bug fix)](https://github.com/NGEET/fates/pull/939)
+  - [931 (Atkins model)](https://github.com/NGEET/fates/pull/931)
 
-## [Latest issues](https://github.com/orgs/NGEET/projects/1)
+## [Latest issues](https://github.com/NGEET/fates/issues)
 
-- New: none
+- New
+  - [937 (SatPhen crown damage bug)](https://github.com/NGEET/fates/issues/937)
+  - [935 (Longwave rad error)](https://github.com/NGEET/fates/issues/935)
 - Updated
+  - [732 (bedrock error)](https://github.com/NGEET/fates/issues/732): see discussion below
 
 ## Calibration progress update
 
