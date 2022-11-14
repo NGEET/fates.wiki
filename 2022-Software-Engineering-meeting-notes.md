@@ -26,18 +26,21 @@
 ## Calibration progress update
 
 ## HLM use_bedrock
+
 - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
 - Katie test w/ FATES is success w/ recognize change in depth to bedrock
 - close old issue [Use_bedrock error](https://github.com/NGEET/fates/issues/732)?
-- Rosie tests? 
+- Rosie tests?
 - testing in ELM?
-- Do we update to HLM use_bedrock=.true. ? (was =.false.) 
+- Do we update to HLM use_bedrock=.true. ? (was =.false.)
   - change will impact roots in active layer and ALT
 - Create a discussion on FATES side?
 - This is important for considering with calibrations!
 
 ## Pasture LU development meeting (Jackie, Rosie)
+
 - time for group discussion being set by poll
+  - Discussion kicked off earlier this morning (8AM PST).  Next discussion during CLM meeting, December 1
 - meantime check pasture discussion thread [pasture dev](https://github.com/NGEET/fates/discussions/936)
 
 # November 07, 2022
