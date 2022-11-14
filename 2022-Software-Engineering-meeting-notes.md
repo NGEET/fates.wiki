@@ -11,6 +11,7 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
+- CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
 
 ## [PR status board](https://github.com/NGEET/fates/projects/7)
 
