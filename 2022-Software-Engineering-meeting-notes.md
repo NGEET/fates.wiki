@@ -3,6 +3,7 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Cori retirement update
 - [ ] Calibration progress update (5-10 min)
 - [ ] Pasture LU tasks discussion (Rosie, Jackie)
 - [ ] Recap of Tristan's DA talk (Ryan)
@@ -23,6 +24,10 @@
 
 - Updated
 - New
+
+## Cori retirement update
+
+- Pushed back to March 2023.  Next transitions training on Dec 1.
 
 ## [Pasture LU tasks discussion](https://github.com/NGEET/fates/discussions/936)
 
