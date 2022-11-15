@@ -5,7 +5,6 @@
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Cori retirement update
 - [ ] Calibration progress update (5-10 min)
-- [ ] Pasture LU tasks discussion (Rosie, Jackie)
 - [ ] Recap of Tristan's DA talk (Ryan)
 - [ ] Walk-on topics
 
@@ -29,10 +28,11 @@
 
 - Pushed back to March 2023.  Next transitions training on Dec 1.
 
-## [Pasture LU tasks discussion](https://github.com/NGEET/fates/discussions/936)
-
 ## Recap of Tristan's DA presentation
 
+## [Pasture LU tasks discussion](https://github.com/NGEET/fates/discussions/936)
+
+- Defer until Nov 28 when Jackie and Jennifer are available
 
 # November 14, 2022
 
