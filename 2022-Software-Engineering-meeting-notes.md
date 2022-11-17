@@ -57,7 +57,8 @@
   - [921 (parameter defaults)](https://github.com/NGEET/fates/pull/921)
     - Rosie approved.  Jennifer requesting one change.  Ryan found minor issue to worked.
   - [888 (C-based harvest)](https://github.com/NGEET/fates/pull/888)
-    - Needs deconflict help?  Check with Shijie.
+    - Needs deconflict help? 
+    - C-based harvesting: ShiJie and Jennifer have identified an issue where fusion can’t happen, because super small patches have nothing to fuse with. Also, Jessie identified something similar with nocomp
   - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
     - Review feedback incorporated.  Ready to test.
   - add hydro and marcos investigation
@@ -75,16 +76,19 @@
 
 ## Calibration progress update
 
+- Rosie: more study on clumping sensitivity, and has a nice ilamb workflow.  Differences are significant in the tropics
+- Jessie: Working on respiration , studying the base rate at Ryan et al. , found that increasing base respiration, improved global biomass, but made negative progress on LAI and GPP.   Atkin respiration is showing collapse in certain areas.
+
 ## HLM `use_bedrock` (Jackie)
 
 - [Use_bedrock issue](https://github.com/ESCOMP/CTSM/issues/1888)
 - Katie test w/ FATES is success w/ recognize change in depth to bedrock
-- close old issue [Use_bedrock error](https://github.com/NGEET/fates/issues/732)?
-- Rosie tests?
-- testing in ELM?
-- Do we update to HLM use_bedrock=.true. ? (was =.false.)
+- not closing old issue: [Use_bedrock error](https://github.com/NGEET/fates/issues/732)
+
+- Plan on running some large tests, e3sm and ctsm to see if things are working
+- Plan on issueing a PR to switch using bedrock as the default in FATES: use_bedrock=.true. (was =.false.)
   - change will impact roots in active layer and ALT
-- Create a discussion on FATES side?
+- Create a discussion on FATES side
 - This is important for considering with calibrations!
 
 ## Pasture LU development meeting (Jackie, Rosie)
