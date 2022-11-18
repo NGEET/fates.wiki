@@ -1,4 +1,15 @@
-2022 
+## 2023
+5th January:
+
+19th January:
+
+2nd February: Nick Smith 
+
+16th February: 
+
+2nd March: 
+
+## 2022 
 
 18th August: Visualization discussion
 
@@ -19,3 +30,4 @@
 8th December: Xinyuan Wei
 
 22nd December: Cancelled
+
