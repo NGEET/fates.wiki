@@ -1,18 +1,21 @@
 # November 21, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
   - Nutrient update check-in
-- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
-- [ ] Cori retirement update
-- [ ] Calibration progress update (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Cori retirement update
+- [x] Calibration progress update (5-10 min)
   - Albedo bias
-- [ ] Discussion of Tristan's DA talk
-- [ ] Walk-on topics
+- [-] Discussion of Tristan's DA talk
+- [-] Walk-on topics
 
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
+  - Ryan suggested reaching out to people that have done nutrients work that we haven't included yet
+        - example: LM4 group
+  - Rosie to reach out to Nick Smith
 - CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
   - Next fates software discussion Nov 28 when Jackie and Jennifer are available
   - [FATES github discussion](https://github.com/NGEET/fates/discussions/936)
@@ -24,7 +27,9 @@
   - [891 (grass pft update)](https://github.com/NGEET/fates/pull/891)
   - [939 (sp mode crowndamage fix)](https://github.com/NGEET/fates/pull/939)
 - Updated
-  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880): testing imminent
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
+    - testing imminent (next week)
+    - API update
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
@@ -33,14 +38,31 @@
     - [664 (`master` -> `main`)](https://github.com/NGEET/fates/issues/664)
 - New
   - [940 (patch fusion error)](https://github.com/NGEET/fates/issues/940)
+    - Charlie: Speculation is that this is an outdated check necessary prior to categorical patches
+    - Looking at git blame and tracing to the [orignal PR](https://github.com/NGEET/fates/pull/501) this was used to avoid "numerical havoc".
 
 ## Cori retirement update
 
 - Pushed back to March 2023.  Next transitions training on Dec 1.
 
 ## Calibration progress update
+  
+- Rosie recapped the [presentation](https://docs.google.com/presentation/d/1UbafNvg6Gp-ftjRl1FY73c1hvufULCh18NoMKcyLlYs/edit#slide=id.g190dd62b427_0_0) that she made at the clm meeting last week
+  - Different data products have different biases.  Data assimilation workflow
+  - What next?  Update parameter defaults with the results?  Which one (somewhat arbitrary)?
+    - Jennifer: suggested using convergence between this and the [analysis from Jessie](https://docs.google.com/presentation/d/1UfOHXzooaAqT9SQL_Udnz7L-7-63imK5yNGq41RNpnc/edit).
+      - Need to increase leaf layers from 30 to 36
+    - Consensus is to do this.
+  - Ryan: process resolution change? Chop up leaf-layer finer in the radiative transfer model and then upscale
+    - If we can increase bin widths as we go vertically, how come we are running into max leaf layers crash?
+  - Ryan: 3 canopies versus 2 cases?
+    - BCI script generates a 3 layer system.
+    - Marcos a long time ago, Charlie more recently to handle grass
+    - Recall not important for SP mode since no canopy layers
+- Jessie plotting net carbon uptake by leaf layer using Atkins to look for areas of die-off see last week
+  - Charlie: Visualizes the canopy trimming logic.  This gives insight into how trimming would occur even when in sp mode
 
-## Discussion of Tristan's DA presentation
+## Discussion of Tristan's DA presentation - deferred
 
 # November 14, 2022
 
