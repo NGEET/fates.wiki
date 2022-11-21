@@ -40,7 +40,7 @@
 
 ## Calibration progress update
 
-## Recap of Tristan's DA presentation
+## Discussion of Tristan's DA presentation
 
 # November 14, 2022
 
