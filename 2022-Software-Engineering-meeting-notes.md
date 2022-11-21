@@ -12,6 +12,8 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
 - CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
+  - Next fates software discussion Nov 28 when Jackie and Jennifer are available
+  - [FATES github discussion](https://github.com/NGEET/fates/discussions/936)
 
 ## [PR status board](https://github.com/NGEET/fates/projects/7)
 
@@ -35,10 +37,6 @@
 - Pushed back to March 2023.  Next transitions training on Dec 1.
 
 ## Recap of Tristan's DA presentation
-
-## [Pasture LU tasks discussion](https://github.com/NGEET/fates/discussions/936)
-
-- Defer until Nov 28 when Jackie and Jennifer are available
 
 # November 14, 2022
 
