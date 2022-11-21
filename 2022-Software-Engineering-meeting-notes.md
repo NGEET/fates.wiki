@@ -1,3 +1,34 @@
+# November 28, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [ ] Calibration progress update (5-10 min)
+- [ ] Pasture LU CLM meeting prep
+- [ ] Discussion of Tristan's DA talk
+- [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
+- CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
+
+## [PR status board](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+- Updated
+  
+## Pasture LU CLM meeting prep (Jackie, Rosie)
+
+- [FATES github discussion](https://github.com/NGEET/fates/discussions/936)
+
+## Discussion of Tristan's DA presentation
+
 # November 21, 2022
 
 - [x] Upcoming meetings (5 min)
