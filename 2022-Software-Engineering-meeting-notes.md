@@ -16,13 +16,19 @@
 ## [PR status board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
+  - [921 (parameter defaults)](https://github.com/NGEET/fates/pull/921)
+  - [891 (grass pft update)](https://github.com/NGEET/fates/pull/891)
+  - [939 (sp mode crowndamage fix)](https://github.com/NGEET/fates/pull/939)
 - Updated
-- New
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - Updated
+  - Many updates with most recent issue triage meeting
+    - [664 (`master` -> `main`)](https://github.com/NGEET/fates/issues/664)
 - New
+  - [940 (patch fusion error)](https://github.com/NGEET/fates/issues/940)
 
 ## Cori retirement update
 
