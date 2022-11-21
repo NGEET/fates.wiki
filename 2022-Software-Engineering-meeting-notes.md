@@ -36,6 +36,8 @@
 
 - Pushed back to March 2023.  Next transitions training on Dec 1.
 
+## Calibration progress update
+
 ## Recap of Tristan's DA presentation
 
 # November 14, 2022
