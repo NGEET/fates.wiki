@@ -20,7 +20,7 @@
   - [891 (grass pft update)](https://github.com/NGEET/fates/pull/891)
   - [939 (sp mode crowndamage fix)](https://github.com/NGEET/fates/pull/939)
 - Updated
-  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880): testing imminent
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
