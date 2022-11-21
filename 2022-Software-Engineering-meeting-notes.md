@@ -2,10 +2,12 @@
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+      - Nutrient update check-in
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Cori retirement update
 - [ ] Calibration progress update (5-10 min)
-- [ ] Recap of Tristan's DA talk (Ryan)
+      - Albedo bias
+- [ ] Discussion of Tristan's DA talk (Ryan)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
