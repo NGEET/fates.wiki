@@ -7,7 +7,7 @@
 - [ ] Cori retirement update
 - [ ] Calibration progress update (5-10 min)
   - Albedo bias
-- [ ] Discussion of Tristan's DA talk (Ryan)
+- [ ] Discussion of Tristan's DA talk
 - [ ] Walk-on topics
 
 ## Upcoming meetings
