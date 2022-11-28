@@ -5,7 +5,7 @@
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
 - [ ] Dynamic LU/Pasture CLM meeting prep
-- [ ] Leaf Layer Optimization (5-10 min) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
+- [ ] Leaf Layer Optimization (5-10 min)
 - [ ] Discussion of Tristan's DA talk
 - [ ] Walk-on topics
 
@@ -16,7 +16,7 @@
   - Will would like to focus more on [dynamic land-use](https://github.com/NGEET/fates/discussions/943)
   - Matvey suggesting (via email) Dec 7 for [pasture specific discussion](https://github.com/NGEET/fates/discussions/936)
   
-## [PR status board](https://github.com/NGEET/fates/projects/7)
+## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Updated
   - [769 (cohort memory arrays)](https://github.com/NGEET/fates/pull/769)
@@ -38,7 +38,7 @@
 
 ## Leaf Layer Optimization (5-10 min)
 
-- [PR 579](https://github.com/NGEET/fates/pull/769)
+- [PR 769](https://github.com/NGEET/fates/pull/769)
 - [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
 
 ## Discussion of Tristan's DA presentation
