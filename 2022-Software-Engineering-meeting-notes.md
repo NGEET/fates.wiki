@@ -5,7 +5,7 @@
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
 - [ ] Pasture LU CLM meeting prep
-- [ ] Leaf Layer Optimization (5-10) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
+- [ ] Leaf Layer Optimization (5-10 min) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
 - [ ] Discussion of Tristan's DA talk
 - [ ] Walk-on topics
 
@@ -13,20 +13,33 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
 - CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
-
+  - Will would like to focus more on [dynamic land-use](https://github.com/NGEET/fates/discussions/943)
+  - Matvey suggesting (via email) Dec 7 for Pasture specific discussion
+  
 ## [PR status board](https://github.com/NGEET/fates/projects/7)
 
-- Integrated
 - Updated
+  - [769 (cohort memory arrays)](https://github.com/NGEET/fates/pull/769)
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
-- New
 - Updated
+  - [664 (`master` -> `main`)](https://github.com/NGEET/fates/issues/664): closed
+    - Discussion board [announcement](https://github.com/NGEET/fates/discussions/945) and [QnA](https://github.com/NGEET/fates/discussions/944)
+- New
+  - [947 (Run failure)](https://github.com/NGEET/fates/issues/947): need more information
   
-## Pasture LU CLM meeting prep (Jackie, Rosie)
+## Calibration progress update (5-10 min)
+  
+## Dynamic-land use/Pasture CLM meeting prep (Jackie, Rosie)
 
-- [FATES github discussion](https://github.com/NGEET/fates/discussions/936)
+- [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
+- [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
+
+## Leaf Layer Optimization (5-10 min)
+
+- [PR 579](https://github.com/NGEET/fates/pull/769)
+- [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
 
 ## Discussion of Tristan's DA presentation
 
