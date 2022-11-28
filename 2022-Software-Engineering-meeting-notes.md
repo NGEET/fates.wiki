@@ -1,12 +1,30 @@
-# November 28, 2022
+# December 5, 2022
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
-- [ ] Leaf Layer Optimization (5-10 min)
-- [ ] Dynamic LU/Pasture CLM meeting prep
+- [ ] Discussion of Tristan's DA presentation
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
+- E3SM LBNL Team Meeting: Wednesday December 7, 9:00 AM PST
+  
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+# November 28, 2022
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
+- [x] Calibration progress update (5-10 min)
+- [x] Leaf Layer Optimization (5-10 min)
+- [x] Dynamic LU/Pasture CLM meeting prep
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
