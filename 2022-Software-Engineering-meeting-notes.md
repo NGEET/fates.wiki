@@ -39,7 +39,12 @@
 
 - References
   - [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
+    - Ryan slide discussion on FATES interactions w/ HLM
+    - Bill Sacks notes that for CTSM expects all modules as active, but most deal w/ zero-area LU
   - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
+  - [Gross LU](https://github.com/ESCOMP/CTSM/pull/309)
+    - Handles gross LU transitions
+    - in progress from 2018, get update on status from Erik and Peter Lawrence
 - clm meeting prep
   - 
 
