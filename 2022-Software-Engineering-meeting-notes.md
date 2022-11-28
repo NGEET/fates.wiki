@@ -31,7 +31,7 @@
   
 ## Calibration progress update (5-10 min)
   
-## Dynamic-land use/Pasture CLM meeting prep (Jackie, Rosie)
+## Dynamic-land use/Pasture CLM meeting prep
 
 - [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
 - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
