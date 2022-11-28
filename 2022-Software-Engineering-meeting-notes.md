@@ -14,6 +14,7 @@
 - CLM meeting, Pasture Land Use: Thursday December 1, 12:00 PM PST
   - Will would like to focus more on [dynamic land-use](https://github.com/NGEET/fates/discussions/943)
   - Matvey suggesting (via email) Dec 7 for [pasture specific discussion](https://github.com/NGEET/fates/discussions/936)
+- E3SM LBNL Team Meeting: Wednesday December 7, 9:00 AM PST
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
