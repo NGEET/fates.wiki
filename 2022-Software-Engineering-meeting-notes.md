@@ -39,9 +39,12 @@
 
 - References
   - [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
+    - [Land use discussion slides (Ryan)](https://docs.google.com/presentation/d/1nXpdWxlzIK31XEC0zQAs2MPi175ttXr0gpj-g3kJjI8/edit?usp=sharing)
+    - [FATES LU board](https://github.com/NGEET/fates/projects/2)
   - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
+- Prioritization between modelling groups (ctsm/fates/e3sm)
+  - Task a design lead?
 - clm meeting prep
-  - 
 
 ## Discussion of Tristan's DA presentation - defer
 
