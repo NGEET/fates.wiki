@@ -42,11 +42,17 @@
     - Ryan slide discussion on FATES interactions w/ HLM
     - Bill Sacks notes that for CTSM expects all modules as active, but most deal w/ zero-area LU
   - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
+    - Matvey and Sam proposing same infrastructure development
+    - Pasture on its own LU
+    - Rosie & Eva implementing simple grazing in FATES through direct removal of veg
   - [Gross LU](https://github.com/ESCOMP/CTSM/pull/309)
     - Handles gross LU transitions
     - in progress from 2018, get update on status from Erik and Peter Lawrence
 - clm meeting prep
-  - 
+  - What are key priorities?
+    - focus on dynamic LU or pasture?
+    - what HLM development can happen that will benefit FATES and Matvey and Sam?
+    - 
 
 ## Discussion of Tristan's DA presentation - defer
 
