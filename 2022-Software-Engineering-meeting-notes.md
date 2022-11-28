@@ -52,6 +52,8 @@
   - What are key priorities?
     - focus on dynamic LU or pasture?
     - what HLM development can happen that will benefit FATES and Matvey and Sam?
+  - Designated a "lead"?  
+    - Design documentation
 
 # November 21, 2022
 
