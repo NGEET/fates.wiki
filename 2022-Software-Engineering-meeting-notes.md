@@ -4,14 +4,8 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
-- [ ] Dynamic LU/Pasture CLM meeting prep
-<<<<<<< HEAD
 - [ ] Leaf Layer Optimization (5-10 min)
-=======
-  - Task a design lead
-- [ ] Leaf Layer Optimization (5-10 min) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
->>>>>>> b0f84dac8b9085db59b6c64607d05c857da7d35d
-- [ ] Discussion of Tristan's DA talk
+- [ ] Dynamic LU/Pasture CLM meeting prep
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -36,17 +30,20 @@
   
 ## Calibration progress update (5-10 min)
   
-## Dynamic-land use/Pasture CLM meeting prep
-
-- [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
-- [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
-
 ## Leaf Layer Optimization (5-10 min)
 
 - [PR 769](https://github.com/NGEET/fates/pull/769)
 - [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
+  
+## Dynamic-land use/Pasture CLM meeting prep
 
-## Discussion of Tristan's DA presentation
+- References
+  - [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
+  - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
+- clm meeting prep
+  - 
+
+## Discussion of Tristan's DA presentation - defer
 
 # November 21, 2022
 
