@@ -5,7 +5,12 @@
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
 - [ ] Dynamic LU/Pasture CLM meeting prep
+<<<<<<< HEAD
 - [ ] Leaf Layer Optimization (5-10 min)
+=======
+  - Task a design lead
+- [ ] Leaf Layer Optimization (5-10 min) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
+>>>>>>> b0f84dac8b9085db59b6c64607d05c857da7d35d
 - [ ] Discussion of Tristan's DA talk
 - [ ] Walk-on topics
 
