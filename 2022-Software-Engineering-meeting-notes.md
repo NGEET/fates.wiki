@@ -4,7 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
-- [ ] Pasture LU CLM meeting prep
+- [ ] Dynamic LU/Pasture CLM meeting prep
 - [ ] Leaf Layer Optimization (5-10 min) [579](https://github.com/NGEET/fates/pull/769) [slides](https://docs.google.com/presentation/d/1lHfdO9vixkbvgPEFJma-e7AIeDTdOIDpoKHDXTcljKU/edit?usp=sharing)
 - [ ] Discussion of Tristan's DA talk
 - [ ] Walk-on topics
