@@ -64,9 +64,11 @@
     - Matvey and Sam proposing same infrastructure development
     - Pasture on its own LU
     - Rosie & Eva implementing simple grazing in FATES through direct removal of veg
-  - [Gross LU](https://github.com/ESCOMP/CTSM/pull/309)
-    - Handles gross LU transitions
+  - [Gross unrepresented LU](https://github.com/ESCOMP/CTSM/pull/309)
+    - 309 Handles gross unrepresented LU transitions
     - in progress from 2018, get update on status from Erik and Peter Lawrence
+  - [Read in raw LU](https://github.com/ESCOMP/CTSM/issues/1077)
+    - desire to read in raw data and convert to streams, discuss and status w/ Erik
 - clm meeting prep
   - What are key priorities?
     - focus on dynamic LU or pasture?
