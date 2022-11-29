@@ -67,7 +67,7 @@
   - [Gross unrepresented LU](https://github.com/ESCOMP/CTSM/pull/309)
     - 309 Handles gross unrepresented LU transitions
     - in progress from 2018, get update on status from Erik and Peter Lawrence
-  - [Read in raw LU](https://github.com/ESCOMP/CTSM/issues/1077)
+  - [Read in raw LUH2](https://github.com/ESCOMP/CTSM/issues/1077)
     - desire to read in raw data and convert to streams, discuss and status w/ Erik
 - clm meeting prep
   - What are key priorities?
