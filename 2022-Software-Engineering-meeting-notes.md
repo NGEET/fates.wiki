@@ -11,10 +11,23 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
 - E3SM LBNL Team Meeting: Wednesday December 7, 9:00 AM PST
+- CLM-FATES grazing meeting: Wednesday December 7, 1:00 PM PST
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
+- Integrated
+  - [880 (nutrients v2)](https://github.com/NGEET/fates/pull/880)
+  - [955 (hydro bug fix)](https://github.com/NGEET/fates/pull/955)
+- New
+  - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345)
+- Updated
+  - [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888)
+  
 ## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+  - [953 (ELM-FATES SP mode bug)](https://github.com/NGEET/fates/issues/953)
+  - [952 (typo?)](https://github.com/NGEET/fates/issues/952)
 
 # November 28, 2022
 
