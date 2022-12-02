@@ -72,14 +72,16 @@
 - References
   - [Dynamic land-use discussion](https://github.com/NGEET/fates/discussions/943)
     - [Ryan slide discussion on FATES interactions w/ HLM](https://docs.google.com/presentation/d/1nXpdWxlzIK31XEC0zQAs2MPi175ttXr0gpj-g3kJjI8/edit?usp=sharing)
-    - Bill Sacks notes that for CTSM expects all modules as active, but most deal w/ zero-area LU
+    - Bill Sacks notes that for CTSM expects all modules as active, but must deal w/ zero-area LU
   - [Pasture discussion](https://github.com/NGEET/fates/discussions/936)
     - Matvey and Sam proposing same infrastructure development
     - Pasture on its own LU
     - Rosie & Eva implementing simple grazing in FATES through direct removal of veg
-  - [Gross LU](https://github.com/ESCOMP/CTSM/pull/309)
-    - Handles gross LU transitions
+  - [Gross unrepresented LU](https://github.com/ESCOMP/CTSM/pull/309)
+    - 309 Handles gross unrepresented LU transitions
     - in progress from 2018, get update on status from Erik and Peter Lawrence
+  - [Read in raw LUH2](https://github.com/ESCOMP/CTSM/issues/1077)
+    - desire to read in raw data and convert to streams, discuss and status w/ Erik
 - clm meeting prep
   - What are key priorities?
     - focus on dynamic LU or pasture?
