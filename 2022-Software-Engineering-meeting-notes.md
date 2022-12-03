@@ -4,6 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/orgs/NGEET/projects/1) (5-10 min)
 - [ ] Calibration progress update (5-10 min)
+- [ ] CLM meeting recap (5 min)
 - [ ] Discussion of Tristan's DA presentation
 - [ ] Walk-on topics
 
@@ -28,6 +29,10 @@
 - New
   - [953 (ELM-FATES SP mode bug)](https://github.com/NGEET/fates/issues/953)
   - [952 (typo?)](https://github.com/NGEET/fates/issues/952)
+
+## CLM meeting recap
+
+- Pasture and LU [slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit?usp=sharing) and [agenda notes](https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit?usp=sharing)
 
 # November 28, 2022
 
