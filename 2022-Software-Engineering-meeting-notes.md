@@ -31,10 +31,13 @@
 
 ## CLM meeting recap
 
-- Pasture and LU [slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit?usp=sharing) and [agenda notes](https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit?usp=sharing)
+- Who should attend CLM-FATES grazing meeting?
+- As reference: Pasture and LU [slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit?usp=sharing) and [agenda notes](https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit?usp=sharing)
 
 
 ## Discussion of Tristan's DA presentation
+
+- Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
 # November 28, 2022
 
