@@ -1,9 +1,9 @@
 # December 5, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] Calibration progress update (5-10 min)
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] CLM meeting recap (5 min)
 - [ ] Discussion of Tristan's DA presentation
 - [ ] Walk-on topics
@@ -23,19 +23,35 @@
   - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345)
 - Updated
   - [888 (C-based wood harvest)](https://github.com/NGEET/fates/pull/888)
+  - [931 (Atkins)](https://github.com/NGEET/fates/pull/931)
+    - Charlie deconflicted.  Could be integrated as is, but should be off by default.
+      - More invesitagtion still necessary.  Alistair's suggestions.
+    - Refactor idea: Breakout into separate C3_ryan, C3_Atkins, C4 procedures (instead of internal if/else)?  
+      - Also needs comments to explain values and/or parameterize
+  - [CTSM 1902 (use_bedrock)](https://github.com/excomp/ctsm/pull/1902): fix investigation this week
+    - Junyang is looking into this on the elm side.  There is no equivalent `use_bedrock`.
+  - [769 (shorten cohort arrays)](https://github.com/NGEET/fates/pull/769): performance comparison testing in near futures
   
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - New
   - [953 (ELM-FATES SP mode bug)](https://github.com/NGEET/fates/issues/953)
 
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+- [Albedo bias discussion](https://github.com/adrifoster/fates-global-cal/discussions/5#discussioncomment-4293005)
+  - Most of bias is attributed to NIR
+  - Next steps: tune out bias (short-term), update to two-stream (big effort, long-term goal)
+- [DBEN]: Clarifying where to get the specific forcing data from TRENDY protocols
+  - Action: check in with Daniel about what was used for clm in past
+
 ## CLM meeting recap
 
 - Who should attend CLM-FATES grazing meeting?
+  - Jen and Charlie have a conflict.  Jen reached out to Matvey.
 - As reference: Pasture and LU [slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit?usp=sharing) and [agenda notes](https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit?usp=sharing)
 
-
-## Discussion of Tristan's DA presentation
+## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 
 - Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
