@@ -1,11 +1,32 @@
+# December 12, 2022
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
+- [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
+  
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
+
+- Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
+
 # December 5, 2022
 
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] CLM meeting recap (5 min)
-- [ ] Discussion of Tristan's DA presentation
+- [x] CLM meeting recap (5 min)
+- [ ] Discussion of Tristan's DA presentation - deferred
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -13,6 +34,9 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday December 8, Xinyuan Wei
 - E3SM LBNL Team Meeting: Wednesday December 7, 9:00 AM PST
 - CLM-FATES grazing meeting: Wednesday December 7, 1:00 PM PST
+- AGU: Week of December 12
+  - FATES software meeting during AGU week?  Yes.  Charlie will be absent.
+
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -42,18 +66,17 @@
 - [Albedo bias discussion](https://github.com/adrifoster/fates-global-cal/discussions/5#discussioncomment-4293005)
   - Most of bias is attributed to NIR
   - Next steps: tune out bias (short-term), update to two-stream (big effort, long-term goal)
-- [DBEN]: Clarifying where to get the specific forcing data from TRENDY protocols
+- DBEN: Clarifying where to get the specific forcing data from TRENDY protocols
   - Action: check in with Daniel about what was used for clm in past
 
 ## CLM meeting recap
 
-- Who should attend CLM-FATES grazing meeting?
+- Who should attend CLM-FATES grazing meeting?  Jackie suggesting taking some time to talk about gross transitions.
   - Jen and Charlie have a conflict.  Jen reached out to Matvey.
+  - Gross transitions to get its own meeting next year.  Discussion occuring in https://github.com/ESCOMP/CTSM/issues/1077.
+- See link to Peter's repo for [land use data tool](https://github.com/lawrencepj1/ctsm52landusedatatool/blob/main/src/ctsm52landusedatatool.c)
 - As reference: Pasture and LU [slides](https://docs.google.com/presentation/d/1y3sFr1293hfLdwo3tcbzprsGzZTiRE8yqF0N-bbGLw8/edit?usp=sharing) and [agenda notes](https://docs.google.com/document/d/1pR9lvfWhj5UefWBvHnNF_HAp9mHCJhWFeu_I-PG-p_4/edit?usp=sharing)
 
-## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
-
-- Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
 # November 28, 2022
 
