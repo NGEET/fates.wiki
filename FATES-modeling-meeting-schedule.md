@@ -1,5 +1,3 @@
-## [Meeting Link](https://lbnl.zoom.us/my/fates)
-
 ## 2023
 5th January:
 
