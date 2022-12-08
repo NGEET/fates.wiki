@@ -25,7 +25,7 @@
   - Sam Rabin suggests LPJ-GUESS rules to use net transitions to provide detail about gross LU
     - [LPJ-GUESS github](https://www.pik-potsdam.de/en/institute/departments/activities/biosphere-water-modelling/lpjml/versions)
     - [LPJ-GUESS landuse.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
-    - recent paper [LPJ-GUES/LSMv1.0](https://gmd.copernicus.org/articles/15/6709/2022/)
+    - recent paper [LPJ-GUESS/LSMv1.0](https://gmd.copernicus.org/articles/15/6709/2022/)
 
 # December 5, 2022
 
