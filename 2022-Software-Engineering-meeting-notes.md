@@ -22,8 +22,9 @@
 
 ## [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
   - Discuss Bill Sacks suggestion of implementing FATES w/ net transitions to get functionality 
-  - Sam Rabin suggested reviewing LPJ-GUESS implementation of rules to use net transitions to provide detail about gross
-    - [LPJ-GUESS github](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
+  - Sam Rabin suggested reviewing LPJ-GUESS implementation of rules to use net transitions to provide detail about gross LU
+    - [LPJ-GUESS github](https://www.pik-potsdam.de/en/institute/departments/activities/biosphere-water-modelling/lpjml/versions)
+    - [LPJ-GUESS landuse.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
 
 # December 5, 2022
 
