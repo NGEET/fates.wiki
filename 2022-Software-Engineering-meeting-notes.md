@@ -18,12 +18,12 @@
 
 ## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 
-- FATES w/ land use [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
+- Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
+
+## [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
   - Discuss Bill Sacks suggestion of implementing FATES w/ net transitions to get functionality 
   - Sam Rabin suggested reviewing LPJ-GUESS implementation of rules to use net transitions to provide detail about gross
     - [LPJ-GUESS github](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
-
-- Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
 # December 5, 2022
 
