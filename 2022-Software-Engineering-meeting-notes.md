@@ -4,6 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
 - [ ] [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 - [ ] Walk-on topics
 
@@ -16,6 +17,11 @@
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 ## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
+
+- FATES w/ land use [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
+  - Discuss Bill Sacks suggestion of implementing FATES w/ net transitions to get functionality 
+  - Sam Rabin suggested reviewing LPJ-GUESS implementation of rules to use net transitions to provide detail about gross
+    - [LPJ-GUESS github](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
 
 - Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
