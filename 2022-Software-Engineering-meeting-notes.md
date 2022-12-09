@@ -23,9 +23,11 @@
 ## [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
   - Discuss Bill Sacks suggestion of implementing FATES w/ net transitions to get functionality 
   - Sam Rabin suggests LPJ-GUESS rules to use net transitions to provide detail about gross LU
+    - Sam sent relevant file w/ this note: "The net-to-gross magic happens in set_lc_change_array(). The origin_preference lines are setting up the priorities for area sourcing: [FROM][TO], with higher numbers being the most preferred. So, e.g., increase of NATURAL is first taken from PASTURE, if pasture is decreasing, because [PASTURE][NATURAL] = 6. Then the actual decision happens in that last else block."
     - [LPJ-GUESS github](https://www.pik-potsdam.de/en/institute/departments/activities/biosphere-water-modelling/lpjml/versions)
     - [LPJ-GUESS landuse.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
     - recent paper [LPJ-GUESS/LSMv1.0](https://gmd.copernicus.org/articles/15/6709/2022/)
+
 
 # December 5, 2022
 
