@@ -33,6 +33,11 @@ lc_frac_transfer[from][to] = donor_remain[from];
 receptor_remain[to] -= donor_remain[from];
 donor_remain[from] = 0.0;
 break;`
+- `// transfer to more land cover types:
+else 
+lc_frac_transfer[from][to] += receptor_remain[to];
+donor_remain[from] -= receptor_remain[to];
+receptor_remain[to] = 0.0;`
     - [LPJ-GUESS github](https://www.pik-potsdam.de/en/institute/departments/activities/biosphere-water-modelling/lpjml/versions)
     - [LPJ-GUESS landuse.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) this one?
     - recent paper [LPJ-GUESS/LSMv1.0](https://gmd.copernicus.org/articles/15/6709/2022/)
