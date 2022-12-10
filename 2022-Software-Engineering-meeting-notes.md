@@ -11,6 +11,8 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
+- scheduling for Feb: Julia Chacon Trends in Ecology and Evolution paper on how to improve scaling from traits to ecosystem processes
+- How about Xiaonan Tai? [Tai et al 2022 GCB Linking RS resilience w/ forest mortality CONUS](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.16529)
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -21,6 +23,7 @@
 - Applicability/priority of utilizing [4DEnVar_engine](https://github.com/tquaife/4DEnVar_engine)?
 
 ## [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
+  - create a design doc per Adrianna recommendation?
   - Discuss Bill Sacks suggestion of implementing FATES w/ net transitions to get functionality 
   - Sam Rabin suggests LPJ-GUESS rules to use net transitions to provide detail about gross LU
     - Sam sent relevant file w/ this note: "The net-to-gross magic happens in set_lc_change_array(). The origin_preference lines are setting up the priorities for area sourcing: [FROM][TO], with higher numbers being the most preferred. So, e.g., increase of NATURAL is first taken from PASTURE, if pasture is decreasing, because [PASTURE][NATURAL] = 6. Then the actual decision happens in that last else block."
