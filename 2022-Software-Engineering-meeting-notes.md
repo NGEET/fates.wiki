@@ -11,7 +11,7 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
-- scheduling for Feb: Julia Chacon Trends in Ecology and Evolution paper on how to improve scaling from traits to ecosystem processes
+- scheduling for Feb: Julia Chacon [Chacon etal 2022 TrendsEcolEvol Improve scaling from traits to ecosystem processes](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
 - How about Xiaonan Tai? [Tai et al 2022 GCB Linking RS resilience w/ forest mortality CONUS](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.16529)
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
