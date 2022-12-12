@@ -16,7 +16,15 @@
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
+- New
+  - [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958)
+  - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959)
+- Updated
+  - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345): tested, waiting for integration
+
 ## [Latest issues](https://github.com/NGEET/fates/issues)
+
+
 
 ## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 
