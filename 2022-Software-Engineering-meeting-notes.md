@@ -11,8 +11,8 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
-- scheduling for Feb: [Chacon etal 2022 TrendsEcolEvol Improve scaling from traits to ecosystem processes](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
-- How about Xiaonan Tai? [Tai et al 2022 GCB Linking RS resilience w/ forest mortality CONUS](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.16529)
+  - scheduling for Feb: [Chacon etal 2022 TrendsEcolEvol Improve scaling from traits to ecosystem processes](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
+  - How about Xiaonan Tai? [Tai et al 2022 GCB Linking RS resilience w/ forest mortality CONUS](https://onlinelibrary.wiley.com/doi/abs/10.1111/gcb.16529)
   
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -20,14 +20,14 @@
   - [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958)
   - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959)
 - Updated
-  - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345): tested, waiting for integration
+  - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345): tested and approved, waiting for integration
+  - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888)
+    - [Ryan's branch](https://github.com/rgknox/E3SM/tree/fatesluc_cbasedhrv_v2_api25) to bring [Shijie's E3SM PR](https://github.com/E3SM-Project/E3SM/pull/5345) up to API 25
   - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769)
-  - [888](https://github.com/NGEET/fates/pull/888)
-    - https://github.com/rgknox/E3SM/tree/fatesluc_cbasedhrv_v2_api25
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
-
+- A number of status check-ins regarding land-use related issues
 
 ## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 
