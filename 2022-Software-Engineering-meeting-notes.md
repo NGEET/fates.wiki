@@ -21,7 +21,7 @@
   - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959)
 - Updated
   - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345): tested, waiting for integration
-  - https://github.com/NGEET/fates/pull/888
+  - [888](https://github.com/NGEET/fates/pull/888)
     - https://github.com/rgknox/E3SM/tree/fatesluc_cbasedhrv_v2_api25
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
