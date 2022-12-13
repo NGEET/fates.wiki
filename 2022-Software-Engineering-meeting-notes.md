@@ -1,11 +1,11 @@
 # December 12, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
-- [ ] [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Towards FATES w/ land use](https://github.com/NGEET/fates/issues/450)
+- [x] [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -28,6 +28,8 @@
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - A number of status check-ins regarding land-use related issues
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
 ## [Discussion of Tristan's DA presentation](https://github.com/adrifoster/fates-global-cal/discussions/6)
 
