@@ -4,15 +4,30 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] AGU report back
 - [ ] Walk-on topics
 
 ### Upcoming meetings (5 min)
 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
+
 ### Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+
+- Integrated
+  - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345)
+- New
+  - [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958)
+  - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959)
+  - [E3SM 5369 (elm-fates fire api)](https://github.com/E3SM-Project/E3SM/pull/5369)
+- Updated
+  - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888)
+    - [Ryan's branch](https://github.com/rgknox/E3SM/tree/fatesluc_cbasedhrv_v2_api25) to bring [Shijie's E3SM PR](https://github.com/E3SM-Project/E3SM/pull/5345) up to API 25
 
 ### [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+### AGU report back
 
 ### Walk-on topics
 
