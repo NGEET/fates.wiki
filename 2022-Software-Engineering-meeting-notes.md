@@ -21,7 +21,7 @@
   - [E3SM 5369 (elm-fates fire api)](https://github.com/E3SM-Project/E3SM/pull/5369)
 - Updated
   - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing
-  - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888)
+  - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888) --> (API 25 compliant PR)[https://github.com/sshu88/E3SM/pull/2]
 
 ### [Latest issues](https://github.com/NGEET/fates/issues)
 
