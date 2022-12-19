@@ -7,11 +7,11 @@
 - [ ] AGU report back
 - [ ] Walk-on topics
 
-### Upcoming meetings (5 min)
+### Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
 
-### Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+### Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
   - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345)
@@ -23,16 +23,17 @@
   - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing
   - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888)
 
-### [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+### [Latest issues](https://github.com/NGEET/fates/issues)
 
-- New
-  - [961 (logging mass balance error)](https://github.com/NGEET/fates/issues/961)
+- [961 (logging mass balance error)](https://github.com/NGEET/fates/issues/961): responded to issue author
 
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
 ### AGU report back
 
 ### Walk-on topics
+
+- fates jupyter repo?
 
 -----------------------
 
