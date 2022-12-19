@@ -1,15 +1,21 @@
+# December 26, 2022
+
+*No meeting due to holidays*
+
 # December 19, 2022
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] AGU report back
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Presentater TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, Office hours
+  - January 19: Marcos volunteered to talk about trait scaling
+    - Julia Chacon approaced to discuss trait scaling as well, but at a later date
+  - Reach out to recent graduating PhD students for future talks: Joshua Rady, Danica Remy
 
 ### Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7)
 
@@ -17,11 +23,16 @@
   - [E3SM 5345 (SP fix)](https://github.com/E3SM-Project/E3SM/pull/5345)
 - New
   - [958 (drought decid phen)](https://github.com/NGEET/fates/pull/958)
-  - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959)
+    - Supersedes previous PR by revising code for easier integration as well as including new updates
+    - Marcos to work on cold-decidous update to pft-specific in future PR
+  - [959 (allometry storage)](https://github.com/NGEET/fates/pull/959): consensus that this looks good
   - [E3SM 5369 (elm-fates fire api)](https://github.com/E3SM-Project/E3SM/pull/5369)
 - Updated
   - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing
+    - Aside: Ryan brought up issue wrt trimming for a cohort where the last bin only *just* added a leaf
   - [888 (c-based harvest)](https://github.com/NGEET/fates/pull/888) --> [API 25 compliant PR](https://github.com/sshu88/E3SM/pull/2)
+    - Charlie: new fates variables on secondary forest.  Should we add a new dimension instead?  This would help capture land-use changes as well.
+      - Greg suggested making this a new discussion for a future PR to allow us to add the current work.
 
 ### [Latest issues](https://github.com/NGEET/fates/issues)
 
@@ -29,11 +40,12 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
-### AGU report back
+- *Deferred*
 
 ### Walk-on topics
 
-- fates jupyter repo?
+- fates jupyter repo (Greg responding to Jennifer's request for onboarding new grad student)
+  - First order idea is to provide references and examples in the fates user's guide.  Maybe also a repo with recommended setup files (yaml, etc?)
 
 -----------------------
 
