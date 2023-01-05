@@ -8,8 +8,11 @@
 
 ## Upcoming meetings
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 5, office hours
-  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 19, topic TBD
+- [Land Model Working Group Meeting (Feb 6-8)](https://www.cesm.ucar.edu/events/working-groups/2023/land)
+   - Coordinating a clm-fates development discussion
+- E3SM Spring All-hands meeting: TBD
+
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
