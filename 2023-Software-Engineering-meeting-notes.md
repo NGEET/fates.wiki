@@ -1,17 +1,20 @@
 # January 9, 2023
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Will Weider discuss [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations) and resource allocation
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Will Weider discuss [CTSM PR expectations](https://github.com/ESCOMP/CTSM/wiki/CTSM-PR-Expectations) and resource allocation
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 19, topic TBD
 - [Land Model Working Group Meeting (Feb 6-8)](https://www.cesm.ucar.edu/events/working-groups/2023/land)
   - Coordinating a clm-fates development discussion
+    - When Ryan is back we should coordinate a meeting to discuss LULCC
+    - Will also floated the idea of scoping out more fates training with cesm containers
+      - Josh Rady was interested in what containerization offerings where out there
 - E3SM Spring All-hands meeting: TBD
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
@@ -34,7 +37,24 @@
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
-## CTSM PR expectations
+- Getting Adrianna up to speed on recent work
+  - More broadly: re-onboarding Adrianna to the updates from the last few months
+- Jessie continuing work on Atkins discepencies
+
+## CTSM PR expectations and NCAR resource allocation
+
+- PR expectations discussion
+  - Rewording 2a so as to not suggest precluding turn FATES on by default
+  - 2b example is hillslope-hydrology
+  - Ryan noted that we should add a refactor/code cleanup/bug fixes/performance improvement item (1c?)
+    - (Marcos) 1a concerns about correcting bug or improving model to better align with data but making something else worse
+    - (Will) Agreed.  Example LUNA fixes degraded the performance, but were necessary
+- Resource allocation discussion
+  - Dedicated FATES resources at NCAR: Jackie and Adrianna
+  - How to handle concern of where to focus development (big-leaf versus fates)
+  - CESM3 and FATES
+    - Ideally there would be CESM FATES runs for TRENDY and CMIP
+      - LULCC is limiting factor -> resource allocation
 
 # January 2, 2023
 
