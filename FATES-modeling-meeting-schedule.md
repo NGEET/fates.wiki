@@ -7,7 +7,7 @@
 
 16th February: 
 
-2nd March: Linnia Hawkins et al, CLM PPE
+2nd March: Linnia Hawkins et al, CLM PPE, calibration and benchmarking discussion
 
 16 March: Julia Maria Chacon-Labella [trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
 
