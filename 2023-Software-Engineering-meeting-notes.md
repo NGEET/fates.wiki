@@ -1,3 +1,31 @@
+# January 23, 2023
+
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday February 2, Nick Smith
+- [Land Model Working Group Meeting (Feb 6-8)](https://www.cesm.ucar.edu/events/working-groups/2023/land)
+  - Email thread on-going discussion
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Update
+  - [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106): Issue 973 
+  - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing ongoing
+  
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+  - [973 (tveg24 debug issue)](https://github.com/NGEET/fates/issues/973): see PR above
+  - [975 (nuopc issue)](https://github.com/NGEET/fates/issues/973): ctsm-side issue 1937 created
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
 # January 9, 2023
 
 - [x] Upcoming meetings (5 min)
