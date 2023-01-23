@@ -15,13 +15,15 @@
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Update
-  - [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106): Issue 973 
+  - [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106)
+    - Holding for issue 973 fix.  [PR 976](https://github.com/NGEET/fates/pull/976) drafted with fix. 
   - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing ongoing
   
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - New
-  - [973 (tveg24 debug issue)](https://github.com/NGEET/fates/issues/973): see PR above
+  - [973 (tveg24 debug issue)](https://github.com/NGEET/fates/issues/973)
+    - fix: set `patchno` for fbg + nocomp runs (not just sp mode runs).  See PR 976 above.
   - [975 (nuopc issue)](https://github.com/NGEET/fates/issues/973): ctsm-side issue 1937 created
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
