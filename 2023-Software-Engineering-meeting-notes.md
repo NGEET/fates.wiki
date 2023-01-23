@@ -17,16 +17,32 @@
 - Update
   - [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106)
     - Holding for issue 973 fix.  [PR 976](https://github.com/NGEET/fates/pull/976) drafted with fix. 
-  - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): scientific testing ongoing
+  - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769)
+    - scientific testing ongoing, but there are concerns.  Discussion set for next week. 
+  - [931 (Atkins)](https://github.com/NGEET/fates/pull/931)
+    - Can we bring this in as a non-default option even given discussion around C4 grass handling?
+      - Yes, although Charlie wants to clean up first.
+  - [851 (hydro stability)](https://github.com/NGEET/fates/pull/851)
+    - Marcos found what may have been a water-balance bug which was showing up in elm-fates
   
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - New
+  - [CTSM#1932 (NEON fates)](https://github.com/ESCOMP/CTSM/pull/1932)
+    - Adrianna to announce the capability on the FATES github discussion announcments page
   - [973 (tveg24 debug issue)](https://github.com/NGEET/fates/issues/973)
     - fix: set `patchno` for fbg + nocomp runs (not just sp mode runs).  See PR 976 above.
-  - [975 (nuopc issue)](https://github.com/NGEET/fates/issues/973): ctsm-side issue 1937 created
+  - [975 (nuopc issue)](https://github.com/NGEET/fates/issues/973): ctsm-side issue 1937 created.
+    - OP has it working, but the fix is a little odd. 
+    - Greg to close this on the fates side and Erik to ask if this is ok to close on the ctsm side.
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+   - Discussion of ILAMB script progress
+   - Calibration team to set up time to bring Adrianna back up to speed (post-LMWG meeting) and meet weekly
+   - Given bias with Norman, 2-stream is the long term goal
+      - Most canned 2-stream algorithms assume stacked leaf-layers.  Definitely possible, but needs to account for parallel leaf-layers.
+      - Ryan has python prototype that does this that we could port.
+      - We should also consider future proofing radiative transfer scheme (they are on to multi-streams)
 
 # January 9, 2023
 
