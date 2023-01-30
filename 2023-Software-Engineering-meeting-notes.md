@@ -1,10 +1,47 @@
-# January 23, 2023
+# January 30, 2023
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday February 2, Nick Smith
+- [Land Model Working Group Meeting (Feb 6-8)](https://www.cesm.ucar.edu/events/working-groups/2023/land)
+  - LULCC agenda meeting today (1PM PST/2PM MST/4PM EST)
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [976 (tveg fix)](https://github.com/NGEET/fates/pull/976)
+  - [959 (stmode 2)](https://github.com/NGEET/fates/pull/959)  
+- Update
+  - [E3SM#5106 (c-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5106)
+    - Testing.  Ryan investigating phosphorous dynamics test failure for eca mode.
+  - [824 (deallocate)](https://github.com/NGEET/fates/pull/824)
+    - Ryan implemented diagnostic checks and potential fix.  Greg testing
+  - [971](https://github.com/NGEET/fates/pull/971) and [926](https://github.com/NGEET/fates/pull/926): testing
+  - [910 (water balance)](https://github.com/NGEET/fates/pull/910): Greg to make changes and test
+- Closed
+  - [769 (leaf memory)](https://github.com/NGEET/fates/pull/769): Closed.  
+    - To be split up into three seperate tasks.  See issue [978 below](https://github.com/NGEET/fates/issues/978)
+  
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+  - [978 (trimming/recruitment)](https://github.com/NGEET/fates/issues/978)
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+# January 23, 2023
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
