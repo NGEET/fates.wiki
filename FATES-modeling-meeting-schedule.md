@@ -3,7 +3,7 @@
 
 19th January:
 
-2nd February: Nick Smith 
+2nd February: Nick Smith: C4 photosynthesis 
 
 16th February: 
 
