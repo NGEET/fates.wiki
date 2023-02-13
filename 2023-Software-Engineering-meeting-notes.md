@@ -1,15 +1,16 @@
 # February 13, 2023
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] CLM-FATES Dynamic Land Units meeting report back (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] CLM-FATES Dynamic Land Units meeting report back (5-10 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday February 16, TBD
+  - Consensus was to cancel this given all the meetings that have been happening recently.
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -17,9 +18,13 @@
   - [888 (C-based harvest)](https://github.com/NGEET/fates/pull/888)
   - [926](https://github.com/NGEET/fates/pull/926) and [971](https://github.com/NGEET/fates/pull/971) (history updates)
   - [CTSM#1932 (NEON FATES)](https://github.com/ESCOMP/CTSM/pull/1932)
+    - Adrianna noted that some of the sites don't get off the ground (similar to what Jessie is seeing with some ForestGEO sites).  Could be due to the soil moisture.
+    - How to make initial conditions "season-proof" (Marcos)
+      - Jessie to start a discussion thread to collect ideas that came up at the meeting.
 - Update
   - [824 (deallocate)](https://github.com/NGEET/fates/pull/824): Issue due to deallocating `target` through associated pointer.  Testing.
   - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Tested without param correction.  B4B in the case.
+  - [958 (Drought deciduous)](https://github.com/NGEET/fates/pull/958): Stable.  Prioritize this for review next.  New features to come in later PR.
 - New
   - [E3SM#5429 (C-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5429): rebased replacement for original [E3SM#5106](https://github.com/E3SM-Project/E3SM/pull/5106): Approved and tested. Waiting for integration.
   - [984 (Photosynth temp acclimation)](https://github.com/NGEET/fates/pull/984)
@@ -29,12 +34,25 @@
 - New
   - [983 (NAG compiler PRT2 issue)](https://github.com/NGEET/fates/issues/983): hanging on history write
 - Updated
-  - [855 (trimming/recruitment)](https://github.com/NGEET/fates/issues/855): novice seeking help
+  - [855 (SP mode help)](https://github.com/NGEET/fates/issues/855): novice seeking help
+    - Adrianna noted that they posted in a bunch of places.  Keith pointed them to the CESMDiscussion board.
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
+- Adrianna, Jessie, and Rosie to start meeting regularly this week on Wednesdays
+- GPP run disparity between Jessie (low) and Adrianna's (high) runs
+  - Run through the same ILAMB intercomparison
+  - Different forcing data sets (what is the E3SM default?).  To do: create a common protocol document to make sure we are all working from the same settings, data, process, etc.
+
 ## CLM-FATES Dynamic Land Units report back
+
 - [Design document](https://docs.google.com/document/d/1UpjZ_OPBWNd8ZziuWTkdvv35_Fp6m190wvFsXiCEaZc/edit?usp=sharing) in progress
+
+
+## Walk on topics
+
+- Sharing proposals using FATES that are in the works
+- MIMICS+ (Rosie): Ryan to share the development path document for FATES and MIMICS coupling
 
 # February 6, 2023
 *Canceled due to [Land Model Working Group Meeting](https://www.cesm.ucar.edu/events/working-groups/2023/land)*
