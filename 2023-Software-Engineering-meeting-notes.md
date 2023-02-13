@@ -4,6 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] CLM-FATES Dynamic Land Units meeting report back (5-10 min)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -31,6 +32,9 @@
   - [855 (trimming/recruitment)](https://github.com/NGEET/fates/issues/855): novice seeking help
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## CLM-FATES Dynamic Land Units report back
+- [Design document](https://docs.google.com/document/d/1UpjZ_OPBWNd8ZziuWTkdvv35_Fp6m190wvFsXiCEaZc/edit?usp=sharing) in progress
 
 # February 6, 2023
 *Canceled due to [Land Model Working Group Meeting](https://www.cesm.ucar.edu/events/working-groups/2023/land)*
