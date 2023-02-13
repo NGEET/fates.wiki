@@ -1,10 +1,47 @@
-# January 30, 2023
+# February 13, 2023
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday February 16, TBD
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [888 (C-based harvest)](https://github.com/NGEET/fates/pull/888)
+  - [926](https://github.com/NGEET/fates/pull/926) and [971](https://github.com/NGEET/fates/pull/971) (history updates)
+  - [CTSM#1932 (NEON FATES)](https://github.com/ESCOMP/CTSM/pull/1932)
+- Update
+  - [824 (deallocate)](https://github.com/NGEET/fates/pull/824): Issue due to deallocating `target` through associated pointer.  Testing.
+  - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Tested without param correction.  B4B in the case.
+- New
+  - [E3SM#5429 (C-based harvest)](https://github.com/E3SM-Project/E3SM/pull/5429): rebased replacement for original [E3SM#5106](https://github.com/E3SM-Project/E3SM/pull/5106): Approved and tested. Waiting for integration.
+  - [984 (Photosynth temp acclimation)](https://github.com/NGEET/fates/pull/984)
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+  - [983 (NAG compiler PRT2 issue)](https://github.com/NGEET/fates/issues/983): hanging on history write
+- Updated
+  - [855 (trimming/recruitment)](https://github.com/NGEET/fates/issues/855): novice seeking help
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+# February 6, 2023
+*Canceled due to [Land Model Working Group Meeting](https://www.cesm.ucar.edu/events/working-groups/2023/land)*
+
+# January 30, 2023
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
