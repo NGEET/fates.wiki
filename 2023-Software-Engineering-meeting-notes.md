@@ -12,7 +12,7 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
- Update
+ - Updated
   - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): 
     - Proposal to update `fates_base_mr_20` and adjust Atkin parameter name
     - Patch tooling question: patch update split in two xml files versus combine file with nonsense value
@@ -23,7 +23,6 @@
 - New
   - [986 (fates-sp issue)](https://github.com/NGEET/fates/issues/986) and [987 (SP memory)](https://github.com/NGEET/fates/issues/987) 
   - [988 (nocomp canopy spread)](https://github.com/NGEET/fates/issues/988) 
-- Updated
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
