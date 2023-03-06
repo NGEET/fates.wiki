@@ -17,6 +17,7 @@
  Update
   - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates
     - Ask Charlie if qualitative testing remains
+    - Updates to the naming of parameters has been executed
   - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): Namelist defaults and build update.  Final testing.
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
