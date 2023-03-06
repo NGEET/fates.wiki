@@ -19,6 +19,7 @@
     - Ask Charlie if qualitative testing remains
     - Updates to the naming of parameters has been executed
   - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): Namelist defaults and build update.  Final testing.
+    - New tests are forthcoming pending discussion with E3SM dev team.  Greg is rebasing and working on some namelist cleanup
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
