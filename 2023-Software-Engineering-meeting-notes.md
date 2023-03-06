@@ -8,11 +8,40 @@
 
 ## Upcoming meetings
 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 16 - Chacon-Labella
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+ Update
+  - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates
+  - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): Namelist defaults and build update.  Final testing.
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+- New
+  - [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and starting with larger trees
+- Updated
+  - [935 (longwave down issue)](https://github.com/NGEET/fates/issues/935): investigations restarting
+  - [845 (too much canopy)](https://github.com/NGEET/fates/issues/845): Adrianna and Jessie noting this is coming up in SP mode calibration work.  This could also be causing issue #986.
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+
+# February 27, 2023
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
+
+## Upcoming meetings
+
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 2 - Hawkins, Dagon, and Kennedy
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
- - Updated
+ Update
   - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): 
     - Proposal to update `fates_base_mr_20` and adjust Atkin parameter name
     - Patch tooling question: patch update split in two xml files versus combine file with nonsense value
@@ -23,6 +52,7 @@
 - New
   - [986 (fates-sp issue)](https://github.com/NGEET/fates/issues/986) and [987 (SP memory)](https://github.com/NGEET/fates/issues/987) 
   - [988 (nocomp canopy spread)](https://github.com/NGEET/fates/issues/988) 
+- Updated
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
