@@ -4,7 +4,8 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Demographic benchmarking project update - Jessie
+- [ ] Demographic benchmarking project update (Jessie)
+- [ ] Discussion on github reviews (Ryan)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -26,6 +27,10 @@
   - [845 (too much canopy)](https://github.com/NGEET/fates/issues/845): Adrianna and Jessie noting this is coming up in SP mode calibration work.  This could also be causing issue #986.
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## Demographic benchmarking project update (Jessie)
+
+## Discussion on Github reviews (Ryan)
 
 
 # February 27, 2023
