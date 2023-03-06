@@ -21,6 +21,7 @@
   - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): Namelist defaults and build update.  Final testing.
     - New tests are forthcoming pending discussion with E3SM dev team.  Greg is rebasing and working on some namelist cleanup
   - [Acclimation](https://github.com/NGEET/fates/pull/984) will come after Atkin, Ryan will add XML parameter change content
+  - [Drought Phenology](https://github.com/NGEET/fates/pull/958) Check in with Marcos, looks good, check in about grasses with Chonggang?
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
