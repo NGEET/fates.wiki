@@ -23,6 +23,9 @@
   - [Acclimation](https://github.com/NGEET/fates/pull/984) will come after Atkin, Ryan will add XML parameter change content
   - [Drought Phenology](https://github.com/NGEET/fates/pull/958) Check in with Marcos, looks good, check in about grasses with Chonggang?
 
+  To Do:
+  - Create PRs to E3SM and CTSM that use higher soil moisture in cold start for ALL fates, not just fates hydro
+
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 - New
