@@ -1,4 +1,4 @@
-# February 27, 2023
+# March 06, 2023
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
