@@ -14,10 +14,29 @@
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 Integrated
+  - [992 (Albedo fix)](https://github.com/NGEET/fates/pull/992), [910 (Water balance error)](https://github.com/NGEET/fates/pull/910), [931 (Atkin respiration)](https://github.com/NGEET/fates/pull/931)
 Update
+  - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): IBM specific complier issue resolved.  Testing complete.  Awaiting integration.
+  - Soil moisture increase PRs:
+    - [CTSM#1962](https://github.com/ESCOMP/ctsm/pull/1962): Discussions ongoing (via email and ctsm software meeting)
+    - [E3SM#5508](https://github.com/E3SM-project/E3SM/pull/5508): Tested. Approved by Ryan, but not sure if Peter will want to discuss.
+  - [991 (reduced restart memory)](https://github.com/NGEET/fates/pull/991): Reviewed.  Ryan to add clarifying comments.  To be tested.
+  - [958 (drought deciduous phenology)](https://github.com/NGEET/fates/pull/958): Review in process.  Check in with Chongang feedback?
+  - [984 (photosynth temp acclimation)](https://github.com/NGEET/fates/pull/984): `fates_leaf_photo_temp_acclim_thome_time` added to paramter file.  Update xmlpatch and test.
+  - [996 (NaN logging bugfix)](https://github.com/NGEET/fates/pull/996): Review in process.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/991): Ryan testing, but still needs reviewers
+Check in
+  - [836 (Hardening and frost mort)](https://github.com/NGEET/fates/pull/836): Ask Rosie to check in with Marius
+
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
+Charlie, Ryan and Greg conducted another issue triage review last week with multiple updates and closures.
+
+Updated
+  - [935 (longwave down issue)](https://github.com/NGEET/fates/issues/935): Sam Levis and Xiulin continue to discuss
+  - [707 (moss and lichen)](https://github.com/NGEET/fates/issues/707): Checking in with Hui on status.
+  
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
 # March 06, 2023
@@ -51,7 +70,7 @@ Update
   - [984 (Acclimation)](https://github.com/NGEET/fates/pull/984): will come after Atkin, Ryan will add XML parameter change content
     - Charlie will convert hardcoded parameter to file and add code to read in the new variable
   - [958 (Drought Phenology)](https://github.com/NGEET/fates/pull/958): Check in with Marcos, looks good, check in about grasses with Chonggang?
-  - [995 (Large tree init)](https://github.com/NGEET/fates/pull/958): Check in with Marcos, looks good, check in about grasses with Chonggang?
+  - [995 (Large tree init)](https://github.com/NGEET/fates/pull/958)
     - Aside: Ryan wondering if this is recommended for beyond nocomp?  Jessie and Charlie think this is a good question
 
 To Do:
