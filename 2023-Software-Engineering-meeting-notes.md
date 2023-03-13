@@ -15,7 +15,8 @@
 
 Integrated
   - [992 (Albedo fix)](https://github.com/NGEET/fates/pull/992), [910 (Water balance error)](https://github.com/NGEET/fates/pull/910), [931 (Atkin respiration)](https://github.com/NGEET/fates/pull/931)
-Update
+  
+Updated
   - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): IBM specific complier issue resolved.  Testing complete.  Awaiting integration.
   - Soil moisture increase PRs:
     - [CTSM#1962](https://github.com/ESCOMP/ctsm/pull/1962): Discussions ongoing (via email and ctsm software meeting)
@@ -25,6 +26,7 @@ Update
   - [984 (photosynth temp acclimation)](https://github.com/NGEET/fates/pull/984): `fates_leaf_photo_temp_acclim_thome_time` added to paramter file.  Update xmlpatch and test.
   - [996 (NaN logging bugfix)](https://github.com/NGEET/fates/pull/996): Review in process.
   - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/991): Ryan testing, but still needs reviewers
+  
 Check in
   - [836 (Hardening and frost mort)](https://github.com/NGEET/fates/pull/836): Ask Rosie to check in with Marius
 
