@@ -1,10 +1,28 @@
-# March 13, 2023
+# March 20, 2023
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 30
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+## [Latest issues](https://github.com/NGEET/fates/issues)
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+    
+# March 13, 2023
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
 
@@ -23,13 +41,15 @@ Updated
     - [E3SM#5508](https://github.com/E3SM-project/E3SM/pull/5508): Tested. Approved by Ryan, but not sure if Peter will want to discuss.
   - [991 (reduced restart memory)](https://github.com/NGEET/fates/pull/991): Reviewed.  Ryan to add clarifying comments.  To be tested.
   - [958 (drought deciduous phenology)](https://github.com/NGEET/fates/pull/958): Review in process.  Check in with Chongang feedback?
+    - Ryan will reach out to Chongang if necessary, but doesn't appear like it will be.
   - [984 (photosynth temp acclimation)](https://github.com/NGEET/fates/pull/984): `fates_leaf_photo_temp_acclim_thome_time` added to paramter file.  Update xmlpatch and test.
-  - [996 (NaN logging bugfix)](https://github.com/NGEET/fates/pull/996): Review in process.
-  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/991): Ryan testing, but still needs reviewers
+    - New parameter variable is using years.  Is there a strong feeling about whether or not to make the units consistent with its related parameter?  No strong preference; keep as is.
+  - [996 (NaN logging bugfix)](https://github.com/NGEET/fates/pull/996): Review in process.  Fixes are straight forward. Should be able to test soon.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Ryan testing; seeing some failures
+    - Ryan and Adrianna meeting to discuss tomorrow.  Charlie would like to see some explanation for the differences.
   
 Check in
   - [836 (Hardening and frost mort)](https://github.com/NGEET/fates/pull/836): Ask Rosie to check in with Marius
-
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
@@ -41,6 +61,23 @@ Updated
   
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
+- Adrianna working on 300 member ensemble to address albedo bias
+  - Half failed due to various balance check failures.
+  - Reviewing the tests that failed, only `fates_rad_lead_xl` parameter appears to be relatively well correlated to failing tests.
+    - Adrianna to test ensemble without varying this to see how much this alleviates failures.
+  - Review the logs to collect the balance check failure type
+- Jessie successfully ran simulations with TRENDY data (per feedback from Daniel Kennedy)
+  - Combining the seperated diffuse and direct radiation in TRENDY data allowed elm to run.  Dan said clm can handle this, but maybe elm can't?
+    - Charlie recommended reviewing output to compare the way the model seperates the two, versus the TRENDY data split.
+
+## Walk on topic
+
+- Jennifer: Started part-time, temporary position at a carbon market startup (similar to Polly).  Company is [Cultivo](https://cultivo.land/).
+- Charlie: LUH2 python script prototype.  xESMF issue feedback.  Pushback is more using packages with deep dependencies.
+- Ryan: Unit testing on the Norman scheme to see where that component breaks.  He feels like this is something worth elevating in priority.
+  - Adrianna has been testing collapsing fates information into ctsm radiation scheme to see how this affects albedo and assess the differences.
+  - Adrianna relayed that Keith has concerns that Norman is unstable for certain input conditions.
+    
 # March 06, 2023
 
 - [x] Upcoming meetings (5 min)
