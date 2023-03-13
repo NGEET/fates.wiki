@@ -9,13 +9,17 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 16 - Chacon-Labella
-  - Adrianna to lead as Charlie and Jackie will be out (Jackie to ask Adrianna)
+  - Confirm Adrianna to lead
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+Update
 
 ## [Latest issues](https://github.com/NGEET/fates/issues)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
 # March 06, 2023
 
 - [x] Upcoming meetings (5 min)
@@ -63,57 +67,7 @@ To Do:
   - [935 (longwave down issue)](https://github.com/NGEET/fates/issues/935): investigations restarting
   - [845 (too much canopy)](https://github.com/NGEET/fates/issues/845): Adrianna and Jessie noting this is coming up in SP mode calibration work.  This could also be causing issue #986.
     - This seems to be popping up a lot; we probably should spend some more time investigating this.
-
-## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-
-
-- [x] Upcoming meetings (5 min)
-- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-   - [x] Demographic benchmarking project update (Jessie)
-- [x] Discussion on github reviews (Ryan)
-- [ ] Walk-on topics
-
-## Upcoming meetings
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 16 - Chacon-Labella
-  - Adrianna to lead as Charlie and Jackie will be out (Jackie to ask Adrianna)
-
-## [PR board status](https://github.com/NGEET/fates/projects/7)
-
- Update
-  - [931 (Atkin respiration model)](https://github.com/NGEET/fates/pull/931): Implemented variable name and C4 updates
-    - Ask Charlie if qualitative testing remains
-      - Test if its b4b again
-      - Jessie to run most recent changes to see how C4 
-    - Updates to the naming of parameters has been executed
-      - Aside: parameter file update
-        - Jessie would like the allometry for the parameter file to be updated
-          - Consensus is that this should be its own thing
-        - Acclimation PR will have a new parameter that is hardcoded.  Charlie would like to make it a new parameter.
-  - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-project/E3SM/pull/5369): Namelist defaults and build update.  Final testing.
-    - New tests are forthcoming pending discussion with E3SM dev team.  Greg is rebasing and working on some namelist cleanup
-  - [984 (Acclimation)](https://github.com/NGEET/fates/pull/984): will come after Atkin, Ryan will add XML parameter change content
-    - Charlie will convert hardcoded parameter to file and add code to read in the new variable
-  - [958 (Drought Phenology)](https://github.com/NGEET/fates/pull/958): Check in with Marcos, looks good, check in about grasses with Chonggang?
-  - [995 (Large tree init)](https://github.com/NGEET/fates/pull/958): Check in with Marcos, looks good, check in about grasses with Chonggang?
-    - Aside: Ryan wondering if this is recommended for beyond nocomp?  Jessie and Charlie think this is a good question
-
-To Do:
-  - Create PRs to E3SM and CTSM that use higher soil moisture in cold start for ALL fates, not just fates hydro
-    - Jessie: Where does the code exist in the CLM side?  Charlie will create the ctsm-side PR.  Jessie will create the E3SM PR.
-      - Charlie wondering if there should be further discussion of why the hlms are using this low hydro init value.  He will tag relevant people in the ctsm pr.
-
-## [Latest issues](https://github.com/NGEET/fates/issues)
-
-- New
-  - [994 (bareground establishment)](https://github.com/NGEET/fates/issues/994): Increasing soil moisture and starting with larger trees
-- Updated
-  - [935 (longwave down issue)](https://github.com/NGEET/fates/issues/935): investigations restarting
-  - [845 (too much canopy)](https://github.com/NGEET/fates/issues/845): Adrianna and Jessie noting this is coming up in SP mode calibration work.  This could also be causing issue #986.
-    - This seems to be popping up a lot; we probably should spend some more time investigating this.
-
+  
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
 - Adrianna out today
