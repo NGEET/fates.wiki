@@ -19,12 +19,14 @@ Integrated
   
 Updated
   - [984 (acclimation)](https://github.com/NGEET/fates/pull/984): Testing complete.  To be integrated today.
-  - [991 (SP restart memory)](https://github.com/NGEET/fates/pull/991)
-  - [995 (NoComp large tree init)](https://github.com/NGEET/fates/pull/995)
-  - [999 (clm bgc compatibility)](https://github.com/NGEET/fates/pull/999)
+  - [991 (SP restart memory)](https://github.com/NGEET/fates/pull/991): Ryan looking into `allocate_bcin` check necessity
+  - [995 (NoComp large tree init)](https://github.com/NGEET/fates/pull/995): Jessie has questions for Adrianna and Ryan
+  - [999 (clm bgc compatibility)](https://github.com/NGEET/fates/pull/999): Ryan reconciling unexpected ctsm DIFF
+  - [CTSM#1962 (soil moisture init)](https://github.com/ESCOMP/CTSM/pull/1962): discussion status?
   
 New
-  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): Yanlan opened recently.  Greg to create e3sm-side PR soon.
+  - [998 (issue triage)](https://github.com/NGEET/fates/pull/998): small PR to address recent issue triage
 
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
