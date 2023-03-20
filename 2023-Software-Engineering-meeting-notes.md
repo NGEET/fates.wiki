@@ -52,7 +52,7 @@ New
     - Greg suggested reviewing pFunit as a potential framework to adopt: https://github.com/Goddard-Fortran-Ecosystem/pFUnit
 - Integrate active crown fire (Jackie)
   - Jackie is leaving NCAR; date TBD (likely April).  She is finalizing her manuscript.  She is going to resurrect the integrate active crown fire PR.
-- European CLM group started up by Rosie.  She will share the references and links with us: https://github.com/ciceroOslo/CLM-CET
+- European CLM group started up by Rosie; first meeting well attended (44 people).  She will share the references and links with us: https://github.com/ciceroOslo/CLM-CET
   - Idea is to help create communication connections for Europeans working with CLM and CLM-FATES.
     
 # March 13, 2023
