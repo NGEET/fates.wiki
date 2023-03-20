@@ -49,7 +49,7 @@ New
 ## Walk on topics
 - Unit testing radiation (Adrianna)
   - Adrianna has started working on unit testing framework for radiation.  Discussion about how we might utilize it for other fates modules.
-    - Greg suggested reviewing pFunit as a potential framework to adopt.
+    - Greg suggested reviewing pFunit as a potential framework to adopt: https://github.com/Goddard-Fortran-Ecosystem/pFUnit
 - Integrate active crown fire (Jackie)
   - Jackie is leaving NCAR; date TBD (likely April).  She is finalizing her manuscript.  She is going to resurrect the integrate active crown fire PR.
 - European CLM group started up by Rosie.  She will share the references and links with us: https://github.com/ciceroOslo/CLM-CET
