@@ -10,8 +10,11 @@
 ## Upcoming meetings
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 30 - Carvalhais
-  - Chacon-Labella reschedule?
+  - Chacon-Labella reschedule: Jackie to reach out to Julia to reschedule for April.
   - Ideas for April meetings?
+    - Ryan suggested quick 10 minute presentations
+      - Jessie offered Atkin comparison update
+    - Adrianna to reach out to Will about NIWOT clm-fates comparisons 
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -21,12 +24,13 @@ Integrated
 Updated
   - [984 (acclimation)](https://github.com/NGEET/fates/pull/984): Testing complete.  To be integrated today.
   - [991 (SP restart memory)](https://github.com/NGEET/fates/pull/991): Ryan looking into `allocate_bcin` check necessity
-  - [995 (NoComp large tree init)](https://github.com/NGEET/fates/pull/995): Jessie has questions for Adrianna and Ryan
-  - [999 (clm bgc compatibility)](https://github.com/NGEET/fates/pull/999): Ryan reconciling unexpected ctsm DIFF
+  - [995 (NoComp large tree init)](https://github.com/NGEET/fates/pull/995): Discussed Jessie's questions.  Consensus is to not add a new parameter.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Ryan reconciling unexpected ctsm DIFF
   - [CTSM#1962 (soil moisture init)](https://github.com/ESCOMP/CTSM/pull/1962): discussion status?
   
 New
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): Yanlan opened recently.  Greg to create e3sm-side PR soon.
+    - Ryan suggested Eva.  Marcos recommended Rachel Ward.  Jackie suggested Adrianna.
   - [998 (issue triage)](https://github.com/NGEET/fates/pull/998): small PR to address recent issue triage
 
 
