@@ -12,7 +12,24 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
-## [Latest issues](https://github.com/NGEET/fates/issues)
+Integrated
+  - [996 (logging NaN bug fix)](https://github.com/NGEET/fates/pull/996)
+  
+Updated
+  - [984 (acclimation)](https://github.com/NGEET/fates/pull/984): Testing complete.  To be integrated today.
+  - [991 (SP restart memory)](https://github.com/NGEET/fates/pull/991)
+  - [995 (NoComp large tree init)](https://github.com/NGEET/fates/pull/995)
+  - [999 (clm bgc compatibility)](https://github.com/NGEET/fates/pull/999)
+  
+New
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
+
+
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+New
+  - [1000 (coeff of PAR question)](https://github.com/NGEET/fates/issues/1000): converted to discussion [1006](https://github.com/NGEET/fates/discussions/1006)
+  - [1003 (logging and other disturbance)](https://github.com/NGEET/fates/discussions/1006): spun off of issue #961
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
     
