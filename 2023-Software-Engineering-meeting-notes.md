@@ -29,7 +29,8 @@ New
 
 New
   - [1000 (coeff of PAR question)](https://github.com/NGEET/fates/issues/1000): converted to discussion [1006](https://github.com/NGEET/fates/discussions/1006)
-  - [1003 (logging and other disturbance)](https://github.com/NGEET/fates/discussions/1006): spun off of issue #961
+  - [1003 (logging and other disturbance)](https://github.com/NGEET/fates/discussions/1006): spun off of issue [961](https://github.com/NGEET/fates/issues/961), which was closed by PR [996](https://github.com/NGEET/fates/pull/996)
+  - [1001 (leaf orientation index range)](https://github.com/NGEET/fates/issues/1001): cap range + graceful "fail" + parameter long name update
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
     
