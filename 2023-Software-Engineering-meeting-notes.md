@@ -8,7 +8,9 @@
 
 ## Upcoming meetings
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 30
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 30 - Carvalhais
+  - Chacon-Labella reschedule?
+  - Ideas for April meetings?
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
