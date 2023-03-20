@@ -1,10 +1,10 @@
 # March 20, 2023
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
   - Integrate active crown fire - Jackie
 
 ## Upcoming meetings
@@ -33,7 +33,6 @@ New
     - Ryan suggested Eva.  Marcos recommended Rachel Ward.  Jackie suggested Adrianna.
   - [998 (issue triage)](https://github.com/NGEET/fates/pull/998): small PR to address recent issue triage
 
-
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 New
@@ -42,6 +41,19 @@ New
   - [1001 (leaf orientation index range)](https://github.com/NGEET/fates/issues/1001): cap range + graceful "fail" + parameter long name update
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- Adrianna rehased the ensemble update from last Thursday fates meeting
+- Jessie reviewed how elm and trendy handles radiation partitioning; they are very different!
+  - Adrianna helped Jessie determine how to modify the case scripts to make sure elm read in the multiple stream data correctly
+  - Aside: TRENDY is an intercomparison project
+
+## Walk on topics
+- Unit testing radiation (Adrianna)
+  - Adrianna has started working on unit testing framework for radiation.  Discussion about how we might utilize it for other fates modules.
+    - Greg suggested reviewing pFunit as a potential framework to adopt.
+- Integrate active crown fire (Jackie)
+  - Jackie is leaving NCAR; date TBD (likely April).  She is finalizing her manuscript.  She is going to resurrect the integrate active crown fire PR.
+- European CLM group started up by Rosie.  She will share the references and links with us: https://github.com/ciceroOslo/CLM-CET
+  - Idea is to help create communication connections for Europeans working with CLM and CLM-FATES.
     
 # March 13, 2023
 
