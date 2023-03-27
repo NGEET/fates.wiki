@@ -5,6 +5,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Two-stream update (Ryan)
 - [ ] Walk-on topics
 
 ## Github RSA update
@@ -39,6 +40,7 @@ Integrated
   
 Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): xml patch file added
+  - [1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): ctsm software team ok with integrating as in.  To be tested.
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
@@ -47,6 +49,8 @@ Updated
     - [Original issue 261](https://github.com/NGEET/fates/issues/261)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## Two stream update
 
 ## Walk on topics
     
@@ -168,7 +172,7 @@ Updated
 - Ryan: Unit testing on the Norman scheme to see where that component breaks.  He feels like this is something worth elevating in priority.
   - Adrianna has been testing collapsing fates information into ctsm radiation scheme to see how this affects albedo and assess the differences.
   - Adrianna relayed that Keith has concerns that Norman is unstable for certain input conditions.
-    
+        
 # March 06, 2023
 
 - [x] Upcoming meetings (5 min)
