@@ -20,7 +20,7 @@ Updated
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-No new issues
+  - LAI min has maybe re-surfaced? https://github.com/NGEET/fates/discussions/1007
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
