@@ -19,9 +19,10 @@ New
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
-    - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
-    - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+- [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
+  - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
+  - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+- [935 (longwave down)](https://github.com/NGEET/fates/issues/935): Solved and closed.  CTSM#1919 discussion updated with instructions.
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
