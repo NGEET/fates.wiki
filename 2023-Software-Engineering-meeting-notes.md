@@ -71,6 +71,7 @@ See the github [blog post](https://github.blog/2023-03-23-we-updated-our-rsa-ssh
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 *Discussion deferred*
+
 Integrated
   - [998 (small issues)](https://github.com/NGEET/fates/pull/998), [995 (init no comp)](https://github.com/NGEET/fates/pull/995), [984 (photosyth acclim)](https://github.com/NGEET/fates/pull/984), [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-Project/E3SM/pull/5369)
   
@@ -96,7 +97,7 @@ Updated
 ## Walk on topics
 - Ryan to create a new E3SM branch to bring some nutrients updates so others don't have to keep tracking his branch.
 - Jessie: Got the elm sparse grid working (on cori) and learned how to make custom sparse grids (Keith Oleson provided the scripts)
-- Jennifer: soil organic carbon discussion
+- Jennifer: soil organic carbon discussion.  She will diagnose and create a new issue/discussion.
     
 # March 20, 2023
 
