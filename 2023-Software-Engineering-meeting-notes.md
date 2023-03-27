@@ -6,6 +6,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Two-stream update (Ryan)
+   - https://github.com/rgknox/fates/tree/two-stream
 - [ ] Walk-on topics
 
 ## Github RSA update
