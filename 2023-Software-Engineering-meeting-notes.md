@@ -13,17 +13,14 @@
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 Integrated
-  - [998 (small issues)](https://github.com/NGEET/fates/pull/998)
-  - [995 (init no comp)](https://github.com/NGEET/fates/pull/995)
-  - [984 (photosyth acclim)](https://github.com/NGEET/fates/pull/984)
-  - [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-Project/E3SM/pull/5369)
+  - [998 (small issues)](https://github.com/NGEET/fates/pull/998), [995 (init no comp)](https://github.com/NGEET/fates/pull/995), [984 (photosyth acclim)](https://github.com/NGEET/fates/pull/984), [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-Project/E3SM/pull/5369)
   
 Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): xml patch file added
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
- No new issues
+No new issues
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
