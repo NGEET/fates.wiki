@@ -1,12 +1,46 @@
-# March 27, 2023
+# April 03, 2023
 
 - [ ] Upcoming meetings (5 min)
-- [ ] Github RSA host key update (1 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Two-stream update (Ryan)
 - [ ] Walk-on topics
+
+## Upcoming meetings
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - TBD
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+Updated
+New
+
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
+    - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
+    - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## Two stream update
+- https://github.com/rgknox/fates/tree/two-stream
+
+## Walk on topics
+    
+# March 27, 2023
+
+*Attendence was low so we deferred a number of these items to next week*
+
+- [x] Upcoming meetings (5 min)
+- [x] Github RSA host key update (1 min)
+- [-] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [-] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [-] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [-] Two-stream update (Ryan)
+- [x] Walk-on topics
 
 ## Github RSA update
 
@@ -31,29 +65,38 @@ See the github [blog post](https://github.blog/2023-03-23-we-updated-our-rsa-ssh
 
 ## Upcoming meetings
 
+*Discussion deferred*
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday March 30 - Carvalhais
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
+*Discussion deferred*
 Integrated
   - [998 (small issues)](https://github.com/NGEET/fates/pull/998), [995 (init no comp)](https://github.com/NGEET/fates/pull/995), [984 (photosyth acclim)](https://github.com/NGEET/fates/pull/984), [E3SM#5369 (elm-fates fire)](https://github.com/E3SM-Project/E3SM/pull/5369)
   
 Updated
-  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): xml patch file added
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): xml patch file added.  Reviewers found.  Testing to start soon.
   - [1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): ctsm software team ok with integrating as in.  To be tested.
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+*Discussion deferred*
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
     - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
     - [Original issue 261](https://github.com/NGEET/fates/issues/261)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+*Discussion deferred*
 
 ## Two stream update
+
+*Discussion deferred*
 - https://github.com/rgknox/fates/tree/two-stream
 
 ## Walk on topics
+- Ryan to create a new E3SM branch to bring some nutrients updates so others don't have to keep tracking his branch.
+- Jessie: Got the elm sparse grid working (on cori) and learned how to make custom sparse grids (Keith Oleson provided the scripts)
+- Jennifer: soil organic carbon discussion
     
 # March 20, 2023
 
@@ -478,3 +521,4 @@ To Do:
 # January 2, 2023
 
 *No meeting due to lab holidays*
+    
