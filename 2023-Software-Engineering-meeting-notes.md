@@ -55,6 +55,7 @@ New
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
   - Jessie is seeing total balance check error cropping up again as was seen in [issue 961](https://github.com/NGEET/fates/issues/961#issuecomment-1492573519)
+  - Rosie noted that she has a post-doc working on implementing the [CLIMA calibration method](https://clima.caltech.edu/files/2020/01/Calibrate-Emulate-Sample-2021.pdf)
 
 ## Two stream update
 - https://github.com/rgknox/fates/tree/two-stream
@@ -68,6 +69,8 @@ New
   - Team approves
 
 ## Walk on topics
+
+- Rosie: Caldararu Silvia contacted Rosie to talk about QUINCY model and FATES
     
 # March 27, 2023
 

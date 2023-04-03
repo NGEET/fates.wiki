@@ -1,21 +1,37 @@
-## 2023
-5th January:
+## Future topics and presenter ideas
 
-19th January:
+- Calibration
+  - NIWOT calibration by Will's group
+- Seed dispersal and recruitment
+  - Greg/Yanlan cross-grid dispersal
+  - Adam recruitment update
+- Land use
+  - Reharmonization update from Shijie 
+  - LUH2 transition matrix
+  - Sam Levis
+- Non-tree pfts
+  - Grasses: Xuilin Gao 
+  - Mosses: Hui Tang
+
+## 2023
+
+5th January: Office hours
+
+19th January: Marcos Longo: Regional scale trait and allometry to inform tropical pfts
 
 2nd February: Nick Smith: C4 photosynthesis 
 
-16th February: 
+16th February: *Cancelled*
 
 2nd March: Linnia Hawkins, Katie Dagon, Dan Kennedy: CLM PPE, calibration and benchmarking discussion
 
-16 March: Julia Maria Chacon-Labella [trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
+16 March: Julia Maria Chacon-Labella [trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue) *rescheduled to April 27*
 
 30 March: Nuno Carvalhais, Max Planck Institute for BGC
 
 13 April: 
 
-27 April: 
+27 April: Julia Maria Chacon-Labella [trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
 
 ## 2022 
 
