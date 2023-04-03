@@ -13,16 +13,18 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
-Integrated
 Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): fixes added to nearest neighbor indexing
 New
+  - [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009)
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): needs reviewers
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
   - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
   - [Original issue 261](https://github.com/NGEET/fates/issues/261)
-- [935 (longwave down)](https://github.com/NGEET/fates/issues/935): Solved and closed.  CTSM#1919 discussion updated with instructions.
+- [1011 (refactor litter dist)](https://github.com/NGEET/fates/issues/1011)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
