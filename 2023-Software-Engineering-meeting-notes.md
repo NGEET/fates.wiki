@@ -46,6 +46,8 @@ Updated
 New
   - [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009): Greg adding other b4b issue fixes.  Needs to be integrated before CTSM#1962 can be retested.
   - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): needs reviewers
+    - Ryan to ask Zachary.  Rosie will also review.
+    - Jennifer noted that this has been discussed from a science perspective in the CA fates meeting.
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 *No updates*
