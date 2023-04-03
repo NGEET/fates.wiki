@@ -26,6 +26,7 @@ New
 
 ## Two stream update
 - https://github.com/rgknox/fates/tree/two-stream
+- [slides](https://docs.google.com/presentation/d/1FDzpecEnl7c8Ym2S4AdLkoJfsDzZFc3x1Rl9xwJmG-U/edit?usp=sharing)
 
 ## Walk on topics
     
