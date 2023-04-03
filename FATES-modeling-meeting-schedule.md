@@ -8,7 +8,6 @@
 - Land use
   - Reharmonization update from Shijie 
   - LUH2 transition matrix
-  - Sam Levis
 - Non-tree pfts
   - Grasses: Xuilin Gao 
   - Mosses: Hui Tang
