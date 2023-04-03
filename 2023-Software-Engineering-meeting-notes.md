@@ -4,7 +4,6 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Two-stream update (Ryan)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -49,6 +48,7 @@ New
   - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): needs reviewers
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+*No updates*
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
@@ -61,7 +61,7 @@ New
 ## Refactoring our core types
 
 - Adrianna asked if the team was comfortable with refactoring patch and cohort types into their own modules
-  - This would also include creating `init` methods to the types instead of having as seperate subroutines
+  - This would also include creating methods to the types (e.g. `init`) instead of having seperate subroutines
   - She will incrementally test to ensure b4b-ness
   - Team approves
 
