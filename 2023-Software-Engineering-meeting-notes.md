@@ -5,7 +5,6 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Two-stream update (Ryan)
-- [ ] Refactoring our core types
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -31,6 +30,7 @@
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [x] Two-stream update (Ryan)
+- [x] Refactoring our core types
 - [x] Walk-on topics
 
 ## Upcoming meetings
@@ -57,6 +57,13 @@ New
 ## Two stream update
 - https://github.com/rgknox/fates/tree/two-stream
 - [slides](https://docs.google.com/presentation/d/1FDzpecEnl7c8Ym2S4AdLkoJfsDzZFc3x1Rl9xwJmG-U/edit?usp=sharing)
+
+## Refactoring our core types
+
+- Adrianna asked if the team was comfortable with refactoring patch and cohort types into their own modules
+  - This would also include creating `init` methods to the types instead of having as seperate subroutines
+  - She will incrementally test to ensure b4b-ness
+  - Team approves
 
 ## Walk on topics
     
