@@ -1,4 +1,4 @@
-# April 03, 2023
+# April 10, 2023
 
 - [ ] Upcoming meetings (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -9,21 +9,50 @@
 - [ ] Walk-on topics
 
 ## Upcoming meetings
-
+  
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - TBD
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
+    - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
+    - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+  - [1011 (Refactor disturbance)](https://github.com/NGEET/fates/issues/1011)
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## Walk on topics
+    
+# April 03, 2023
+
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Two-stream update (Ryan)
+- [x] Walk-on topics
+
+## Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - TBD
+  - We came up with a number of potential options.  Adrianna confirmed with Jackie that Julia could reschedule.
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 Updated
+  - [CTSM#1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): Found nag compiler issue with latest fates tag.  See 1009 below.
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): fixes added to nearest neighbor indexing
-  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958)
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Marcos updating per review suggestions and retesting locally
 New
-  - [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009)
+  - [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009): Greg adding other b4b issue fixes.  Needs to be integrated before CTSM#1962 can be retested.
   - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): needs reviewers
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+  - Jessie is seeing total balance check error cropping up again as was seen in [issue 961](https://github.com/NGEET/fates/issues/961#issuecomment-1492573519)
 
 ## Two stream update
 - https://github.com/rgknox/fates/tree/two-stream
@@ -78,7 +107,7 @@ Integrated
   
 Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): xml patch file added.  Reviewers found.  Testing to start soon.
-  - [1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): ctsm software team ok with integrating as in.  To be tested.
+  - [CTSM#1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): ctsm software team ok with integrating as in.  To be tested.
 
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
