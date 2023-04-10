@@ -15,7 +15,10 @@
 Integrated
   - [CTSM#1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962) and [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009)
   - [E3SM#5508 (soil moisture)](https://github.com/E3SM-Project/E3SM/pull/5508)
+  
+Updates
   - [991 (Restart mem reduce)](https://github.com/NGEET/fates/pull/991): Ryan made updates and testing locally
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): Requested reviews from Zachary and Rosie
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
