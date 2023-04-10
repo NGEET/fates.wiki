@@ -22,6 +22,7 @@ Discussions
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
     - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
     - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+  - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): help requests in using modify_fates_paramfile.py
 Issues
   - [1011 (Refactor disturbance)](https://github.com/NGEET/fates/issues/1011)
   - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014)
