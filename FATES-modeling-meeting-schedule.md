@@ -32,7 +32,7 @@
 
 27 April: Julia Maria Chacon-Labella [trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue)
 
-11 May:
+11 May: Adam Hanbury-Brown, regeneration, and/or seed/recruitment modeling?
 
 25 May: 
 
