@@ -8,15 +8,23 @@
 
 ## Upcoming meetings
   
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - Lingcheng Li 
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [CTSM#1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962) and [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009)
+  - [E3SM#5508 (soil moisture)](https://github.com/E3SM-Project/E3SM/pull/5508)
+  
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+Discussions
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): LAI min (`ai_min`) has maybe re-surfaced?
     - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
     - [Original issue 261](https://github.com/NGEET/fates/issues/261)
+Issues
   - [1011 (Refactor disturbance)](https://github.com/NGEET/fates/issues/1011)
+  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
