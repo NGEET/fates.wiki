@@ -1,14 +1,16 @@
 # April 10, 2023
 
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming meetings (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday April 13 - Lingcheng Li 
+- ESS-PI meeting: May 16-17
+  - Jennifer and Charlie coordinating on a request from Beth Drewniak
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -30,9 +32,17 @@ Discussions
   
 Issues
   - [1011 (Refactor disturbance)](https://github.com/NGEET/fates/issues/1011)
+    - Charlie to start a new issue regarding the related `_localization` variables
   - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014)
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+- Adrianna: refactoring work in progress.  Testing for b4bness as work progresses.
+  - Question: should we refactor standalone procedures as a method?
+    - Ryan: what's the impact on memory?
+    - Greg: suggestion creating a discussion with a table of the function to method conversion
+  - Question: splitting `NaN`s out of zeroing routines?  Yes. 
+- Jessie: FBG simulations running in sparse grid mode.  Amsterdam simulations nearly done.  Waiting on perlmutter coming back up and more allocation hours.
 
 ## Walk on topics
     
