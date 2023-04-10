@@ -24,6 +24,7 @@ Discussions
     - We had tried to remove this, but manually reinstated with [PR 739](https://github.com/NGEET/fates/pull/739)
     - [Original issue 261](https://github.com/NGEET/fates/issues/261)
   - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): help requests in using modify_fates_paramfile.py
+  
 Issues
   - [1011 (Refactor disturbance)](https://github.com/NGEET/fates/issues/1011)
   - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014)
@@ -53,6 +54,7 @@ Updated
   - [CTSM#1962 (soil moisture)](https://github.com/ESCOMP/CTSM/pull/1962): Found nag compiler issue with latest fates tag.  See 1009 below.
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): fixes added to nearest neighbor indexing
   - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Marcos updating per review suggestions and retesting locally
+  
 New
   - [1009 (line continuation)](https://github.com/NGEET/fates/pull/1009): Greg adding other b4b issue fixes.  Needs to be integrated before CTSM#1962 can be retested.
   - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): needs reviewers
