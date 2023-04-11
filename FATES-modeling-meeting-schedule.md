@@ -28,9 +28,9 @@
 
 30 March: Nuno Carvalhais, Max Planck Institute for BGC
 
-13 April: Lingcheng Li, coexistence and machine learning
+13 April: Lingcheng Li: coexistence and machine learning
 
-27 April: 
+27 April: Shijie Shu, Charlie Koven, Gregory Lemieux: LUH2 updates
 
 11 May: 
 
