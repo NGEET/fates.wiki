@@ -36,15 +36,13 @@ Integrated
   - [991 (Restart mem reduce)](https://github.com/NGEET/fates/pull/991)
   
 Updates
-  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999)
+  - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959): Erik requesting changes
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 Discussions
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue.
   - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
-  
-Issues
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 
