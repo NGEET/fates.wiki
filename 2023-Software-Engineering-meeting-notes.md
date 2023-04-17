@@ -19,16 +19,22 @@ Integrated
   
 Updates
   - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959): Erik requesting changes
+  - [1008 (biomass partition)](https://github.com/NGEET/fates/pull/1008): Zachary agreed to review
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 Discussions
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue.
   - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
+  
+Issue
+  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): needs PR
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
-## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+## Two-stream progress update
+
+- [Presentation slide deck](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
 
 ## Walk on topics
     
