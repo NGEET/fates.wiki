@@ -1,5 +1,38 @@
 # April 10, 2023
 
+- [ ] Upcoming meetings (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+## Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): LUH2 updates
+- ESS-PI meeting: May 16-17
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [991 (Restart mem reduce)](https://github.com/NGEET/fates/pull/991)
+  
+Updates
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999)
+  
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+Discussions
+  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue.
+  - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
+  
+Issues
+
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+
+## Walk on topics
+    
+# April 10, 2023
+
 - [x] Upcoming meetings (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
