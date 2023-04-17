@@ -12,24 +12,6 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): LUH2 updates
 - ESS-PI meeting: May 16-17
 
-
-
-
-
-
-# April 10, 2023
-
-- [ ] Upcoming meetings (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
-
-## Upcoming meetings
-  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): LUH2 updates
-- ESS-PI meeting: May 16-17
-
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
 Integrated
@@ -44,7 +26,9 @@ Discussions
   - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue.
   - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
 
-## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
 
 ## Walk on topics
     
