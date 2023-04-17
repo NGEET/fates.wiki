@@ -1,11 +1,11 @@
 # April 17, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+- [x] Walk-on topics
 
 ## Upcoming meetings
   
@@ -18,24 +18,41 @@ Integrated
   - [991 (Restart mem reduce)](https://github.com/NGEET/fates/pull/991)
   
 Updates
-  - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959): Erik requesting changes
-  - [1008 (biomass partition)](https://github.com/NGEET/fates/pull/1008): Zachary agreed to review
+  - [958 (Deciduous phenology)](https://github.com/NGEET/fates/pull/958)
+    - Elongation factors added as arguments to the allometry.  Scientific testing looks very similar.
+    - Crown damage needed to be integrated.  Jessie and Charlie to review.
+    - Ready to deconflict and regression test soon.
+  - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959) 
+    - Erik reviewed.  Some changes requested.  Also recommending review from Will.
+  - [1008 (biomass partition)](https://github.com/NGEET/fates/pull/1008): Zachary agreed to review.  Rosie confirmed review as well.
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-Discussions
-  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue.
-  - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
-  
 Issue
-  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): needs PR
+  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014)
+    - Discussion held.  There will be followup.  Marcos likely to take point on pull request.
+  
+Discussions
+  - [1007 (hydro output error)](https://github.com/NGEET/fates/discussions/1007): Tested re-removing.  This is still an issue (#261).
+    - Ryan wants to priorize this.
+  - [1015 (modify param file help)](https://github.com/NGEET/fates/discussions/1015): Ryan providing support
+    - Ryan spun out part of this into a new discussion (#1020) about hydro calibration and noted that he asked for others to suggest additional answers.
 
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
+- Adrianna: focus will be limited to cohort refactoring to avoid complicating the forthcoming LUH2 PR from Charlie.
+  - Type bound procedures doesn't increase the memory load appreciably.
+- Rosie: albedo bias structure bewtween CERES and GEWEX looks different based on looking at impact of reducing rhonir and rhovis.
+  - Rosie is going to do some comparison to clm5 biases, but then move on from this due to shift to 2-stream
+- Jessie: first round or results submitted to DBEN.  Moving on to trying to get the transitions to be represented.
+
 ## Two-stream progress update
 
-- [Presentation slide deck](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
-
+- [Presentation slide deck](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) - deffered
+- Update: Marcos and Ryan math deriviation are consistent (and match previous efforts).
+  - Working on figuring out ways to make reductions in the size of necessary calculations.
+- Q: is the current trimming method going to be compatible with 2-stream?
+  
 ## Walk on topics
     
 # April 10, 2023
