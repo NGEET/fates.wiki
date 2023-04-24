@@ -18,8 +18,9 @@
   - [958 (Deciduous phenology)](https://github.com/NGEET/fates/pull/958): crown damage overlap review status?
 
 Updated
-  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): under review, Yanlan responsed
-  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): under reviewer
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008)
+  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604)
 
 New
   - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): needs reviewers
@@ -31,11 +32,11 @@ New
 Update
   - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): Charlie checked responded
   
-## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
-## Two-stream progress update
+## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
 
-- [Presentation slide deck](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) - deffered
+## [FATES history compatibility with MIPs](https://docs.google.com/presentation/d/1qT8ETFj4-dux6zrAQNkciXbh-zjsG5Pl8R4LHRFYdDo/edit#slide=id.g23946a5d35a_0_21) (Jessica)
   
 ## Walk on topics
     
