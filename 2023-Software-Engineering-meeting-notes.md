@@ -15,13 +15,21 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
+  - [958 (Deciduous phenology)](https://github.com/NGEET/fates/pull/958): crown damage overlap review status?
+
+Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): under review, Yanlan responsed
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): under reviewer
+
 New
-  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021)
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): needs reviewers
   - [1022 (fates_rad_leaf_xl)](https://github.com/NGEET/fates/pull/1022)
+  - [1023 (Termination mortality)](https://github.com/NGEET/fates/pull/1023): needs reviewers
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- No new issues or discussions
+Update
+  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): Charlie checked responded
   
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
