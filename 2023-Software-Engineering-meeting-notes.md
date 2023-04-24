@@ -5,6 +5,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+- [ ] [FATES history compatibility with MIPs](https://docs.google.com/presentation/d/1qT8ETFj4-dux6zrAQNkciXbh-zjsG5Pl8R4LHRFYdDo/edit#slide=id.g23946a5d35a_0_21)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
