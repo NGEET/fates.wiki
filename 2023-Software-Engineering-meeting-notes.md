@@ -1,3 +1,35 @@
+# April 24, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+- [ ] Walk-on topics
+
+## Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): LUH2 updates
+- ESS-PI meeting: May 16-17
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+New
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021)
+  - [1022 (fates_rad_leaf_xl)](https://github.com/NGEET/fates/pull/1022)
+  
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- No new issues or discussions
+  
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+## Two-stream progress update
+
+- [Presentation slide deck](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) - deffered
+  
+## Walk on topics
+    
 # April 17, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
