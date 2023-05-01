@@ -1,3 +1,40 @@
+# May 1, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+- [ ] Walk-on topics
+
+## Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 11 - TBD
+- ESS-PI meeting: May 16-17
+
+## [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008)
+  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604)
+
+New
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): needs reviewers
+  - [1022 (fates_rad_leaf_xl)](https://github.com/NGEET/fates/pull/1022)
+  - [1023 (Termination mortality)](https://github.com/NGEET/fates/pull/1023): needs reviewers
+  
+## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+Update
+  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): Charlie checked responded
+  
+## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+
+## Walk on topics
+    
 # April 24, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
@@ -15,9 +52,8 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
-  - [958 (Deciduous phenology)](https://github.com/NGEET/fates/pull/958): crown damage overlap review status?
-
 Updated
+  - [958 (Deciduous phenology)](https://github.com/NGEET/fates/pull/958): crown damage overlap review status?
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
   - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008)
   - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604)
