@@ -11,6 +11,7 @@
 ## Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 11 - TBD
+  - We will decide on office hours or cancellation next week
 - ESS-PI meeting: May 16-17
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
@@ -29,9 +30,20 @@ Updates
   
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Jessica: Working on carbon budget tracking through all organs.  To be a PR soon.
+  - Assessing what TRENDY output requirements are already incorporated into fates. 
+- Adrianna: Continuing to work on unit testing.  Continuing ahead with short term solution to read in parameter values.  Not pursuing longer term fates pio option at this time.
+  - IO discussion recap
+
 ## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
 
+- Marcos: discussion of clumping index methodology
+  - Current method is each cohort as its own scattering element 
+
 ## LUH2 update (Charlie, Greg)
+
+- Greg: SCORPIO divergence from PIO on variable dimension check is causing a read crash.  Check in with the commit author about the definition of "extra dimensions".
+  - Related to Adrianna's IO exploration: ask about general history of divergence between PIO and SCORPIO
 
 ## Walk on topics
     
