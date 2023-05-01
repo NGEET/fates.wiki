@@ -4,7 +4,8 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing)
+- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
+- [ ] LUH2 update (5 min)
 - [ ] Walk-on topics
 
 ## Upcoming meetings
@@ -14,24 +15,23 @@
 
 ## [PR board status](https://github.com/NGEET/fates/projects/7)
 
-Updated
+Updates
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): deconflicted and reviewed.  To be tested.
+  - [1022 (fates_rad_leaf_xl)](https://github.com/NGEET/fates/pull/1022): minor changes requested
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005)
-  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008)
-  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604)
-
-New
-  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): needs reviewers
-  - [1022 (fates_rad_leaf_xl)](https://github.com/NGEET/fates/pull/1022)
-  - [1023 (Termination mortality)](https://github.com/NGEET/fates/pull/1023): needs reviewers
+    - Greg and Yanlan responded to review comments. Issue/discussions to be generated based on suggestions.
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): Adam updated per suggestions.
+  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): Approved.  Awaiting integration.
   
 ## Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-Update
-  - [1014 (bleaf vs bstore_allom call)](https://github.com/NGEET/fates/issues/1014): Charlie checked responded
+- No new or updated discussions or issues
   
 ## [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ## [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+
+## LUH2 update (Charlie, Greg)
 
 ## Walk on topics
     
