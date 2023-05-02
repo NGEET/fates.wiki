@@ -9,7 +9,6 @@
   - Reharmonization update from Shijie 
   - LUH2 transition matrix
 - Non-tree pfts
-  - Grasses: Xuilin Gao 
   - Mosses: Hui Tang
 
 ## 2023
