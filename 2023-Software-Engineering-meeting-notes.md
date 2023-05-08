@@ -25,8 +25,8 @@ Updates
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 New
-  - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual
-  - Need better protections for negative storage termination flux and negative germination flux to the litter pool
+  - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual [Link](https://github.com/NGEET/fates/blob/sci.1.65.4_api.25.4.0/biogeophys/FatesPlantRespPhotosynthMod.F90#L646)
+  - Need better protections for negative storage termination flux and negative germination flux to the litter pool [Link](https://github.com/NGEET/fates/blob/sci.1.65.4_api.25.4.0/biogeochem/EDCohortDynamicsMod.F90#L791)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
