@@ -5,9 +5,6 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (1 min)
-- [ ] Issues (9 min): 
-  - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual
-  - Need better protections for negative storage termination flux and negative germination flux to the litter pool
 - [ ] LUH2 update (5 min)
 - [ ] Walk-on topics
 
@@ -19,10 +16,17 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
+New
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): priortize this to avoid conflicts
 Updates
+  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): awaiting one more approval before integration
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): awaiting second reviewer.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+New
+  - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual
+  - Need better protections for negative storage termination flux and negative germination flux to the litter pool
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
@@ -36,13 +40,13 @@ Updates
 
 # May 1, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
-- [ ] LUH2 update (5 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
+- [x] LUH2 update (5 min)
+- [x] Walk-on topics
 
 ## Upcoming meetings
   
