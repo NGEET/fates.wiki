@@ -5,7 +5,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
-- [ ] Issues: 
+- [ ] Issues (5 min): 
   - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual
   - Need better protections for negative storage termination flux and negative germination flux to the litter pool
 - [ ] LUH2 update (5 min)
