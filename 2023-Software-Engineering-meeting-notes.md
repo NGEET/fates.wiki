@@ -9,40 +9,25 @@
 
 ### Upcoming meetings
   
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 24 - TBD
-  - Consensus is to cancel this.
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 25 - Julia Maria Chacon-Labella
 - ESS-PI meeting: May 16-17
+- E3SM All-Hands: June 26-28
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
-New
-  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): priortize this to avoid conflicts
-    - Plan is to integrate all prior PRs before incorporating this one.
-    - Charlie previewed the conflicts: they are a few hours of work, but not daunting
+Integrated
+  - [1022 (fates xl values)](https://github.com/NGEET/fates/pull/1024) and [1023 (termination mort)](https://github.com/NGEET/fates/pull/1024)
 Updates
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): review ongoing
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): parameter patch xml file added.  Associated parameter tool update forthcoming.
   - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): awaiting one more approval before integration
-  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): Rosie to review
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-New
-  - Photosynthesis being applied on mean pft-layer-level leaf areas, not cohort-actual [Link](https://github.com/NGEET/fates/blob/sci.1.65.4_api.25.4.0/biogeophys/FatesPlantRespPhotosynthMod.F90#L646)
-    - Consensus is to move forward with Ryan's idea
-  - Need better protections for negative storage termination flux and negative germination flux to the litter pool [Link](https://github.com/NGEET/fates/blob/sci.1.65.4_api.25.4.0/biogeochem/EDCohortDynamicsMod.F90#L791)
-    - Ryan to continue to investigate this and start a github discussion
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
-- Rosie: Improvements made in calibrating out the bias compared against CLM5.1.  Working on the ILAMB comparison currently against CERES data.  Started investigating GPP & ET calibration.
-  - Jennifer has a branch with daylength addition to FATES that ELM/CLM both have.  Rosie noted this is something she had to remove from CLM to aid comparison.
-  - Which to work on first?  What is the lowest hanging fruit?  Daylength?  Acclimation?
-
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
-
-- Deferred
-
-### LUH2 update (Charlie, Greg)
-- Deferred
 
 
 
