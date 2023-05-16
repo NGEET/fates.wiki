@@ -1,11 +1,39 @@
-# May 15, 2023
+# May 22, 2023
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
+- [ ] LUH2 update (5 min)
 - [ ] Walk-on topics
+
+### Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 25 - Julia Maria Chacon-Labella
+- E3SM All-Hands: June 26-28
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+
+### LUH2 update (Charlie, Greg)
+
+***
+
+
+# May 15, 2023
+
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (5 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
   
@@ -17,6 +45,7 @@
 
 Integrated
   - [1022 (fates xl values)](https://github.com/NGEET/fates/pull/1024) and [1023 (termination mort)](https://github.com/NGEET/fates/pull/1024)
+ 
 Updates
   - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): review ongoing
   - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): parameter patch xml file added.  Associated parameter tool update forthcoming.
@@ -28,7 +57,6 @@ Updates
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
-
 
 
 ***
