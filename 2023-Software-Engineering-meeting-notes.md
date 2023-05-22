@@ -57,6 +57,7 @@ New
 ### Walk-on Topics
 
 - Jessica has an intern coming in that will be partnering with Margeret Torn's intern to run fates at Blogit (sp?) Experimental Site
+- Adrianna and Marocs' postdoc will try and meet up at the NEON meeting
 
 ***
 
