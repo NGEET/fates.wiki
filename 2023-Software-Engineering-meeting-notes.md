@@ -10,18 +10,35 @@
 
 ### Upcoming meetings
   
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 25 - Julia Maria Chacon-Labella
-- E3SM All-Hands: June 26-28
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday May 25 - Julia Maria Chacon-Labella
+- JuliaHub call (Greg & Ryan): Friday May 26, 8:30 AM PDT
+- [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
+- CTSM bug squash week: July 10-14
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): awaiting one more approval before integration
+Updates
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): testing underway.  Looking into non-b4b restarts.
+    - [CTSM#2009 (paramfile/test updates)](https://github.com/ESCOMP/CTSM/pull/2009): associated with pr958
+New 
+  - [1032 (luh2 data tooling)](https://github.com/NGEET/fates/pull/1032): tooling to curate luh2 data for fates use
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+New 
+  - [1029 (`init_cohort` and `recruitment`)](https://github.com/NGEET/fates/pull/1029)
+  - [1030 (refactor site type)](https://github.com/NGEET/fates/pull/1030)
+  - [1031 (Parallel regridding)](https://github.com/NGEET/fates/pull/1031)
+  - [1033 (Automated tool testing)](https://github.com/NGEET/fates/pull/1033)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
 
 ### LUH2 update (Charlie, Greg)
+
 
 ***
 
@@ -48,7 +65,7 @@ Integrated
  
 Updates
   - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): review ongoing
-  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): parameter patch xml file added.  Associated parameter tool update forthcoming.
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): parameter patch xml file added.  Associated parameter tool update forthcoming.
   - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): awaiting one more approval before integration
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
