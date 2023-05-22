@@ -12,16 +12,22 @@
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday May 25 - Julia Maria Chacon-Labella
 - JuliaHub call (Greg & Ryan): Friday May 26, 8:30 AM PDT
+  - JuliaHub reached out to Greg.  Others welcome to attend if so desired.
+- [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): July 12-14
+  - Charlie to attend in person
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
+  - Ryan, Charlie, Greg will be attending virtually.  Jessica will be on site.
 - CTSM bug squash week: July 10-14
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 Integrated
   - [E3SM#5604 (NP refactor)](https://github.com/E3SM-Project/E3SM/pull/5604): awaiting one more approval before integration
+
 Updates
   - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): testing underway.  Looking into non-b4b restarts.
     - [CTSM#2009 (paramfile/test updates)](https://github.com/ESCOMP/CTSM/pull/2009): associated with pr958
+    
 New 
   - [1032 (luh2 data tooling)](https://github.com/NGEET/fates/pull/1032): tooling to curate luh2 data for fates use
   
@@ -35,10 +41,19 @@ New
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Adrianna: calibration cascade at NEON sites.  She is working on updating surface data to have LAI reflect actual observations at the site.
+  - Marcos and Adrianna to talk about common approaches to this challenge.  Comparison of ML techniques.
+
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+
+- Currently grappling with two-stream resulting in lower than expected LAI.  Presented diagnostic case without trimming and N-scaling of dark respiration.
+  - Potential: could we use observed data to help benchmark if the results are actually as expected (i.e. instead of comparing against Norman).  Ryan and Adrianna to look into data at BCI and NEON, respectively.  Marcos noted that Manaus has some old data.
 
 ### LUH2 update (Charlie, Greg)
 
+### Walk-on Topics
+
+- Jessica has an intern coming in that will be partnering with Margeret Torn's intern to run fates at Blogit (sp?) Experimental Site
 
 ***
 
