@@ -48,8 +48,11 @@ New
 
 - Currently grappling with two-stream resulting in lower than expected LAI.  Presented diagnostic case without trimming and N-scaling of dark respiration.
   - Potential: could we use observed data to help benchmark if the results are actually as expected (i.e. instead of comparing against Norman).  Ryan and Adrianna to look into data at BCI and NEON, respectively.  Marcos noted that Manaus has some old data.
+  - LAPACK seems to be pulling its weight wrt the 2-stream matrix inversions: speed difference between Norman and 2-stream doesn't seem very apparent.
 
 ### LUH2 update (Charlie, Greg)
+
+- See LUH2 data tool PR above.  Greg working on discrepency handling between where LUH2 data says there isn't data, but HLM says there is.
 
 ### Walk-on Topics
 
