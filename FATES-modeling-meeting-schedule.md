@@ -45,6 +45,8 @@
 
 TBD: Rachel Ward
 
+To Ask: Zachary Robbins
+
 ## 2022 
 
 18th August: Visualization discussion
