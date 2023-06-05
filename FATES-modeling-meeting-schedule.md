@@ -10,9 +10,8 @@
   - LUH2 transition matrix
 - Non-tree pfts
   - Mosses: Hui Tang
-
-To be scheduled: Rachel Ward
-To Ask: Zachary Robbins
+- To be scheduled: Rachel Ward
+- To Ask: Zachary Robbins
 
 ## 2023
 
