@@ -11,6 +11,9 @@
 - Non-tree pfts
   - Mosses: Hui Tang
 
+To be scheduled: Rachel Ward
+To Ask: Zachary Robbins
+
 ## 2023
 
 5th January: Office hours
@@ -42,10 +45,6 @@
 6 July: TBD
 
 20 July: Adam Hanbury-Brown, recruitment and/or regeneration
-
-TBD: Rachel Ward
-
-To Ask: Zachary Robbins
 
 ## 2022 
 
