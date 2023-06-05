@@ -50,6 +50,8 @@ Updates
   - Greg investigating indexing by age issue.  Caused by disturbance rate being larger than one, but not sure why this isn't being scaled as expected.
 
 ### Walk-on Topics
+- Publishing discussion: model description paper suggestion (Marcos)
+  - Convert technote?
 
 ***
 
