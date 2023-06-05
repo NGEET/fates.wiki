@@ -2,11 +2,11 @@
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Two-stream progress update](https://github.com/NGEET/fates/pull/1036) (5 min)
-- [ ] LUH2 update (5 min)
-- [ ] Walk-on topics
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Two-stream progress update](https://github.com/NGEET/fates/pull/1036) (5 min)
+- [x] LUH2 update (5 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
   
@@ -35,19 +35,19 @@ Updates
 - No new issues of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
-- Calibrating for NEON sites
+- Calibrating for NEON sites (Adrianna)
   - Questions: use default pft or specific NEON set? Joint calibration across all sites or individual site calibration?
   - Marcos and Adrianna have been talking about creating specific pfts for the site similar to his work in tropics
   - Making the LAI on surface data sets match site data
 
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+- Previewed draft PR #1036
+  - Discussion of history output changes and unit test pr
 
 ### LUH2 update (Charlie, Greg)
 
 - Run testing on Perlmutter on going
   - Greg investigating indexing by age issue.  Caused by disturbance rate being larger than one, but not sure why this isn't being scaled as expected.
-
-
 
 ### Walk-on Topics
 
