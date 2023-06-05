@@ -1,7 +1,7 @@
 # June 5, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two-stream progress update](https://github.com/NGEET/fates/pull/1036) (5 min)
@@ -14,6 +14,7 @@
 - [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 12-14
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
 - CTSM bug squash week: July 10-14
+- Related: Add Chongang to this software meeting invite.  Charlie to send.
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -31,12 +32,21 @@ Updates
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): Maybe push this ahead of #958, behind #1008
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+- No new issues of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+- Calibrating for NEON sites
+  - Questions: use default pft or specific NEON set? Joint calibration across all sites or individual site calibration?
+  - Marcos and Adrianna have been talking about creating specific pfts for the site similar to his work in tropics
+  - Making the LAI on surface data sets match site data
 
 ### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
 
 ### LUH2 update (Charlie, Greg)
+
+- Run testing on Perlmutter on going
+  - Greg investigating indexing by age issue.  Caused by disturbance rate being larger than one, but not sure why this isn't being scaled as expected.
+
 
 
 ### Walk-on Topics
