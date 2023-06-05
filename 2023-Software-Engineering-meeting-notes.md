@@ -11,12 +11,24 @@
 ### Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday June 8 - Xiulin Gao
-- [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): July 12-14
+- [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 12-14
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
 - CTSM bug squash week: July 10-14
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
+Integrated
+  - [CTSM#2010 (double precision)](https://github.com/ESCOMP/CTSM/pull/2010)
+
+New 
+  - [1034 (SolarRad Unit test)](https://github.com/NGEET/fates/pull/1034): WIP.  Refactor PR to come in first.
+  - [1036 (2-stream)](https://github.com/NGEET/fates/pull/1036): Drafted
+
+Updates
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Potetial cache issues only on specific machine/os?
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Ryan to help look into non-b4b restarts
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008): Pushing this to head of the queue
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): Maybe push this ahead of #958, behind #1008
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
