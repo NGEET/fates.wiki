@@ -1,3 +1,47 @@
+# June 12, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Two-stream progress update](https://github.com/NGEET/fates/pull/1036) (5 min)
+- [ ] LUH2 update (5 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday June 22 - TBD
+- [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 12-14
+- [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
+- CTSM bug squash week: July 10-14
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [1008 (biomass partitioning)](https://github.com/NGEET/fates/pull/1008)
+
+New 
+  - [1041 (EMA NPP fix)](https://github.com/NGEET/fates/pull/1041)
+  - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): coordinated e3sm PR forthcoming
+
+Updates
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Ryan found ERS fix
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Reviews underway
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+  - [1039 (uninitialized ema_npp)](https://github.com/NGEET/fates/pull/1031)
+  - [1014 (storage maintenance respiration)](https://github.com/NGEET/fates/pull/1014): two followup questions added from Marcos
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### [Two-stream progress update](https://docs.google.com/presentation/d/1YEuIMUXPMMPWK8uNq8jbJqYSAxZtgxrUZosQiCGdOHI/edit?usp=sharing) (Ryan)
+
+### LUH2 update (Charlie, Greg)
+
+### Walk-on Topics
+
+***
+
 # June 5, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
