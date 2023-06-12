@@ -24,12 +24,17 @@ New
   - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): coordinated e3sm PR forthcoming
 
 Updates
-  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Ryan found ERS fix
-  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Reviews underway
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): ERS fix invesitgation still ongoing
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Reviews underway.  Ryan to submit PR to PR.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+Issues
   - [1039 (uninitialized ema_npp)](https://github.com/NGEET/fates/pull/1031)
   - [1014 (storage maintenance respiration)](https://github.com/NGEET/fates/pull/1014): two followup questions added from Marcos
+
+Discussions
+  - [1038 (paramfile size)](https://github.com/NGEET/fates/discussions/1038)
+
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
@@ -38,6 +43,7 @@ Updates
 ### LUH2 update (Charlie, Greg)
 
 ### Walk-on Topics
+- Land Sites Platform paper published: https://onlinelibrary.wiley.com/doi/10.1111/gcb.16808
 
 ***
 
