@@ -11,7 +11,7 @@
 - Non-tree pfts
   - Mosses: Hui Tang
 - To be scheduled: Rachel Ward
-- To Ask: Zachary Robbins
+- To Ask: Zachary Robbins, NorESM team (user friendly fates interface)
 
 ## 2023
 

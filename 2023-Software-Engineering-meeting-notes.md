@@ -1,15 +1,17 @@
 # June 12, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] LUH2 update (5 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] LUH2 update (5 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday June 22 - TBD
+  - Charlie to ask Zachary about presenting 
+  - Charlie suggested making the fates_developers google group the distribution list for the software meeting
 - [CESM 2023 Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): June 12-14
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
 - CTSM bug squash week: July 10-14
@@ -37,11 +39,19 @@ Discussions
 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
-
+- Jessie: report back from demographic benchmarking model intercomparison project (D-BEN)
+- Jessie: continuing to review LAI bias
+  
 ### LUH2 update (Charlie, Greg)
+- There has been an issue with the model crashing 8 months into a global run due to BalanceCheck
+  - Issue appears to have been a problem with `max_patch_per_col` (hlm-side).  Updating this with `maxpatch_total` alleviates the issue. 
 
 ### Walk-on Topics
 - Land Sites Platform paper published: https://onlinelibrary.wiley.com/doi/10.1111/gcb.16808
+- Roughness length issue: 
+  - Rosie noted in an email that roughness length looks like its an order of mag different
+  - Jessie: fates is passing roughness length back to elm, but it might not be getting updated
+    - Might have been using bareground version of this (`z0mg`)
 
 ***
 
