@@ -29,6 +29,8 @@
 
 *No meeting due to federal holiday*
 
+***
+
 # June 12, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
