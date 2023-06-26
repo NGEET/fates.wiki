@@ -1,3 +1,33 @@
+# July 03, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Two-stream update (5 min)
+- [ ] LUH2 update (5 min)
+- [ ] Walk-on topics
+     
+### Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday July 06 - TBD
+  - Global carbon budget meeting is this day
+- CTSM bug squash week: July 10-14
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Two-stream update (Ryan)
+
+### LUH2 update (Charlie, Greg)
+
+### Walk-on Topics
+
+***
+
 # June 26, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
