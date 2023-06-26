@@ -7,10 +7,11 @@
 - [ ] Two-stream update (5 min)
 - [ ] LUH2 update (5 min)
 - [ ] Walk-on topics
-
+     
 ### Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday July 06 - TBD
+  - Global carbon budget meeting is this day
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
 - CTSM bug squash week: July 10-14
 
@@ -18,7 +19,7 @@
 
 Updates
   - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Ryan ID'd possible ERS fix in issue #1046 (see below)
-  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Testing forthcoming.
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Testing forthcoming.  Marcos to re-review Adam's updates.
   - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Testing on cheyenne forthcoming.  Discussing integration into ctsm5.2 data pipeline.
   - [1041 (EMA NPP fix)](https://github.com/NGEET/fates/pull/1041): Initial testing looks good.  This needs an ELM-side parameter file update.  Suggestion to update E3SM#5699 to update param file and point to this fix is pending feedback.
   
@@ -36,8 +37,18 @@ Discussions
   - [1044 (Clumping in SP)](https://github.com/NGEET/fates/discussions/1044)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+- Adrianna: Met with Katie Dagon and Daniel Kennedy to discuss PPE division of labor.  Can we just split up by fates/clm or are there clm params fates relies on?
+  - CLM soil and ice albedo parameters would be important for fates PPE
+  - Note PPE will not be run on latest fates commit
+- Rosie: calibration update
+  - Rosie will stop here current results given that Ryan's work and Adrianna's PPE are forthcoming.
+  - Carbon use efficiency (NPP/GPP) is very high in temperate and boreal post GPP calibration (using Ryan et al resp)
+  - LAI is looking low (consistent with what Jessie is seeing as well in the tropics)
+  - Charlie: Jessie to take up work synthesizing GEM data in conjuntction with Yadvinder Malhi to help solve this problem
   
 ### Two-stream update (Ryan)
+- no update
 
 ### LUH2 update (Charlie, Greg)
 
@@ -47,6 +58,9 @@ Discussions
   - CTSM software meeting folks agreed to add xesmf to ctsm_pylib (see [6-22-2023 meeting notes](https://docs.google.com/document/d/1Qn9c7NiGxYMN3p47Fpa0QINLwwxzRpGXG61GsuGjVM0/edit#heading=h.1t4b1ie2fkoj))
 
 ### Walk-on Topics
+- Adrianna: CESM workshop discussion of minimum shippable fates
+  - Check on updating fates to use LAI streams
+  - Getting 2-stream in for this is high priority
 
 ***
 

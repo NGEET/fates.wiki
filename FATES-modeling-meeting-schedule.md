@@ -42,6 +42,7 @@
 22 June: *Canelled*
 
 6 July: TBD
+- Global carbon budget meeting is this day
 
 20 July: Adam Hanbury-Brown, recruitment and/or regeneration
 
