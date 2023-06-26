@@ -39,7 +39,7 @@
 
 8 June: Xiulin Gao, Oak/grass simulations in California
 
-22 June: TBD
+22 June: *Canelled*
 
 6 July: TBD
 

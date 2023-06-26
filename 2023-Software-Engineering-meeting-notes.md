@@ -4,22 +4,47 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Two-stream update (5 min)
 - [ ] LUH2 update (5 min)
 - [ ] Walk-on topics
 
 ### Upcoming meetings
   
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday June 22 - TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday July 06 - TBD
 - [E3SM 2023 All-Hands](https://acme-climate.atlassian.net/l/cp/5tuK6ZjV): June 26-28, Denver Airport Convention Center
 - CTSM bug squash week: July 10-14
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Updates
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958): Ryan ID'd possible ERS fix in issue #1046 (see below)
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Testing forthcoming.
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Testing on cheyenne forthcoming.  Discussing integration into ctsm5.2 data pipeline.
+  - [1041 (EMA NPP fix)](https://github.com/NGEET/fates/pull/1041): Initial testing looks good.  This needs an ELM-side parameter file update.  Suggestion to update E3SM#5699 to update param file and point to this fix is pending feedback.
+  
+New
+  - [1043 (tooling typo fix)](https://github.com/NGEET/fates/pull/1045): Fixes typo in default tool arguments section
+  - [1045 (site refactor)](https://github.com/NGEET/fates/pull/1045): Moves fates sites type into it's own module
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+Issues
+  - [1046 (restart indexing)](https://github.com/NGEET/fates/issues/1046): potential fix to ERS issue in #958
+  - [1042 (site-level units/descriptions)](https://github.com/NGEET/fates/issues/1042)
+
+Discussions
+  - [1044 (Clumping in SP)](https://github.com/NGEET/fates/discussions/1044)
+  
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
   
+### Two-stream update (Ryan)
+
 ### LUH2 update (Charlie, Greg)
+
+- CTSM-FATES API ported from ELM-FATES successfully last week.  
+- LUH2 data tooling: discussing integration into ctsm5.2 data workflow
+  - Refactoring may be necessary for integration.  Testing on cheyenne is next step.
+  - CTSM software meeting folks agreed to add xesmf to ctsm_pylib (see [6-22-2023 meeting notes](https://docs.google.com/document/d/1Qn9c7NiGxYMN3p47Fpa0QINLwwxzRpGXG61GsuGjVM0/edit#heading=h.1t4b1ie2fkoj))
 
 ### Walk-on Topics
 
@@ -63,6 +88,7 @@ Updates
   - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Reviews underway.  Ryan to submit PR to PR.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
 Issues
   - [1039 (uninitialized ema_npp)](https://github.com/NGEET/fates/pull/1031)
   - [1014 (storage maintenance respiration)](https://github.com/NGEET/fates/pull/1014): two followup questions added from Marcos
