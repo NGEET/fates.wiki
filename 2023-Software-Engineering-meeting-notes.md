@@ -12,6 +12,8 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday July 06 - TBD
   - Global carbon budget meeting is this day
 - CTSM bug squash week: July 10-14
+- Distinguished Scientist Seminar Series, Sonia I. Seneviratne: Thursday, July 20th, 2023, 10-11:30 AM PDT
+  - Jennifer hosting
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
   
@@ -22,24 +24,30 @@ Integrated
 Updated
   - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Ryan testing
   - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Deconflicted.  Initial testing revealed initialization error.  Greg working on solution.
+    - Look to see where we could add checks against regeneration_model to avoid allocation when not needed.
   - [1041 (EMA NPP fix)](https://github.com/NGEET/fates/pull/1041): Needs debug mode test.  Land developer tests are all non-debug.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 Closed
-  - [1046 (restart indexing)](https://github.com/NGEET/fates/issues/1046): via #958 abov  e
+  - [1046 (restart indexing)](https://github.com/NGEET/fates/issues/1046): via #958 above
 
 New
-  - [1047 (restart indexing)](https://github.com/NGEET/fates/issues/1047): minor comment update.  Incorporate into BGC or Tree recruitment
+  - [1047 (unit-longname discrepency)](https://github.com/NGEET/fates/issues/1047): minor comment update.  Incorporate into BGC or Tree recruitment
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
-### Two-stream update (Ryan)
-
-### LUH2 update (Charlie, Greg)
+- Jessie: Vertical scaling of respiration progress.  Still need to look into low LAI issue (trimming, uptake)
+- Rosie: freezing tolerance testing
+- Rosie: adding list of biases to correct in minimum shippable fates document
+  - Rosie: will share current parameterization file that addresses many of these
 
 ### Walk-on Topics
 
+- Ryan: should we consider adding a forest size structure approximation in SP mode (for calibration and otherwise)?  
+  - Improving biomass representation and rooting depth for SP+Hydro.
+  - Charlie: this will be useful when Gordon's multilayer canopy atmospheric model comes in to clm.
+  
 ***
 
 # June 26, 2023
