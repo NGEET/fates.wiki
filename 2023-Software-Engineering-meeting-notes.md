@@ -15,7 +15,22 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
   
+Integrated
+  - [958 (drought deciduous)](https://github.com/NGEET/fates/pull/958), [1043 (tooling typo fix)](https://github.com/NGEET/fates/pull/1045)
+    - [CTSM#2009 (paramfile/test updates)](https://github.com/ESCOMP/CTSM/pull/2009): associated with pr958, awaiting ctsm-side integration
+  
+Updated
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Ryan testing
+  - [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021): Deconflicted.  Initial testing revealed initialization error.  Greg working on solution.
+  - [1041 (EMA NPP fix)](https://github.com/NGEET/fates/pull/1041): Needs debug mode test.  Land developer tests are all non-debug.
+  
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+Closed
+  - [1046 (restart indexing)](https://github.com/NGEET/fates/issues/1046): via #958 abov  e
+
+New
+  - [1047 (restart indexing)](https://github.com/NGEET/fates/issues/1047): minor comment update.  Incorporate into BGC or Tree recruitment
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
