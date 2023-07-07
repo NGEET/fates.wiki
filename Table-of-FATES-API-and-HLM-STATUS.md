@@ -2,6 +2,7 @@ The following table list the FATES API and the corresponding HLM tag associated 
 
 | FATES API   | CTSM Tag | E3SM Hash | Notes |
 | ----------- | -------- | --------- | ----- |
+| [API 25.5.0](https://github.com/NGEET/fates/releases/tag/sci.1.66.0_api.25.5.0) | [ctsm5.1.dev130](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev130) | | Drought deciduous phenology update |
 | [API 25.4.0](https://github.com/NGEET/fates/releases/tag/sci.1.65.2_api.25.4.0) | [ctsm5.1.dev121](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev121) | | NoComp initialization update |
 | [API 25.3.0](https://github.com/NGEET/fates/releases/tag/sci.1.65.0_api.25.3.0) | [ctsm5.1.dev121](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev121) | | Kumarathunge photosynthetic temperature acclimation |
 | [API 25.2.0](https://github.com/NGEET/fates/releases/tag/sci.1.64.0_api.25.2.0) | [ctsm5.1.dev121](https://github.com/ESCOMP/CTSM/releases/tag/ctsm5.1.dev121) | | Atkin respiration model |
