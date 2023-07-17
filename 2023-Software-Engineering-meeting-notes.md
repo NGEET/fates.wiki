@@ -30,17 +30,35 @@ New
   
 Updated
   - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): patch fusion and resizing during init questions
-  
+    - Ryan: possibly zero LAI due to high resolution or crop? 
+    - Try running single point at a failing lat-lon
+      - Could this be problematic based on how hlm handles single-point averaging for a specific lat-lon?
+      - Adrianna: we could also take a look at the failing lat-lon to see what the lai is at those cells
+        - mismatch between patch area and lai area?
+
 ### Global variable refactor PR preview (Adrianna)
+
+Local branch: https://github.com/adrifoster/fates/tree/hlmparams_refactor/api
+- Greg: we should point to a reference on `get`/`set` being recommended object oriented practice that we can point to for the developer's style guide section
 
 ### Quarterly Highlights Request for E3SM-FATES (Ryan)
 
+This request came from NGEE-Tropics project management (Sandy, Daniel)
+- Ryan and Jen to crib from Charlie's E3SM presentation
+- Highlighting our communication: E3SM Phase 3 meeting and E3SM-Infrastructure regular meeting participation
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Jessie: vertical scaling scheme cases are running.  Results forthcoming.
+  - Caught temperature sensitivity error.  Give Rosie and Charlie a heads up on this.  See [PR#1053](https://github.com/NGEET/fates/pull/1053) for fix.
+- Adrianna: pulling together the scripts for PPE.  Goal is to generate clm parameters that affect fates-sp mode output.
+  - Discussion of elm vs clm parameter differences and potential impact 
+ 
 ### Walk-on Topics
 
 - Greg: schedule fates documentation triage meeting
 - Greg: ask Charlie about [fates-largescale-tools](https://github.com/NGEET/fates_largescale_tools)
+  - Jessie: new repository for fates tools to do large regional.  Will likely have some overlap with calibration repository.
 
 ***
 
