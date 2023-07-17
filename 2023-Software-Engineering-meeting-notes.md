@@ -26,6 +26,7 @@ New
  
 New
   - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051): nocomp failing with `Lm3`, but not `Ld90`
+  - [fates-docs#36 (master to main)](https://github.com/NGEET/fates-docs/issues/36): master to main
   
 Updated
   - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): patch fusion and resizing during init questions
