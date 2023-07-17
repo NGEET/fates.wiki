@@ -15,12 +15,26 @@
   - Jennifer hosting
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [fates-docs#34 (reduced complexity documentation)](https://github.com/NGEET/fates-docs/pull/34)
+
+New
+  - [fates-docs#35 (crown damage documentation)](https://github.com/NGEET/fates-docs/pull/35): under review
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
  
+New
+  - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051): nocomp failing with `Lm3`, but not `Ld90`
+  
+Updated
+  - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): patch fusion and resizing during init questions
+  
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Global variable refactor PR preview (Adrianna)
+
+### Quarterly Highlights Request for E3SM-FATES ()
 
 ### Walk-on Topics
 
