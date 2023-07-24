@@ -23,6 +23,7 @@ Updated
  
 Closed
   - [fates-docs#36 (master to main)](https://github.com/NGEET/fates-docs/issues/36)
+    - Reminder: See [FATES discussion thread](https://github.com/NGEET/fates/discussions/944) about how to update local repo after `master` to `main` update
 
 Updated
   - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): oldest/youngest patch area update correction seems to fix this.  PR forthcoming.
