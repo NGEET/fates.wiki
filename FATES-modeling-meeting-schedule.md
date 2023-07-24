@@ -43,6 +43,10 @@
 
 20 July: Adam Hanbury-Brown, recruitment and/or regeneration
 
+3 August: TBD
+
+17 August: Zachary Robbins and Chonggang Xu
+
 ## 2022 
 
 18th August: Visualization discussion
