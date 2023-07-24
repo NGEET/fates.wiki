@@ -1,3 +1,36 @@
+# July 24, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+     
+### Upcoming meetings
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 3 - TBD
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+Integrated
+  - [fates-docs#35 (crown damage documentation)](https://github.com/NGEET/fates-docs/pull/35), [E3SM#5802 (API25.5)](https://github.com/E3SM-Project/E3SM/pull/5802), [1053 (C3/C4 Ryan 1991 fix)](https://github.com/NGEET/fates/pull/1053), [1021 (Tree recruitment)](https://github.com/NGEET/fates/pull/1021)
+
+Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1021): fixes to `SeedUpdate` and minor refactor.  Need to deconflict E3SM#5555.
+  - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959): two unresolved issues and then testing.
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+ 
+Updated
+  - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): oldest/youngest patch area update correction seems to fix this.  PR forthcoming.
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+ 
+### Walk-on Topics
+
+***
+
 # July 17, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
