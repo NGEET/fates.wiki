@@ -5,9 +5,6 @@
 - Seed dispersal and recruitment
   - Greg/Yanlan cross-grid dispersal
   - Adam recruitment update
-- Land use
-  - Reharmonization update from Shijie 
-  - LUH2 transition matrix
 - Non-tree pfts
   - Mosses: Hui Tang
 - To be scheduled: Rachel Ward
