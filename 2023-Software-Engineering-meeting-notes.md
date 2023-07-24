@@ -18,6 +18,9 @@ Integrated
 Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1021): fixes to `SeedUpdate` and minor refactor.  Need to deconflict E3SM#5555.
   - [CTSM#1959 (FATES BGC update)](https://github.com/ESCOMP/CTSM/pull/1959): two unresolved issues and then testing.
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): 
+    - Refactored to use `decode_times=False`
+    - `ncks -v` failing on `secmb` and `range`.  Possible insight into runtime error seen?
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
  
