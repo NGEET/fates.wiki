@@ -21,6 +21,9 @@ Updated
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
  
+Closed
+  - [fates-docs#36 (master to main)](https://github.com/NGEET/fates-docs/issues/36)
+
 Updated
   - [845 (sp mode too much canopy)](https://github.com/NGEET/fates/issues/845): oldest/youngest patch area update correction seems to fix this.  PR forthcoming.
 
