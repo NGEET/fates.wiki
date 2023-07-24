@@ -9,6 +9,7 @@
 ### Upcoming meetings
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 3 - TBD
+  - We will reach out to Zachary ang Chongang.  They both presented RFA updates at the NGEE-T all hands today.
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -21,6 +22,7 @@ Updated
   - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): 
     - Refactored to use `decode_times=False`
     - `ncks -v` failing on `secmb` and `range`.  Possible insight into runtime error seen?
+      - Possibly due to corrupted download?  If not, Charlie suggests try converting to a different NetCDF file type.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
  
@@ -33,8 +35,14 @@ Updated
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Adrianna: Still working towards PPE run to assess impact of clm parameters on fates.  Working on making PPE scripts a little more user friendly.
+  - If PPE is cheap, we could run with Ryan and Atkins each.
+
  
 ### Walk-on Topics
+
+- `init_patches` refactor, bareground, and natpft/landuse mapping discussion
+  - Charlie: created a `bc_in` variable for bareground fraction to remove indexing pfts by zero.  He will put this into a refactor PR.
 
 ***
 
