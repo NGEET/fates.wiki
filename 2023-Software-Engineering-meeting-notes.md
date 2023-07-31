@@ -1,4 +1,4 @@
-# July 24, 2023
+# July 31, 2023
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -17,6 +17,13 @@
   - OLCF: None planned
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- New
+  - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): fixes #845
+
+- Updated
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Sam L reviewed.  Minor additions requested, but approved.
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
