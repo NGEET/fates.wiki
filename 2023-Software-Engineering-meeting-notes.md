@@ -13,7 +13,7 @@
 
 - Machine outages
   - CISL: Cheyenne, July 31-August 4 
-  - [NERSC](https://www.nersc.gov/live-status/motd/): Perlmutter, July 31
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Perlmutter, July 31 (short)
   - OLCF: None planned
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
@@ -23,7 +23,8 @@
 
 - Updated
   - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Sam L reviewed.  Minor additions requested, but approved.
-  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): 
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): SP mode tests are not b4b against baseline.  Investigating.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Exact restart tests are not B4B.  Investigating.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
