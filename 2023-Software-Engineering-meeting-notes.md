@@ -18,17 +18,7 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
-- New
-  - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): fixes #845
-
-- Updated
-  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Sam L reviewed.  Minor additions requested, but approved.
-  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): SP mode tests are not b4b against baseline.  Investigating.
-  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Exact restart tests are not B4B.  Investigating.
-
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
-
-- No new issues or updates
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
@@ -41,6 +31,8 @@
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
      
 ### Upcoming meetings and machine downtimes
   
@@ -66,7 +58,13 @@
 
 - No new issues or updates
 
-*Meeting cut short due to sparse attendance*
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+- Deferred
+
+### Walk-on Topics
+
+- Discussing Ryan CNP reviewer response and diurnal eddy flux comparison findings.
 
 ***
 
