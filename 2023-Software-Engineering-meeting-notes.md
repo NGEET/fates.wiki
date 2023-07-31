@@ -6,7 +6,7 @@
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
      
-### Upcoming meetings and machine downtimes
+### Upcoming meetings and events
   
 - Meetings
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - Zachary Robbins and Chonggang Xu
@@ -34,10 +34,14 @@
 - [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [x] Walk-on topics
      
-### Upcoming meetings and machine downtimes
+### Upcoming meetings and events
   
 - Meetings
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 3 - Office Hours
+  
+- Conference
+  - [Ecological Society of America (ESA)](https://esa.org/portland2023/): August 6 - August 11, 2023
+    - Jennifer and Marcos attending
   
 - Machine outages
   - CISL: Cheyenne, July 31-August 4 
