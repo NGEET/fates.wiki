@@ -1,4 +1,4 @@
-# July 31, 2023
+# August 7, 2023
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -9,12 +9,12 @@
 ### Upcoming meetings and machine downtimes
   
 - Meetings
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 3 - TBD
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - Zachary Robbins and Chonggang Xu
 
 - Machine outages
-  - CISL: Cheyenne, July 31-August 4 
-  - [NERSC](https://www.nersc.gov/live-status/motd/): Perlmutter, July 31 (short)
-  - OLCF: None planned
+  - CISL: None scheduled
+  - [NERSC](https://www.nersc.gov/live-status/motd/): None sceduled
+  - OLCF: None scheduled
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -33,6 +33,40 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Walk-on Topics
+
+***
+
+# July 31, 2023
+
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+     
+### Upcoming meetings and machine downtimes
+  
+- Meetings
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 3 - Office Hours
+  
+- Machine outages
+  - CISL: Cheyenne, July 31-August 4 
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Perlmutter, July 31 (short)
+  - OLCF: None planned
+  
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- New
+  - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): fixes #845.  To be reviewed.
+
+- Updated
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032): Sam L reviewed.  Minor additions requested, but approved.
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): SP mode tests are not b4b against baseline.  Investigating.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Exact restart tests are not B4B.  Investigating.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- No new issues or updates
+
+*Meeting cut short due to sparse attendance*
 
 ***
 

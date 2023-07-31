@@ -43,7 +43,7 @@
 
 20 July: Adam Hanbury-Brown, recruitment and/or regeneration
 
-3 August: TBD
+3 August: Office hours
 
 17 August: Zachary Robbins and Chonggang Xu
 
