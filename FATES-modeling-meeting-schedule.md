@@ -45,7 +45,9 @@
 
 3 August: Office hours
 
-17 August: Zachary Robbins and Chonggang Xu
+17 August: TBD
+
+31 August: Zachary Robbins and Chonggang Xu
 
 ## 2022 
 
