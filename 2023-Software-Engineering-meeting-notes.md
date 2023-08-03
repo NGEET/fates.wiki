@@ -13,6 +13,7 @@
 
 - Machine outages
   - CISL: None scheduled
+    - [Derecho open to all users August 9 2023](https://arc.ucar.edu/articles/498).  [Cheyenne to be retired at the end of December 2023](https://arc.ucar.edu/articles/452)
   - [NERSC](https://www.nersc.gov/live-status/motd/): None sceduled
   - OLCF: None scheduled
 
