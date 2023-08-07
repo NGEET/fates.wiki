@@ -11,6 +11,10 @@
 - Meetings
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - Zachary Robbins and Chonggang Xu
 
+- Conference
+  - [Ecological Society of America (ESA)](https://esa.org/portland2023/): This week
+    - Jennifer and Marcos attending
+    
 - Machine outages
   - CISL: None scheduled
     - [Derecho open to all users August 9 2023](https://arc.ucar.edu/articles/498).  [Cheyenne to be retired at the end of December 2023](https://arc.ucar.edu/articles/452)
@@ -19,6 +23,17 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
+- Integrated
+  - [1032 (LUH2 data tool)](https://github.com/NGEET/fates/pull/1032)
+  
+- New
+  - [1056 (longname fix)](https://github.com/NGEET/fates/pull/1056): Reviewed.
+
+- Updated
+  - [1024 (fates refactor)](https://github.com/NGEET/fates/pull/1024): Global SP mode tests are not b4b against baseline.  Investigating.
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): Exact restart tests are not B4B.  Investigating.
+  - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): Needs discussion about changing tolerances
+  
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
