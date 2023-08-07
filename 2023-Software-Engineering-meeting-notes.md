@@ -9,7 +9,7 @@
 ### Upcoming meetings and events
   
 - Meetings
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - Zachary Robbins and Chonggang Xu
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - TBD
 
 - Conference
   - [Ecological Society of America (ESA)](https://esa.org/portland2023/): This week
