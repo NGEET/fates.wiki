@@ -4,6 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] FATES modeling meeting notes discussion (Ryan)
 - [ ] Walk-on topics
      
 ### Upcoming meetings and events
@@ -36,7 +37,11 @@
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- No new issues are discussion
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### FATES August 3 modeling meeting notes discussion (Ryan)
 
 ### Walk-on Topics
 
