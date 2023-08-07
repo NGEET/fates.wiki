@@ -11,6 +11,7 @@
   
 - Meetings
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - TBD
+    - Rosie: Chaopeng Shen interested in presenting (https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
 
 - Conference
   - [Ecological Society of America (ESA)](https://esa.org/portland2023/): This week
@@ -37,13 +38,21 @@
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- No new issues are discussion
+- Rosie: Status of NoComp ERS issue?
+  - Greg: still working on this.  Has fallen down priority behind BGC and refactor PRs.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+- Adrianna: creating parameter files to be able to run PPE with FATES
 
 ### FATES August 3 modeling meeting notes discussion (Ryan)
 
 ### Walk-on Topics
+
+- Charlie: Pft areas by landuse type file.  Have this as a separate file our put into the LUH2 concatenated file.
+  - Could allow us to decouple somewhat from the surface data set.  Would allow us to reword nocomp mode. 
+- Charlie to add Chongang on this meeting.
+- Adrianna: there is a proposal to use ChatGPT to refactor clm fortran code to another language to faciliate ML work.
 
 ***
 
