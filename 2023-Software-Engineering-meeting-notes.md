@@ -1,11 +1,55 @@
-# August 7, 2023
+# August 13, 2023
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] FATES modeling meeting notes discussion (Ryan)
 - [ ] Walk-on topics
+     
+### Upcoming meetings and events
+  
+- Meetings
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 17 - TBD
+
+- Conferences
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): None scheduled
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Perlmutter, Wed 16 August 0500-1400 PDT
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): None scheduled
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [1024 (refactor)](https://github.com/NGEET/fates/pull/1024) & [CTSM#2000 (refactor)](https://github.com/ESCOMP/CTSM/pull/2000)
+    - [E3SM#5849 (refactor)](https://github.com/E3SM-Project/E3SM/pull/5849) tested and waiting on e3sm approval/integration
+
+- Updated
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): ERS tests fixed.  Allocation/associate statement fix clarification from Bill.  Next ctsm tag to be integrated.
+  - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): deconflicted against latest fates tags.  Troubleshooting a disturbance rate summation issue.
+    - HLM-side api updates have been updated as well
+  
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- Issues: nothing new/updated
+- Discussions
+  - [1060 (init question)](https://github.com/NGEET/fates/discussions/1060)
+  - [1061 (landuse landcover discussion)](https://github.com/NGEET/fates/discussions/1061)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+***
+
+# August 7, 2023
+
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] FATES modeling meeting notes discussion (Ryan)
+- [x] Walk-on topics
      
 ### Upcoming meetings and events
   
