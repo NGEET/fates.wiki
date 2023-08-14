@@ -26,8 +26,7 @@
 - Updated
   - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999): ERS tests fixed.  Allocation/associate statement fix clarification from Bill.  Next ctsm tag to be integrated.
   - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): deconflicted against latest fates tags.  Troubleshooting a disturbance rate summation issue.
-    - HLM-side api updates have been updated as well
-  
+    - HLM-side api updates have been deconflicted against refactor as well: [CTSM#2076 (clm-fates luh2)](https://github.com/ESCOMP/CTSM/pull/2076), [E3SM#5760 (elm-fates luh2)](https://github.com/E3SM-Project/E3SM/pull/5760)
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
