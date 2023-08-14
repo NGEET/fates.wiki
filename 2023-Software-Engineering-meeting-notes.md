@@ -1,10 +1,10 @@
 # August 13, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
      
 ### Upcoming meetings and events
   
@@ -37,7 +37,22 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Arianna: CLM5 PPE
+  - `fff` has large impact on FATES GPP
+  - Working on getting relative % change in parameter affect (as opposed to absolute change)
+  - Charlie: looking at spatial distribution would be interesting.  He suspects it'll be split between snow/no snow areas
+  - Next steps: 
+    - Bring in Ryan's two-stream branch to see the affect on the albedo bias
+    - Another PPE with just fates params and then maybe clm + fates
+    - Latin hyper-cube set (on for albedo tuning and then decision on next calibration steps)
+  - Charlie: What about elm/clm param divergence?  Maybe to investigate: calibration of fates with just fates versus fates + hlm params?
+ 
 ### Walk-on Topics
+
+- Jessie: ELM-FATES training next summer
+  - Geared towards ForestGeo community and potentially run at their sites.  Inventory init since no met data available.
+  - Still need to talk with Stuart to see if we're going to hold it concurrently with existing planned ForestGeo workshop or be standalone.
+  - Adrianna: could we improve inventory initialization file (considering compatibility with ED)
 
 ***
 
