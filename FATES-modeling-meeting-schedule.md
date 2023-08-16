@@ -45,13 +45,13 @@
 
 3 August: Office hours
 
-17 August: *TBD*
+17 August: *Cancelled*
 
 31 August: Zachary Robbins and Chonggang Xu
 
 14 September: *TBD*
 
-28 September: Chaopeng Shen and Doaa Aboelyazeed, [differentiable phyics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
+28 September: Chaopeng Shen and Doaa Aboelyazeed, [differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
 
 ## 2022 
 
