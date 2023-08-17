@@ -1,5 +1,40 @@
 # August 13, 2023
 
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+     
+### Upcoming meetings and events
+  
+- Meetings
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 31 - TBD
+
+- Conferences
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): 
+  - [NERSC](https://www.nersc.gov/live-status/motd/): 
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): 
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999)
+
+- Updated
+  - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): 
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+***
+
+# August 13, 2023
+
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
@@ -37,7 +72,7 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
-- Arianna: CLM5 PPE
+- Adrianna: CLM5 PPE
   - `fff` has large impact on FATES GPP
   - Working on getting relative % change in parameter affect (as opposed to absolute change)
   - Charlie: looking at spatial distribution would be interesting.  He suspects it'll be split between snow/no snow areas
