@@ -1,15 +1,15 @@
 # August 21, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
      
 ### Upcoming meetings and events
   
 - Meetings
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 31 - TBD
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 31 - Zachary Robbins and Chonggang Xu
 - Conferences
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): None planned
@@ -20,12 +20,20 @@
 
 - Integrated
   - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999)
+    - Ryan would like to assess impact of reordering of root fraction calculations on the elm-fates results.
+      - This would ideally be before the elm-side luh2 and seed dispersal pull requests (but after the refactor).
 
 - Updated
+  - [E3SM#5849 (refactor)](https://github.com/E3SM-Project/E3SM/pull/5849) tested and waiting on e3sm approval/integration
+    - Greg to check in with Gautum and Peter S.
   - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): added final regression testing forthcoming
   - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): updated patch insertion and fusion procedures
     - Fusion routine updated to fuse very small patches into largest patch of different landuse type if not possible to merge into same type
       - Need to assess if landuse transition rates could create small patches below threshold
+
+- Next tags
+  - Given BGC-reorder check and refactor merge on e3sm side, move forward with seed dispersal and landuse on ctsm side.
+    - Find reviewers for #1040.  Retest seed dispersal and move this ahead of landuse in the ctsm queue.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
@@ -35,7 +43,14 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Adrianna: Ryan to call into calibration meeting this week, to talk about getting 2-stream ready for PPE.
+- Adrianna: Sparse grid for dominant pfts.  What threshold should we use for "dominant?"
+
 ### Walk-on Topics
+
+- Greg to create an issue for assessment of sp mode area tolerances
+   - Rosie noted that the genesis for this was due to needing canopy to fully fill error (or we see downstread rad errors).
+     - Perhaps "canopy shyness" gap mechanism would help with rad error?  Ryan agrees that 2-stream will help enable this if desired.
 
 ***
 
