@@ -24,6 +24,8 @@
 - Updated
   - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): added final regression testing forthcoming
   - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): updated patch insertion and fusion procedures
+    - Fusion routine updated to fuse very small patches into largest patch of different landuse type if not possible to merge into same type
+      - Need to assess if landuse transition rates could create small patches below threshold
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
