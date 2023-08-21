@@ -49,7 +49,7 @@
 
 31 August: Zachary Robbins and Chonggang Xu
 
-14 September: Tentative: Global calibration updates: Rosie, Adrianna, Jessie
+14 September: *Tentative:* Global calibration updates: Rosie, Adrianna, Jessie
 
 28 September: Chaopeng Shen and Doaa Aboelyazeed, [differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
 
