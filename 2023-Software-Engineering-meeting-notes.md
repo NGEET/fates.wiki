@@ -1,4 +1,4 @@
-# August 13, 2023
+# August 21, 2023
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -10,12 +10,11 @@
   
 - Meetings
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 31 - TBD
-
 - Conferences
 - Machine outages
-  - [CISL](https://arc.ucar.edu/articles): 
-  - [NERSC](https://www.nersc.gov/live-status/motd/): 
-  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): 
+  - [CISL](https://arc.ucar.edu/articles): None planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): None planned
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): None planned
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -23,9 +22,14 @@
   - [999 (CLM BGC compatibility)](https://github.com/NGEET/fates/pull/999)
 
 - Updated
-  - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): 
+  - [1055 (too much canopy)](https://github.com/NGEET/fates/pull/1055): added final regression testing forthcoming
+  - [1040 (LUH2)](https://github.com/NGEET/fates/pull/1040): updated patch insertion and fusion procedures
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- [1062 (Inventory init file cleanup)](https://github.com/NGEET/fates/issues/1062)
+- [1063 (sp mode leaf_c update)](https://github.com/NGEET/fates/issues/1063)
+- [1064 (init sp mode cohorts with hgt_min)](https://github.com/NGEET/fates/issues/1064)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
@@ -33,7 +37,7 @@
 
 ***
 
-# August 13, 2023
+# August 14, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
