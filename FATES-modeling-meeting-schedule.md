@@ -53,6 +53,18 @@
 
 28 September: Chaopeng Shen and Doaa Aboelyazeed, [differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
 
+12 October: 
+
+26 October:
+
+9 November: 
+
+23 November: *Cancelled*
+
+7 December: 
+
+21 December:
+
 ## 2022 
 
 18th August: Visualization discussion
