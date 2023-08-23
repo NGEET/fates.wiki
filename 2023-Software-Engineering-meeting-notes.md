@@ -1,3 +1,41 @@
+# August 28, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] 'Outside' contributions to CTSM-FATES API
+- [ ] Walk-on topics
+     
+### Upcoming meetings and events
+  
+- Meetings
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday August 31 - Zachary Robbins and Chonggang Xu
+- Conferences
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): 
+  - [NERSC](https://www.nersc.gov/live-status/motd/):
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/):
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+- Updated
+- Next tags
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### 'Outside' contributions to CTSM-FATES API (Adrianna, Greg)
+
+- Discussion about having John Alex contribute improvements through refactors for FATES API
+
+### Walk-on Topics
+
+
+***
+
 # August 21, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
