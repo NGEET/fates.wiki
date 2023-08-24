@@ -10,6 +10,7 @@
 - To be scheduled: Rachel Ward
 - To Ask: Zachary Robbins, NorESM team (user friendly fates interface)
 - Paleoclimate with FATES
+- History of FATES and ED2
 
 ## 2023
 
