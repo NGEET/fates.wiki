@@ -26,6 +26,9 @@
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- Discussions
+  - [1067 (fast fluxes)](https://github.com/NGEET/fates/discussions/1067)
+  
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### FATES paleo (Adrianna)
