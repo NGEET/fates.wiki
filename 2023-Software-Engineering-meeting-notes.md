@@ -4,6 +4,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] E3SM restart issue
 - [ ] FATES paleo
 - [ ] 'Outside' contributions to CTSM-FATES API
 - [ ] Walk-on topics
@@ -29,13 +30,15 @@
 - Discussions
   - [1067 (fast fluxes)](https://github.com/NGEET/fates/discussions/1067)
   
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+### E3SM restart issues (Jessie)
 
 ### FATES paleo (Adrianna)
 
 ### 'Outside' contributions to CTSM-FATES API (Adrianna, Greg)
 
 - Discussion about having John Alex contribute improvements through refactors for FATES API
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Walk-on Topics
 
