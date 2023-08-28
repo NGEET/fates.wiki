@@ -22,8 +22,12 @@
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
+  - [E3SM#5849 (refactor)](https://github.com/E3SM-Project/E3SM/pull/5849)
 - Updated
-- Next tags
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): ERS fix in progress
+- New
+  - [1069 (PR template)](https://github.com/NGEET/fates/pull/1069): reworks checklist to ask user for fates documentation PR or issue. Addresses [1068](https://github.com/NGEET/fates/issues/1068).
+  - [1072 (large tree init fix)](https://github.com/NGEET/fates/pull/1072): Addresses [1071](https://github.com/NGEET/fates/issues/1071)
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
