@@ -1,13 +1,13 @@
 # August 28, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] E3SM restart issue
-- [ ] FATES paleo
-- [ ] 'Outside' contributions to CTSM-FATES API
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] E3SM restart issue
+- [x] FATES paleo
+- [x] 'Outside' contributions to CTSM-FATES API
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
      
 ### Upcoming meetings and events
   
@@ -35,18 +35,28 @@
   - [1067 (fast fluxes)](https://github.com/NGEET/fates/discussions/1067)
   
 ### E3SM restart issues (Jessie)
+
 - E3SM commit 0777e39115 on April 11th onwards introduces EAMXX. From that point onwards Jessie was finding restarts were not working. 
   - Removing `./xmlchange DOUT_S=TRUE` (short term archiving enabled) from script solved the restart issue
 
 ### FATES paleo (Adrianna)
 
+- Sophia Macarewich running CLM-FATES Amazon single site runs in three different scenarios including 1850, last glacial maximum and paleo
+- Greg suggested this might be good for a future FATES modeling meeting topic.  Adrianna suggests maybe November.  She is providing support to Sophia.
+- Charlie noted that Jenny has paleo background and might be a good person to connect with.
+
 ### 'Outside' contributions to CTSM-FATES API (Adrianna, Greg)
 
 - Discussion about having John Alex contribute improvements through refactors for FATES API
+- Team is comfortable with John contributing
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- No major updates
+
 ### Walk-on Topics
+
+- No topics
 
 
 ***
