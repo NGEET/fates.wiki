@@ -3,10 +3,10 @@
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] E3SM restart issue
 - [ ] FATES paleo
 - [ ] 'Outside' contributions to CTSM-FATES API
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
      
 ### Upcoming meetings and events
