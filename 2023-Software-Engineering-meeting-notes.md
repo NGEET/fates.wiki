@@ -35,6 +35,8 @@
   - [1067 (fast fluxes)](https://github.com/NGEET/fates/discussions/1067)
   
 ### E3SM restart issues (Jessie)
+- E3SM commit 0777e39115 on April 11th onwards introduces EAMXX. From that point onwards Jessie was finding restarts were not working. 
+  - Removing `./xmlchange DOUT_S=TRUE` (short term archiving enabled) from script solved the restart issue
 
 ### FATES paleo (Adrianna)
 
