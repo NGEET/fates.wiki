@@ -1,3 +1,46 @@
+# September 11, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+     
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
+  - [ILMF hareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
+
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): none planned
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [1069 (PR template)](https://github.com/NGEET/fates/pull/1069)
+    - Github task list application installed as well.  This requires all checkboxes to be filled to merge PR.
+- Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): ERP fix completed.
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- Discussions
+  - [1067 (global historical runs with LU change)](https://github.com/NGEET/fates/discussions/1080)
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+
+***
+
+# September 4, 2023
+
+*No meeting due to federal holiday* 
+
 # August 28, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
