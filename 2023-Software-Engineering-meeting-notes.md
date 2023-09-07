@@ -27,6 +27,8 @@
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- Issues
+  - [643 (Hydro grass problem)](https://github.com/NGEET/fates/discussions/643): reopened
 - Discussions
   - [1067 (global historical runs with LU change)](https://github.com/NGEET/fates/discussions/1080)
   
