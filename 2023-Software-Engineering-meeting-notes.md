@@ -10,7 +10,7 @@
   
 - Meetings, conferences, seminars, etc.
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
-  - [ILMF hareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
+  - [ILMF shareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
 
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): none planned
@@ -40,6 +40,8 @@
 # September 4, 2023
 
 *No meeting due to federal holiday* 
+
+***
 
 # August 28, 2023
 
