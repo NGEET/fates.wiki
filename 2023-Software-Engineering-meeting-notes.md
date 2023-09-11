@@ -10,7 +10,10 @@
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+    - Thursday September 14 - Calibration update
+      - Greg to check in with Rosie Tuesday evening
+    - Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
   - [ILMF shareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
 
 - Machine outages
@@ -19,6 +22,8 @@
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
 ### [Landuse x PFT static file discussion](https://github.com/glemieux/fates/issues/30) (Erik, Greg, Charlie)
+
+- Discussed potential switch to streams infrastructure usage in the long term.  For now, use simple scheme to allow fates Land Use v2 development to move forward.
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
@@ -41,8 +46,11 @@
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Deferred
+
 ### Walk-on Topics
 
+- None
 
 ***
 
