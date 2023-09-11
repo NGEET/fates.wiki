@@ -32,9 +32,9 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - Issues
-  - [643 (Hydro grass problem)](https://github.com/NGEET/fates/discussions/643): reopened
-  - [1080 (land use change initialization)](https://github.com/NGEET/fates/discussions/1080)
-  - [1010 (Low respiration total balance errors)](https://github.com/NGEET/fates/discussions/1081)
+  - [643 (Hydro grass problem)](https://github.com/NGEET/fates/issues/643): reopened
+  - [1080 (land use change initialization)](https://github.com/NGEET/fates/issues/1080)
+  - [1010 (Low respiration total balance errors)](https://github.com/NGEET/fates/issues/1081)
 - Discussions
   - [1075 (e3sm resubmit issue notice)](https://github.com/NGEET/fates/discussions/1075)
   - [1077 (PAR absorption)](https://github.com/NGEET/fates/discussions/1077)
