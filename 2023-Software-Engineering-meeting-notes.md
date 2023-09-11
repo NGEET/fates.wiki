@@ -2,6 +2,7 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] Land Use static file import
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
@@ -17,20 +18,25 @@
   - [NERSC](https://www.nersc.gov/live-status/motd/): none planned
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
+### [Landuse x PFT static file discussion](https://github.com/glemieux/fates/issues/30) (Erik, Greg, Charlie)
+
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
   - [1069 (PR template)](https://github.com/NGEET/fates/pull/1069)
     - Github task list application installed as well.  This requires all checkboxes to be filled to merge PR.
 - Updated
-  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): ERP fix completed.
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): ERP fix still underway.
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - Issues
   - [643 (Hydro grass problem)](https://github.com/NGEET/fates/discussions/643): reopened
+  - [1080 (land use change initialization)](https://github.com/NGEET/fates/discussions/1080)
+  - [1010 (Low respiration total balance errors)](https://github.com/NGEET/fates/discussions/1081)
 - Discussions
-  - [1067 (global historical runs with LU change)](https://github.com/NGEET/fates/discussions/1080)
+  - [1075 (e3sm resubmit issue notice)](https://github.com/NGEET/fates/discussions/1075)
+  - [1077 (PAR absorption)](https://github.com/NGEET/fates/discussions/1077)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
