@@ -2,7 +2,7 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] Land Use static file import
+- [ ] Land Use static file import (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
