@@ -27,6 +27,7 @@
     - Github task list application installed as well.  This requires all checkboxes to be filled to merge PR.
 - Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): ERP fix still underway.
+  - [1072 (large scale issue fix)](https://github.com/NGEET/fates/pull/1072): under review
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
