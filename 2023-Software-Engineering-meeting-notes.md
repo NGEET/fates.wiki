@@ -1,3 +1,48 @@
+# September 18, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+     
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [ILMF shareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
+
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): 
+    - Perlmutter: Wed September 20, 6:00 AM - 22:00 PDT
+    - Perlmutter: Thu September 28, 6:00 AM - 22:00 PDT
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): on hold
+  - [1040 (v1 landuse)](https://github.com/NGEET/fates/pull/1040): patch fusion during termination handling update
+  - [1072 (large scale issue fix)](https://github.com/NGEET/fates/pull/1072): to be tested
+  
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- Issues
+  - [1083 (Negative LMR at high temp)](https://github.com/NGEET/fates/issues/1083): opened
+  - [1084 (Logging fractions)](https://github.com/NGEET/fates/issues/1084): opened
+  - [1085 (fates_mort_hf_sm_threshold default)](https://github.com/NGEET/fates/issues/1085): opened
+  - [CTSM#2159 (FATES BCI user_mod)](https://github.com/ESCOMP/ctsm/issues/2159): opened
+  - [CTSM#2165 (TOT_WOODPROC history write error)](https://github.com/ESCOMP/ctsm/issues/2165): opened
+    - Will we utilize this for fates landuse?
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+
+***
+
 # September 11, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
