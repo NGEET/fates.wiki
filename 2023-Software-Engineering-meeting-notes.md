@@ -27,6 +27,17 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
+- Total number  - 14 open - 6 stale WIPs - 4 are active but not ready (2Stream,Site-refactor,rad unit tests,Ryan’s gnu ctsm debug fix) - 4 are moving through integration pipeline ( Jessie’s no-comp error fix, luh2 data tool, LU v1, and seed dispersal)
+  - Big items - LUH2, seed dispersal, 2-stream, unit tests
+  - Refactors - site refactors
+  - Bug Fixes - Jessie no comp init fix
+  - Order - Jessie’s, Cross grid and LUH2
+- Author feedback needs or a hold-up
+- Reviewer feedback needs hold-up - none
+- Bottlenecks - 
+- Long in queue - site refactor?
+- Who needs help? 
+
 - Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): on hold due to ERP issue
   - [1040 (v1 landuse)](https://github.com/NGEET/fates/pull/1040): patch fusion during termination handling update
