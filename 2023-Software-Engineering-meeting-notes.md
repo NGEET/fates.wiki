@@ -53,7 +53,6 @@
   - [1083 (Negative LMR at high temp)](https://github.com/NGEET/fates/issues/1083)
   - [1084 (Logging fractions)](https://github.com/NGEET/fates/issues/1084)
   - [1085 (fates_mort_hf_sm_threshold default)](https://github.com/NGEET/fates/issues/1085)
-  - [CTSM#2159 (FATES BCI user_mod)](https://github.com/ESCOMP/ctsm/issues/2159)
   - [CTSM#2165 (TOT_WOODPROC history write error)](https://github.com/ESCOMP/ctsm/issues/2165)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
