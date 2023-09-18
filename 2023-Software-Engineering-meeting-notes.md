@@ -1,17 +1,21 @@
 # September 18, 2023
 
 - [ ] Check-in on format of this meeting
-  - General balance of time between reporting and discussing
-  - How to format CPU going forward?
-  - PR Board Status plan to optimize
-  - How to create opportunities for everyone to guide topics (more open forum time, check-in at beginning, query email?)
-  - Should we have different formats? Long-term planning meeting once a month?
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
-     
+
+
+### Check-in on format of this meeting
+
+- General balance of time between reporting and discussing
+- How to format CPU going forward?
+- PR Board Status plan to optimize
+- How to create opportunities for everyone to guide topics (more open forum time, check-in at beginning, query email?)
+- Should we have different formats? Long-term planning meeting once a month?     
+
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
