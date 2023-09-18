@@ -28,19 +28,18 @@
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Updated
-  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): on hold
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): on hold due to ERP issue
   - [1040 (v1 landuse)](https://github.com/NGEET/fates/pull/1040): patch fusion during termination handling update
   - [1072 (large scale issue fix)](https://github.com/NGEET/fates/pull/1072): to be tested
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - Issues
-  - [1083 (Negative LMR at high temp)](https://github.com/NGEET/fates/issues/1083): opened
-  - [1084 (Logging fractions)](https://github.com/NGEET/fates/issues/1084): opened
-  - [1085 (fates_mort_hf_sm_threshold default)](https://github.com/NGEET/fates/issues/1085): opened
-  - [CTSM#2159 (FATES BCI user_mod)](https://github.com/ESCOMP/ctsm/issues/2159): opened
-  - [CTSM#2165 (TOT_WOODPROC history write error)](https://github.com/ESCOMP/ctsm/issues/2165): opened
-    - Will we utilize this for fates landuse?
+  - [1083 (Negative LMR at high temp)](https://github.com/NGEET/fates/issues/1083)
+  - [1084 (Logging fractions)](https://github.com/NGEET/fates/issues/1084)
+  - [1085 (fates_mort_hf_sm_threshold default)](https://github.com/NGEET/fates/issues/1085)
+  - [CTSM#2159 (FATES BCI user_mod)](https://github.com/ESCOMP/ctsm/issues/2159)
+  - [CTSM#2165 (TOT_WOODPROC history write error)](https://github.com/ESCOMP/ctsm/issues/2165)
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
