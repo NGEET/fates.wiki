@@ -11,8 +11,8 @@
 ### Check-in on format of this meeting
 
 - General balance of time between reporting and discussing
-  - Adrianna: should we reduce the number of meetings overall?
-  - Jennifer: I'm thinking about from an E3SM standpoint.  What do I want to see from this meeting?
+  - Adrianna: all for optimizing meeting time and reducing total hours.
+  - Jennifer: Thinking about wants from an E3SM liaison standpoint.
     - Maybe including an ELM update for FATES team?
   - Marcos: as we bring new stuff on, rotate things across weeks as opposed to trying to put into a single meeting each week
 - How to format CPU going forward?
