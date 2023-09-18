@@ -11,16 +11,24 @@
 ### Check-in on format of this meeting
 
 - General balance of time between reporting and discussing
+  - Adrianna: should we reduce the number of meetings overall?
+  - Jennifer: I'm thinking about from an E3SM standpoint.  What do I want to see from this meeting?
+    - Maybe including an ELM update for FATES team?
+  - Marcos: as we bring new stuff on, rotate things across weeks as opposed to trying to put into a single meeting each week
 - How to format CPU going forward?
+  - Jennifer: would like to keep there as an optional check-in.
 - PR Board Status plan to optimize
 - How to create opportunities for everyone to guide topics (more open forum time, check-in at beginning, query email?)
-- Should we have different formats? Long-term planning meeting once a month?     
-
+- Should we have different formats? Long-term planning meeting once a month?
+   
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
   - [ILMF shareable modules webinar](https://hydro-jules.org/international-land-modeling-forum-ilmf): Thursday September 21, 08:00 AM PDT (15:00 UTC)
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
+    - Adrianna will reach out to solicit a talk in late Oct/early Nov on 
+    - Ryan and Adrianna to team up on a two-stream talk for October
+    - Ask Rosie to reach out to Eva or Lasse about presenting Land Site Platform talk
 
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): none planned
@@ -33,15 +41,16 @@
 
 - Total number  - 14 open - 6 stale WIPs - 4 are active but not ready (2Stream,Site-refactor,rad unit tests,Ryan’s gnu ctsm debug fix) - 4 are moving through integration pipeline ( Jessie’s no-comp error fix, luh2 data tool, LU v1, and seed dispersal)
   - Big items - LUH2, seed dispersal, 2-stream, unit tests
+    - Ryan and Adrianna to meet to discuss 2-stream unit test
   - Refactors - site refactors
   - Bug Fixes - Jessie no comp init fix
   - Order - Jessie’s, Cross grid and LUH2
 - Author feedback needs or a hold-up
 - Reviewer feedback needs hold-up - none
-- Bottlenecks - 
+- Bottlenecks - none
 - Long in queue - site refactor?
+    - Adrianna is planning on closing this out and create a new one in the future.  LUH2 and seed dispersal creates lots of conflicts and expectation is that it will likely be easier to start anew.
 - Who needs help? 
-
 - Updated
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): on hold due to ERP issue
   - [1040 (v1 landuse)](https://github.com/NGEET/fates/pull/1040): patch fusion during termination handling update
@@ -57,6 +66,10 @@
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Jessie: seeing issues with boreal trees.  Using Rosie's parameter file 
+- Arianna: latest ILAMB updates with two stream.  Encouraging results.  Albedo bias is better.  Discussion of next steps.  Medlyn parameter update.  Use atkins.
+  - Jennifer to create PR with daylight parameter code.
+- [ ] 
 ### Walk-on Topics
 
 

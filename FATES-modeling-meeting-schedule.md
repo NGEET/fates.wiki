@@ -51,15 +51,15 @@
 
 31 August: Zachary Robbins and Chonggang Xu
 
-14 September: *Tentative:* Global calibration updates: Rosie, Adrianna, Jessie
+14 September: Global calibration updates: Rosie
 
 28 September: Chaopeng Shen and Doaa Aboelyazeed, [differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)
 
-12 October: 
+12 October: Ryan Knox and Adrianna Foster, Two-stream update and ILAMB results
 
 26 October:
 
-9 November: 
+9 November: *Tentative* Paleoclimate FATES work
 
 23 November: *Cancelled*
 
