@@ -1,5 +1,10 @@
 # September 18, 2023
 
+- [ ] Check-in on format of this meeting
+  - General balance of time between reporting and discussing
+  - How to format CPU going forward?
+  - PR Board Status plan to optimize
+  - How to create opportunities for everyone to guide topics (more open forum time, check-in at beginning, query email?)
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
