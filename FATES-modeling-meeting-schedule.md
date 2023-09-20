@@ -61,7 +61,7 @@
 
 9 November: Sophia Macarawich, Paleoclimate FATES work
 
-23 November: *Cancelled*
+23 November: *Cancelled, US Thanksgiving break* 
 
 7 December: 
 
