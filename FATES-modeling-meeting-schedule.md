@@ -59,7 +59,7 @@
 
 26 October:
 
-9 November: *Tentative* Paleoclimate FATES work
+9 November: Sophia Macarawich, Paleoclimate FATES work
 
 23 November: *Cancelled*
 
