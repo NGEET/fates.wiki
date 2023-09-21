@@ -1,3 +1,36 @@
+# September 25, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
+
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
+  - [NERSC](https://www.nersc.gov/live-status/motd/): 
+    - Perlmutter: Wed September 20, 6:00 AM - 22:00 PDT
+    - Perlmutter: Thu September 28, 6:00 AM - 22:00 PDT
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+
+***
+
 # September 18, 2023
 
 - [x] Check-in on format of this meeting
