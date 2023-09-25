@@ -1,17 +1,16 @@
 # September 25, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday September 28 - Chaopeng Shen and Doaa Aboelyazeed
-
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
   - [NERSC](https://www.nersc.gov/live-status/motd/): Thu September 28, 6:00 AM - 22:00 PDT, perlmutter
@@ -19,12 +18,37 @@
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
+- Integrated
+  - fates-docs integrations and configuration yaml file 
+- Updated
+  - Greg to close out ctsm-side seed dispersal updates for Adrianna to review
+  - Ryan to conduct review of LandUse v1
+  - Jessie's PRs to be tested this week
+  - Marcos getting back to review of 2-stream
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- New
+  - [1087 (rework last ditch effort to fuse very small patches)](https://github.com/NGEET/fates/issues/1087) 
+  - [1088 (fire trace gas emissions)](https://github.com/NGEET/fates/issues/1088) 
+    - Rosie comes down on the side that fates should own the emission parameters since they are per-pft 
+    - This and BVOCs are on a priority list for NorESM, which is what prompted Rosie to review and create the issue
+  - [1089 (seed dispersal not b4b during pe layout)](https://github.com/NGEET/fates/issues/1089) 
+- Updated
+  - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051): Greg, Rosie, Ryan, and Mariana to meet Friday to talk about ERS issue
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Jessie: Getting boreal forest with new parameter file, too much boreal now
+  - Also tested BAD allometric updates
+  - Seeing carbon balance error 42 years into run
+
 ### Walk-on Topics
+
+- Rosie: What needs to be done to bring ctsm-fates nutrients up to parity with elm-fates?  
+  - Ryan: Root uptake and acquisition
+    - hoping for someone on the ctsm-side to this as a way to develop familiarity and experience with ctsm-fates nutrients
+  - Rosie to look at making a ctsm issue if one does not already exist
 
 
 ***
