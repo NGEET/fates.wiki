@@ -14,9 +14,7 @@
 
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
-  - [NERSC](https://www.nersc.gov/live-status/motd/): 
-    - Perlmutter: Wed September 20, 6:00 AM - 22:00 PDT
-    - Perlmutter: Thu September 28, 6:00 AM - 22:00 PDT
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Thu September 28, 6:00 AM - 22:00 PDT, perlmutter
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
