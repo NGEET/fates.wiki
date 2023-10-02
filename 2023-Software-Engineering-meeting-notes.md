@@ -14,7 +14,7 @@
   - Jessie and Greg starting up regular meetings for the upcoming fates tutorial
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
-  - [NERSC](https://www.nersc.gov/live-status/motd/): Tue Oct 10, perlmutter
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Tue Oct 10, perlmutter, Wednesday Oct  4th, NERSC jupyter hub
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue Oct 3, frontier
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
