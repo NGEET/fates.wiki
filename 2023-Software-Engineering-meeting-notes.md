@@ -1,3 +1,49 @@
+# October 2, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 12 - Ryan Knox and Adrianna Foster, Two-stream update and ILAMB results
+  - Jessie and Greg starting up regular meetings for the upcoming fates tutorial
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Tue Oct 10, perlmutter
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue Oct 3, frontier
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- New
+  - [1091 (hite rename)](https://github.com/NGEET/fates/pull/1091): to be tested
+  - Two PR updates to fates-docs integrated.  The `hite` rename PR waiting on PR 1091 before integration.
+- Integrated
+  - [1072 (large size init for nocomp fix)](https://github.com/NGEET/fates/pull/1072), [1086 (rdark neg values fix)](https://github.com/NGEET/fates/pull/1086)
+- Updated
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): Tests added to ctsm code along with expected failure issue.  Erik and Adrianna to review ctsm-side.
+  - [1040 (land use v1)](https://github.com/NGEET/fates/pull/1041): Ryan reviewed
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- New
+  - [1090 (resprouting mass conservation failure)](https://github.com/NGEET/fates/issues/1090) 
+  - [1092 (strange fusion)](https://github.com/NGEET/fates/issues/1092)
+- Updated
+  - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051): Mariana and Ryan investigating in parallel.  Next meeting to discuss is Fri Oct 13.
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+
+### Walk-on Topics
+
+
+***
+
 # September 25, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
