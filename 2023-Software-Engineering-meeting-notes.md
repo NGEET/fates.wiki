@@ -38,6 +38,12 @@
   
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Jessie: has a boreal forest that looks good now.  Currently has a run spinning up that has good ILAMB results so far.  Can share results next week. 
+  - How do we decide what species are representative of a particular pft?
+    - Looking at extra tropical trees, it suggests we may want more pfts (e.g. late-succesional deciduous, early-succesional deciduous).
+    - As first pass, update since this is an improvement (provinence-wise and results-wise)
+      - Potential future work: Weighting by abundance or iding species that are representative for the given pft?
+- Adrianna: kicking off one at a time min/max case with two-stream branch.
 
 ### Walk-on Topics
 
