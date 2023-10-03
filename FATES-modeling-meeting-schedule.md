@@ -57,7 +57,7 @@
 
 12 October: Ryan Knox and Adrianna Foster, Two-stream update and ILAMB results
 
-26 October:
+26 October: Bharat Sharma: ELM-FATES at ORNL and Duke FACE sites
 
 9 November: Sophia Macarawich, Paleoclimate FATES work
 
