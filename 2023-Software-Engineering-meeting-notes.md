@@ -29,8 +29,9 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - Updates
+  - SurfaceAlbedo() in both CLM and ELM appear to be running unnecessary code that is not consistent with FATES (issue forthcoming): https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev142/src/biogeophys/SurfaceAlbedoMod.F90#L818-L833
   - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051)
-  
+  - Re-evaluate urgency of fixing: https://github.com/NGEET/fates/issues/261
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Walk-on Topics
