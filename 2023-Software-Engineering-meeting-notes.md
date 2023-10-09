@@ -1,5 +1,54 @@
 # October 2, 2023
 
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday October 12 - Ryan Knox and Adrianna Foster, Two-stream update and ILAMB results
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Tue Oct 10, perlmutter, Wednesday Oct  4th, NERSC jupyter hub
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): None planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- New
+  - [1093 (tree default allometry update)](https://github.com/NGEET/fates/pull/1093)
+- Updated
+  - [1091 (hite rename)](https://github.com/NGEET/fates/pull/1091): to be tested
+  - [CTSM#2165 (TOT_WOODPROC history write error)](https://github.com/ESCOMP/ctsm/issues/2165)
+  - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): CTSM-side reviews completed.  Greg to make requested changes and test aux_clm.
+  - [1040 (land use v1)](https://github.com/NGEET/fates/pull/1041): working on maxpatch issue
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- New
+  - [1090 (resprouting mass conservation failure)](https://github.com/NGEET/fates/issues/1090) 
+- Updated
+  - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051): 
+  
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+- Jessie: has a boreal forest that looks good now.  Currently has a run spinning up that has good ILAMB results so far.  Can share results next week. 
+  - How do we decide what species are representative of a particular pft?
+    - Looking at extra tropical trees, it suggests we may want more pfts (e.g. late-succesional deciduous, early-succesional deciduous).
+    - As first pass, update since this is an improvement (provinence-wise and results-wise)
+      - Potential future work: Weighting by abundance or iding species that are representative for the given pft?
+- Adrianna: kicking off one at a time min/max case with two-stream branch.
+
+### Walk-on Topics
+
+
+***
+
+# October 2, 2023
+
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
