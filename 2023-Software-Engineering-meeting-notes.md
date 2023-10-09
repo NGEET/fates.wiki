@@ -1,10 +1,10 @@
-# October 9th, 2023
+# October 9, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 
 ### Upcoming meetings and events
@@ -20,8 +20,12 @@
 
 - New
   - [1093 (tree default allometry update)](https://github.com/NGEET/fates/pull/1093)
+    - Charlie: maybe we need to be running with more patches to to smooth out
+    - Consensus is that this should become the default param values (based on data, no worse than existing set)
+    - Erik: does FATES plan on holding multiple parameter files aside from the default on main?
+      - Consensus seems to be our goal of building param files on the fly would cover regional or run-mode specific variations of the param files
 - Updated
-  - [1091 (hite rename)](https://github.com/NGEET/fates/pull/1091): to be tested
+  - [1091 (hite rename)](https://github.com/NGEET/fates/pull/1091): testing in progress
   - [CTSM#2168 (gru product initialization)](https://github.com/ESCOMP/ctsm/pull/2168): testing
   - [1005 (seed dispersal)](https://github.com/NGEET/fates/pull/1005): CTSM-side reviews completed.  Greg to make requested changes and test aux_clm.
   - [1040 (land use v1)](https://github.com/NGEET/fates/pull/1041): working on maxpatch issue
@@ -30,11 +34,22 @@
 
 - Updates
   - SurfaceAlbedo() in both CLM and ELM appear to be running unnecessary code that is not consistent with FATES (issue forthcoming): https://github.com/ESCOMP/CTSM/blob/ctsm5.1.dev142/src/biogeophys/SurfaceAlbedoMod.F90#L818-L833
+    - Ryan: Should we bump up in prioritization the ability to build the param file on the fly?
+      - Issue CTSM#2126 documents and the potential implementation steps 
+      - Ryan to set up a break out meeting to discuss this
   - [1051 (nocomp restart fails ers)](https://github.com/NGEET/fates/issues/1051)
   - Re-evaluate urgency of fixing: https://github.com/NGEET/fates/issues/261
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- See above PR 1093 discussion
+- Discussion of next steps wrt turnover times
+
 ### Walk-on Topics
+
+- Rosie: individual-based version of fates?  Ratju working on detailed fire model and curious about if this is a possibility with a future fates version.  How difficult would this be?
+  - Charlie: what would they do about spatial ambiguity?
+  - Marcos: having an individual based model option would be helpful in implementing new models in fates
 
 
 ***

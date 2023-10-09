@@ -63,7 +63,7 @@
 
 23 November: *Cancelled, US Thanksgiving break* 
 
-7 December: 
+7 December: AGU lightning round?
 
 21 December:
 
