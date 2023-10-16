@@ -19,22 +19,22 @@
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
-  - [1091 (hite rename)](https://github.com/NGEET/fates/pull/1091), [CTSM#2168 (gru product initialization)](https://github.com/ESCOMP/ctsm/pull/2168)
+  - [hite rename (1091)](https://github.com/NGEET/fates/pull/1091), [CTSM#2168 (gru product initialization)](https://github.com/ESCOMP/ctsm/pull/2168)
 - New
-  - [1098 (ERS fix)](https://github.com/NGEET/fates/pull/1098): needs review, fast track fix.  Ask Matvey/Mariana to confirm?
-    - [2199 (ERS fix API update)](https://github.com/NGEET/fates/pull/1098): updates `ed_update_site` call, to pass a restart flag
+  - [ERS fix (1098)](https://github.com/NGEET/fates/pull/1098): needs review, fast track fix.  Ask Matvey/Mariana to confirm?
+    - [ERS fix API update (2199)](https://github.com/NGEET/fates/pull/1098): updates `ed_update_site` call, to pass a restart flag
       - Ryan wants to use this API update to add the first test that uses an initiliazation file to provide structure 
-  - [1096 (param I/O)](https://github.com/NGEET/fates/pull/1096): Is John ready for review? 
+  - [param I/O (1096)](https://github.com/NGEET/fates/pull/1096): Is John ready for review? 
 - Updated
-  - [1036 (Two-stream)](https://github.com/NGEET/fates/pull/1036): needs review
-  - [1093 (tree pfts)](https://github.com/NGEET/fates/pull/1093): under review
-  - [1040 (LUH2 v1)](https://github.com/NGEET/fates/pull/1093): reverted back to original `terminate_patches` method
-  - [1093 (cross-grid seed)](https://github.com/NGEET/fates/pull/1093): API-side test changes need update per [CTSM#2151](https://github.com/ESCOMP/CTSM/issues/2151)
+  - [Two-stream (1036)](https://github.com/NGEET/fates/pull/1036): needs review
+  - [tree pfts update (1093)](https://github.com/NGEET/fates/pull/1093): under review
+  - [LUH2 v1 (1040)](https://github.com/NGEET/fates/pull/1040): reverted back to original `terminate_patches` method
+  - [cross-grid seed (1005)](https://github.com/NGEET/fates/pull/1005): API-side test changes need update per [CTSM#2151](https://github.com/ESCOMP/CTSM/issues/2151)
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- Carbon Starvation and termination: https://github.com/NGEET/fates/issues/1095
-- Stature growth truncation error: https://github.com/NGEET/fates/discussions/1097
+- [Carbon Starvation and termination (#1095)](https://github.com/NGEET/fates/pull/1036): needs review
+- [Stature growth truncation error (1097)](https://github.com/NGEET/fates/discussions/1097)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
