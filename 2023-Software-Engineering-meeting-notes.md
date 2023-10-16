@@ -24,6 +24,10 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+Carbon Starvation and termination: https://github.com/NGEET/fates/issues/1095
+
+Stature growth truncation error: https://github.com/NGEET/fates/discussions/1097
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Walk-on Topics
