@@ -33,7 +33,7 @@
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- [Carbon Starvation and termination (#1095)](https://github.com/NGEET/fates/pull/1036): needs review
+- Carbon Starvation and termination (#1095)://github.com/NGEET/fates/pull/1036): needs review
 - [Stature growth truncation error (1097)](https://github.com/NGEET/fates/discussions/1097)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
