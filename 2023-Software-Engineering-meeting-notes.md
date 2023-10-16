@@ -6,11 +6,10 @@
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
 
-
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 26 October, Bharat Sharma, ELM-FATES at ORNL and Duke FACE sites
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
   - [NERSC](https://www.nersc.gov/live-status/motd/): None planned
@@ -33,13 +32,12 @@
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- Carbon Starvation and termination (#1095)://github.com/NGEET/fates/pull/1036): needs review
+- [Carbon Starvation and termination (1095)](https://github.com/NGEET/fates/issues/1095)
 - [Stature growth truncation error (1097)](https://github.com/NGEET/fates/discussions/1097)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
 ### Walk-on Topics
-
 
 ***
 
