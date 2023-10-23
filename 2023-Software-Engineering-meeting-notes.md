@@ -1,3 +1,35 @@
+# October 23, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 26 October, Bharat Sharma, ELM-FATES at ORNL and Duke FACE sites
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): Oct 23 - 27, all machines
+  - [NERSC](https://www.nersc.gov/live-status/motd/): None planned
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): None planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [cross-grid seed (1005)](https://github.com/NGEET/fates/pull/1005): API-side still to be integrated.  Izumi testing TBD.  E3SM testing today.
+- Updated
+   
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
+
+### Walk-on Topics
+
+***
+
 # October 16, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
@@ -24,6 +56,7 @@
     - [ERS fix API update (2199)](https://github.com/NGEET/fates/pull/1098): updates `ed_update_site` call, to pass a restart flag
       - Ryan wants to use this API update to add the first test that uses an initiliazation file to provide structure 
   - [param I/O (1096)](https://github.com/NGEET/fates/pull/1096): Is John ready for review? 
+    - Adrianna: Yes.  This is coming in a first in a series of changes.
 - Updated
   - [Two-stream (1036)](https://github.com/NGEET/fates/pull/1036): needs review
     - Reach out to Anthony
