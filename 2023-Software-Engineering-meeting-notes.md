@@ -1,10 +1,10 @@
 # October 16, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -26,7 +26,11 @@
   - [param I/O (1096)](https://github.com/NGEET/fates/pull/1096): Is John ready for review? 
 - Updated
   - [Two-stream (1036)](https://github.com/NGEET/fates/pull/1036): needs review
+    - Reach out to Anthony
   - [tree pfts update (1093)](https://github.com/NGEET/fates/pull/1093): under review
+    - Ryan: should we notify the community?
+    - Aside: Rosie suggested that we add an agenda item once a monthly to pull together items for our "fates digest" monthly email.  This would be a good candidate for this.
+      - This was a previous discussion that we had regarding how to update fates users of software updates
   - [LUH2 v1 (1040)](https://github.com/NGEET/fates/pull/1040): reverted back to original `terminate_patches` method
   - [cross-grid seed (1005)](https://github.com/NGEET/fates/pull/1005): API-side test changes need update per [CTSM#2151](https://github.com/ESCOMP/CTSM/issues/2151)
    
@@ -34,11 +38,21 @@
 
 - [Carbon Starvation and termination (1095)](https://github.com/NGEET/fates/issues/1095)
 - [Stature growth truncation error (1097)](https://github.com/NGEET/fates/discussions/1097)
+  - Jessie to start a discussion on what caps we should remove
+- [Guardrails (https://github.com/NGEET/fates/issues/1095)]
+  - Link this to the aforementioned discussion about removing caps
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Adrianna: struggling with getting sparse grid to work with NUOPC.  Sam Levis helping out.
+  - Ryan to apply two-stream to another branch to help Adrianna to move forward around the NUOPC issue.
+
 ### Walk-on Topics
 
+- Rosie: Low LAI in tropics discussion.  What are our next steps from here (assuming GPP and carbon use efficiency is in the ballpark)
+  - Jessie/Rosie: Why doesn't increasing root longevity improve this?
+  - Charlie: should we try decoupling root/leaf optimization (in trimming)?
+  
 ***
 
 # October 9, 2023
