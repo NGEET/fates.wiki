@@ -19,10 +19,12 @@
 
 - Integrated
   - [cross-grid seed (1005)](https://github.com/NGEET/fates/pull/1005): API-side still to be integrated.  Izumi testing TBD.  E3SM testing today.
-- Updated
+- New
+  - [clean inventory init](https://github.com/NGEET/fates/pull/1104): removes extra columns and adds ed2 to fates python tool
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- [Remove allometry thresholds](https://github.com/NGEET/fates/issues/1102): started per discussion from last meeting
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
