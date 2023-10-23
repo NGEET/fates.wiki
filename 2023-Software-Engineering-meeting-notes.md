@@ -1,10 +1,10 @@
 # October 23, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -19,8 +19,17 @@
 
 - Integrated
   - [cross-grid seed (1005)](https://github.com/NGEET/fates/pull/1005): API-side still to be integrated.  Izumi testing TBD.  E3SM testing today.
+- Updates
+  - [Two stream](https://github.com/NGEET/fates/pull/1036): Marcos and Adrianna providing reviews.
+    - Aside: Rosie noted that Mariana is looking to do some performance testing of fates.  Rosie suggested she waited until this one was integrated.
+      - Ryan wants to create a PR (HLM-side) to add namelist variable to tailor the set of history variable "classes" (i.e. site versus muliplexed).  This would avoid calling the subroutines that populate the particular history variables.
+  - [tree pfts update (1093)](https://github.com/NGEET/fates/pull/1093): Jessie reviewed the impact of `fates_allom_blca_expnt_diff`.  Including this, which adjusts LAI wrt size, improves ILAMB results.  Let move this in.
 - New
   - [clean inventory init](https://github.com/NGEET/fates/pull/1104): removes extra columns and adds ed2 to fates python tool
+    - Put `c_height` back in.
+      - Aside: Marcos noted that dbh -> height isn't perfectly reversible
+    - Consensus is that we should just remove the ED2 compatible format instead of keeping both FATES-only and ED compatible.
+    - We should try running this globally to get a sense of the common assumption that this is going to be very slow.
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
@@ -28,7 +37,15 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (Adrianna, Jessica, Rosie)
 
+- Adrianna: submitted min/max one-at-a-time run.  Some of them crashed.  Investigating.
+
 ### Walk-on Topics
+
+- Rosie: spectral element grids.  Does anyone know if CLM run on different grids.
+- Adrianna: LAI difference
+  - Charlie: bigleaf and fates have differences in where they are being run for antarctic, greenland, and some other minor area.  FATES is nan in the ice sheets.
+- Charlie: `fates_max_nocomppft_landuse_vector` discussion: we need to manage that we may have more pfts than we have patches available for a given landuse type.  This new parameter would allow user to control this.
+  - We define a maximum number of patches by landuse type.  The new parameter would tell fates how many of the top pfts to prioritize to meet this limit.
 
 ***
 
