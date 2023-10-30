@@ -1,3 +1,35 @@
+# October 30, 2023
+
+- [] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [] Walk-on topics
+
+### Upcoming meetings and events
+  
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  
+- Updates
+  
+- New
+  
+   
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+- Rosie: spectral element grids continued?
+- Adrianna: LAI difference continued?
+- Jennifer: FATES overview at Biogeosciences ESA?
+
+***
+
 # October 23, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
