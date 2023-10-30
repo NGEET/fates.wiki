@@ -11,19 +11,19 @@
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
- - Cross grid seed dispersal is in!
+  - Cross grid seed dispersal is in!
 
 - Bottlenecks:
- - Demography initialized gridded testing would require:
-   - #1093  (allometry updates)
-   - #1104  (cleanup initialization file format)
-   - #1040  (v1 landuse change?)
+  - Demography initialized gridded testing would require:
+    - #1093  (allometry updates)
+    - #1104  (cleanup initialization file format)
+    - #1040  (v1 landuse change?)
   
 - Updates
- - Solar Radiation Unit Tests #1034
- - Maybe adding bleaf allometry updates to #1093 ?
- - Active crown fire #1108
- - Long-run restarts #1098
+  - Solar Radiation Unit Tests #1034
+  - Maybe adding bleaf allometry updates to #1093 ?
+  - Active crown fire #1108
+  - Long-run restarts #1098
   
 - New
   
