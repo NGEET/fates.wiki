@@ -30,6 +30,7 @@
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+ - https://github.com/E3SM-Project/E3SM/pull/5369
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
