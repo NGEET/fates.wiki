@@ -65,7 +65,9 @@
 
 7 December: AGU lightning round?
 
-21 December:
+21 December: *Holiday Break*
+
+4 January 2024: Zachary Robbins, Bark Beetles
 
 ## 2022 
 
