@@ -19,16 +19,30 @@
 
 - Updates
   - Notice: Greg added upcoming API plan to the [User's Guide HLM table](https://fates-users-guide.readthedocs.io/en/latest/user/Table-of-FATES-API-and-HLM-STATUS.html)
-  - [Het resp fix (1114)](https://github.com/NGEET/fates/pull/1114): Needs review.  CTSM-side API update testing complete.  E3SM-side testing underway.
+  - [Het resp fix (1114)](https://github.com/NGEET/fates/pull/1114): Reviewed and approved.  CTSM-side API update testing complete.  E3SM-side testing underway.
+    - Issue is that the `bc_out%ema_npp` was not getting updated in time for the hi frequency output as the model restart and the fates update of `ema_npp` was not in sync (due to `ema_npp` update only happening daily).  
     - Note this is being rolled into E3SM-side seed dispersal PR.
 - New
-  - [Hydraulic failure frozen soils (1115)](https://github.com/NGEET/fates/pull/1115): Needs review.
+  - [Hydraulic failure frozen soils (1115)](https://github.com/NGEET/fates/pull/1115): Needs review, but looks like a slam dunk.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - None to discuss
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Jessie: tried pulling in Rosie's crop updates (PR 817), two-stream, and Medlyn parameters.  Got a bunch of failures that she's working on fixing before comfortable with the runs.
+  - Rosie believes she was using Ball-Berry and not Medlyn.  Adrianna running default Medlyn parameters? 
+    - Adrianna: not using default.  Using Charlie's recommended from another reference.  Also saw same crashes that Jessie is seeing.
+  - Note: changes in landuse v2 reformulates the no-comp initialization logic
+  
+### Two-stream update
+
+- Jenny triggered an error: check on solver results.
+  - One particular pft was causing the issue
+  - Ryan looked into LAPACK to understand what could be causing the issue (i.e. what is acceptable precision for matrix inversion?)
+    - Issue turned out to be if two differencing terms (beam and diffusion) in eq 26 of Ryan's manuscript is near zero, values become huge.  Ryan to introduce check and small perturbation to avoid this state.
+    - 
 
 ### Walk-on Topics
 
