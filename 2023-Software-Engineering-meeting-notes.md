@@ -2,8 +2,8 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Two stream](https://github.com/NGEET/fates/pull/1036) (5-10 min)
 - [ ] Walk-on topics
 
 ### Upcoming meetings and events
@@ -19,11 +19,14 @@
 
 - Updates
   - Notice: Greg added upcoming API plan to the [User's Guide HLM table](https://fates-users-guide.readthedocs.io/en/latest/user/Table-of-FATES-API-and-HLM-STATUS.html)
-  - 
-
-- 
+  - [Het resp fix (1114)](https://github.com/NGEET/fates/pull/1114): Needs review.  CTSM-side API update testing complete.  E3SM-side testing underway.
+    - Note this is being rolled into E3SM-side seed dispersal PR.
+- New
+  - [Hydraulic failure frozen soils (1115)](https://github.com/NGEET/fates/pull/1115): Needs review.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- None to discuss
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
