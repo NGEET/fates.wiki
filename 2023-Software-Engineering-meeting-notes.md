@@ -8,7 +8,20 @@
 
 ### Upcoming meetings and events
   
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 09 November, Sophia Macarawich, Paleoclimate FATES work
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): 16 Nov, perlmutter
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): 7 Nov, summit
+  
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Updates
+  - Notice: Greg added upcoming API plan to the [User's Guide HLM table](https://fates-users-guide.readthedocs.io/en/latest/user/Table-of-FATES-API-and-HLM-STATUS.html)
+  - 
+
+- 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
