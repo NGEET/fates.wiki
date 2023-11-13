@@ -36,15 +36,13 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
-- [this crash here](https://github.com/ckoven/fates/issues/15#issuecomment-1800704527), which relates to [this line of code](https://github.com/NGEET/fates/blob/main/main/FatesRestartInterfaceMod.F90#L3657)
+- [patch dimension bound error](https://github.com/ckoven/fates/issues/15#issuecomment-1800704527), which relates to [this line of code](https://github.com/NGEET/fates/blob/main/main/FatesRestartInterfaceMod.F90#L3657)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Two-stream update
 
 ### Walk-on Topics
-
-- Issue discovered during landuse PR
 
 
 ***
