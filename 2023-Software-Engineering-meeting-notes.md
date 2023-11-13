@@ -2,10 +2,10 @@
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Two stream](https://github.com/NGEET/fates/pull/1036) (5-10 min)
-- [ ] Walk-on topics
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Tree allometry update discussion](https://github.com/NGEET/fates/pull/1093) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -25,6 +25,10 @@
     - E3SM repo closed last week; E3SM-side API PRs still waiting in integration queue
 - Updates
   - LUH v1: Greg addressing and resolving review comments
+  - e3sm testing PR: Greg and Ryan discussed expanded test lists on e3sm side for fates
+    - Greg and Ryan will run the expanded 'fates' list for API updates
+    - Actions: ask e3sm land folks how many tests we can add to e3sm_land_developer suite
+      - Note that this will increase the number of fates tests that run nightly and as such will increase our 'exposure' to maintaining these tests as e3sm does not really allow "expected failures".
 - New
   - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112): Ryan has approved.
     - This should have automated unit testing to make sure to avoid issues like this in the future
@@ -38,11 +42,17 @@
 - [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
 - [patch dimension bound error](https://github.com/ckoven/fates/issues/15#issuecomment-1800704527), which relates to [this line of code](https://github.com/NGEET/fates/blob/main/main/FatesRestartInterfaceMod.F90#L3657)
 
+### Tree allometry parameter update discussion
+
+- Path forward: Fit to BAAD database but use crown area assuming exponent is the same.
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Two-stream update
+- deferred to next week
 
 ### Walk-on Topics
+
+- no topics
 
 
 ***
