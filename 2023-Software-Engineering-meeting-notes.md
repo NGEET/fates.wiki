@@ -33,6 +33,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
+- this crash here: https://github.com/ckoven/fates/issues/15#issuecomment-1800704527
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
