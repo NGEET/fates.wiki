@@ -24,6 +24,7 @@
     - Both required API updates (API 29 and 30, respectively)
     - E3SM repo closed last week; E3SM-side API PRs still waiting in integration queue
 - Updates
+  - LUH v1: Greg addressing and resolving comments
 - New
   - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112)
   - [Landuse V2 (1116)](https://github.com/NGEET/fates/pull/1116)
