@@ -2,6 +2,7 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two stream](https://github.com/NGEET/fates/pull/1036) (5-10 min)
 - [ ] Walk-on topics
@@ -19,12 +20,18 @@
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
+  - [het resp fix (1114)](https://github.com/NGEET/fates/pull/1114), [long run restart fix (1098)](https://github.com/NGEET/fates/pull/1098)
+    - Both required API updates (API 29 and 30, respectively)
+    - E3SM repo closed last week; E3SM-side API PRs still waiting in integration queue
 - Updates
 - New
-  - [Hydraulic failure frozen soils (1115)](https://github.com/NGEET/fates/pull/1115): Needs review, but looks like a slam dunk.
+  - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112)
+  - [Landuse V2 (1116)](https://github.com/NGEET/fates/pull/1116)
+  - [User history density option (1119)](https://github.com/NGEET/fates/pull/1119)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
+- [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
