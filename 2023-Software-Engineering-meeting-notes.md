@@ -1,7 +1,7 @@
 # November 13, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Two stream](https://github.com/NGEET/fates/pull/1036) (5-10 min)
@@ -24,11 +24,14 @@
     - Both required API updates (API 29 and 30, respectively)
     - E3SM repo closed last week; E3SM-side API PRs still waiting in integration queue
 - Updates
-  - LUH v1: Greg addressing and resolving comments
+  - LUH v1: Greg addressing and resolving review comments
 - New
-  - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112)
-  - [Landuse V2 (1116)](https://github.com/NGEET/fates/pull/1116)
+  - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112): Ryan has approved.
+    - This should have automated unit testing to make sure to avoid issues like this in the future
+  - [Landuse V2 (1116)](https://github.com/NGEET/fates/pull/1116): this is still a WIP technically.  One edge case to still handle.
   - [User history density option (1119)](https://github.com/NGEET/fates/pull/1119)
+    - The namelist controls not just the output, but the allocation as well
+    - Will have graceful failure for when user request including an output that conflicts with the level requested
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
@@ -40,6 +43,8 @@
 ### Two-stream update
 
 ### Walk-on Topics
+
+- Issue discovered during landuse PR
 
 
 ***
