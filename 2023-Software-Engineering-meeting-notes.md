@@ -28,7 +28,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
-- [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
+- [Stem diffusion discussion](https://github.com/NGEET/fates/discussions/1122)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
