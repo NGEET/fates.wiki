@@ -1,3 +1,39 @@
+# November 20, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 29 Nov, perlmutter
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+  
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [API refactor (1096)](https://github.com/NGEET/fates/pull/1096), [E3SM seed dispersal (5555)](https://github.com/E3SM-Project/e3sm/pull/5555)
+- Updates
+  - LUH v1: Greg addressed ctsm-side review comments
+- New
+  - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112): Ryan has approved.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- [Medlyn FPE](https://github.com/NGEET/fates/issues/1118)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+***
+
 # November 13, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
