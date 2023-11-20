@@ -2,6 +2,7 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] Post NGEE-Tropics All Hands Reflection 
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
@@ -15,6 +16,8 @@
   - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 29 Nov, perlmutter
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
   
+### Post NGEE-Tropics All Hands Reflection
+  
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
 - Integrated
@@ -23,6 +26,8 @@
   - [LUH V1 (1040)](https://github.com/NGEET/fates/pull/1040): Greg addressed ctsm-side review comments
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018)
   - [API31 update (6027)](https://github.com/E3SM-Project/e3sm/pull/6027)
+  - Two-stream: fine tuning smaller area thresholds are triggering area checks
+  - Tree allometry status update?
 - New
   - [Type decleration AMD issue fix (1121)](https://github.com/NGEET/fates/pull/1121): regression test in progress
 
