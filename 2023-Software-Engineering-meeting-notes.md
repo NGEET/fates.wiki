@@ -27,7 +27,12 @@
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018)
   - [API31 update (6027)](https://github.com/E3SM-Project/e3sm/pull/6027)
   - Two-stream: fine tuning smaller area thresholds are triggering area checks
+    - Rosie: canopy shyness available in two-stream?
+      - Ryan: we don't have logic for this in two-stream, but could indeed use two-stream structure to accomplish this in the future.
   - Tree allometry status update?
+    - Will kick off comparison test to previous run.
+    - Question: should we incorporate #990?  Consensus is yes.  Set to calibration value.
+      - Long term discussion: should we remove this?  Complexity versus usefulness.
 - New
   - [Type decleration AMD issue fix (1121)](https://github.com/NGEET/fates/pull/1121): regression test in progress
 
@@ -37,7 +42,17 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Incorporated crop -> grass mapping.  GPP is higher now (both in global total and map structure).
+  - Do we want to calibrate grasses and crops together, or separately (i.e. separate crop pft)?  Consensus is separately.
+
 ### Walk-on Topics
+
+- Adrianna post-doc opening: https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Mesa-Lab-Building/TSS-Postdoctoral-Fellow_REQ-2023-402-1
+- Cable crop paper: https://www.science.org/doi/10.1126/sciadv.adh9444
+- Rosie: https://essd.copernicus.org/articles/13/4881/2021/
+  - Are we aware of any other work in this area?  Looking at doing demography MIP.
+    - Jessie: Tom Pugh, https://www.pnas.org/doi/10.1073/pnas.1810512116
+    - Charlie: Ben poulter database, https://doi.pangaea.de/10.1594/PANGAEA.897392
 
 ***
 
