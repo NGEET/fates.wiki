@@ -53,6 +53,7 @@
   - Are we aware of any other work in this area?  Looking at doing demography MIP.
     - Jessie: Tom Pugh, https://www.pnas.org/doi/10.1073/pnas.1810512116
     - Charlie: Ben poulter database, https://doi.pangaea.de/10.1594/PANGAEA.897392
+    - Another product that we discussed adding to lamb https://github.com/rubisco-sfa/ILAMB-Data/issues/51
 
 ***
 
