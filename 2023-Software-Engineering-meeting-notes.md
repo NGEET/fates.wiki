@@ -20,9 +20,11 @@
 - Integrated
   - [API refactor (1096)](https://github.com/NGEET/fates/pull/1096), [E3SM seed dispersal (5555)](https://github.com/E3SM-Project/e3sm/pull/5555)
 - Updates
-  - LUH v1: Greg addressed ctsm-side review comments
+  - [LUH V1 (1040)](https://github.com/NGEET/fates/pull/1040): Greg addressed ctsm-side review comments
+  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018)
+  - [API31 update (6027)](https://github.com/E3SM-Project/e3sm/pull/6027)
 - New
-  - [LUH2 data tool "year" fix (1112)](https://github.com/NGEET/fates/pull/1112): Ryan has approved.
+  - [Type decleration AMD issue fix (1121)](https://github.com/NGEET/fates/pull/1121): regression test in progress
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
