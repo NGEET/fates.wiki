@@ -1,3 +1,40 @@
+# November 27, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 29 Nov, perlmutter
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### Post NGEE-Tropics All Hands Reflection
+  
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Integrated
+  - [Arg type fix (1121)](https://github.com/NGEET/fates/pull/1121), [luh2 data tool "YEAR" fix (1112)](https://github.com/NGEET/fates/pull/1112), [inventory init cleanup (1104)](https://github.com/NGEET/fates/pull/1104), [frozen soil hydro fail (1115)](https://github.com/NGEET/fates/pull/1115)
+- Updates
+  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018) and [API31 update (6027)](https://github.com/E3SM-Project/e3sm/pull/6027): waiting on e3sm review
+    - Odd singular RMS diff with `AllVars` for e3sm-only output.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- No new issues or discussion
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+***
+
 # November 20, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
