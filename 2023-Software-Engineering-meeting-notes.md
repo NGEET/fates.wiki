@@ -1,15 +1,16 @@
 # November 27, 2023
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
 - Meetings, conferences, seminars, etc.
   - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
+    - Charlie will send out email soliciting AGU lightning talks
 - Machine outages
   - [CISL](https://arc.ucar.edu/articles): none planned
   - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 29 Nov, perlmutter
@@ -24,6 +25,11 @@
 - Updates
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018) and [API31 update (6027)](https://github.com/E3SM-Project/e3sm/pull/6027): waiting on e3sm review
     - Odd singular RMS diff with `AllVars` for e3sm-only output.
+  - LUH2 V1: Greg to catch up with Erik soon about where ctsm-side will fall in queue
+  - Question (Ryan): what should the calibration branch bring in next?
+    - Charlie: When Jessie has calibrated nocomp branch, Charlie is going to attempt to bring in landuse + nocomp
+    - Aside: Charlie relayed that Jessie is seeing the model run slowly.
+      - Charlie and Adrianna suspect that the Medlyn convergence "toughness" maybe be major contributing factor.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
@@ -31,8 +37,21 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Tuning Kumarathunge?
+  - Charlie: Prefer to use paper's parameter which are tuned to observations.
+    - Charlie/Rosie: How conditional on their own pft vcmax numbers are the other non-acclimation parameters provided in the paper (Table 2)
+      - Check in with Alistair on this; Rosie to take action.
+  - Marcos: from ED2, it was important to have C4 `vcmax25top` lower than C3 grasses to avoid GPP spiking.
+
 ### Walk-on Topics
 
+- Adrianna: working on boreal fire
+  - Bulk density seems low for boreal.  Moss isn't present, which is a major contribution.  
+    - Additionally, perhaps we want to have different classes of leaf litter (needle versus broad)?
+- Marcos: testing drought-deciduous phenology (particularly timing)
+  - Run SP + ST3?  Idea is to have some initial forest inventory from SP, but keep it static via ST3
+  - Ryan: alternate running ST3, but manually turn on phenology, but bypass some checks
+  
 ***
 
 # November 20, 2023
