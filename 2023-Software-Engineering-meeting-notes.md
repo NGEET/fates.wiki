@@ -10,6 +10,7 @@
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
 - [AGU](https://www.agu.org/fall-meeting): 11-15 December
+  - Question: cancel this meeting next week?
 
 ### Machine outages
 - [CISL](https://arc.ucar.edu/articles): none planned
