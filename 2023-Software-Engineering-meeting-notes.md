@@ -24,8 +24,10 @@
   - [Two-stream](https://github.com/NGEET/fates/pull/1036): 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
-
-- [NPP flux calculation timing](https://github.com/NGEET/fates/issues/1124)
+- New issue
+  - [NPP flux calculation timing](https://github.com/NGEET/fates/issues/1124)
+- Discussion
+  - Marcos answered [#1120](https://github.com/NGEET/fates/discussions/1120)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
