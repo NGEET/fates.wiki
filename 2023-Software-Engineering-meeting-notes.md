@@ -1,3 +1,38 @@
+# December 04, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- Meetings, conferences, seminars, etc.
+  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
+  - [AGU](https://www.agu.org/fall-meeting): 11-15 December
+- Machine outages
+  - [CISL](https://arc.ucar.edu/articles): none planned
+    - Note: Erik is working on the first ctsm tag for running on derecho 
+  - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
+  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 05 Dev, frontier
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Updates
+  - [V1 Landuse Change](https://github.com/NGEET/fates/pull/1040): Regression testing in progress.  Investigating CNBalanceCheck error.
+  - [Two-stream](https://github.com/NGEET/fates/pull/1036): 
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- [NPP flux calculation timing](https://github.com/NGEET/fates/issues/1124)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+***
+
 # November 27, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
@@ -16,7 +51,6 @@
   - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 29 Nov, perlmutter
   - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
-### Post NGEE-Tropics All Hands Reflection
   
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
