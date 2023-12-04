@@ -26,13 +26,26 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 - New issue
-  - [NPP flux calculation timing](https://github.com/NGEET/fates/issues/1124)
+  - [NPP flux calculation timing](https://github.com/NGEET/fates/issues/1124): Jessie communicated this from folks in DBEN project.
+    - Jessie: Upon reflection, while this specific issue is valid, it may not be specific to the issue Jessie is seeing.
 - Discussion
   - Marcos answered [#1120](https://github.com/NGEET/fates/discussions/1120)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Re-running PPE.  May have to move over to Derecho.
+- Rosie: No updates (in Sweden last week)
+- Jessie: Waiting on runs to complete
+
 ### Walk-on Topics
+
+- Adrianna: Burn area results in Alaska is looking odd.  Charlie and Adrianna to follow-up.
+  - Ryan: Note that hardcoded localization parameters affects distribution of litter to disturbed and new patch.  
+    - Near term goal probably should be to unbury this and put it into the 
+- Rosie: seed dispersal discussion.  Rosie learned about seed dispersal with LPJ-GUESS.  Debra.
+  - Savannah workshop this week.  C4 grass physiology.  Who is working on this currently?
+    - Not sure current status.  Check in with Nick Smith, Danica.
+
 
 ***
 
