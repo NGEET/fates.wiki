@@ -8,14 +8,14 @@
 
 ### Upcoming meetings and events
   
-- Meetings, conferences, seminars, etc.
-  - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
-  - [AGU](https://www.agu.org/fall-meeting): 11-15 December
-- Machine outages
-  - [CISL](https://arc.ucar.edu/articles): none planned
-    - Note: Erik is working on the first ctsm tag for running on derecho 
-  - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
-  - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 05 Dev, frontier
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 7 December, AGU Lightning Round
+- [AGU](https://www.agu.org/fall-meeting): 11-15 December
+
+### Machine outages
+- [CISL](https://arc.ucar.edu/articles): none planned
+  - Note: Erik is working on the first ctsm tag for running on derecho 
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 05 Dev, frontier
 
 ### [PR board status](https://github.com/NGEET/fates/projects/7)
 
