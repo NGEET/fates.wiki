@@ -9,6 +9,8 @@
 ### Upcoming meetings and events
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 4 Jan 2024, Zachary Robbins
+  - Next FATES Software meeting?  8 January 2024?
+- AGU reflections?
 
 ### Machine outages
 - [CISL](https://arc.ucar.edu/articles): none planned, cheyenne retiring
