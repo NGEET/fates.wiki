@@ -32,6 +32,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - [Q10 maint resp for c4 grasses](https://github.com/NGEET/fates/issues/1127)
+- Email discussion: pan-amazon fates hydro errors in nocomp and SP configurations
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
