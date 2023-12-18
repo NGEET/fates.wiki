@@ -28,15 +28,24 @@
   - [New allometric modes](https://github.com/NGEET/fates/pull/1128), [ST3 leaf phenology](https://github.com/NGEET/fates/pull/1129), 
     [Leafless hydraulic failure disable](https://github.com/NGEET/fates/pull/1130), [Optional crown area output](https://github.com/NGEET/fates/pull/1131), 
     [Exponential-based C starvation mortality](https://github.com/NGEET/fates/pull/1132)
+    - Marius' hardness work in the context of leafless hydraulic failure PR discussion
+    - Consideration of BTRAN for leafless hydraulic failure PR?
+    - SP mode + new allometic mode testing
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
 - [Q10 maint resp for c4 grasses](https://github.com/NGEET/fates/issues/1127)
+  - We are moving away from Ryan (to Atkin), so is this a "wont-fix" issue?
+    - Both Ryan and Atkin don't have values for c4 baserate, so both suffer from a similar lack of data.
+    - Consensus is that we should convert this to a discussion and continue there.
 - Email discussion: pan-amazon fates hydro errors in nocomp and SP configurations
-
+  - Chongang looking into a possible solution to the dry failure cases that Jenny is seeing in a forthcoming PR.  He will point Jenny to the old PR.
+  
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Walk-on Topics
+- Jessie: allometry updates degrade ILAMB scores.  Pattern is similar, just worse.
+  - That said, this is constrained by data, so plan is to move forward calibrating with this.
+  - Incorporating fire improved biomass, but did not impact LAI, likely due to there not being any understory.  
 
 ***
 
