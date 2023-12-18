@@ -25,9 +25,9 @@
     - Put this on back burner and move onto E3SM#6027 (refactor API update)
   - [Two-stream](https://github.com/NGEET/fates/pull/1036): working on retaining Norman b4b-ness
 - New
-  - [New allometric modes](https://github.com/NGEET/fates/pull/1028), [ST3 leaf phenology](https://github.com/NGEET/fates/pull/1029), 
-    [Leafless hydraulic failure disable](https://github.com/NGEET/fates/pull/1030), [Optional crown area output](https://github.com/NGEET/fates/pull/1031), 
-    [Exponential-based C starvation mortality](https://github.com/NGEET/fates/pull/1032)
+  - [New allometric modes](https://github.com/NGEET/fates/pull/1128), [ST3 leaf phenology](https://github.com/NGEET/fates/pull/1129), 
+    [Leafless hydraulic failure disable](https://github.com/NGEET/fates/pull/1130), [Optional crown area output](https://github.com/NGEET/fates/pull/1131), 
+    [Exponential-based C starvation mortality](https://github.com/NGEET/fates/pull/1132)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
 
