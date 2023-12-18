@@ -12,6 +12,10 @@
 - Paleoclimate with FATES
 - History of FATES and ED2
 
+## 2024
+
+4 January 2024: Zachary Robbins, Bark Beetles
+
 ## 2023
 
 5th January: Office hours
@@ -66,8 +70,6 @@
 7 December: AGU lightning round?
 
 21 December: *Holiday Break*
-
-4 January 2024: Zachary Robbins, Bark Beetles
 
 ## 2022 
 

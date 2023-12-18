@@ -1,3 +1,42 @@
+# December 18, 2023
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 4 Jan 2024, Zachary Robbins
+
+### Machine outages
+- [CISL](https://arc.ucar.edu/articles): none planned, cheyenne retiring
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status](https://github.com/NGEET/fates/projects/7)
+
+- Updates
+  - [V1 Landuse Change](https://github.com/NGEET/fates/pull/1040): Derecho regression testing in progress.  Nag testing on izumi revealed some issues last week.
+  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): `SOIL2N_TNDNCY_VERT_TRANS` seems to be fates-specific issue
+    - Put this on back burner and move onto E3SM#6027 (refactor API update)
+  - [Two-stream](https://github.com/NGEET/fates/pull/1036): working on retaining Norman b4b-ness
+- New
+  - [New allometric modes](https://github.com/NGEET/fates/pull/1028), [ST3 leaf phenology](https://github.com/NGEET/fates/pull/1029), 
+    [Leafless hydraulic failure disable](https://github.com/NGEET/fates/pull/1030), [Optional crown area output](https://github.com/NGEET/fates/pull/1031), 
+    [Exponential-based C starvation mortality](https://github.com/NGEET/fates/pull/1032)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+
+- [Q10 maint resp for c4 grasses](https://github.com/NGEET/fates/issues/1127)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+***
+
 # December 04, 2023
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
