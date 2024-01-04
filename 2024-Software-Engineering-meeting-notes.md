@@ -1,4 +1,4 @@
-# January 8, 2023
+# January 8, 2024
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -28,6 +28,6 @@
 
 ***
 
-# January 1, 2023
+# January 1, 2024
 
 *No meeting due to lab holiday*
