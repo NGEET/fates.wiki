@@ -9,6 +9,8 @@
 ## Meetings
 ### Software Engineering
 
+[2024 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2024-Software-Engineering-meeting-notes)
+
 [2023 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2023-Software-Engineering-meeting-notes)
 
 [2022 Software Meeting Notes](https://github.com/NGEET/fates/wiki/2022-Software-Engineering-meeting-notes)
