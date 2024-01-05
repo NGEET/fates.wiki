@@ -11,7 +11,7 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 18 Jan 2024, TBD
 
 ### Machine outages
-- [CISL](https://arc.ucar.edu/articles): 
+- [CISL](https://arc.ucar.edu/articles): Mon 5 - Wed 7 Feb, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
 - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): 
 
