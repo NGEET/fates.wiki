@@ -1,10 +1,10 @@
 # January 8, 2024
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -30,6 +30,8 @@
 - [spitfire fuel avg warning](https://github.com/NGEET/fates/issues/1143)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Jessie presented latest results: GPP and biomass bias improvements
 
 ***
 
