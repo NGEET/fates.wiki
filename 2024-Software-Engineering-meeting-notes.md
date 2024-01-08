@@ -15,7 +15,7 @@
 - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 17 Jan, perlmutter
 - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
-### [PR board status](https://github.com/NGEET/fates/projects/7)
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
 - Integrated: [V1 Landuse Change](https://github.com/NGEET/fates/pull/1040), [FatesPFTIndexSwapper update for landuse](https://github.com/NGEET/fates/pull/1145)
 - Updates
@@ -25,7 +25,9 @@
   - [Carbon Starve Mort](https://github.com/NGEET/fates/pull/1142): Deconflicted.  Needs review.
   - [Quad eq sovler update](https://github.com/NGEET/fates/pull/1144): Approved. To be tested.
 
-### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions)
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [spitfire fuel avg warning](https://github.com/NGEET/fates/issues/1143)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
