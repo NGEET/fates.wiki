@@ -1,15 +1,13 @@
 ## Future topics and presenter ideas
 
 - Calibration
-  - NIWOT calibration by Will's group
+  - Niwot calibration by Will's group
 - Seed dispersal and recruitment
   - Greg/Yanlan cross-grid dispersal
-  - Adam recruitment update
 - Non-tree pfts
   - Mosses: Hui Tang
-- To be scheduled: Rachel Ward
-- To Ask: Zachary Robbins, NorESM team (user friendly fates interface)
-- Paleoclimate with FATES
+- To be invited: Rachel Ward, Julia Green
+- To Ask: NorESM team (user friendly fates interface)
 - History of FATES and ED2
 
 ## 2024
