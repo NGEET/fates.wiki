@@ -6,7 +6,7 @@
   - Greg/Yanlan cross-grid dispersal
 - Non-tree pfts
   - Mosses: Hui Tang
-- To be invited: Rachel Ward, Julia Green
+- To be invited: Rachel Ward, [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
 - To Ask: NorESM team (user friendly fates interface)
 - History of FATES and ED2
 
