@@ -10,6 +10,7 @@
 ### Upcoming meetings and events
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 01 Feb 2024, TBD
+  - 
 
 ### Machine outages
 
@@ -25,9 +26,11 @@
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): Threading issue on chrysalis.  Greg to update to single threading and restest for the short term.
   - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): testing today
   - [Landuse data tool](https://github.com/NGEET/fates/pull/1107): refactored tool to merge V1 timeseries tool into V2 LU x pft map tool to share functions
+  - Jennifer will cherry-pick her daylight factor switch to a new PR branch to be brought main
 - Check-in
-  - [hydro failure disable](https://github.com/NGEET/fates/pull/1130)
-  - [Default allom. params.](https://github.com/NGEET/fates/pull/1093)
+  - [Default allom. params.](https://github.com/NGEET/fates/pull/1093): This is good to go at this point.  There is still uncertainty in biomass, but this is a good next step.
+  - [hydro failure disable](https://github.com/NGEET/fates/pull/1130): Marcos to review Rosie's comments.
+    - Aside: Rosie noted that Marius' frost work addressed some of this.  She and others are writing a proposal to follow up on this.
 
 ### [Building parameter files on the fly](https://github.com/ESCOMP/CTSM/issues/2126)
 
@@ -35,11 +38,16 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [hydro dry region failure](https://github.com/NGEET/fates/issues/1150)
+- [hydro dry region failure](https://github.com/NGEET/fates/issues/1150): Marcos has been working with Jenny on this.  Recommendation is that she not trace the issue since its out of scope for her work.
+  - Ryan proposing to add a fail safe for extreme outlier cases to allow fates run to complete.  Still need to make sure this is actually an outlier.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- Calibration branch
+  - Jessie still needs this branch until 2-stream gets to E3SM (probably a few weeks at this point).  The calibration branch is pretty close to FATES main for her purposes, so no need to merge main into calibration branch.
 
 ### Walk-on topics
+
+- Erik asking about status of Marius' frost branch
 
 ***
 

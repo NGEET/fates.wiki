@@ -6,9 +6,13 @@
   - Greg/Yanlan cross-grid dispersal
 - Non-tree pfts
   - Mosses: Hui Tang
-- To be invited: [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
+- [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
 - To Ask: NorESM team (user friendly fates interface)
 - History of FATES and ED2
+- Page: Eddy covariance
+- Zhang: GEM/Trendy comparisons
+- Shu: paper update
+- Shaoqing: ED2
 
 ## 2024
 
