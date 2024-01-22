@@ -12,6 +12,7 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 01 Feb 2024, TBD
 
 ### Machine outages
+
 - [CISL](https://arc.ucar.edu/articles): Mon 5 - Wed 7 Feb, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): none planned
 - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
@@ -29,9 +30,12 @@
   - [Default allom. params.](https://github.com/NGEET/fates/pull/1093)
 
 ### [Building parameter files on the fly](https://github.com/ESCOMP/CTSM/issues/2126)
+
 - Ryan to look at moving this forward this week
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [hydro dry region failure](https://github.com/NGEET/fates/issues/1150)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
