@@ -6,13 +6,14 @@
   - Greg/Yanlan cross-grid dispersal
 - Non-tree pfts
   - Mosses: Hui Tang
-- To be invited: Rachel Ward, [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
+- To be invited: [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
 - To Ask: NorESM team (user friendly fates interface)
 - History of FATES and ED2
 
 ## 2024
 
 4 January 2024: Zachary Robbins, Bark Beetles
+14 March 2024: Rachel Ward, Reproduction/Recruitment
 
 ## 2023
 
