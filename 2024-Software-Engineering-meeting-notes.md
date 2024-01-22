@@ -2,6 +2,7 @@
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] Building parameter files on the fly (5 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
@@ -33,6 +34,8 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
 
 ***
 
