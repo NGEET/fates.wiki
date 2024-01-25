@@ -12,13 +12,14 @@
 - Page: Eddy covariance
 - Zhang: GEM/Trendy comparisons
 - Shu: paper update
-- Shaoqing: ED2
 
 ## 2024
 
 4 January 2024: Zachary Robbins, Bark Beetles
 
 14 March 2024: Rachel Ward, Reproduction/Recruitment
+
+28 March 2024: Shaoqing Liu, ED2+GEDI in SE Asia
 
 ## 2023
 
