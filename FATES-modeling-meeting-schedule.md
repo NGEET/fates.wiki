@@ -11,19 +11,18 @@
 - History of FATES and ED2
 - Page: Eddy covariance
 - Zhang: GEM/Trendy comparisons
-- Shu: paper update
 
 ## 2024
 
 4 January 2024: Zachary Robbins, Bark Beetles
 
-18 Jan. Cancelled
+18 January 2024: *Canceled*
 
-1 Feb. Tentatively cancelling
+01 February 2024: *Canceled*
 
-15 Feb: TBD
+15 February 2024: *TBD*
 
-29 Feb: Cancelling due to CESM BGCWG meeting conflict
+29 February: *Cancelling due to CESM BGCWG meeting conflict*
 
 14 March 2024: Rachel Ward, Reproduction/Recruitment
 
@@ -41,7 +40,7 @@
 
 2nd February: Nick Smith: C4 photosynthesis 
 
-16th February: *Cancelled*
+16th February: *Canceled*
 
 2nd March: Linnia Hawkins, Katie Dagon, Dan Kennedy: CLM PPE, calibration and benchmarking discussion
 
