@@ -28,7 +28,7 @@
 
 28 March 2024: Shaoqing Liu, ED2+GEDI in SE Asia
 
-11 April: Claire Zarakas, *Different model assumptions about plant hydraulics and photosynthetic temperature acclimation yield diverging implications for tropical forest resilience*
+11 April: Claire Zarakas, *"Different model assumptions about plant hydraulics and photosynthetic temperature acclimation yield diverging implications for tropical forest resilience"*
 
 25 April: TBD
 
