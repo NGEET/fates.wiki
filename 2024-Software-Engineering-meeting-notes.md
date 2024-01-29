@@ -19,11 +19,12 @@
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
 - Updates
-  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): merged to next.  Waiting to be integrated to master.
-  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Not passing exact restart.  Investigating.
+  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): Should be merged to `next`.  Waiting to be integrated to `master`.
+  - [Carbon mort reporting](https://github.com/NGEET/fates/pull/1142): Greg to start testing today.
+  - [New allometric modes](https://github.com/NGEET/fates/pull/1128): Jessie has some quesitions.  Ryan to test and coordinate paramfile updates with [#1132](https://github.com/NGEET/fates/pull/1132).
   - [Diable hydro mort.](https://github.com/NGEET/fates/pull/1130): Deconflict discussion against previous [#1115](https://github.com/NGEET/fates/pull/1130)
+  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Not passing exact restart.  Investigating.
   - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Greg to review today.
-  - [New allometric modes](https://github.com/NGEET/fates/pull/1128): Jessie has some quesitions
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
