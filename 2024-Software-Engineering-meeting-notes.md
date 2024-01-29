@@ -1,14 +1,17 @@
 # January 29, 2024
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
 
 ### Upcoming meetings and events
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 01 Feb 2024, TBD
+  - In lieu of agenda or scheduled speaker, cancel
+- [CESM Land Model & Biogeochem WG meeting](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry): 27-29 Feb 2024
+  - Adrianna, Charlie, Greg submitted abstracts.  Ryan to submit 2-stream abstract.
 
 ### Machine outages
 
@@ -18,6 +21,11 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
+<<<<<<< HEAD
+=======
+- New
+  - [fates param file autobuild](https://github.com/ESCOMP/ctsm/pull/2336): Erik wants to see this come in as initial step.
+>>>>>>> c5861b6 (post meeting minutes)
 - Updates
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): Should be merged to `next`.  Waiting to be integrated to `master`.
   - [Carbon mort reporting](https://github.com/NGEET/fates/pull/1142): Greg to start testing today.
@@ -30,10 +38,23 @@
 
 - [LU data tool fails on derecho](https://github.com/NGEET/fates/issues/1152): probably taking too much memory for login node.  This will need to be addressed eventually for CLM LU build on the fly.
   - This came up in the context of checking ctsm python environment on derecho, due to a dependency issue for xesmf.
+  - Erik/Charlie: test this on the `develop` queue
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Ran Ball-Berry without temp acclimation.  Observational mean is more easily achieved, but emulator does a worse job.
+  - Temperture acclimation without very low vcmax
+    - Charlie: Claire Zarackas is finding something similar in the absence of hydraulics.  So there is a scientific rationale for excluding temp acclimation.
+- Jessie: met with Ryan to talk about carbon budget issue; add recruitment carbon flux. Carbon budget closes now.
+  - Not sure if recruitments that die in the same timestep are showing up in the diagnostics
+
 ### Walk-on topics
+
+- Rosie: Question: Matvey fates model focus?  Take over Marius work?  Where does it fall in the priority?
+  - Jennifer: arctic-fire stuff coming up prior to arctic-hydro.  Maybe hardening?
+  - Greg: This is back on API 17, so bringing it up before it gets too stale would be good
+  - Charlie/Ryan/Rosie: recent hydro issues do suggest that addressing hardening is a good idea. 
+  - Matvey: only calibrated to 2 local sites; will it work globally?
 
 ***
 
