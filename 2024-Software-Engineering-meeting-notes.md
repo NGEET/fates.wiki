@@ -23,7 +23,7 @@
 - Updates
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): merged to next.  Waiting to be integrated to master.
   - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Not passing exact restart.  Investigating.
-  - [Diable hydro mort.](https://github.com/NGEET/fates/pull/1130): Ready for testing.  Needs deconflict.
+  - [Diable hydro mort.](https://github.com/NGEET/fates/pull/1130): Deconflict discussion against previous [#1115](https://github.com/NGEET/fates/pull/1130)
   - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Greg to review today.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
