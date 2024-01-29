@@ -1,8 +1,7 @@
-# January 22, 2024
+# January 29, 2024
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] Building parameter files on the fly (5 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
@@ -10,7 +9,45 @@
 ### Upcoming meetings and events
   
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 01 Feb 2024, TBD
-  - 
+
+### Machine outages
+
+- [CISL](https://arc.ucar.edu/articles): Mon 5 - Wed 7 Feb, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): none planned
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- New
+  - [fates param file autobuild](https://github.com/ESCOMP/ctsm/pull/2336)
+- Updates
+  - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): merged to next.  Waiting to be integrated to master.
+  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Not passing exact restart.  Investigating.
+  - [Diable hydro mort.](https://github.com/NGEET/fates/pull/1130): Ready for testing.  Needs deconflict.
+  - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Greg to review today.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [LU data tool fails on derecho](https://github.com/NGEET/fates/issues/1152): probably taking too much memory for login node.  This will need to be addressed eventually for CLM LU build on the fly.
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
+
+***
+
+# January 22, 2024
+
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] Building parameter files on the fly (5 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
+
+### Upcoming meetings and events
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 01 Feb 2024, TBD
 
 ### Machine outages
 
@@ -24,8 +61,8 @@
               [crown area output](https://github.com/NGEET/fates/pull/1131), [quad solver](https://github.com/NGEET/fates/pull/1144)
 - Updates
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): Threading issue on chrysalis.  Greg to update to single threading and restest for the short term.
-  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): testing today
-  - [Landuse data tool](https://github.com/NGEET/fates/pull/1107): refactored tool to merge V1 timeseries tool into V2 LU x pft map tool to share functions
+  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Testing today
+  - [Landuse data tool](https://github.com/NGEET/fates/pull/1107): Refactored tool to merge V1 timeseries tool into V2 LU x pft map tool to share functions
   - Jennifer will cherry-pick her daylight factor switch to a new PR branch to be brought main
 - Check-in
   - [Default allom. params.](https://github.com/NGEET/fates/pull/1093): This is good to go at this point.  There is still uncertainty in biomass, but this is a good next step.
