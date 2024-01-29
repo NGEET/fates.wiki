@@ -29,6 +29,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [LU data tool fails on derecho](https://github.com/NGEET/fates/issues/1152): probably taking too much memory for login node.  This will need to be addressed eventually for CLM LU build on the fly.
+  - This came up in the context of checking ctsm python environment on derecho, due to a dependency issue for xesmf.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
