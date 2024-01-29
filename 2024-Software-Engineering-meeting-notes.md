@@ -21,11 +21,8 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-<<<<<<< HEAD
-=======
 - New
   - [fates param file autobuild](https://github.com/ESCOMP/ctsm/pull/2336): Erik wants to see this come in as initial step.
->>>>>>> c5861b6 (post meeting minutes)
 - Updates
   - [FATES testmod update (6018)](https://github.com/E3SM-Project/e3sm/pull/6018): Should be merged to `next`.  Waiting to be integrated to `master`.
   - [Carbon mort reporting](https://github.com/NGEET/fates/pull/1142): Greg to start testing today.
