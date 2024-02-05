@@ -1,10 +1,50 @@
+# February 5, 2024
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 Feb 2024, TBD
+- [CESM Land Model & Biogeochem WG meeting](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry): 27-29 Feb 2024
+- [2024 FATES tutorial](https://go.lbl.gov/fates-tutorial-2024): 9-13 Sept 2024, LBNL
+  - Informational website up with application form
+
+### Machine outages
+
+- [CISL](https://arc.ucar.edu/articles): 5-7 Feb, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 21 Feb, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): 6 Feb, frontier
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- Integrated: [FATES testmod update (E3SM#6018)](https://github.com/E3SM-Project/e3sm/pull/6018), [Carbon mort reporting](https://github.com/NGEET/fates/pull/1142), [Disable hydro mort.](https://github.com/NGEET/fates/pull/1130), [Exp. carbon starv. mort.](https://github.com/NGEET/fates/pull/1132)
+- Updates
+  - [New allometric modes](https://github.com/NGEET/fates/pull/1128): 
+  - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Functionality testing looks good.  Ready for regression testing.
+    - Question: should we split 2d and multiplexed into seperate subroutines?
+- New
+  - [Carbon flux recruit history output](https://github.com/NGEET/fates/pull/1153), [Patch insertion](https://github.com/NGEET/fates/pull/1155), [hydro restart fix](https://github.com/NGEET/fates/pull/1156)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
+
+***
+
 # January 29, 2024
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
