@@ -26,12 +26,14 @@
 - Updates
   - [New allometric modes](https://github.com/NGEET/fates/pull/1128): Marcos and Ryan updated.  Ready for regression testing.
   - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Functionality testing looks good.  Ready for regression testing.
-    - Question: should we split 2d and multiplexed into seperate subroutines?
+    - Question: should we split 2d and multiplexed into seperate subroutines?  Should we put certain multiplexed into first level or have a combo level? 
+      - Consensus: no strong feelings.  This is a good improvement, keep as is.  Look at further reorganization as we use it.
 - New
   - [Carbon flux recruit history output](https://github.com/NGEET/fates/pull/1153), [Patch insertion](https://github.com/NGEET/fates/pull/1155), [hydro restart fix](https://github.com/NGEET/fates/pull/1156)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [NaN/Inf for soil matrix](https://github.com/NGEET/fates/issues/1154)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
