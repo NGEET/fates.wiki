@@ -8,6 +8,7 @@
 
 ### Upcoming meetings and events
   
+- FATES performance meeting: Thursday 8 Feb 2024, 1100 PST
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 Feb 2024, TBD
 - [CESM Land Model & Biogeochem WG meeting](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry): 27-29 Feb 2024
 - [2024 FATES tutorial](https://go.lbl.gov/fates-tutorial-2024): 9-13 Sept 2024, LBNL
