@@ -24,7 +24,7 @@
 
 - Integrated: [FATES testmod update (E3SM#6018)](https://github.com/E3SM-Project/e3sm/pull/6018), [Carbon mort reporting](https://github.com/NGEET/fates/pull/1142), [Disable hydro mort.](https://github.com/NGEET/fates/pull/1130), [Exp. carbon starv. mort.](https://github.com/NGEET/fates/pull/1132)
 - Updates
-  - [New allometric modes](https://github.com/NGEET/fates/pull/1128): 
+  - [New allometric modes](https://github.com/NGEET/fates/pull/1128): Marcos and Ryan updated.  Ready for regression testing.
   - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Functionality testing looks good.  Ready for regression testing.
     - Question: should we split 2d and multiplexed into seperate subroutines?
 - New
