@@ -4,8 +4,8 @@
 - [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [x] FATES Speed Audit (10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Walk-on topics
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -27,7 +27,6 @@
   - [Phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222)
   - [Hydro drought decid. restart fix](https://github.com/NGEET/fates/pull/1156): Fixes #1151.  Relation to #1157 below?
     - Greg/Ryan to check in with Jenny.
-  
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
