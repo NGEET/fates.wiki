@@ -21,7 +21,7 @@
 
 - Integrated: [FATES API refactor (E3SM#6027)](https://github.com/E3SM-Project/e3sm/pull/6027)
 - Updates
-  - [Landuse V1 API (E3SM#5760)](https://github.com/E3SM-Project/e3sm/pull/5760)
+  - [Landuse V1 API (E3SM#5760)](https://github.com/E3SM-Project/e3sm/pull/5760): Final testing underway.  
 - New
   - [Phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222)
 
@@ -74,7 +74,6 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Walk-on topics
 
 ***
 
