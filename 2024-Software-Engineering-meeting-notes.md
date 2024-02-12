@@ -1,3 +1,40 @@
+# February 12, 2024
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+  
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 Feb 2024, TBD
+- [CESM Land Model & Biogeochem WG meeting](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry): 27-29 Feb 2024
+
+### Machine outages
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): 21 Feb, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- Integrated: [FATES API refactor (E3SM#6027)](https://github.com/E3SM-Project/e3sm/pull/6027)
+- Updates
+  - [Landuse V1 API (E3SM#5760)](https://github.com/E3SM-Project/e3sm/pull/5760)
+- New
+  - [Phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Hydro restart fail](https://github.com/NGEET/fates/issues/1157): seems to occur only in drier regions 
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
+
+***
+
 # February 5, 2024
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
