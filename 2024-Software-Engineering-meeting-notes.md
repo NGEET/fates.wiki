@@ -1,9 +1,9 @@
 # February 12, 2024
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] FATES Speed Audit (10 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] FATES Speed Audit (10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] Walk-on topics
 
@@ -26,6 +26,7 @@
 - New
   - [Phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222)
   - [Hydro drought decid. restart fix](https://github.com/NGEET/fates/pull/1156): Fixes #1151.  Relation to #1157 below?
+    - Greg/Ryan to check in with Jenny.
   
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
@@ -33,11 +34,20 @@
 - [Hydro restart fail](https://github.com/NGEET/fates/issues/1157): seems to occur only in drier regions 
   - Encountered while fixing: [#1151](https://github.com/NGEET/fates/issues/1151)
 
-### FATES Speed Audit (Ryan)
+### FATES speed audit update (Ryan)
+
+- Can we avoid leaf layer loop: Trimming routine forces us to iterate over leaf layer depth
+- Current plan: investigate Ci iteration cap and threshold.  Update as necessary along with remembering the previous value.
+- Initial iteration analysis update suggests that we often hit the iteration cap.
+  - Initial iteration testing with ST3 mode (audit was using full dynamics however).
+- ED2 experience: What about trying Newton method using the derivitives from reduced analytical form?  Review the ED2 approach and share with team.
+- Investigate impact of making photosynthesis loosely coupled?
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Walk-on topics
+- Adrianna: CLM surface data does not seem to quite match ILAMB observation.  This is causing issues with gridcell to gridcell comparison.
+  - Ask Nate Collier for help.
+- Calibration team to review Adrianna's brute-force method and will review selected parameter ranges.
 
 ***
 
