@@ -30,6 +30,8 @@
 
 - [Hydro restart fail](https://github.com/NGEET/fates/issues/1157): seems to occur only in drier regions 
 
+### FATES Speed Audit (Ryan)
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk-on topics
