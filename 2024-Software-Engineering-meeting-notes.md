@@ -25,10 +25,13 @@
   - [Landuse V1 API (E3SM#5760)](https://github.com/E3SM-Project/e3sm/pull/5760): Final testing underway.
 - New
   - [Phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222)
+  - [Hydro drought decid. restart fix](https://github.com/NGEET/fates/pull/1156): Fixes #1151.  Relation to #1157 below?
+  
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Hydro restart fail](https://github.com/NGEET/fates/issues/1157): seems to occur only in drier regions 
+  - Encountered while fixing: [#1151](https://github.com/NGEET/fates/issues/1151)
 
 ### FATES Speed Audit (Ryan)
 
