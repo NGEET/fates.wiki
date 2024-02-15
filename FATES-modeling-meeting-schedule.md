@@ -30,7 +30,7 @@
 
 11 April: Claire Zarakas, *"Different model assumptions about plant hydraulics and photosynthetic temperature acclimation yield diverging implications for tropical forest resilience"*
 
-25 April: TBD
+25 April: Huanyuan Zhang - GEM network v TRENDY comparison
 
 ## 2023
 
