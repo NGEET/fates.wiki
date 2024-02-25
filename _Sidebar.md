@@ -6,6 +6,10 @@
 
 [FATES Developer's Guide](https://fates-users-guide.readthedocs.io/en/latest/developer/developer-guide.html)
 
+## Tutorials
+
+[2024 FATES Tutorial @ LBNL](https://go.lbl.gov/fates-tutorial-2024)
+
 ## Meetings
 ### Software Engineering
 
