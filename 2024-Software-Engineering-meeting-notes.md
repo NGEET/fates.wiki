@@ -1,12 +1,12 @@
 # February 26, 2024
 
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] FATES software meeting check-in (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Tutorial update (5 min)
-- [ ] Walk-on topics
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] FATES software meeting check-in (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Tutorial update (5 min)
+- [x] Walk-on topics
 
 ### Upcoming meetings and events
   
@@ -14,7 +14,11 @@
 - [CESM Land Model & Biogeochem WG meeting](https://www.cesm.ucar.edu/events/working-groups/2024/land-biogeochemistry): 27-29 Feb 2024
 
 ### FATES software meeting check-in
-  - Is there interest in moving this meeting to an every-other week cadence?
+
+- Is there interest in moving this meeting to an every-other week cadence?
+  - Consensus: those present like the weekly cadence and the reporting back of PRs and issue status.
+  - Greg: What about the notes format?  Would people prefer to engage with the notes in another format?
+    - Consensus: those present like the transparency of the wiki format and that the notes are co-located on the repo with everything else (issues, discussion, code, etc.)
 
 ### Machine outages
 
@@ -40,7 +44,20 @@ New:
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Jessie: finishing up respiration work; will turn into maniscript in near future.
+  - Considering adoption of Adrianna's ML method for next iteration (post SP-mode calibration updates)
+  - Ryan: stem respiration for calibration? 
+    - Jessie: Not currently.  Kolby keen to investigate this for next project phase.  Discussions about field-to-model integration details on going.
+
 ### Tutorial update
+
+- Jennifer: what's the accessibility goal?  Will we explain how to setup the container, etc?
+  - Jessie: Ultimate goal is to make this available all online with a very simple BCI method.
+    - Greg: We also have a tutorial setup guide repo in development to host a readthedocs style walkthrough of setting up on a laptop.
+  - Greg: OLMT experience?  We might use or compare the single site subsetting function for pre-processing.
+    - Jennifer: Yes, two years ago.  Current attempts to use were hampered however.
+    - Ryan: Running pre-process all at once?
+      - Jessie: yes, we could use the sparse grid NCL method.
 
 
 ***
