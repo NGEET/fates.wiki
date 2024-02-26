@@ -1,7 +1,7 @@
 # February 26, 2024
 
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] FATES software meeting check-in
+- [ ] FATES software meeting check-in (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
@@ -35,8 +35,7 @@ New:
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- No new issues
-
+- #1163 and #1165 addressed by PRs #1164 and #1163, respectively
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
