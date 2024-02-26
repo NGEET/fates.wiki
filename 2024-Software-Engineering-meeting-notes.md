@@ -5,6 +5,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Tutorial update (5 min)
 - [ ] Walk-on topics
 
 ### Upcoming meetings and events
@@ -38,6 +39,8 @@ New:
 - #1163 and #1165 addressed by PRs #1164 and #1163, respectively
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Tutorial update
 
 
 ***
