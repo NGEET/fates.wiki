@@ -31,11 +31,11 @@
   - [fates param file autobuild (CTSM#2336)](https://github.com/ESCOMP/ctsm/pull/2336): waiting on potential conda fix in #2385
   - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Greg still investigating
 - Update: 
-  - [Default allom. params.](https://github.com/NGEET/fates/pull/1093): Greg to test and integrate.  Will have API update with #1149 and #1128.  Make sure updates don't break tests.
+  - [Default allom. params.](https://github.com/NGEET/fates/pull/1093): Greg to test and integrate.  Will have API update with #1128.  Make sure updates don't break tests.
   - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Ryan updated with requested review changes.  To be tested next with API-side update next.
   - [V2 Landuse Change](https://github.com/NGEET/fates/pull/1116): Marcos self-assigned review.  Outside reviewers post-LMWG meeting?
 - Discussion:
-  - #1128 and #1149 parameter naming
+  - [Vertical scaling](https://github.com/NGEET/fates/pull/1149): Discuss email thread on clarifying scalar definitions and migration to parameter file
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
