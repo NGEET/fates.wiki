@@ -19,8 +19,8 @@
 
 ### Machine outages
 
-- [CISL](https://arc.ucar.edu/articles): 4 Mar, derecho
-- [NERSC](https://www.nersc.gov/live-status/motd/): 20 Mar, perlmutter
+- [CISL](https://arc.ucar.edu/articles): Tue 5 Mar, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
 - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
@@ -45,6 +45,9 @@
   - Related: E3SM forked to NGEET org
     - Tutorial build pipeline necessitates downloading HLM tar files associated with tags.  
     - E3SM doesn't tag merge commits, so I've forked the repo to create our own tags associated with API updates 
+    
+### Walk-on topics
+
 
 ***
 
