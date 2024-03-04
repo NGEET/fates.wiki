@@ -1,22 +1,26 @@
 # March 4, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Global stomatal conductances (5-10 min)
-- [ ] Tutorial update (5 min)
-- [ ] Walk-on topics
+- [x] Wins (1 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Global stomatal conductances (5-10 min)
+- [x] Tutorial update (5 min)
+- [x] Walk-on topics
 
 ### Wins and Celebrations :tada:
 
 - Ryan's paper was published in JAMES: [Nutrient Dynamics in a Coupled Terrestrial Biosphere and Land Model](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023MS003689)
+  - Reminder: send out LBL blurb: 
 
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [CESM Software Engineering Working Group Meeting](https://www.cesm.ucar.edu/events/367/agenda): Today, 4 March
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
+  - Marcos to send reminder and will cover the announcment email for Charlie
+- [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 25-27 April 2024, Woods Hole
+  - Abstract submission deadline is today
 
 ### Machine outages :desktop_computer: 
 
@@ -36,6 +40,9 @@
   - [V2 Landuse Change](https://github.com/NGEET/fates/pull/1116): Marcos self-assigned review.  Outside reviewers post-LMWG meeting?
 - Discussion:
   - [Vertical scaling](https://github.com/NGEET/fates/pull/1149): Discuss email thread on clarifying scalar definitions and migration to parameter file
+  - Action:
+    - Ryan to create new issue for discussion about sla scaling in the biophyscial rates routine
+    - Jessie: add parameters Ryan suggested to PR to tee up for future implementation without needing to worry about future API update.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -43,7 +50,13 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- No new issues or updates
+
 ### Global stomatal conductances (Ryan)
+
+- Making coupling HLM-FATES faster.  Honing in on the right stomatal conductance.
+  - Noticing how wide range of values are globally.  Why values in the sahara (full fates)?
+  - Ryan will run an sp mode and share results
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
@@ -57,6 +70,9 @@
     - E3SM doesn't tag merge commits, so I've forked the repo to create our own [tags associated with API updates](https://github.com/NGEET/E3SM/tags) 
     
 ### Walk-on topics
+
+- Rosie: mini hackathon next Thursday/Friday to tackle the fire emissions coupling. 
+  - Add to discussion agenda for next Monday.
 
 
 ***
