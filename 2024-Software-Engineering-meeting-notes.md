@@ -19,7 +19,7 @@
 - [CESM Software Engineering Working Group Meeting](https://www.cesm.ucar.edu/events/367/agenda): Today, 4 March
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
   - Marcos to send reminder and will cover the announcment email for Charlie
-- [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 25-27 April 2024, Woods Hole
+- [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 5-7 April 2024, Woods Hole
   - Abstract submission deadline is today
 
 ### Machine outages :desktop_computer: 
