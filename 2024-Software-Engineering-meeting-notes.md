@@ -15,6 +15,7 @@
 
 ### Upcoming meetings and events
 
+- [CESM Software Engineering Working Group Meeting](https://www.cesm.ucar.edu/events/367/agenda): Today, 4 March
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
 
 ### Machine outages
@@ -25,8 +26,16 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-- New "stuck" category to visually communicate what PRs are held up by bugs found in testing or waiting on upstream fixes 
-- Parameter file API update: discuss parameter naming
+- Stuck:
+  - New category to visually communicate what PRs are held up by bugs found in testing or waiting on upstream fixes 
+  - [fates param file autobuild (CTSM#2336)](https://github.com/ESCOMP/ctsm/pull/2336): waiting on potential conda fix in #2385
+  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Greg still investigating
+- Update: 
+  - [Default allom. params.](https://github.com/NGEET/fates/pull/1093): Greg to test and integrate.  Will have API update with #1149 and #1128.  Make sure updates don't break tests.
+  - [User controlled history density](https://github.com/NGEET/fates/pull/1119): Ryan updated with requested review changes.  To be tested next with API-side update next.
+  - [V2 Landuse Change](https://github.com/NGEET/fates/pull/1116): Marcos self-assigned review.  Outside reviewers post-LMWG meeting?
+- Discussion:
+  - #1128 and #1149 parameter naming
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -39,12 +48,13 @@
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
 - Application is closed: 73 applicants
-  - Jessie working on rubric
+  - 80% of applicants prefer R
+    - Greg attending [R intro course](https://dlab.berkeley.edu/events/r-fundamentals-parts-1-4/2024-03-05) over the next two weeks
 - tutorial container image build updated to API 31: https://hub.docker.com/r/ngeetropics/elm-builds/tags 
   - Greg to run a test case this week to ensure current dependencies work with lastest commits
-  - Related: E3SM forked to NGEET org
+  - Related: [E3SM forked into NGEET org](https://github.com/NGEET/E3SM)
     - Tutorial build pipeline necessitates downloading HLM tar files associated with tags.  
-    - E3SM doesn't tag merge commits, so I've forked the repo to create our own tags associated with API updates 
+    - E3SM doesn't tag merge commits, so I've forked the repo to create our own [tags associated with API updates](https://github.com/NGEET/E3SM/tags) 
     
 ### Walk-on topics
 
