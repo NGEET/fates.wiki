@@ -1,3 +1,45 @@
+# March 4, 2024
+
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Tutorial update (5 min)
+- [ ] Walk-on topics
+
+### Upcoming meetings and events
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
+
+### Machine outages
+
+- [CISL](https://arc.ucar.edu/articles): 4 Mar, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 20 Mar, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+Updates:
+  - [phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222): approved and tested.  In the integration queue.
+  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Greg spent some time with this.  Still investigating.
+  - [fates param file autobuild (CTSM#2336)](https://github.com/ESCOMP/ctsm/pull/2336): final testing.  Next in ctsm queue.
+  - [V2 Landuse Change](https://github.com/NGEET/fates/pull/1116): Charlie testing.  Ready for review.
+New:
+  - [Day length switch](https://github.com/NGEET/fates/pull/1161): Greg and Ryan quickly reviewed.  Greg to make some minor refactors.
+  - [CCH water transfer func protections](https://github.com/NGEET/fates/pull/1164): This might help with issue #1157.
+  - [Fire edge-case bugfix](https://github.com/NGEET/fates/pull/1166): Needs review.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- tutorial container image build updated to API 31: https://hub.docker.com/r/ngeetropics/elm-builds/tags 
+  - Greg to run a test case this week to ensure current dependencies work with lastest commits
+
+***
+
 # February 26, 2024
 
 - [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
