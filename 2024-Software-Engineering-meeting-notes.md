@@ -1,11 +1,17 @@
 # March 4, 2024
 
+- [ ] Wins (1 min)
 - [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] Global stomatal conductances (5-10 min)
 - [ ] Tutorial update (5 min)
 - [ ] Walk-on topics
+
+### Wins and Celebrations :tada:
+
+- Ryan's paper was published in JAMES: [Nutrient Dynamics in a Coupled Terrestrial Biosphere and Land Model](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023MS003689)
 
 ### Upcoming meetings and events
 
@@ -19,24 +25,26 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-Updates:
-  - [phosphate fix (E3SM#6222)](https://github.com/E3SM-Project/e3sm/pull/6222): approved and tested.  In the integration queue.
-  - [Leaf phen. with ST3](https://github.com/NGEET/fates/pull/1129): Greg spent some time with this.  Still investigating.
-  - [fates param file autobuild (CTSM#2336)](https://github.com/ESCOMP/ctsm/pull/2336): final testing.  Next in ctsm queue.
-  - [V2 Landuse Change](https://github.com/NGEET/fates/pull/1116): Charlie testing.  Ready for review.
-New:
-  - [Day length switch](https://github.com/NGEET/fates/pull/1161): Greg and Ryan quickly reviewed.  Greg to make some minor refactors.
-  - [CCH water transfer func protections](https://github.com/NGEET/fates/pull/1164): This might help with issue #1157.
-  - [Fire edge-case bugfix](https://github.com/NGEET/fates/pull/1166): Needs review.
+- New "stuck" category to visually communicate what PRs are held up by bugs found in testing or waiting on upstream fixes 
+- Parameter file API update: discuss parameter naming
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- No new issues or updates
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Global stomatal conductances (Ryan)
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+- Application is closed: 73 applicants
+  - Jessie working on rubric
 - tutorial container image build updated to API 31: https://hub.docker.com/r/ngeetropics/elm-builds/tags 
   - Greg to run a test case this week to ensure current dependencies work with lastest commits
+  - Related: E3SM forked to NGEET org
+    - Tutorial build pipeline necessitates downloading HLM tar files associated with tags.  
+    - E3SM doesn't tag merge commits, so I've forked the repo to create our own tags associated with API updates 
 
 ***
 
