@@ -13,12 +13,12 @@
 
 - Ryan's paper was published in JAMES: [Nutrient Dynamics in a Coupled Terrestrial Biosphere and Land Model](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023MS003689)
 
-### Upcoming meetings and events
+### Upcoming meetings and events :spiral_calendar: 
 
 - [CESM Software Engineering Working Group Meeting](https://www.cesm.ucar.edu/events/367/agenda): Today, 4 March
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
 
-### Machine outages
+### Machine outages :desktop_computer: 
 
 - [CISL](https://arc.ucar.edu/articles): Tue 5 Mar, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
