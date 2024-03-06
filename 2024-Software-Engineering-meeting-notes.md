@@ -26,7 +26,7 @@
 
 - [CISL](https://arc.ucar.edu/articles): Tue 5 Mar, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
-- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): none planned
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 19 Mar, center-wide
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
