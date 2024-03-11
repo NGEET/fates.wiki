@@ -11,7 +11,7 @@
 
 ### Wins and Celebrations :tada:
 
-- landuse data tool hosted on conda
+- landuse data tool hosted on anaconda.org: https://anaconda.org/ngeetropics/tools-fates-landusedata
 
 ### Upcoming meetings and events :spiral_calendar: 
 
