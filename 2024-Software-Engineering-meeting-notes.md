@@ -11,7 +11,8 @@
 
 ### Wins and Celebrations :tada:
 
-- landuse data tool hosted on anaconda.org: https://anaconda.org/ngeetropics/tools-fates-landusedata
+- Land use V1 integrated into E3SM master
+- Landuse data tool hosted on anaconda.org: https://anaconda.org/ngeetropics/tools-fates-landusedata
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -26,6 +27,8 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
+- [CCH water xfer functions](https://github.com/NGEET/fates/pull/1164): resolves #1163, but now seeing 1D hydro failure
+  - Marcos/Ryan: capping `psi_min` and `th_min`?
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
