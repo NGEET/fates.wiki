@@ -5,7 +5,7 @@
 - [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Global stomatal conductances (5-10 min)
+- [ ] Hackathon
 - [ ] Tutorial update (5 min)
 - [ ] Walk-on topics
 
@@ -32,32 +32,16 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+### Fire emission coupling hackathon (Rosie)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-- No new issues or updates
-
-### Global stomatal conductances (Ryan)
-
-- Making coupling HLM-FATES faster.  Honing in on the right stomatal conductance.
-  - Noticing how wide range of values are globally.  Why values in the sahara (full fates)?
-  - Ryan will run an sp mode and share results
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
-- Application is closed: 73 applicants
-  - 80% of applicants prefer R
-    - Greg attending [R intro course](https://dlab.berkeley.edu/events/r-fundamentals-parts-1-4/2024-03-05) over the next two weeks
-- tutorial container image build updated to API 31: https://hub.docker.com/r/ngeetropics/elm-builds/tags 
-  - Greg to run a test case this week to ensure current dependencies work with lastest commits
-  - Related: [E3SM forked into NGEET org](https://github.com/NGEET/E3SM)
-    - Tutorial build pipeline necessitates downloading HLM tar files associated with tags.  
-    - E3SM doesn't tag merge commits, so I've forked the repo to create our own [tags associated with API updates](https://github.com/NGEET/E3SM/tags) 
     
 ### Walk-on topics
 
-- Rosie: mini hackathon next Thursday/Friday to tackle the fire emissions coupling. 
-  - Add to discussion agenda for next Monday.
 
 
 ***
