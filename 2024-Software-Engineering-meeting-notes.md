@@ -32,16 +32,17 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [hydro error reporting](https://github.com/NGEET/fates/issues/1168): Greg to handle in the CCH
+
 ### Fire emission coupling hackathon (Rosie)
+
+### Hydro failure discussion (Chonggang)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
-
     
 ### Walk-on topics
-
 
 
 ***
