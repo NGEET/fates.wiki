@@ -1,13 +1,11 @@
 # March 11, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] Hackathon
-- [ ] Tutorial update (5 min)
-- [ ] Walk-on topics
+- [x] Wins (1 min)
+- [x] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] Hackathon for fire emissions
 
 ### Wins and Celebrations :tada:
 
@@ -17,6 +15,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 Mar 2024, Rachel Ward
+  - Marcos to host and send out the reminder email
 - [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 5-7 April 2024, Woods Hole
 
 ### Machine outages :desktop_computer: 
@@ -28,23 +27,52 @@
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
 - [CCH water xfer functions](https://github.com/NGEET/fates/pull/1164): resolves #1163, but now seeing 1D hydro failure
-  - Marcos/Ryan: capping `psi_min` and `th_min`?
+  - Marcos/Ryan: capping `psi_min` and `th_min` discussion?
+    - Discussion with Jenny last week (water balance conservation issue).
+      - Ryan: Use linear model below zero similar to Van Genukten?
+      - More discussion needed
+  - Greg to track down regression test failure
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [hydro error reporting](https://github.com/NGEET/fates/issues/1168): Greg to handle in the CCH
-
-### Fire emission coupling hackathon (Rosie)
-
-### Hydro failure discussion (Chonggang)
+- [hydro error reporting](https://github.com/NGEET/fates/issues/1168): Greg to handle in the CCH PR
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Rosie: discussion of disconnect between tuning and diagnostics packages for land
+  - Spectral elements runs versus clm diagnostic package
+  - Jessie: E3SM-unified includes E3SM-diags and ILAMB.  Also [zppy](https://e3sm-project.github.io/zppy/_build/html/main/index.html).
+    - zppy epic issue: https://github.com/E3SM-Project/zppy/issues/385
+    - Charlie: are there separate land diagnostics packages?
+
+### Fire emission coupling hackathon (Rosie)
+
+- Goal: get fire emissions out of fates and into atmosphere model
+  - NorESM + [Oslo atmo chemistry model](https://cicero.oslo.no/en/osloctm3)
+- Calculate biomass burned and pass to HLM to calculate emissions or fates calculate emissions directly
+  - emissions are pft specific suggesting we should have fates calculate directly
+    - would result in duplication of emissions factors from HLM
+- Charlie: is emission a function of fire "type" (i.e. anthro versus wildfire)
+  - Rosie: yes, but pft is a proxy of this
+- Ryan: discussion or issue?
+  - Rosie: https://github.com/NGEET/fates/issues/1088 also links to NorESM issue
+  
+### Hydaulic failure discussion (Chonggang)
+
+- Option: when leaf water potential high, zero stomatal conductance and not request water
+  - May improve numerical stability
+  - Chonggang hoping to attempt this at the end of the month
+- Ryan: preference is to implement linear model between 
+  - Alternate (short term?): run case at much shorter time steps to get through snags
+- Charlie: Develop dry condition test failures (e.g. single site at Atacama) 
+  - Ryan: functional unit testing
+    - satphen + hydro?
+  - Greg: being able to parameterize functional unit tests would be great
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- deferred
     
-### Walk-on topics
-
-
 ***
 
 # March 4, 2024
