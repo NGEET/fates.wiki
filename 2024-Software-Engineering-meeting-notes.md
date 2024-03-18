@@ -49,7 +49,7 @@
     - need: maintaining derecho/perlmutter fates list parity
   - Leverage tutorial containers to automate subset of regression tests via github actions
     - Related: Automated unit testing
-    - E3SM demo PR: https://github.com/E3SM-Project/E3SM/pull/5949
+    - E3SM tests: https://github.com/E3SM-Project/E3SM/actions/workflows/e3sm-gh-ci-cime-tests.yml
 - Other logistics
   - On-the-fly default parameter file build
   - parameter patch file auto-build/checking
