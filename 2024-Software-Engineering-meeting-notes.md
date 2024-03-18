@@ -17,7 +17,7 @@
 
 ### Machine outages :desktop_computer: 
 
-- [CISL](https://arc.ucar.edu/articles): 
+- [CISL](https://arc.ucar.edu/articles): none planned
 - [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
 - [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 19 Mar, center-wide
 
@@ -34,8 +34,6 @@
 - [normalize crown area weighted hist](https://github.com/NGEET/fates/issues/1170) 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
-### Fire emission coupling hackathon (Rosie)
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
