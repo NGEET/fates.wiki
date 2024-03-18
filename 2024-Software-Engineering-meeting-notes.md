@@ -1,3 +1,47 @@
+# March 18, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming FATES [meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] Weekly synthesis of the [PR Status Board](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [ ] Hackathon for fire emissions
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 Mar 2024, Shaoqing Liu
+  - Reschedule Rachel?
+- [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 5-7 April 2024, Woods Hole
+
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): 
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
+- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 19 Mar, center-wide
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- Integrated: [User controlled history density](https://github.com/NGEET/fates/pull/1119), [Carbon flux recruit history output](https://github.com/NGEET/fates/pull/1153)
+- Updates:
+  - CCH water xfer
+- New
+  - [Fire refactor + unit test](https://github.com/NGEET/fates/pull/1171)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [normalize crown area weighted hist](https://github.com/NGEET/fates/issues/1170) 
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Fire emission coupling hackathon (Rosie)
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+***
+
 # March 11, 2024
 
 - [x] Wins (1 min)
@@ -74,7 +118,7 @@
 - deferred
     
 ***
-
+      
 # March 4, 2024
 
 - [x] Wins (1 min)
