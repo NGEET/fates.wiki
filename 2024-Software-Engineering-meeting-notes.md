@@ -6,6 +6,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [ ] Improving PR integration workflow
 
 ### Wins and Celebrations :tada:
 
@@ -31,11 +32,27 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [MPI 5x5_amazon resolution on derecho](https://github.com/ESCOMP/CTSM/issues/2423): one `fates` regression test needs update to avoid this
 - [normalize crown area weighted hist](https://github.com/NGEET/fates/issues/1170) 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+### Improving PR integration workflow 
+
+- Brainstorming ideas for reducing PR backlogs
+  - Reviews
+    - Hold more regular code walk-throughs for large PRs
+    - Break-up and stage large PRs if possible
+  - Testing
+    - Empower core fates modelers to regression test PRs they author 
+      - need: maintaining derecho/perlmutter fates list parity
+    - Auto-generation of products
+      - On-the-fly default parameter file build
+      - parameter patch file auto-build 
+    - Leverage tutorial containers to automate subset of regression tests via github actions
+      - Related: Automated unit testing
 
 ***
 
