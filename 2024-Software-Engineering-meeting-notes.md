@@ -48,11 +48,12 @@
   - Testing
     - Empower core fates modelers to regression test PRs they author 
       - need: maintaining derecho/perlmutter fates list parity
-    - Auto-generation of products
-      - On-the-fly default parameter file build
-      - parameter patch file auto-build 
     - Leverage tutorial containers to automate subset of regression tests via github actions
       - Related: Automated unit testing
+      - E3SM demo PR: https://github.com/E3SM-Project/E3SM/pull/5949
+  - Other logistics
+    - On-the-fly default parameter file build
+    - parameter patch file auto-build/checking
 
 ***
 
