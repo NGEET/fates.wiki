@@ -6,7 +6,6 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
-- [ ] Hackathon for fire emissions
 
 ### Wins and Celebrations :tada:
 
