@@ -6,7 +6,6 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5-10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
-- [ ] Improving PR integration workflow
 
 ### Wins and Celebrations :tada:
 
@@ -39,21 +38,6 @@
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
-### Improving PR integration workflow 
-
-- Brainstorming ideas for reducing PR backlogs
-  - Reviews
-    - Hold more regular code walk-throughs for large PRs
-    - Break-up and stage large PRs if possible
-  - Testing
-    - Empower core fates modelers to regression test PRs they author 
-      - need: maintaining derecho/perlmutter fates list parity
-    - Leverage tutorial containers to automate subset of regression tests via github actions
-      - Related: Automated unit testing
-      - E3SM demo PR: https://github.com/E3SM-Project/E3SM/pull/5949
-  - Other logistics
-    - On-the-fly default parameter file build
-    - parameter patch file auto-build/checking
 
 ***
 
