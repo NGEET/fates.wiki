@@ -24,11 +24,12 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-- Integrated: [User controlled history density](https://github.com/NGEET/fates/pull/1119), [Carbon flux recruit history output](https://github.com/NGEET/fates/pull/1153)
+- Integrated: [User controlled history density](https://github.com/NGEET/fates/pull/1119), [Carbon flux recruit history output](https://github.com/NGEET/fates/pull/1153), [hydro ERS](https://github.com/NGEET/fates/pull/1156), [default allom params](https://github.com/NGEET/fates/pull/1093)
 - Updates:
-  - CCH water xfer
-- New
-  - [Fire refactor + unit test](https://github.com/NGEET/fates/pull/1171)
+  - [CCH water xfer functions](https://github.com/NGEET/fates/pull/1164): Ryan implementing function unit tests
+  - [day length factor](https://github.com/NGEET/fates/pull/1161): Refactored.  Needs test. HLM param file update 
+  
+### [Fire refactor](https://github.com/NGEET/fates/pull/1171) overview
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
