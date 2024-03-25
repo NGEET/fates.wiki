@@ -4,9 +4,9 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Improving PR integration workflow discussion
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
-- [ ] Improving PR integration workflow discussion
 
 ### Wins and Celebrations :tada:
 
@@ -18,9 +18,8 @@
 
 ### Machine outages :desktop_computer: 
 
-- [CISL](https://arc.ucar.edu/articles): none planned
-- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 20 Mar, perlmutter
-- [OLCF](https://www.olcf.ornl.gov/for-users/center-status/): Tue 19 Mar, center-wide
+- [CISL](https://arc.ucar.edu/articles): 2-3 Apr, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 17 Apr, perlmutter
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
@@ -38,10 +37,6 @@
 - [MPI 5x5_amazon resolution on derecho](https://github.com/ESCOMP/CTSM/issues/2423): one `fates` regression test needs update to avoid this
 - [normalize crown area weighted hist](https://github.com/NGEET/fates/issues/1170) 
 
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
-### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
-
 ### Improving PR integration workflow
 - Brainstorming ideas for reducing PR backlogs
 - Reviews
@@ -56,6 +51,10 @@
 - Other logistics
   - On-the-fly default parameter file build
   - parameter patch file auto-build/checking
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
 
 ***
