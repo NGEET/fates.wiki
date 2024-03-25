@@ -24,13 +24,16 @@
 
 29 February: *Cancelling due to CESM BGCWG meeting conflict*
 
-14 March 2024: Rachel Ward, Reproduction/Recruitment
+14 March 2024: *Cancelled*
 
 28 March 2024: Shaoqing Liu, ED2+GEDI in SE Asia
 
 11 April: Claire Zarakas, *"Different model assumptions about plant hydraulics and photosynthetic temperature acclimation yield diverging implications for tropical forest resilience"*
 
 25 April: Huanyuan Zhang - GEM network v TRENDY comparison
+
+09 May 2024: Rachel Ward, Reproduction/Recruitment
+
 
 ## 2023
 
