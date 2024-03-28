@@ -26,14 +26,15 @@
 
 14 March 2024: *Cancelled*
 
-28 March 2024: Shaoqing Liu, ED2+GEDI in SE Asia
+28 March 2024: *Cancelled*
 
 11 April: Claire Zarakas, *"Different model assumptions about plant hydraulics and photosynthetic temperature acclimation yield diverging implications for tropical forest resilience"*
 
 25 April: Huanyuan Zhang - GEM network v TRENDY comparison
 
-09 May 2024: Rachel Ward, Reproduction/Recruitment
+09 May 2024: Rachel Ward, *Assessing the leverage of forest regeneration processes on demographic outcomes using the VDM FATES*
 
+23 May 2024: Shaoqing Liu, *GEDI-constrained Estimates of Terrestrial Carbon Dynamics in Southeast Asian Tropical Forests over the Coming Century*
 
 ## 2023
 
