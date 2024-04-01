@@ -1,3 +1,37 @@
+# March 1st, 2024
+
+- [ ] Wins (1 min)
+  - Fire trunk fuel bug fix
+  - Allometry parameters are in!
+  - Hydro restart bug fix
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Recap integration workflow (1 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 5-7 April 2024, Woods Hole
+
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): 2-3 Apr, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 17 Apr, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+
+***
 # March 25, 2024
 
 - [ ] Wins (1 min)
