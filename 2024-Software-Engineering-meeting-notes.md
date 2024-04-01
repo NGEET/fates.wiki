@@ -1,20 +1,23 @@
 # April 1st, 2024
 
-- [ ] Wins (1 min)
-  - Fire trunk fuel bug fix
-  - Allometry parameters are in!
-  - Hydro restart bug fix
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Recap integration workflow (1 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Recap integration workflow (1 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
+- Fire trunk fuel bug fix
+- Allometry parameters are in!
+- Hydro restart bug fix
+- FATES tutorial application notices sent out.  We've gotten confirmation back from most of them.
+
 ### Upcoming meetings and events :spiral_calendar: 
 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 11 Apr 2024, Claire Zarakas
 - [Eastern Region Dynamic Global Vegetation Conference](https://aimesproject.org/erdgvmc/): 5-7 April 2024, Woods Hole
 
 ### Machine outages :desktop_computer: 
@@ -24,13 +27,31 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
+- [New allometric modes](https://github.com/NGEET/fates/pull/1128): Ryan testing, but running into unexpected non-b4b issues
+- [Fire refactor](https://github.com/NGEET/fates/pull/1171): Adrianna to add patch-level weather to this.
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [fire trunk issue](https://github.com/NGEET/fates/issues/1178): fixed per #1180
+  - Discussion of impacts to current work.
+    - Team is following up with those that were impacted.
+  - Adrianna to run coarse global 100 year run to get some assessment of impact.  She will update the issue with results and close it out.
+  - Future refactor is to not include trunk loading in fuel class
+- [SP restart crash](https://github.com/NGEET/fates/issues/1182): since there is no mort in SP mode, we will avoid these in fix
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Jessie: high biomass issue may be alleviated by SP parameters from Adrianna's work.  Also recent fire fix may help as well.
+- Adrianna: Planning on rerunning with new pft composition to address sparse grid limitations
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+*see wins*
+
 ### Walk-on topics
+
+- Adrianna: Testing stand structure faster (testing initialization)
+  - Another option: use the non comp mode with large trees. See https://github.com/NGEET/fates/pull/995 for reference
 - [SSH security heads up](https://arstechnica.com/security/2024/04/what-we-know-about-the-xz-utils-backdoor-that-almost-infected-the-world/): backdoor found in`xz-utils` version 5.6.0
   - Fedora Linux 41 users should check security alert notice
 
