@@ -30,6 +30,9 @@
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+### Walk-on topics
+- [SSH security heads up](https://arstechnica.com/security/2024/03/backdoor-found-in-widely-used-linux-utility-breaks-encrypted-ssh-connections/): backdoor found in`xz-utils` version 5.6.0
+  - ubuntu LTS 22.04 uses older version of utility
 
 ***
 # March 25, 2024
