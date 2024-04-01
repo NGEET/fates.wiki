@@ -1,4 +1,4 @@
-# March 1st, 2024
+# April 1st, 2024
 
 - [ ] Wins (1 min)
   - Fire trunk fuel bug fix
@@ -34,13 +34,13 @@
 ***
 # March 25, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Improving PR integration workflow discussion
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Improving PR integration workflow discussion
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -87,8 +87,10 @@
   - parameter patch file auto-build/checking
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+*deferred*
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+*deferred*
 
 
 ***
