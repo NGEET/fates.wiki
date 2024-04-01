@@ -32,7 +32,7 @@
 
 ### Walk-on topics
 - [SSH security heads up](https://arstechnica.com/security/2024/04/what-we-know-about-the-xz-utils-backdoor-that-almost-infected-the-world/): backdoor found in`xz-utils` version 5.6.0
-  - Fedora Linux 41 users so check security alert notice
+  - Fedora Linux 41 users should check security alert notice
 
 ***
 # March 25, 2024
