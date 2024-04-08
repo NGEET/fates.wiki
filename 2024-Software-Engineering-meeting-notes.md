@@ -42,6 +42,8 @@
 
 ### Walk-on topics
 
+- Small conference rooms available in B74 (314 and 202)
+
 ***
 
 # April 1st, 2024
