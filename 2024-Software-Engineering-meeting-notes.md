@@ -14,7 +14,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 11 Apr 2024, Claire Zarakas
 - ESS-Cyberinfrastructure meeting: 15 April 2024
-- ESS-PI Meeting: 16-18 April 2024
+- [ESS-PI Meeting](https://ess.science.energy.gov/pi-meeting/): 16-17 April 2024
 
 ### Machine outages :desktop_computer: 
 
