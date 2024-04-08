@@ -10,7 +10,7 @@
 
 ### Wins and Celebrations :tada:
 
-- Partial eclipse today! :sun_with_face: :new_moon:
+- Eclipse today! :sun_with_face: :new_moon:
 - Perlmutter speed up trick: DVS in read-only mode (see Jessie's email)
 - Jennifer's birthday
 
