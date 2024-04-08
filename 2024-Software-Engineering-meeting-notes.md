@@ -1,12 +1,12 @@
 # April 8, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Hydro / SP mode compatibility discussion (10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Hydro / SP mode compatibility discussion (10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -28,20 +28,36 @@
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
 - [New allometric modes](https://github.com/NGEET/fates/pull/1128): Greg testing to check b4b issues Ryan seeing.  Test reverting code in EDCanopyStructureMod
+- [CCH water xfer functions](https://github.com/NGEET/fates/pull/1164): CCH hydro improvements coming along.  Ryan now tracking down issue with non-debug hydro resulting in carbon balance errors.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [duplicate repiration vars](https://github.com/NGEET/fates/issues/1183): need to remove FATES_AR and similar history outputs
+- [duplicate respiration vars](https://github.com/NGEET/fates/issues/1183): need to remove FATES_AR and similar history outputs
 - [CSS/PSS file read issue](https://github.com/NGEET/fates/issues/1184): need a check for missing data and add graceful failure
-
-### Hydro / SP mode compatibility (Ryan)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Rosie: Adrianna and Rosie discussing approach for next steps using Adrianna's pft files (one-at-a-time no comp simulations)
+  - Rosie to integrate changes from Jessie's vert scaling PR as well
+  - Workflow discussion
+    - Jupyter notebooks are not great from a version control perspective, but nicely steps through ensembles updates
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- No new update
+
+### Hydro / SP mode compatibility (Ryan)
+
+- Ryan noting that we need to add new features to make hydro and sp mode work together.
+  - As such, we shouldn't consider failure in the mode to be a bug, but a feature not yet supported.
+  - Greg to take the action to add graceful failure with both modes in API35 and API34 ctsm and e3sm PRs respectively.
 
 ### Walk-on topics
 
+- Rosie: Fire BVOC emissions
+  - Getting MEGAN to work with FATES: https://github.com/NorESMhub/CTSM/issues/36
+    - Keeping fire emission factors in fates parameter file and push calculations in FATES to HLM
+    - Rosie currently has a new parameter to map from FATES to MEGAN.  Rosie doesn't like that this makes the param file not HLM agnostic.
 - Small conference rooms available in B74 (314 and 202)
 
 ***
