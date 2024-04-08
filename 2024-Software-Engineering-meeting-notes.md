@@ -22,7 +22,7 @@
 
 ### Machine outages :desktop_computer: 
 
-- [CISL](https://arc.ucar.edu/articles): none planned, derecho
+- [CISL](https://arc.ucar.edu/articles): none planned
 - [NERSC](https://www.nersc.gov/live-status/motd/): 17 Apr, perlmutter
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
