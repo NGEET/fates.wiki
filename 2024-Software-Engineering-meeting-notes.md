@@ -4,6 +4,7 @@
 - [ ] Upcoming meetings (5 min)
 - [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Hydro / SP mode compatibility discussion (10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
@@ -22,9 +23,14 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-- [New allometric modes](https://github.com/NGEET/fates/pull/1128): Ryan testing, but running into unexpected non-b4b issues
+- [New allometric modes](https://github.com/NGEET/fates/pull/1128): Greg testing to check b4b issues Ryan seeing.  Test reverting code in EDCanopyStructureMod
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [duplicate repiration vars](https://github.com/NGEET/fates/issues/1183): need to remove FATES_AR and similar history outputs
+- [CSS/PSS file read issue](https://github.com/NGEET/fates/issues/1184): need a check for missing data and add graceful failure
+
+### Hydro / SP mode compatibility (Ryan)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
