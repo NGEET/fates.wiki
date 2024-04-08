@@ -10,6 +10,10 @@
 
 ### Wins and Celebrations :tada:
 
+- Partial eclipse today! :sun_with_face: :new_moon:
+- Perlmutter speed up trick: DVS in read-only mode (see Jessie's email)
+- Jennifer's birthday
+
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 11 Apr 2024, Claire Zarakas
