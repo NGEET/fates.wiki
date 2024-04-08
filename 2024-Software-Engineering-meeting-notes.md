@@ -1,3 +1,39 @@
+# April 8, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 11 Apr 2024, Claire Zarakas
+- ESS-Cyberinfrastructure meeting: 15 April 2024
+- ESS-PI Meeting: 16-18 April 2024
+
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): none planned, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 17 Apr, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- [New allometric modes](https://github.com/NGEET/fates/pull/1128): Ryan testing, but running into unexpected non-b4b issues
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+### Walk-on topics
+
+***
+
 # April 1st, 2024
 
 - [x] Wins (1 min)
@@ -56,6 +92,7 @@
   - Fedora Linux 41 users should check security alert notice
 
 ***
+
 # March 25, 2024
 
 - [x] Wins (1 min)
