@@ -10,6 +10,8 @@
 
 [2024 FATES Tutorial @ LBNL](https://go.lbl.gov/fates-tutorial-2024)
 
+[FATES User's Guide Tutorial](https://fates-users-guide.readthedocs.io/en/latest/tutorials.html)
+
 ## Meetings
 ### Software Engineering
 
