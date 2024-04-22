@@ -22,8 +22,6 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-### Carbon budget issue, DBEN (Jessie)
-
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
