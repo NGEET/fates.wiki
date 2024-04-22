@@ -1,11 +1,7 @@
-# April 22, 2024
+# April 29, 2024
 
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
-- [ ] Newsletter discussion
-- [ ] Metrics questions 
-  - How many countries and institutions use FATES? 
-  - How many members do we have?
 - [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
@@ -15,13 +11,65 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): April 25, Huanyuan Zhang
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):
+  
+### Machine outages :desktop_computer: 
 
+- [CISL](https://arc.ucar.edu/articles):
+- [NERSC](https://www.nersc.gov/live-status/motd/): May 15, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### Carbon budget issue, DBEN (Jessie)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+### Walk-on topics
+
+
+***
+
+# April 22, 2024
+
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] Newsletter discussion
+- [x] Metrics questions 
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+- Greg presented at [SEA ISS](https://sea.ucar.edu/conference/2024) for [US-RSE working group](https://us-rse.org/wg/rse-empowerment-national-labs/)
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): April 25, Huanyuan Zhang
+  - Jessie got confirmation for this week
+  - Marcos will need someone to host May 23
+  
 ## Newsletter discussion
+
+- What sort of topics would people like to see? 
+  - Add request for fates users 
+- How to generate content?
+  - Asynchoronous update + in meeting review
+  - Dump "wins" from these meetings into the document live
+- Ryan to setup calendar reminder for sending it out every quarter
+- Rosie: Post-doc position - Rosie
 
 ## Metrics questions
 
 - How many countries and institutions use FATES? 
+  - Rosie has a pretty good handle on this.  She will send out slide with this information.
+    - US universities is an area of uncertainty.
+    - Tutorial application could be used for metrics in this regard.
 - How many members do we have?
 
 ### Machine outages :desktop_computer: 
@@ -31,15 +79,31 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
+- API 35 integration and PR1128 is imminant
+- API 33 integration needs confirmation of developer tests passing
+- Landuse v2 walkthrough scheduling
+  - Setup walkthrough meeting next Thursday in the timeslot for fates modeling
+- Ryan to reach out to hydro folks for final review
+- Adrianna looking for reviews for unit testing and fire refactor
+  - Unit testing needs cime and shr
+  - Greg and Charlie to review
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- Minor cleanup issue submitted by Sam Rabin 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Rosie: shared parameter sensitivity results
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- No new update
 
 ### Walk-on topics
 
-- [ ] Carbon budget issue - DBEN - Jessie
+- Carbon budget issue - DBEN - Jessie
+- Post-doc position - Rosie
 
 ***
 
