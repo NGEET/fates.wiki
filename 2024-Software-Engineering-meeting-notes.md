@@ -3,7 +3,7 @@
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
 - [ ] Newsletter discussion
-- [ ] Metrics questions: 
+- [ ] Metrics questions 
   - How many countries and institutions use FATES? 
   - How many members do we have?
 - [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
@@ -15,12 +15,19 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): April 25, Huanyuan Zhang
+
+## Newsletter discussion
+
+## Metrics questions
+
+- How many countries and institutions use FATES? 
+- How many members do we have?
 
 ### Machine outages :desktop_computer: 
 
-- [CISL](https://arc.ucar.edu/articles): 
-- [NERSC](https://www.nersc.gov/live-status/motd/):
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): May 15, perlmutter
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
