@@ -3,6 +3,9 @@
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
 - [ ] Newsletter discussion
+- [ ] Metrics questions: 
+  - How many countries and institutions use FATES? 
+  - How many members do we have?
 - [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
