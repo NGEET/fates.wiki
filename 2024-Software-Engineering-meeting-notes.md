@@ -11,11 +11,12 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 09 May, Rachel Ward
+- [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm)
   
 ### Machine outages :desktop_computer: 
 
-- [CISL](https://arc.ucar.edu/articles):
+- [CISL](https://arc.ucar.edu/articles): none planned
 - [NERSC](https://www.nersc.gov/live-status/motd/): May 15, perlmutter
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
