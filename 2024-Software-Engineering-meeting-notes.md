@@ -21,6 +21,11 @@
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
+- Integrated: E3SM API 33, fire edge case bug fix, day length factor, alternative vert scaling, CTSM API 35
+- Updates
+  - [LAI-by-patch-age fix](https://github.com/NGEET/fates/pull/1174): ready to integrate
+  - [Understory turnover rate](https://github.com/NGEET/fates/pull/1136)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
