@@ -24,9 +24,13 @@
 - Integrated: E3SM API 33, fire edge case bug fix, day length factor, alternative vert scaling, CTSM API 35
 - Updates
   - [LAI-by-patch-age fix](https://github.com/NGEET/fates/pull/1174): ready to integrate
+  - [CCH water transfer functions](https://github.com/NGEET/fates/pull/1164)
   - [Understory turnover rate](https://github.com/NGEET/fates/pull/1136)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [spin-up speed-up](https://github.com/NGEET/fates/issues/1192)
+- [growth respiration calc](https://github.com/NGEET/fates/issues/1194)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
