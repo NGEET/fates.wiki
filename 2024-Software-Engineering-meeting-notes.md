@@ -1,13 +1,17 @@
 # April 29, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
+
+- NGEET Phase 3 proposal submitted
+- First FATES newsletter sent out
+- ELM documentation: FATES documentation
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -30,14 +34,30 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [spin-up speed-up](https://github.com/NGEET/fates/issues/1192)
+  - Dan Ricutto might now
+  - E3SM specific.  Loads stuff into memory.
 - [growth respiration calc](https://github.com/NGEET/fates/issues/1194)
+  - Initial solution consideration (Marcos): calculate on a daily basis and apply with each timestep
+    - Need to have code to account for edge cases given if function based on previous day's value
+  - We want to get this done prior to the nocomp calibration release
+  - How does this apply with HLMs (big leaf)?
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Daniel and Lydia discussion about setting up emulator.  How much do we need for a good set for each pft?
+- Rosie:  Rerunning one at a time nocomp ensemble with latest main branch (daylength + alt vert scaling).
+  - Charlie: High seed rain clarification: Rosie wants to dig into this a bit more, ideally with fully spun up case.
+  - Is there a danger in including seed rain in an ensemble for global calibration?
+  - Rosie will make global map of seed rain impact
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- Logistics: Organizing travel
 
 ### Walk-on topics
 
+- Should we re-review this meeting time?
+  - Goverance meeting?
 
 ***
 
