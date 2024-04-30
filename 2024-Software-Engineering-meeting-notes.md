@@ -11,7 +11,7 @@
 
 - NGEET Phase 3 proposal submitted
 - First FATES newsletter sent out
-- ELM documentation: FATES documentation
+- [ELM User's guide PR](https://github.com/E3SM-Project/E3SM/pull/6358) with connecting FATES documentation
 
 ### Upcoming meetings and events :spiral_calendar: 
 
