@@ -24,23 +24,24 @@ New group using FATES: [Tau Liu](https://www.mtu.edu/forest/about/faculty-staff/
 
 ### [PR board status update](https://github.com/NGEET/fates/projects/7)
 
-- Integrated: CCH water xfer functions, LAI-by-patchage
-- Updates
-  - [Small fire refactor](https://github.com/NGEET/fates/pull/1171): ready to test
-  - [Allometry unit testing](https://github.com/NGEET/fates/pull/1186): testing discussion held on Friday.  Minor org refactor to be done.
-  - [Land use v2](https://github.com/NGEET/fates/pull/1116): Walkthrough held.  Break out land use alignment from disturbance TBD.
-    - [CTSM API 36](https://github.com/ESCOMP/CTSM/pull/2507): drafted.  run mode combo checks discussed and updated
-    - How do we test spin up for land use?
-      - Similar to the fact that we don't have AD testing
-      - Sam Rabin knows how to add a new test in run_sys_test.  Greg will tag up with him later.
-      - Decision: make issue for testing spin up, but don't hold this up.  Add standard regression tests for other landuse v2 modes.
-    - Deadline: integrated Friday May 24 
-      
-- New
-  - [Land Energy Balance Solve](https://github.com/ESCOMP/CTSM/pull/2523)
-    - what is a good absolute case?  Look at distribution of conductance based on different values and come up with reasonable delta.
-    - Marcos: Stomata have minimum when close so what about using residual as the absolute tolerance?
-    - Ryan: check in with Gautam for E3SM-side reviewer and feedback
+Integrated: CCH water xfer functions, LAI-by-patchage
+
+Updates
+- [Small fire refactor](https://github.com/NGEET/fates/pull/1171): ready to test
+- [Allometry unit testing](https://github.com/NGEET/fates/pull/1186): testing discussion held on Friday.  Minor org refactor to be done.
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): Walkthrough held.  Break out land use alignment from disturbance TBD.
+  - [CTSM API 36](https://github.com/ESCOMP/CTSM/pull/2507): drafted.  run mode combo checks discussed and updated
+  - How do we test spin up for land use?
+    - Similar to the fact that we don't have AD testing
+    - Sam Rabin knows how to add a new test in run_sys_test.  Greg will tag up with him later.
+    - Decision: make issue for testing spin up, but don't hold this up.  Add standard regression tests for other landuse v2 modes.
+  - Deadline: integrated Friday May 24 
+    
+New
+- [Land Energy Balance Solve](https://github.com/ESCOMP/CTSM/pull/2523)
+  - what is a good absolute case?  Look at distribution of conductance based on different values and come up with reasonable delta.
+  - Marcos: Stomata have minimum when close so what about using residual as the absolute tolerance?
+  - Ryan: check in with Gautam for E3SM-side reviewer and feedback
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
