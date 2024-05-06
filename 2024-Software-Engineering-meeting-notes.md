@@ -1,14 +1,15 @@
 # May 6, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
+New group using FATES: [Tau Liu](https://www.mtu.edu/forest/about/faculty-staff/faculty/liu-t/) at Michigan Tech.  Teaming up with Chonggang.  Interested in calibration and regional runs.
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -29,14 +30,26 @@
   - [Allometry unit testing](https://github.com/NGEET/fates/pull/1186): testing discussion held on Friday.  Minor org refactor to be done.
   - [Land use v2](https://github.com/NGEET/fates/pull/1116): Walkthrough held.  Break out land use alignment from disturbance TBD.
     - [CTSM API 36](https://github.com/ESCOMP/CTSM/pull/2507): drafted.  run mode combo checks discussed and updated
+    - How do we test spin up for land use?
+      - Similar to the fact that we don't have AD testing
+      - Sam Rabin knows how to add a new test in run_sys_test.  Greg will tag up with him later.
+      - Decision: make issue for testing spin up, but don't hold this up.  Add standard regression tests for other landuse v2 modes.
+    - Deadline: integrated Friday May 24 
+      
 - New
   - [Land Energy Balance Solve](https://github.com/ESCOMP/CTSM/pull/2523)
+    - what is a good absolute case?  Look at distribution of conductance based on different values and come up with reasonable delta.
+    - Marcos: Stomata have minimum when close so what about using residual as the absolute tolerance?
+    - Ryan: check in with Gautam for E3SM-side reviewer and feedback
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - no new issues or discussions of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Rosie: One at-a-time ensemble run last week
+  - `fates_phen_cold_size_threshold`?  See [PR #554, grass phenology](https://github.com/NGEET/fates/pull/554/)
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
