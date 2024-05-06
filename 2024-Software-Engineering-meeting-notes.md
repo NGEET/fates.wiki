@@ -1,3 +1,50 @@
+# May 6, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 09 May, Rachel Ward
+- [2024 E3SM Tutorial](https://www.nersc.gov/users/training/events/2024/e3sm-tutorial-workshop-may2024/): May 7 - 10
+- [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): Jun 10 - 13
+  
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): May 15, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+- Integrated: CCH water xfer functions, LAI-by-patchage
+- Updates
+  - [Small fire refactor](https://github.com/NGEET/fates/pull/1171): ready to test
+  - [Allometry unit testing](https://github.com/NGEET/fates/pull/1186): testing discussion held on Friday.  Minor org refactor to be done.
+  - [Land use v2](https://github.com/NGEET/fates/pull/1116): Walkthrough held.  Break out land use alignment from disturbance TBD.
+    - [CTSM API 36](https://github.com/ESCOMP/CTSM/pull/2507): drafted.  run mode combo checks discussed and updated
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- no new issues or discussions of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- No new updates
+
+### Walk-on topics
+
+
+***
+
 # April 29, 2024
 
 - [x] Wins (1 min)
