@@ -29,6 +29,8 @@
   - [Allometry unit testing](https://github.com/NGEET/fates/pull/1186): testing discussion held on Friday.  Minor org refactor to be done.
   - [Land use v2](https://github.com/NGEET/fates/pull/1116): Walkthrough held.  Break out land use alignment from disturbance TBD.
     - [CTSM API 36](https://github.com/ESCOMP/CTSM/pull/2507): drafted.  run mode combo checks discussed and updated
+- New
+  - [Land Energy Balance Solve](https://github.com/ESCOMP/CTSM/pull/2523)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
