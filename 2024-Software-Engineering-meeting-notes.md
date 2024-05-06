@@ -56,9 +56,6 @@ New group using FATES: [Tau Liu](https://www.mtu.edu/forest/about/faculty-staff/
 
 - No new updates
 
-### Walk-on topics
-
-
 ***
 
 # April 29, 2024
