@@ -10,7 +10,6 @@
 - To Ask: NorESM team (user friendly fates interface)
 - History of FATES and ED2
 - Page: Eddy covariance
-- Zhang: GEM/Trendy comparisons
 
 ## 2024
 
@@ -35,6 +34,12 @@
 09 May 2024: Rachel Ward, *Assessing the leverage of forest regeneration processes on demographic outcomes using the VDM FATES*
 
 23 May 2024: Shaoqing Liu, *GEDI-constrained Estimates of Terrestrial Carbon Dynamics in Southeast Asian Tropical Forests over the Coming Century*
+
+20 June 2024: Summer "office hours": June
+
+18 July 2024: Summer "office hours": July
+
+15 August 2024: Summer "office hours": August
 
 ## 2023
 

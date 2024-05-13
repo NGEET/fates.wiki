@@ -27,18 +27,25 @@
 *Integrated*: Allometry unit test, Inventory input updates, e3sm unstructured grid tool
 
 *Updates*
-- [Land use v2](https://github.com/NGEET/fates/pull/1116): 
-- [fraction energy named constant](https://github.com/NGEET/fates/pull/1195): 
+- [Land use v2](https://github.com/NGEET/fates/pull/1116)
+- [fraction energy named constant](https://github.com/NGEET/fates/pull/1195): to be tested ASAP
 
 *New*
 - [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198)
-- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197)
+  - team formulated to discuss and assess impact of setting `nclmax`
+  - termination mortality proposal for cohorts beyond `nclmax` sounds good
+- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): needs build testing
+  - TL;DR: If plants aren't growing, they shouldn't be growth respiring.  FATES only grows on daily timestep => only growth respiring on daily timestep
+  - How does this compare to HLMs?
+  - Don't use NEP for carbon budgeting; introduce a NBP flux for carbon budgeting.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - no new issues or discussions of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Adrianne: TRENDY plans?
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
