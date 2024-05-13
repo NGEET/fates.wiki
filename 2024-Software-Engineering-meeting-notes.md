@@ -45,7 +45,9 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-- Adrianne: TRENDY plans?
+- Adrianna: TRENDY plans discussion
+  - TRENDY need: External pft-specific seed rain for extinct pfts (for spin up compensation)
+  - Updated SP mode configurations forthcoming
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
