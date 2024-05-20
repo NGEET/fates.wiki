@@ -1,4 +1,4 @@
-# May 13, 2024
+# May 20, 2024
 
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
@@ -6,6 +6,51 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 23, Shaoqing Liu
+- [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): Jun 10 - 13
+  
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): none this week
+- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+*Integrated*: [photosytem 2 named constant](https://github.com/NGEET/fates/pull/1195)
+
+*Updates*
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): testing
+- [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198): 
+- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [arctic shrub pfts](https://github.com/NGEET/fates/issues/1204)
+- [carbon budget not closing](https://github.com/NGEET/fates/issues/1203)
+- [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+
+***
+
+# May 13, 2024
+
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
