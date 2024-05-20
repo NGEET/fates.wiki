@@ -35,11 +35,11 @@
 
 23 May 2024: Shaoqing Liu, *GEDI-constrained Estimates of Terrestrial Carbon Dynamics in Southeast Asian Tropical Forests over the Coming Century*
 
-20 June 2024: Summer "office hours": June
+20 June 2024: Summer "office hours"
 
-18 July 2024: Summer "office hours": July
+18 July 2024: Summer "office hours"
 
-15 August 2024: Summer "office hours": August
+15 August 2024: Summer "office hours"
 
 ## 2023
 
