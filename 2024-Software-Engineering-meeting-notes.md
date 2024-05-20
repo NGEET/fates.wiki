@@ -9,6 +9,7 @@
 
 ### Wins and Celebrations :tada:
 
+- Greg accepted to [ATPESC 2024](https://extremecomputingtraining.anl.gov/)
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -26,14 +27,25 @@
 
 *Updates*
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): addressing some run failures
+  - Ryan: B4B expected
 - [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): review underway
 - [Understood turnover rate](https://github.com/NGEET/fates/pull/1136): prioritization?
-- [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198)
+  - Rosie would like to see this in for calibration.  Jessie has this on her calirbation work currently.
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198)
+  - Looking for clarification on the consensus from last week
+  - Agreement that ncl of two is too small.
+  - Next steps: test performance of ncl of three against dynamic allocation PR
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 *Issues*
 - [arctic shrub pfts](https://github.com/NGEET/fates/issues/1204)
+  - from Yanlan's up coming paper
+  - need to think about how to update the hlm-fates pft mapping
+  - how many do we add for global simulations?  And how do we split the fractions?
+    - duplicate 11, split the fraction, don't use 9
+  - Long term development: handling divergence in HLM pft data sets
+  
 - [carbon budget not closing](https://github.com/NGEET/fates/issues/1203)
 - [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202)
 - [NaNs in climate driver warning](https://github.com/NGEET/fates/issues/1200): Erik responded
@@ -42,6 +54,10 @@
 - [FATES invetory init](https://github.com/NGEET/fates/issues/1120): Marcos responded
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Rosie: need maintresp, allom_d2ca_coeff, allom_d2bl1 to be low to get LAI to observed
+  - It's reasonable for this to be difficult for the model based on literature research
+  - Ryan: is radiation model hampering things here?  I.e. do we need some sort of explicit gap?
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
@@ -81,7 +97,7 @@
 - [fraction energy named constant](https://github.com/NGEET/fates/pull/1195): to be tested ASAP
 
 *New*
-- [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198)
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198)
   - team formulated to discuss and assess impact of setting `nclmax`
   - termination mortality proposal for cohorts beyond `nclmax` sounds good
 - [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): needs build testing
