@@ -25,9 +25,10 @@
 *Integrated*: [photosytem 2 named constant](https://github.com/NGEET/fates/pull/1195)
 
 *Updates*
-- [Land use v2](https://github.com/NGEET/fates/pull/1116): testing
-- [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198): 
-- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197)
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): addressing some run failures
+- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): review underway
+- [Understood turnover rate](https://github.com/NGEET/fates/pull/1136): prioritization?
+- [Dynamic path arrays](https://github.com/NGEET/fates/pull/1198)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -36,7 +37,6 @@
 - [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
