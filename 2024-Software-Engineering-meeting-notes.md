@@ -37,6 +37,7 @@
 - [carbon budget not closing](https://github.com/NGEET/fates/issues/1203)
 - [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202)
 - [NaNs in climate driver warning](https://github.com/NGEET/fates/issues/1200): Erik responded
+
 *Discussions*
 - [FATES invetory init](https://github.com/NGEET/fates/issues/1120): Marcos responded
 
