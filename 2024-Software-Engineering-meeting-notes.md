@@ -1,11 +1,17 @@
+# May 27, 2024
+
+*Cancelled due to Federal Holiday*
+
+***
+
 # May 20, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -14,6 +20,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 23, Shaoqing Liu
+  - Greg to reach out to Marcos about sending emails
 - [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): Jun 10 - 13
   
 ### Machine outages :desktop_computer: 
@@ -45,10 +52,9 @@
   - how many do we add for global simulations?  And how do we split the fractions?
     - duplicate 11, split the fraction, don't use 9
   - Long term development: handling divergence in HLM pft data sets
-  
-- [carbon budget not closing](https://github.com/NGEET/fates/issues/1203)
-- [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202)
 - [NaNs in climate driver warning](https://github.com/NGEET/fates/issues/1200): Erik responded
+- [carbon budget not closing](https://github.com/NGEET/fates/issues/1203): discussion deferred
+- [zero canopy layers no cohorts](https://github.com/NGEET/fates/issues/1202): discussion deferred
 
 *Discussions*
 - [FATES invetory init](https://github.com/NGEET/fates/issues/1120): Marcos responded
@@ -58,7 +64,8 @@
 - Rosie: need maintresp, allom_d2ca_coeff, allom_d2bl1 to be low to get LAI to observed
   - It's reasonable for this to be difficult for the model based on literature research
   - Ryan: is radiation model hampering things here?  I.e. do we need some sort of explicit gap?
-
+- Adrianna: shared latest updates from variation on results based on number of gridcells included
+  
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
 
