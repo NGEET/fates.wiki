@@ -24,6 +24,7 @@
 *Updates*
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): addressing `rsnbl_math_prec` issue during reallocation
   - Derecho is currently down, which is holding this up.
+- [History flush and zero fixes](https://github.com/NGEET/fates/pull/1208): ready for testing
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
