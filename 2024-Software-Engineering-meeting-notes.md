@@ -2,7 +2,7 @@
 
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
