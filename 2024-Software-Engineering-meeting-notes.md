@@ -19,15 +19,17 @@
 - [CISL](https://arc.ucar.edu/articles): none this week
 - [NERSC](https://www.nersc.gov/live-status/motd/): June 26, perlmutter
 
-### [PR board status update](https://github.com/NGEET/fates/projects/7)
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): addressing `rsnbl_math_prec` issue during reallocation
+  - Derecho is currently down, which is holding this up.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 *Issues*
-- [migrate PR board](https://github.com/NGEET/fates/issues/1210): github sunsetting "classic" project boards
+- [migrate fates "classic" projects](https://github.com/NGEET/fates/issues/1210): github sunsetting "classic" project boards
+  - PR board migrated.  We should triage the others.
 - [default fates_cnp_prescribed_* parameters](https://github.com/NGEET/fates/issues/1211)
 
 *Discussions*
