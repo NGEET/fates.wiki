@@ -1,11 +1,11 @@
 # June 3, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -31,12 +31,14 @@
 *Issues*
 - [migrate fates "classic" projects](https://github.com/NGEET/fates/issues/1210): github sunsetting "classic" project boards
   - PR board migrated.  We should triage the others.
-- [default fates_cnp_prescribed_* parameters](https://github.com/NGEET/fates/issues/1211)
+- [default fates_cnp_prescribed_* parameters](https://github.com/NGEET/fates/issues/1211): integrate this with #1136.
 
 *Discussions*
 - [FATES invetory init](https://github.com/NGEET/fates/discussions/1120): soil initialization followup question
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+Adrianna: updated emulator based on Jessie's suggestions which showed improvement in estimating average GPP.
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
