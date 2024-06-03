@@ -1,3 +1,44 @@
+# June 3, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 20, Summer Office Hours
+- [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): Jun 10 - 13
+  
+### Machine outages :desktop_computer: 
+
+- [CISL](https://arc.ucar.edu/articles): none this week
+- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, perlmutter
+
+### [PR board status update](https://github.com/NGEET/fates/projects/7)
+
+*Updates*
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): addressing `rsnbl_math_prec` issue during reallocation
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+*Issues*
+- [migrate PR board](https://github.com/NGEET/fates/issues/1210): github sunsetting "classic" project boards
+- [default fates_cnp_prescribed_* parameters](https://github.com/NGEET/fates/issues/1211)
+
+*Discussions*
+- [FATES invetory init](https://github.com/NGEET/fates/discussions/1120): soil initialization followup question
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+***
+
 # May 27, 2024
 
 *Cancelled due to Federal Holiday*
@@ -5,7 +46,7 @@
 ***
 
 # May 20, 2024
-
+  
 - [x] Wins (1 min)
 - [x] Upcoming meetings (5 min)
 - [x] [PR board status](https://github.com/NGEET/fates/projects/7) (5-10 min)
