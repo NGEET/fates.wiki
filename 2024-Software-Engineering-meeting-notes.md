@@ -10,16 +10,22 @@
 ### Wins and Celebrations :tada:
 
 ### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 20, Summer Office Hours
+- [2024 CESM Workshop](https://www.cesm.ucar.edu/events/workshops/cesm): Jun 10 - 13
   
 ### Machine outages :desktop_computer: 
 
-- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, perlmutter
+- [CISL](https://arc.ucar.edu/articles): June 11, Derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, Perlmutter
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [Land use v2](https://github.com/NGEET/fates/pull/1116)
 - [History flush and zero fixes](https://github.com/NGEET/fates/pull/1208): in testing
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): Refactoring split_patch to address precision issue in buffer reallocation
+- [FATES API 35 compat](https://github.com/E3SM-Project/E3SM/pull/6419): Update to include #1208 and retest
+- [CTSM Landuse v2 API](https://github.com/ESCOMP/CTSM/pull/2507): Waiting on review.  Needs minor deconflict.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -27,10 +33,13 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+- Google group for attendees setup
+- Greg to send out email with "hello world" docker setup request 
+
 ***
+
 # June 3, 2024
 
 - [x] Wins (1 min)
