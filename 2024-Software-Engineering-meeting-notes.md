@@ -1,3 +1,36 @@
+# June 10, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+  
+### Machine outages :desktop_computer: 
+
+- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, perlmutter
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [Land use v2](https://github.com/NGEET/fates/pull/1116)
+- [History flush and zero fixes](https://github.com/NGEET/fates/pull/1208): in testing
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [default fates_cnp_prescribed_* parameters](https://github.com/NGEET/fates/issues/1211): to solve, this needs to have prescribed p_uptake and n_uptake turned on for CESM CNP regression test
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+***
 # June 3, 2024
 
 - [x] Wins (1 min)
