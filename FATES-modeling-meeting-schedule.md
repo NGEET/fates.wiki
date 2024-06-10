@@ -7,7 +7,9 @@
 - Non-tree pfts
   - Mosses: Hui Tang
 - [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
-- To Ask: NorESM team (user friendly fates interface)
+- To Ask:
+  - NorESM team (user friendly fates interface)
+  - Anam M. Khan, University of Wisconsin
 - History of FATES and ED2
 - Page: Eddy covariance
 
