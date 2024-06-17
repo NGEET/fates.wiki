@@ -1,3 +1,49 @@
+# June 17, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Carbon balance closure issue
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 20, Summer Office Hours
+  
+### Machine outages :desktop_computer:  
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): June 26, Perlmutter
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*: [History flush and zero fixes](https://github.com/NGEET/fates/pull/1208)
+
+*Updates*
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): correcting precision error in patch splitting
+
+- [Understory turnover rate](https://github.com/NGEET/fates/pull/1136):
+- [Grass allometric equations](https://github.com/NGEET/fates/pull/1206):
+- [FATES API 35 compat](https://github.com/E3SM-Project/E3SM/pull/6419):
+- [CTSM Landuse v2 API](https://github.com/ESCOMP/CTSM/pull/2507):
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198):
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [seed production bug](https://github.com/NGEET/fates/issues/1213):
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+
+***
+
 # June 10, 2024
 
 - [x] Wins (1 min)
