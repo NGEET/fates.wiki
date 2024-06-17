@@ -25,19 +25,16 @@
 
 *Updates*
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): correcting precision error in patch splitting
-
-- [Understory turnover rate](https://github.com/NGEET/fates/pull/1136):
-- [Grass allometric equations](https://github.com/NGEET/fates/pull/1206):
-- [FATES API 35 compat](https://github.com/E3SM-Project/E3SM/pull/6419):
-- [CTSM Landuse v2 API](https://github.com/ESCOMP/CTSM/pull/2507):
-- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198):
+- [Understory turnover rate](https://github.com/NGEET/fates/pull/1136): Tagged Jenny.
+- [Grass allometric equations](https://github.com/NGEET/fates/pull/1206): Marcos reviewing.  Needs followup?
+- [FATES API 35 compat](https://github.com/E3SM-Project/E3SM/pull/6419): Merge to next.  Waiting integration to master.
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Greg to review.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [seed production bug](https://github.com/NGEET/fates/issues/1213):
+- [seed production output bug](https://github.com/NGEET/fates/issues/1213): Jessie has a fix; to be integrated later.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
