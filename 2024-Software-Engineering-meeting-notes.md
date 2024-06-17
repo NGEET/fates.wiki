@@ -13,6 +13,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 20, Summer Office Hours
+- 2024 CESM workshop debrief?
   
 ### Machine outages :desktop_computer:  
 
