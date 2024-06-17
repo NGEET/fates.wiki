@@ -1,19 +1,23 @@
 # June 17, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Carbon balance closure issue
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Carbon balance closure issue
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 20, Summer Office Hours
-- 2024 CESM workshop debrief?
+  - Graduate student intern visiting NCAR this summer will present briefly on pyrogenic carbon
+  - Related: Rosie noted that there is a NorESM PR to bring couple trace gasses back to HLM
+  - Adrianna to send out email
+- 2024 CESM workshop debrief
+  - FATES presentations from Adrianna and Rosie
   
 ### Machine outages :desktop_computer:  
 
@@ -30,14 +34,22 @@
 - [Grass allometric equations](https://github.com/NGEET/fates/pull/1206): Marcos reviewing.  Needs followup?
 - [FATES API 35 compat](https://github.com/E3SM-Project/E3SM/pull/6419): Merge to next.  Waiting integration to master.
 - [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Greg to review.
+- [Grazing](https://github.com/NGEET/fates/pull/1140):  Jennifer signed up to review this as well.  Timeframe is out beyond land use v2 and may still needs build testing.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [seed production output bug](https://github.com/NGEET/fates/issues/1213): Jessie has a fix; to be integrated later.
+- [seed production output bug](https://github.com/NGEET/fates/issues/1213): Jessie has a fix; she will point to her branch to be merged in at next earliest convience.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Discussion of determine the uncertainty of the parameters
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+### Walk on topics
+
+- Discussion of adapting damage model to fire processes
+  - Damage model would likely slow down a global model quite a bit
 
 
 ***
