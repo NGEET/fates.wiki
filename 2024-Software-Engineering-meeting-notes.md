@@ -13,7 +13,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 18, Summer Office Hours
   
-### Machine outages :desktop_computer:  
+### Machine outages :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none planned
 - [NERSC](https://www.nersc.gov/live-status/motd/): June 26, Perlmutter
@@ -27,18 +27,16 @@
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): final testing with ctsm and e3sm
 - [Understory turnover rate](https://github.com/NGEET/fates/pull/1136):  Approved with one minor comment.  Needs testing
 - [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Approved with one minor question.  Needs testing.
+- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): Ask for another reviewer
 - [Grass allometric equations](https://github.com/NGEET/fates/pull/1206): Review.  Check in with Marcos.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 No new issues or discussions
 
-
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
-
 
 ***
 
