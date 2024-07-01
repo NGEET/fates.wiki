@@ -1,3 +1,55 @@
+# July 1st, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+- LU V2 seems to be passing tests, ready for integration soon?
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 18, Summer Office Hours
+  
+### Machine outages :desktop_computer:
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+- No PRs integrated this last week
+
+*New*
+- [Integrated flux diagnostics](https://github.com/NGEET/fates/pull/1217)
+- [prescribed uptake in the FATES PRT2 test](https://github.com/ESCOMP/CTSM/pull/2624)
+
+*Reviewers*
+- [Fire Weather Refactor](https://github.com/NGEET/fates/pull/1215)
+- [History Flushing](https://github.com/ESCOMP/CTSM/pull/2594)
+
+*Updates*
+- [Land use v2](https://github.com/NGEET/fates/pull/1116): final testing with ctsm and e3sm
+- [Understory turnover rate](https://github.com/NGEET/fates/pull/1136):  Approved with one minor comment.  Needs testing.  Has new parameters.
+  - Plan is to have this be its own API update post land use API update. 
+  - Rosie would like to get this in soon for calibration efforts.  As such, we will bring in #1206 and TBD nutrients switch default PR afterwards.
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Approved with one minor question.  Needs testing.
+- [Grass allometric equations](https://github.com/NGEET/fates/pull/1206): Check in with Marcos
+- [Growth Resp to daily timestep](https://github.com/NGEET/fates/pull/1197): Jessie provided review
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+No new issues or discussions
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Rosie: Planning to check in with Charlie about handing off efforts to him wrt land use spin up.
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- FATES tutorial will use FATES API 35
+
+***
 # June 24, 2024
 
 - [x] Wins (1 min)
