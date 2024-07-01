@@ -21,7 +21,7 @@
 - No PRs integrated this last week
 
 *New*
-- [Integrated flux diagnostics](https://github.com/NGEET/fates/pull/1217)
+- [Integrated flux diagnostics](https://github.com/NGEET/fates/pull/1217) - create an issue on the nutrient related bias
 - [prescribed uptake in the FATES PRT2 test](https://github.com/ESCOMP/CTSM/pull/2624)
 
 *Reviewers*
