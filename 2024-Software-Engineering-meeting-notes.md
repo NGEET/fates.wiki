@@ -19,10 +19,14 @@
 
 - No PRs integrated this last week
 
+*New*
+- [Time integrated flux diag](https://github.com/NGEET/fates/pull/1217): needs review
+
 *Updates*
 - [Land use v2](https://github.com/NGEET/fates/pull/1116): integration slated for today post discussion about fb+nocomp mode bareground calculation change
   - [E3SM land use v2 API](https://github.com/E3SM-Project/E3SM/pull/6353): Cleaning up and testing.
   - [CTSM land use v2 API](https://github.com/ESCOMP/CTSM/pull/2507): Erik to review
+- [Grazing](https://github.com/NGEET/fates/pull/1140): reviewed by Sam with some comments/questions.  Still needs build/run testing.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
