@@ -1,11 +1,11 @@
 # July 8th, 2024
 
-- [ ] Wins (1 min)
-- [ ] Upcoming meetings (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -31,10 +31,16 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Incorrect per-age-class outputs](https://github.com/NGEET/fates/issues/1205)
+  - Consensus is that the `_AP` should be weighted by the patch age class area, although we are not consistent currently
+  - Sam also noting that #1170 looks like it may not have fully addressed the issue for `FATES_LAI_AP`.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- nothing of note, focus is on preparing for NGEE-T proposal
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- Greg shifting work post landuse v2 to tutorial infrastructure starting this week
 
 ***
 # July 1st, 2024
