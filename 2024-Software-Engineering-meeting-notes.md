@@ -1,3 +1,49 @@
+# July 22, 2024
+
+- [ ] Wins (1 min)
+- [ ] Upcoming meetings (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+- NGEE-T proposal review complete
+- Land use v2 integrated (E3SM API to be integrated soon)
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 15, Summer Office Hours
+  - Pick up regular cadence starting after the tutorial in September?
+  
+### Machine outages :desktop_computer:
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*New*
+- [](https://github.com/NGEET/fates/pull/)
+
+*Updates*
+- [](https://github.com/NGEET/fates/pull/)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [](https://github.com/NGEET/fates/issues/)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+
+***
+
+# July 15, 2024
+
+*Cancelled due to NGEE-Tropics proposal review*
+
+***
 # July 8th, 2024
 
 - [x] Wins (1 min)
