@@ -6,7 +6,7 @@
 - [ ] Photosynthesis Unit Tests (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
   - [Arctic Shrubs Update](https://github.com/NGEET/fates/issues/1204) (5 min)
-- [ ] Leaf Temperature Discussion
+- [ ] Leaf Temperature Discussion (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
