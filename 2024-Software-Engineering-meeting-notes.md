@@ -19,23 +19,28 @@
   
 ### Machine outages :desktop_computer:
 
+- [CISL](https://arc.ucar.edu/articles): August 12-15
+- [NERSC](https://www.nersc.gov/live-status/motd/): July 31, Perlmutter
+
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *New*
-- [](https://github.com/NGEET/fates/pull/)
+- [nocomp patch cleanup](https://github.com/NGEET/fates/pull/1226)
+- [refactor per-age-class outputs](https://github.com/NGEET/fates/pull/1225): drafted
 
 *Updates*
-- [](https://github.com/NGEET/fates/pull/)
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): investigating two test run fails
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [](https://github.com/NGEET/fates/issues/)
+- [fates_hydro_vg_alpha_node too small?](https://github.com/NGEET/fates/issues/1228)
+- [photosynthesis check issue](https://github.com/NGEET/fates/issues/1222)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+- Beta-testing scheduled for two-weeks starting Aug 12
 
 ***
 
