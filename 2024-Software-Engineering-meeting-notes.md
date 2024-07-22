@@ -3,6 +3,7 @@
 - [ ] Wins (1 min)
 - [ ] Upcoming meetings (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] Photosynthesis Unit Tests
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
   - [Arctic Shrubs Update](https://github.com/NGEET/fates/issues/1204)
 - [ ] Leaf Temperature Discussion
