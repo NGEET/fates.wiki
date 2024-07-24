@@ -1,14 +1,53 @@
-# July 22, 2024
+# July 29, 2024
 
 - [ ] Wins (1 min)
+- [ ] Machine status and notices (1 min)
+- [ ] Lawrencium support (5 min)
 - [ ] Upcoming meetings (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] Photosynthesis Unit Tests (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-  - [Arctic Shrubs Update](https://github.com/NGEET/fates/issues/1204) (5 min)
-- [ ] Leaf Temperature Discussion (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+- Land use v2 E3SM API integrated
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): August 12-15
+- [NERSC](https://www.nersc.gov/live-status/motd/): July 31, Perlmutter
+
+### Lawrencium support
+
+Lawrencium moved from CentOS to Rocky8 and the cime configuration to support this machine is broken
+- Do we want to prioritize an effort to fix this in the long term?
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 15, Summer Office Hours
+  
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+***
+
+# July 22, 2024
+
+- [x] Wins (1 min)
+- [x] Upcoming meetings (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] Photosynthesis Unit Tests (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+  - [Arctic Shrubs Update](https://github.com/NGEET/fates/issues/1204) (5 min)
+- [x] Leaf Temperature Discussion (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
