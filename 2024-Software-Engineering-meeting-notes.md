@@ -5,6 +5,7 @@
 - [ ] Lawrencium support (5 min)
 - [ ] Upcoming meetings (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] Use of fates synchronized branches with CTSM (not master)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
 - [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
@@ -28,6 +29,16 @@ Lawrencium moved from CentOS to Rocky8 and the cime configuration to support thi
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 15, Summer Office Hours
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+### Use of fates synchronized branches with CTSM (not master)
+
+ - Motivation: FATES development team can merge in PRs that are synchronized with CTSM on our own schedule, allows users to have a CTSM branch that is always compatible with FATES master
+ - Questions: 
+   - Should we have a single branch (fates-latest)? Or a branch for each expected tag?
+   - What frequency should we merge ctsm updates into this (these) branches?
+     - Every ctsm tag/PR?
+     - Only when the new branch is merged into ctsm master?
+   - Should PRs be issued to fates-latest? Or ctsm's master?
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
