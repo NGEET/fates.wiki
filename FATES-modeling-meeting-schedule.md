@@ -43,6 +43,9 @@
 
 15 August 2024: Summer "office hours"
 
+21 November 2024: Ensheng Weng (Columbia University) - Modeling compositional dynamics of evergreen and drought-deciduous trees in
+tropical forests with BiomeE
+
 ## 2023
 
 5th January: Office hours
