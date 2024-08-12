@@ -2,7 +2,7 @@
 
 - [ ] Wins (1 min)
 - [ ] Machine status and notices (1 min)
-- [ ] Report in on NGEE Arctic and ESM meetings (5 min)
+- [ ] Report in on NGEE Arctic, ESM, and  meetings (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
   - Leaf longevity modifications discussion
   - Leaf Layer Photosynthesis Preview
