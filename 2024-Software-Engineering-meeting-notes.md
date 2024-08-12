@@ -4,7 +4,7 @@
 - [ ] Machine status and notices (1 min)
 - [ ] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-  - Leaf longevity modifications discussion
+  - Leaf longevity modifications discussion [branch](https://github.com/rgknox/fates/tree/leaflevel_photo_test_noquad_rearrange) [diff](https://github.com/NGEET/fates/compare/main...rgknox:fates:leaflevel_photo_test_noquad_rearrange?w=1)
   - Leaf Layer Photosynthesis Preview
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
