@@ -22,23 +22,42 @@
 - NGEE-Arctic report back (Charlie)
 - ESM report back
 - ATPESC report back (Greg)
+  - Exascale climate emulator paper from Keyes lab at KAUST: https://arxiv.org/abs/2408.04440
+  - AI accelartor (Cerebras) paper: https://dl.acm.org/doi/10.1145/3581784.3627042
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 15, Summer Office Hours
+  - Anne-marie and AGU talk in november
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 - [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Greg to investiage PVT failure further
 - [Grass allometry update](https://github.com/NGEET/fates/pull/1206): crown damage question
 - [Turnover rate](https://github.com/NGEET/fates/pull/1136): splitting turnover between canopy and understory question
+  - Continuum versus discrete canopy/understory: The intention was to allow understory to have better carbon budgets
+  - Possible literature: https://link.springer.com/chapter/10.1007/978-3-319-27422-5_17
+- per_age class discussion:
+  - We should state fairly clearly what the intention
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [2-stream restart error](https://github.com/NGEET/fates/issues/1234)
+  - Could the maximum number of patches be different between the spin-up and restart?
+    - Number of canopy layers is set to three for both
+  - Charlie tested both hybrid mode and finidat-only with no difference
 - [PVT test not passing](https://github.com/NGEET/fates/issues/1233)
 - [allvars invalid mem reference](https://github.com/NGEET/fates/issues/1232)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Rosie: objective SP mode calibration work shifting from derecho to betsy (NorESM machine)
+- Adrianna: workflow using PFT grids for SP mode targeted to be finished soon.
+
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- Beta-testing scheduled to start this week.  Content continuing to be expanded on.
+
+### Walk-on topics
+
+- Ryan: Working on refactoring photosythesis module and adding unit tests 
 
 ***
 # August 5, 2024
