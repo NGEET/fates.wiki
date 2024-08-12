@@ -23,7 +23,15 @@
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+- [Dynamic patch arrays](https://github.com/NGEET/fates/pull/1198): Greg to investiage PVT failure further
+- [Grass allometry update](https://github.com/NGEET/fates/pull/1206): crown damage question
+- [Turnover rate](https://github.com/NGEET/fates/pull/1136): splitting turnover between canopy and understory question
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [2-stream restart error](https://github.com/NGEET/fates/issues/1234)
+- [PVT test not passing](https://github.com/NGEET/fates/issues/1233)
+- [allvars invalid mem reference](https://github.com/NGEET/fates/issues/1232)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
