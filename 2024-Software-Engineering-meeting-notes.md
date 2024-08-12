@@ -19,6 +19,9 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
+- NGEE-Arctic report back (Charlie)
+- ESM report back
+- ATPESC report back (Greg)
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 15, Summer Office Hours
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
