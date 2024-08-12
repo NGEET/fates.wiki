@@ -1,14 +1,12 @@
 # August 12, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and notices (1 min)
-- [ ] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-  - Leaf longevity modifications discussion [branch](https://github.com/rgknox/fates/tree/leaflevel_photo_test_noquad_rearrange) [diff](https://github.com/NGEET/fates/compare/main...rgknox:fates:leaflevel_photo_test_noquad_rearrange?w=1)
-  - Leaf Layer Photosynthesis Preview
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and notices (1 min)
+- [x] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -36,6 +34,8 @@
   - Possible literature: https://link.springer.com/chapter/10.1007/978-3-319-27422-5_17
 - per_age class discussion:
   - We should state fairly clearly what the intention
+- Leaf longevity modifications discussion [branch](https://github.com/rgknox/fates/tree/leaflevel_photo_test_noquad_rearrange) [diff](https://github.com/NGEET/fates/compare/main...rgknox:fates:leaflevel_photo_test_noquad_rearrange?w=1)
+- Leaf Layer Photosynthesis Preview
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
