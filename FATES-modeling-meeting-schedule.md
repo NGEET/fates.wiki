@@ -10,6 +10,7 @@
 - To Ask:
   - NorESM team (user friendly fates interface)
   - Anam M. Khan, University of Wisconsin
+  - Luke Oberhagemann: https://egusphere.copernicus.org/preprints/2024/egusphere-2024-1914/
 - History of FATES and ED2
 - Page: Eddy covariance
 
