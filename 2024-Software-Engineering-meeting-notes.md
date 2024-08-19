@@ -18,8 +18,9 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, return to regular cadence
-  - Alternative: restart Aug 29?
-- FATES calibration coordination meeting: September 5
+  - Stephenn deHertog to be here for a month after the tutorial.  Marcos to invite him to talk on this date.
+- FATES calibration coordination meeting: CLM meeting, September 5
+  - Goal: coordinate existing effort and timelines
     
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -30,21 +31,45 @@
 - [Turnover rate](https://github.com/NGEET/fates/pull/1136): testing complete
   - [CTSM API 36.1 update](https://github.com/ESCOMP/CTSM/pull/2700): testing underway with #1136 and #1206 param update
 - [Fire Weather Refactor](https://github.com/NGEET/fates/pull/1215): review underway
+- [refactor per-age-class outputs](https://github.com/NGEET/fates/pull/1225): to be closed and reworked post meeting with Ryan and Charlie
 
 *New*
 - [Arctic shrub PFT additions](https://github.com/NGEET/fates/pull/1236)
 
+*Future*
+- Chonggang: Beetle code forthcoming
+- Chonggang: Water potential based on salinity just getting started
+  - Rosie: Has done experimental water potential work with mangroves
+- Sam: Prioritizing escaped fire work
+  - Sam to work on replicating Rosie's fire work (3 pfts)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script is passing
+- Charlie: canopy structure issue (not yet built)
+  - There is a check missing that needs added to make sure that the canopy is full before adding to lower canopy layers
+  - Immediate fix is to change order of promotion from lower to upper
+  - Whats the reasonable tolerance level on check?
+    - Rosie: check the largest error for crash
+  - Prioritization of conservation values (dbh, mass, etc) resulting in conflicts
+  - Marcos: ED2 doesn't conserve DBH and back-calculates.  FATES is more complicated.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- No updates.  Script for dominant and co-dominant grid
+  - Daniel's run ensemble script is on github.  Have to use Adrianna's branch to run with FATES.
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
 - Beta-testing started.  Greg conducting OS testing on Windows.  Jessie receiving inventory coordinates to generate surface/domain data subsets.
 
 ### Walk-on topics
+
+- Rosie: AD spin-up use recently (in CLM-FATES)?  Seeing crashes.
+  - Charlie: should work, although had to comment out some phosphorous code in ELM for something specific
+  - Adrianna suggested looking in CESM forum.  She recalls seeing some issue posted there.
+- Chonggang: Topounits with FATES?
+  - They should theoretically work together
 
 
 ***   
