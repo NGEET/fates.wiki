@@ -27,14 +27,16 @@
 - [Dynamic Patch arrays](https://github.com/NGEET/fates/pull/1198), [Grass allometry update](https://github.com/NGEET/fates/pull/1206), [prescribed uptake in the FATES PRT2 test](https://github.com/ESCOMP/CTSM/pull/2624)
 
 *Updates*
-- [Turnover rate](https://github.com/NGEET/fates/pull/1136)
+- [Turnover rate](https://github.com/NGEET/fates/pull/1136): testing complete
+  - [CTSM API 36.1 update](https://github.com/ESCOMP/CTSM/pull/2700): testing underway with #1136 and #1206 param update
+- [Fire Weather Refactor](https://github.com/NGEET/fates/pull/1215): review underway
 
 *New*
 - [Arctic shrub PFT additions](https://github.com/NGEET/fates/pull/1236)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [2-stream restart error](https://github.com/NGEET/fates/issues/1234)
+- [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
