@@ -36,7 +36,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script 
+- [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script is passing
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
