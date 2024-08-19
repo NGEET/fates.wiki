@@ -1,12 +1,12 @@
 # August 19, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and notices (1 min)
-- [ ] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and notices (1 min)
+- [x] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -46,7 +46,8 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script is passing
-- Charlie: canopy structure issue (to be recorded)
+  - Charlie: Issue has to do with grazing.   He's confirmed that removing grazing alleviates the issue he was seeing.
+- Charlie: canopy structure issue (to be )
   - There is a check missing that needs added to make sure that the canopy is full before adding to lower canopy layers
   - Immediate fix is to change order of promotion from lower to upper
   - Whats the reasonable tolerance level on check?
