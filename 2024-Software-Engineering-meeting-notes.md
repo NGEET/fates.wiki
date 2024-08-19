@@ -46,7 +46,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [2-stream restart error](https://github.com/NGEET/fates/issues/1234): testing on `main` with Charlie's minimum script is passing
-- Charlie: canopy structure issue (not yet built)
+- Charlie: canopy structure issue (to be recorded)
   - There is a check missing that needs added to make sure that the canopy is full before adding to lower canopy layers
   - Immediate fix is to change order of promotion from lower to upper
   - Whats the reasonable tolerance level on check?
