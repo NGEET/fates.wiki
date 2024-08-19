@@ -57,8 +57,8 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-- No updates.  Script for dominant and co-dominant grid
-  - Daniel's run ensemble script is on github.  Have to use Adrianna's branch to run with FATES.
+- Adrianna: No major updates.  Script for dominant and co-dominant grid working.
+- Greg: documentation of process and tools used?  Maybe this should be a discussion point for the coordination meeting?
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
