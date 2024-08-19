@@ -1,3 +1,51 @@
+# August 19, 2024
+
+- [ ] Wins (1 min)
+- [ ] Machine status and notices (1 min)
+- [ ] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+
+### Wins and Celebrations :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): None scheduled
+- [NERSC](https://www.nersc.gov/live-status/motd/): Aug 27, Perlmutter
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, return to regular cadence
+  - Alternative: restart Aug 29?
+- FATES calibration coordination meeting: September 5
+    
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Dynamic Patch arrays](https://github.com/NGEET/fates/pull/1198), [Grass allometry update](https://github.com/NGEET/fates/pull/1206), [prescribed uptake in the FATES PRT2 test](https://github.com/ESCOMP/CTSM/pull/2624)
+
+*Updates*
+- [Turnover rate](https://github.com/NGEET/fates/pull/1136)
+
+*New*
+- [Arctic shrub PFT additions](https://github.com/NGEET/fates/pull/1236)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [2-stream restart error](https://github.com/NGEET/fates/issues/1234)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
+
+- Beta-testing started.  Greg conducting OS testing on Windows.  Jessie receiving inventory coordinates to generate surface/domain data subsets.
+
+### Walk-on topics
+
+
+***   
 # August 12, 2024
 
 - [x] Wins (1 min)
