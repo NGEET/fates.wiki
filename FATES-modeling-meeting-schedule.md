@@ -45,6 +45,8 @@
 
 15 August 2024: Summer "office hours"
 
+7 November 2024: Annemarie Eckes-Shephard - Demographic Model Comparison Study 
+
 21 November 2024: Ensheng Weng (Columbia University) - Modeling compositional dynamics of evergreen and drought-deciduous trees in
 tropical forests with BiomeE
 
