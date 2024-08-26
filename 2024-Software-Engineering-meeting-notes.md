@@ -34,6 +34,7 @@
 - [CanopyStructure third canopy layer](https://github.com/NGEET/fates/issues/1237)
 - [EDPFTVarcon merging](https://github.com/NGEET/fates/issues/1238)
 - [FATES inventory pft error](https://github.com/NGEET/fates/issues/1240)
+- [Charlie's Restart Error](https://github.com/NGEET/fates/issues/1234)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
