@@ -2,7 +2,6 @@
 
 - [ ] Wins (1 min)
 - [ ] Machine status and notices (1 min)
-- [ ] Report in on NGEE Arctic, ESM, and ATPESC meetings (10 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
@@ -30,6 +29,11 @@
 *New*
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [CanopyStructure third canopy layer](https://github.com/NGEET/fates/issues/1237)
+- [EDPFTVarcon merging](https://github.com/NGEET/fates/issues/1238)
+- [FATSE inventory pft error](https://github.com/NGEET/fates/issues/1240)
+
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
