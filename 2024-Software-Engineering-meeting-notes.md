@@ -35,6 +35,10 @@
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+- Beta-testing underway
+  - Windows testing nearly complete; no show stoppers
+  - Containers not working on macbook silicon chips; likely need to build alternate and have docker introspect on hardware at container runtime
+  - FatesPFTIndexSwapper issue came up in testing; likely a dependency version issue
 
 ### Walk-on topics
 
