@@ -62,10 +62,11 @@ Adrianna: Shared recent results on broadleaf evergreen to get feedback
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
-- Beta-testing underway
+- Beta-testing underway 
   - Windows testing nearly complete; no show stoppers
-  - Containers not working on macbook silicon chips; likely need to build alternate and have docker introspect on hardware at container runtime
-  - FatesPFTIndexSwapper issue came up in testing; likely a dependency version issue
+  - [Containers not working on macbook silicon chips](https://github.com/NGEET/fates-tutorial/issues/41)
+    - Need to rebuild baseos with multi-platform support
+  - [FatesPFTIndexSwapper issue](https://github.com/NGEET/fates-tutorial/issues/40) came up in testing; likely a dependency version issue
 
 ### Walk-on topics
 
