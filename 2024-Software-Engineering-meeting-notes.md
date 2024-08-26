@@ -24,6 +24,9 @@
 
 *Updates*
 - [Fire Weather Refactor](https://github.com/NGEET/fates/pull/1215): Updates made and retested. Results as expected.
+
+*New*
+- [Old land use tool clean up](https://github.com/NGEET/fates/pull/1239): remove out-dated land use tool and add new tool as submodule
 - [Land use tool clean up](https://github.com/NGEET/tools-fates-landusedata/pull/21): Sam R provided cleanup PR.  Testing on 5x5 grid is b4b.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
