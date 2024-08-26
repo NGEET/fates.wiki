@@ -1,11 +1,11 @@
 # August 26, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and notices (1 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and notices (1 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
+- [x] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -17,13 +17,26 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, return to regular cadence
+  - Charlie added Yanyan Cheng recent paper.  Ask Rosie about having them present paper.
+  - Jessie schedule Anna Marie in November.  Waiting for confirmation.
 - FATES calibration coordination meeting: CLM meeting, September 19
 - FATES software meeting: move to every other week cadence?
+  - Informal poll: No strong feelings.  Meeting is well run and meeting weekly works well.
+    - Check in with Rosie and others about finding a better time for the future.
     
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
 - [Fire Weather Refactor](https://github.com/NGEET/fates/pull/1215): Updates made and retested. Results as expected.
+  - To be integrated next.  No need to wait for CTSM API updates.
+- [Arctic shrub PFT additions](https://github.com/NGEET/fates/pull/1236): Should this update the default or have a new cdl file?  If not, how do we test this?
+  - Making default cons: not tested pan-arcticly (one arctic site only), would complicated calibration efforts (?)
+    - Adrianna: there have been multiple parameter file updates during calibration, so not that big of a concern for SP calibration work
+    - Check in with Rosie about non-comp impact
+  - Multiple parameter files?  Consensus is no; either update default or just provide xml for this PR.
+    - Testing with xml only option: we could test this using the parameter auto-gen workflow
+    - TODO: run long global 4x5 smoke test.  If results look good, make this default.
+- [CTSM API 36.1 update](https://github.com/ESCOMP/CTSM/pull/2700): Waiting on higher priority ctsm-side PRs to meet CTSM5.3.0 tag
 
 *New*
 - [Old land use tool clean up](https://github.com/NGEET/fates/pull/1239): remove out-dated land use tool and add new tool as submodule
@@ -32,11 +45,20 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [CanopyStructure third canopy layer](https://github.com/NGEET/fates/issues/1237)
-- [EDPFTVarcon merging](https://github.com/NGEET/fates/issues/1238)
-- [FATES inventory pft error](https://github.com/NGEET/fates/issues/1240)
-- [Charlie's Restart Error](https://github.com/NGEET/fates/issues/1234)
+  - Added new clause is causing issues due to tolerance.  Some version of check should be performed, but not sure what tolerance.
+    - Ryan: imperfect plasticity would help this, but radiation scattering makes that difficult.
+  - Charlie: leave open; needs more investigation.
+- [EDPFTVarcon merging](https://github.com/NGEET/fates/issues/1238): Ryan will address this.
+- [FATES inventory pft error](https://github.com/NGEET/fates/issues/1240): Greg to reach out to author to ask for files
+- [Charlie's Restart Error](https://github.com/NGEET/fates/issues/1234): under investigation; Ryan reproduced error
+  - Ryan: Not all of the params the drive 2-stream have reasonable values on the restart.  Adding error codes to exit back into calling subroutine.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+Adrianna: Shared recent results on broadleaf evergreen to get feedback
+  - Atkin and stomatal conductance highly correlated.
+    - Jessie: is this related to odd behavior between Atkin and stomatal conductance that Polly emailed about?
+  - Workflow only took an hour
 
 ### [Tutorial update](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
