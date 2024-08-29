@@ -45,6 +45,14 @@
 
 15 August 2024: Summer "office hours"
 
+12 September 2024: Cancelled for NGEE-T FATES tutorial
+
+26 September 2024: TBD
+
+10 October 2024: TBD
+
+24 October 2024: TBD
+
 7 November 2024: Annemarie Eckes-Shephard - Demographic Model Comparison Study 
 
 21 November 2024: Ensheng Weng (Columbia University) - Modeling compositional dynamics of evergreen and drought-deciduous trees in
