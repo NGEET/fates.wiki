@@ -24,6 +24,7 @@
 ### [Tutorial Retrospective](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
 - Three attendees have signed up on the FATES model google group so far
+- Generated a couple issues and started up some PRs during the tutorial
 
 #### Initial feedback
 
@@ -44,6 +45,7 @@
 *New*
 - [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): discovered during tutorial 
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245)
+- [User's guide updates](https://github.com/NGEET/fates-users-guide/pull/77): 
 - TBA: Steven's ED -> FATES inventory conversion script from the tutorial
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
