@@ -2,10 +2,10 @@
 
 - [ ] Wins (1 min)
 - [ ] Machine status and notices (1 min)
+- [ ] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (5-10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (5-10 min)
-- [ ] [Tutorial update](https://github.com/NGEET/fates-tutorial) (5 min)
 
 ### Wins and Celebrations :tada:
 
@@ -21,7 +21,14 @@
 
 ### [Tutorial Retrospective](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
+- Three attendees have signed up on the FATES model google group so far
+
 #### Initial feedback
+
+- Eight (8) survey responses so far, mostly positive feedback, some constructive critism
+- Software: Docker setup pre-tutorial could use improvement; more introductory material on working in the terminal
+- Presentations: Slow down speech cadence during presentations and spend a little more time during intro talks
+- Balance of time between hands-on practice and presentations: slight bias towards more presentations with examples of use
 
 #### What worked well?
 
