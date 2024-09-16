@@ -38,14 +38,21 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
+- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): testing updates
+- [CTSM API 36.1 update (ESCOMP/ctsm#2700)](https://github.com/ESCOMP/CTSM/pull/2700): incorporate arctic shrub?
 
 *New*
+- [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): discovered during tutorial 
+- [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245)
+- TBA: Steven's ED -> FATES inventory conversion script from the tutorial
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [TRS mass balance error](https://github.com/NGEET/fates/issues/1246)
-- [Negative leaf litter](https://github.com/NGEET/fates/issues/1249)
-- [Veg burial by snow](https://github.com/NGEET/fates/issues/1250)
+- [NorESM-FATES in PEcAn (PecanProject/pecan#3372)](https://github.com/PecanProject/pecan/pull/3372)
+  - NorESM land sites (container) platform: https://noresmhub.github.io/noresm-land-sites-platform/
+- [TRS mass balance error (#1246)](https://github.com/NGEET/fates/issues/1246)
+- [Negative leaf litter (#1249)](https://github.com/NGEET/fates/issues/1249)
+- [Veg burial by snow (#1250)](https://github.com/NGEET/fates/issues/1250)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
