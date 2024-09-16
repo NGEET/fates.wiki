@@ -25,7 +25,7 @@
 
 #### Initial feedback
 
-- Eight (8) survey responses so far, mostly positive feedback, some constructive critism
+- Just under half responded via survey so far: mostly positive feedback, some constructive critism
 - Software: Docker setup pre-tutorial could use improvement; more introductory material on working in the terminal
 - Presentations: Slow down speech cadence during presentations and spend a little more time during intro talks
 - Balance of time between hands-on practice and presentations: slight bias towards more presentations with examples of use
