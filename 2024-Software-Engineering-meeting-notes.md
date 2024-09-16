@@ -9,6 +9,8 @@
 
 ### Wins and Celebrations :tada:
 
+- 2024 FATES Tutorial event was a success!
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Sep 16-19, Derecho
