@@ -1,11 +1,11 @@
 # September 16, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (10 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (10 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
 
