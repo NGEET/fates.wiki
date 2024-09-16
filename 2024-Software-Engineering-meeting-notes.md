@@ -34,8 +34,6 @@
 
 #### What could be improved?
     
-#### Issues and PRs
-
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
@@ -43,6 +41,10 @@
 *New*
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [TRS mass balance error](https://github.com/NGEET/fates/issues/1246)
+- [Negative leaf litter](https://github.com/NGEET/fates/issues/1249)
+- [Veg burial by snow](https://github.com/NGEET/fates/issues/1250)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
