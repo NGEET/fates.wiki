@@ -18,8 +18,8 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, return to regular cadence
 - FATES calibration coordination meeting: CLM meeting, September 19
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, TBD
 
 ### [Tutorial Retrospective](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
@@ -32,9 +32,8 @@
 - Presentations: Slow down speech cadence during presentations and spend a little more time during intro talks
 - Balance of time between hands-on practice and presentations: slight bias towards more presentations with examples of use
 
-#### What worked well?
+#### FATES team feedback
 
-#### What could be improved?
     
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
