@@ -20,6 +20,9 @@
 
 - FATES calibration coordination meeting: CLM meeting, September 19
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, TBD
+  - Ask Steven, who will be here at LBL, if he'd like to present in October
+  - Bianca Rius for a model comparison.  Marcos to reach out.
+  - Reach out to Yanyan when Rosie is back
 
 ### [Tutorial Retrospective](https://github.com/NGEET/https://github.com/NGEET/fates-tutorial) 
 
@@ -35,18 +38,25 @@
 
 #### FATES team feedback
 
+- Ryan: Presentations as breaking up the day
+- Jessie: more presentations on different processes in fates (guided examples)
+- Ryan: make it more clear that they can take breaks when they want
+- Sam (via Jessie): have a section on debugging.  E.g. where are the log files?
     
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
 - [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): testing updates
 - [CTSM API 36.1 update (ESCOMP/ctsm#2700)](https://github.com/ESCOMP/CTSM/pull/2700): incorporate arctic shrub?
+- Peter Thorton keen to get this into E3SM sooner rather than later
+  - Also wants documentation on this; Jennifer to handle. 
 
 *New*
 - [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): discovered during tutorial 
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245)
-- [User's guide updates](https://github.com/NGEET/fates-users-guide/pull/77): 
+- [User's guide updates](https://github.com/NGEET/fates-users-guide/pull/77): necessary updates identified during the tutorial
 - TBA: Steven's ED -> FATES inventory conversion script from the tutorial
+  - Marcos to work with Steven to bring this in
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -55,11 +65,20 @@
 - [TRS mass balance error (#1246)](https://github.com/NGEET/fates/issues/1246)
 - [Negative leaf litter (#1249)](https://github.com/NGEET/fates/issues/1249)
 - [Veg burial by snow (#1250)](https://github.com/NGEET/fates/issues/1250)
+  - Adrianna helped Katya out with some initial troubleshooting.  Two pronged issue. Confirmed that forcing data is identical.
+  - Marcos: maybe canopy intersection differences might be worth looking into
+  - Ryan: head capacity in FATES issue?
+- Grazing fix coming soon.  Ryan to make PR for fixing #1234.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: no major updates due to machine outage.  Coordination meeting coming up this week.
 
 ### Walk-on topics
+
+- Sam: refactoring history PR work
+  - Having trouble reproducing result from the baseline.  Needs a second pair of eyes to review.
+    - Ryan to tag up with Sam.
 
 ***   
 # September 9, 2024
