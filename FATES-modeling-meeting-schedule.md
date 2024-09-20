@@ -1,7 +1,7 @@
 ## 2024
 
 | Date   | Speaker         | Topic        |
-| :---:  | :---            | :---         |
+|  ---:  | :---            | :---         |
 | 04 Jan | Zachary Robbins | Bark Beetles |
 | 18 Jan | *Canceled*      |  |
 | 01 Feb | *Canceled*      |  |
