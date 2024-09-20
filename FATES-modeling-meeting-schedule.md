@@ -1,16 +1,16 @@
 ## 2024
 
-| Date   | Speaker        | Topic        |
-| :---:  | :---           | :---         |
+| Date   | Speaker         | Topic        |
+| :---:  | :---            | :---         |
 | 04 Jan | Zachary Robbins | Bark Beetles |
-| 18 Jan | *Canceled* |  |
-| 01 Feb | *Canceled* |  |
-| 15 Feb | *No speaker | Office hours  |
-| 15 Feb | *Canceled* |  |
-| 29 Feb | *Canceled* | *CESM BGCWG meeting* |
-| 14 Mar | *Canceled* |  |
-| 28 Mar | *Canceled* |  |
-| 11 Apr | Claire Zarakas | [Model assumptions about plant hydraulics and photosynthetic temp. acclimation](https://onlinelibrary.wiley.com/journal/13652486) |
+| 18 Jan | *Canceled*      |  |
+| 01 Feb | *Canceled*      |  |
+| 15 Feb | *No speaker*    | Office hours  |
+| 15 Feb | *Canceled*      |  |
+| 29 Feb | *Canceled*      | *CESM BGCWG meeting* |
+| 14 Mar | *Canceled*      |  |
+| 28 Mar | *Canceled*      |  |
+| 11 Apr | Claire Zarakas | [Model assumptions about plant hydraulics and photosynth. temp. acc.](https://onlinelibrary.wiley.com/journal/13652486) |
 | 25 Apr | Huanyuan Zhang | GEM network versus TRENDY comparison |
 | 09 May | Rachel Ward | [Forest regeneration processes on demographic outcomes using VDM FATES](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18131) |
 | 23 May | Shaoqing Liu | [GEDI-constrained estimates of terrestrial carbon dynamics in SE Asian Tropical Forests](https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1118872) |
