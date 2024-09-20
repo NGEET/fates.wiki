@@ -47,7 +47,7 @@
 
 12 September 2024: Cancelled for NGEE-T FATES tutorial
 
-26 September 2024:Bianca Ruis, Modeling functional traits with the CAETE model
+26 September 2024:Bianca Rius, Modeling functional traits with the CAETE model
 
 10 October 2024: TBD
 
