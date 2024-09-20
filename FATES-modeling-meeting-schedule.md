@@ -39,7 +39,7 @@
 
 23 May 2024: Shaoqing Liu, *GEDI-constrained Estimates of Terrestrial Carbon Dynamics in Southeast Asian Tropical Forests over the Coming Century*
 
-20 June 2024: (UPDATED 6/17) Noah Liguori-Bills, visitor at NCAR, presents and leads discussion on pyrogenic carbon
+20 June 2024: Noah Liguori-Bills, visitor at NCAR, presents and leads discussion on pyrogenic carbon
 
 18 July 2024: Summer "office hours"
 
@@ -47,7 +47,7 @@
 
 12 September 2024: Cancelled for NGEE-T FATES tutorial
 
-26 September 2024: TBD
+26 September 2024:Bianca Ruis, Modeling functional traits with the CAETE model
 
 10 October 2024: TBD
 
