@@ -10,19 +10,19 @@
 | 29 Feb | *Canceled* | *CESM BGCWG meeting* |
 | 14 Mar | *Canceled* |  |
 | 28 Mar | *Canceled* |  |
-| 11 Apr | Claire Zarakas | [Model assumptions about plant hydraulics and photosynthetic temperature acclimation](https://onlinelibrary.wiley.com/journal/13652486) |
+| 11 Apr | Claire Zarakas | [Model assumptions about plant hydraulics and photosynthetic temp. acclimation](https://onlinelibrary.wiley.com/journal/13652486) |
 | 25 Apr | Huanyuan Zhang | GEM network versus TRENDY comparison |
 | 09 May | Rachel Ward | [Forest regeneration processes on demographic outcomes using VDM FATES](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.18131) |
-| 23 May | Shaoqing Liu | [GEDI-constrained Estimates of Terrestrial Carbon Dynamics in Southeast Asian Tropical Forests over the Coming Century](https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1118872) |
+| 23 May | Shaoqing Liu | [GEDI-constrained estimates of terrestrial carbon dynamics in SE Asian Tropical Forests](https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1118872) |
 | 20 Jun | Noah Liguori-Bills | Pyrogenic carbon |
 | 18 Jul | *No speaker* | Summer Office Hours |
 | 15 Aug | *No speaker* | Summer Office Hours |
 | 12 Sep | *Cancelled*  | *NGEE-Tropics FATES Tutorial* |
 | 26 Sep | Bianca Rius  | Modeling functional traits with the [CAETE model](https://labterra.cpa.unicamp.br/en/caete-model/) |
 | 10 Oct | *TBD*  |  |
-| 24 Oct | Luke Oberhagemann | [Sources of Uncertainty in the Global Fire Model SPITFIRE: Development of LPJmL-SPITFIRE1.9](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-1914/) |
+| 24 Oct | Luke Oberhagemann | [Sources of Uncertainty in the Global Fire Model SPITFIRE](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-1914/) |
 | 07 Nov | Annemarie Eckes-Shephard | Demographic Model Comparison Study |
-| 21 Nov | Ensheng Weng | [Modeling compositional dynamics of evergreen and drought-deciduous trees in tropical forests with BiomeE](https://gmd.copernicus.org/articles/15/8153/2022/) |
+| 21 Nov | Ensheng Weng | [Modeling compositional dynamics in tropical forests with BiomeE](https://gmd.copernicus.org/articles/15/8153/2022/) |
 | 05 Dec | *TBD*  | *AGU Lightning Talks* |
 | 19 Dec | *TBD*  |  |
 
