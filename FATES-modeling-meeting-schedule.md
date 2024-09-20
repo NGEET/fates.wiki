@@ -1,3 +1,7 @@
+## Modeling meeting announcements
+
+Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to receive email updates about forthcoming release tags, regular meeting notifications, and other important announcements.
+
 ## 2024
 
 | Date   | Speaker         | Topic        |
