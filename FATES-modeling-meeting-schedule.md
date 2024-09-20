@@ -47,11 +47,11 @@
 
 12 September 2024: Cancelled for NGEE-T FATES tutorial
 
-26 September 2024:Bianca Rius, Modeling functional traits with the CAETE model
+26 September 2024:Bianca Rius - Modeling functional traits with the CAETE model
 
 10 October 2024: TBD
 
-24 October 2024: TBD
+24 October 2024: Luke Oberhagemann - Sources of Uncertainty in the Global Fire Model SPITFIRE: Development of LPJmL-SPITFIRE1.9
 
 7 November 2024: Annemarie Eckes-Shephard - Demographic Model Comparison Study 
 
