@@ -1,3 +1,35 @@
+# September 23, 2024
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (10 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Celebrations :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): Oct 16, Perlmutter
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 26, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): regression testing
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
+
+***   
 # September 16, 2024
 
 - [x] Wins (1 min)
