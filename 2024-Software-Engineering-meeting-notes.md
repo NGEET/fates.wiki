@@ -1,13 +1,11 @@
 # September 23, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
-- [ ] [Newsletter](https://docs.google.com/document/d/1iWCGGV70E79gPvoQubKtSGGg3N6X-DoPUPIRz00BfxM/edit?usp=sharing)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-
-### Wins and Celebrations :tada:
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [x] [Newsletter](https://docs.google.com/document/d/1iWCGGV70E79gPvoQubKtSGGg3N6X-DoPUPIRz00BfxM/edit?usp=sharing)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -22,13 +20,36 @@
 
 *Updates*
 - [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): queueing and regression testing 
+  - Jennifer: running an additional smoke test to conduct some difference mapping
+  - updates are a result of observation data and FASST optimatization
+  - Ryan: coordinating with Adrianna's sp mode update 
+    - Adrianna current work doesn't include bl ever extra trop, and broad decid extra trop
+      - Since so much is changing with sp mode calibration inputs (e.g. gswp3 -> cru), might as well update this and redo sp calibration
+  - Jennifer: Drive to get this in is to meet NGEE-A milestone
+  - Greg: start regression testing to get ahead of any other issues since API updates are coming up soon in queue
+    - Greg to start e3sm API update
 - [Time integrated flux diag (#1217)](https://github.com/NGEET/fates/pull/1217): under review
-- [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): under review
-- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): leaf fines issue discovered
-
+  - Jessie to add review later today
+- [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): under review, Ryan may implement recommended changes for him
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247)
+  - Adrianna: question about historical context for zero fuel code comment
+    - Adrianna will update this to allow for zero fuel during her refactor
+  
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+*No new issues or discussions of note*
+
+### Newsletter feedback
+
+- Marcos: should we be advertizing FATES presenations as well?
+  - Ryan to add call for people to provide highlights for a presentation and papers
+  - Marcos to create google form to provide consistent input results
+  - Goal: get your edits in by Friday.  Ryan will send out then.
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Jessie, Rosie, and Adrianna to meet on Wednesday
+- Linea and Adrianna to create repo for calibration
 
 ### Walk-on topics
 
