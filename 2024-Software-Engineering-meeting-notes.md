@@ -2,7 +2,6 @@
 
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
-- [ ] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (10 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
 - [ ] [Newsletter](https://docs.google.com/document/d/1iWCGGV70E79gPvoQubKtSGGg3N6X-DoPUPIRz00BfxM/edit?usp=sharing)
@@ -22,7 +21,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): regression testing
+- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): queueing and regression testing 
 - [Time integrated flux diag (#1217)](https://github.com/NGEET/fates/pull/1217): under review
 - [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): under review
 - [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): leaf fines issue discovered
