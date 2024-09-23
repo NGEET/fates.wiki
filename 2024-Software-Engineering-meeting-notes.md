@@ -22,6 +22,9 @@
 
 *Updates*
 - [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236): regression testing
+- [Time integrated flux diag (#1217)](https://github.com/NGEET/fates/pull/1217): under review
+- [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): under review
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): leaf fines issue discovered
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
