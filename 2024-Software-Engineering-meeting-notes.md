@@ -5,6 +5,7 @@
 - [ ] [Tutorial retrospective](https://github.com/NGEET/fates-tutorial) (10 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [ ] [Newsletter](https://docs.google.com/document/d/1iWCGGV70E79gPvoQubKtSGGg3N6X-DoPUPIRz00BfxM/edit?usp=sharing)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
