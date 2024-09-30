@@ -1,6 +1,6 @@
 # September 30, 2024
 
-- [ ] Wins, Wins, more Wins, a few more Wins, and then another Win (all day?)
+- [ ] Wins, Wins, more Wins, a few more Wins, and then another Win (lets just end there?)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
