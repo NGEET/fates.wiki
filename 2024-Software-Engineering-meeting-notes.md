@@ -1,3 +1,31 @@
+# September 30, 2024
+
+- [ ] Wins, Wins, more Wins, a few more Wins, and then another Win (all day?)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [1247](https://github.com/NGEET/fates/pull/1247)
+- [1136](https://github.com/NGEET/fates/pull/1136)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+[1250](https://github.com/NGEET/fates/issues/1250)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### Walk-on topics
+
+***   
 # September 23, 2024
 
 - [x] Wins (1 min)
