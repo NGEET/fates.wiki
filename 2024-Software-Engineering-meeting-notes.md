@@ -1,10 +1,54 @@
-# September 30, 2024
+# October 07, 2024
 
-- [ ] Wins, Wins, more Wins, a few more Wins, and then another Win (lets just end there?)
+- [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
 - [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+
+### Wins and Celebrations :tada:
+
+Marcos recieved the [Thomas Hilker Early Career Award](https://eesa.lbl.gov/2024/09/18/1156/)
+Ryan released the second newletter!
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): Oct 16, Perlmutter
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): October 10, Steven de Hertog 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236), [Understory turnover rate](https://github.com/NGEET/fates/pull/1136)
+  - [merge PR](https://github.com/NGEET/fates/pull/1255): Used a merge PR to coordinate, update, and automerge the two PRs.
+- [CTSM API 36.1 update (ESCOMP/CTSM#2700)](https://github.com/ESCOMP/CTSM/pull/2700)
+  
+*Updates*
+
+
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### Walk-on topics
+
+*** 
+
+# September 30, 2024
+
+- [x] Wins, Wins, more Wins, a few more Wins, and then another Win (lets just end there?)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [x] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Upcoming meetings and events :spiral_calendar: 
 
