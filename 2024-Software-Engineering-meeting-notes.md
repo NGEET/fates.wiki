@@ -4,14 +4,12 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
-- [ ] [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
 
-Marcos recieved the [Thomas Hilker Early Career Award](https://eesa.lbl.gov/2024/09/18/1156/)
-
-Ryan released the second newletter!
+- Marcos recieved the [Thomas Hilker Early Career Award](https://eesa.lbl.gov/2024/09/18/1156/)
+- Ryan released the second newletter!
 
 ### Machine status and notices :desktop_computer:
 
@@ -21,17 +19,20 @@ Ryan released the second newletter!
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): October 10, Steven de Hertog 
+- [AGU Annual Meeting](https://www.agu.org/annual-meeting): December 09-13
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236), [Understory turnover rate](https://github.com/NGEET/fates/pull/1136)
-  - [merge PR](https://github.com/NGEET/fates/pull/1255): Used a merge PR to coordinate, update, and automerge the two PRs.
+- [Arctic shrub PFT additions (#1236)](https://github.com/NGEET/fates/pull/1236), [Understory turnover rate (#1136)](https://github.com/NGEET/fates/pull/1136)
+  - [merge PR (#1255)](https://github.com/NGEET/fates/pull/1255): Used a merge PR to coordinate, update, and automerge the two PRs.
 - [CTSM API 36.1 update (ESCOMP/CTSM#2700)](https://github.com/ESCOMP/CTSM/pull/2700)
   
 *Updates*
-
-
+- [Time integrated flux diag (#1217)](https://github.com/NGEET/fates/pull/1217): Ryan to address review comments.
+- [E3SM API36.1 (E3SM#6639)](https://github.com/E3SM-Project/E3SM/pull/6639): needs review, testing
+- [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): Greg to review and more forward
+- [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Ryan to incorporate respiration excess
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
