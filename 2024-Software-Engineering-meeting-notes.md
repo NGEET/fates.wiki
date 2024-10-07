@@ -53,6 +53,8 @@
 
 - Rosie: [FATES reading 78 pft issue](https://github.com/ESCOMP/CTSM/issues/1785)
   - NorESM-FATES needs 16pft file for spectral element simulations as well 
+  - Discussion triggered by [issue (#2810)](https://github.com/ESCOMP/CTSM/issues/2810) testing showing that we needed a file for ctsm5.3.0.  
+    - Sam L and Mariana have created to address. 
 
 *** 
 
