@@ -33,6 +33,7 @@
 - [E3SM API36.1 (E3SM#6639)](https://github.com/E3SM-Project/E3SM/pull/6639): needs review, testing
 - [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): Greg to review and more forward
 - [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Ryan to incorporate respiration excess
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Sam targeting work on this
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -40,7 +41,18 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Charlie: Seed rain impact on spin up discussion (wrt nocomp calibration)
+  - Seeds may be supporting a population of plants that are constantly dying
+  - Should we be making some metric/ecosystem benchmarks to make sure that certain pfts are being represented
+    - It appears that die-off is mostly in grasses
+    - Investigate using Xiulin's new grass allometry
+    - Charlie to update with more detailed maps showing the differences
+    - Maybe test seed dispersal
+
 ### Walk-on topics
+
+- Rosie: [FATES reading 78 pft issue](https://github.com/ESCOMP/CTSM/issues/1785)
+  - NorESM-FATES needs 16pft file for spectral element simulations as well 
 
 *** 
 
