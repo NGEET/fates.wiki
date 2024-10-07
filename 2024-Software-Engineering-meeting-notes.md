@@ -10,6 +10,7 @@
 ### Wins and Celebrations :tada:
 
 Marcos recieved the [Thomas Hilker Early Career Award](https://eesa.lbl.gov/2024/09/18/1156/)
+
 Ryan released the second newletter!
 
 ### Machine status and notices :desktop_computer:
@@ -34,9 +35,9 @@ Ryan released the second newletter!
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+[Grass sapwood allometry hydro issue (#1254)](https://github.com/NGEET/fates/issues/1254)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
 
 ### Walk-on topics
 
