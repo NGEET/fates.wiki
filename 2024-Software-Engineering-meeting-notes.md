@@ -26,6 +26,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [Undefined harvest_tag](https://github.com/NGEET/fates/issues/1257)
 - [HTOP affect on snow burial](https://github.com/NGEET/fates/discussions/1250#issuecomment-2398052027)
 - [Desert environments question](https://github.com/NGEET/fates/discussions/1258)
 
