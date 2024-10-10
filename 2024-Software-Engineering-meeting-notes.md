@@ -26,8 +26,8 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-[HTOP affect on snow burial](https://github.com/NGEET/fates/discussions/1250#issuecomment-2398052027)
-[Desert environments question](https://github.com/NGEET/fates/discussions/1258)
+- [HTOP affect on snow burial](https://github.com/NGEET/fates/discussions/1250#issuecomment-2398052027)
+- [Desert environments question](https://github.com/NGEET/fates/discussions/1258)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
