@@ -23,7 +23,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 15 Aug | *No speaker* | Summer Office Hours |
 | 12 Sep | *Cancelled*  | *NGEE-Tropics FATES Tutorial* |
 | 26 Sep | Bianca Rius  | Modeling functional traits with the [CAETE model](https://labterra.cpa.unicamp.br/en/caete-model/) |
-| 10 Oct | Steven de Hertog | *TBD* |
+| 10 Oct | *Canceled*| |
 | 24 Oct | Luke Oberhagemann | [Sources of Uncertainty in the Global Fire Model SPITFIRE](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-1914/) |
 | 07 Nov | Annemarie Eckes-Shephard | Demographic Model Comparison Study |
 | 21 Nov | Ensheng Weng | [Modeling compositional dynamics in tropical forests with BiomeE](https://gmd.copernicus.org/articles/15/8153/2022/) |
