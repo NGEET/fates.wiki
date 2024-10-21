@@ -3,8 +3,8 @@
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
-- [ ] [Demo of Leaf Biophys Unit Tests](https://github.com/NGEET/fates/pull/1262)
+- [ ] Low humidity discontinuity discussion (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
@@ -17,22 +17,42 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 24 October, Luke Oberhagemann
+  - [Non-steady state stomatal conductance paper](https://bg.copernicus.org/articles/21/1501/2024/)
 - [AGU Annual Meeting](https://www.agu.org/annual-meeting): December 09-13
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-  
-*Updates*
+- [Time integrated flux diag (#1217)](https://github.com/NGEET/fates/pull/1217)
 
+*Updates*
+- [E3SM API36.1 (E3SM#6639)](https://github.com/E3SM-Project/E3SM/pull/6639): Approved, tested.  Waiting integration.
+- [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): Approved and tested.  Diffs need review.
+- [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Needs deconflict and triage of Jessie's suggestions.
+- [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Adrianna requested moving this before #1247 fire refactor. Greg to review.
+- [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): Ryan to review
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Out of WIP and ready for review
+- [All history PR (CTSM#2601)](https://github.com/ESCOMP/CTSM/pull/2061): Check in with Sam
+  - Future enhancement (Ryan): Update `fates_history_dimlevel` to accept negative values to include inactive variables for given dimlevel?
+
+### Low relative humidity discontinuity discussion
+
+- Discovered via [Demo of Leaf Biophys Unit Tests](https://github.com/NGEET/fates/pull/1262)
+- Only an issue with Ball-Berry.  Move to medlyn as the default?
+  
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [Grass sapwood allometry hydro issue (#1254)](https://github.com/NGEET/fates/issues/1254): Xiulin to create PR to address this soon.
+- [Biomass outputs updating for non-new cohort only](https://github.com/NGEET/fates/issues/1261)
+- [FATES simluation in desert environs](https://github.com/NGEET/fates/discussions/1258): Rosie answered.  Cross-post low relative humidity issue here as well.
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
 
 ### Walk-on topics
 
 *** 
-
+  
 # October 14, 2024
 
 - [x] Wins (1 min)
