@@ -1,11 +1,11 @@
 # October 21, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] Low humidity discontinuity discussion (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] Low humidity discontinuity discussion (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
 
@@ -28,28 +28,49 @@
 *Updates*
 - [E3SM API36.1 (E3SM#6639)](https://github.com/E3SM-Project/E3SM/pull/6639): Approved, tested.  Waiting integration.
 - [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155): Approved and tested.  Diffs need review.
+  - Ryan: we need some sort of order protection so we don't make assumptions about age ordering
 - [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Needs deconflict and triage of Jessie's suggestions.
+  - Excess respiration should be merged into this.
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Adrianna requested moving this before #1247 fire refactor. Greg to review.
 - [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): Ryan to review
 - [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Out of WIP and ready for review
 - [All history PR (CTSM#2601)](https://github.com/ESCOMP/CTSM/pull/2061): Check in with Sam
   - Future enhancement (Ryan): Update `fates_history_dimlevel` to accept negative values to include inactive variables for given dimlevel?
+  - Sam agrees that this would be good.  Greg to make an issue to track the enhancement.
 
 ### Low relative humidity discontinuity discussion
 
 - Discovered via [Demo of Leaf Biophys Unit Tests](https://github.com/NGEET/fates/pull/1262)
+  - Are the discontinuities due to singularities in stomatal conductance calculation?
+  - Marcos has seen this in ED2 as well and addressed it.
+    - Dynamically make sure that the initial guesses don't straddle the singularity.
 - Only an issue with Ball-Berry.  Move to medlyn as the default?
+  - Adrianna: Melyn has a correction that doesn't allow humidity to get that low (cap on VPDs between leaf and atm, not atm itself).
+    - CLM apparently fixed the issue and removed the cap.
+      - Ryan removed the caps for medyln and didn't see the issue reappear.
+    - That said Adrianna is seeing convergence errors.  
+      - Has already been documented: https://github.com/NGEET/fates/issues/1118.  
+      - Bisection algo from Gordon might resolve some of these per Ryan?
+  - Ryan and Marcos to setup a meeting to discuss
   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Grass sapwood allometry hydro issue (#1254)](https://github.com/NGEET/fates/issues/1254): Xiulin to create PR to address this soon.
 - [Biomass outputs updating for non-new cohort only](https://github.com/NGEET/fates/issues/1261)
+  - Ryan: if its a state should be included, but if its a flux it shouldn't be used.  We need to do an audit of Sam's list and what is/isn't a flux.
+    - Marcos: Issue is more if its per plant rather than per area.
+  - Future refactor: splitting history interface mode between fluxes and states
+  - Immediate work: audit the list and create PR to correct.  This should be based on Sam's PR and come in afterwards.
 - [FATES simluation in desert environs](https://github.com/NGEET/fates/discussions/1258): Rosie answered.  Cross-post low relative humidity issue here as well.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: getting results for co-dominant
 
 ### Walk-on topics
+
+- Sam: distinction between subroutine hist dyn 1 and 2?
+  - Adrianna: suggests renaming the subroutines to be more descriptive 
 
 *** 
   
