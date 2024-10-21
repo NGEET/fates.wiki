@@ -86,16 +86,10 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
   - Mosses: Hui Tang
 - [Julia Green](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV001026)
 - Papers:
+  - Ke Liu: https://bg.copernicus.org/articles/21/1501/2024/ 
   - Yanyan Cheng: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023MS004195
   - Anam M. Khan, University of Wisconsin
   - Page: Eddy covariance
 - Models
   - History of FATES and ED2
   - NorESM team (user friendly fates interface)
-
-
-
-
-
-
-
