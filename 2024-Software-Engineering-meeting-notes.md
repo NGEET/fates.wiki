@@ -1,10 +1,10 @@
 # October 28, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Celebrations :tada:
 
@@ -25,18 +25,25 @@
 
 *Updates*
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Tested, to be integrated
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): Adrianna to update per review comments
+- [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): Ryan approved, Greg to test
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Sam to address Ryan's comments and schedule a meeting to discuss `TODO`s
 
 *New*
-- [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): needs reviewer
+- [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Needs reviewer.  Ryan to reach out to hydro folks.
 - [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Fixes #1254, needs reviewer
-- [Large LAI crash fix (#1269)](https://github.com/NGEET/fates/pull/1269): needs reviewer
+- [Large LAI crash fix (#1269)](https://github.com/NGEET/fates/pull/1269): Needs reviewer
+  - Add cohort method to encapsulate check and pull out of sai itself
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [sapflow bug (#1266)](https://github.com/NGEET/fates/issues/1266): Discrepency between `FATES_SAPFLOW_SZPF` and `FATES_SAPFLOW`
+  - Charlie/Marcos: Units are incorrect
 - [Branch runs failure (#1271)](https://github.com/NGEET/fates/issues/1271): Sam tested and found that branch runs fail for FATES.  Tested using `ERI` prefix, for which no fates test exists.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Adrianna: GPP improvement globally (GBAF, FLUXCOM, WECAN).  Slightly under calculating in the amazon now.  Much better everywhere else including Africa.
 
 ### Walk-on topics
 
