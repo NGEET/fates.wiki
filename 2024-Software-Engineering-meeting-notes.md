@@ -44,7 +44,6 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 - Adrianna: GPP improvement globally (GBAF, FLUXCOM, WECAN).  Slightly under calculating in the amazon now.  Much better everywhere else including Africa.
-  - May need to rework and put gaurdrails on grass vcmax.  
 
 ### Walk-on topics
 
