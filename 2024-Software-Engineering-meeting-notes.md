@@ -33,6 +33,9 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [sapflow bug (#1266)](https://github.com/NGEET/fates/issues/1266): Discrepency between `FATES_SAPFLOW_SZPF` and `FATES_SAPFLOW`
+- [Branch runs failure (#1271)](https://github.com/NGEET/fates/issues/1271): Sam tested and found that branch runs fail for FATES.  Tested using `ERI` prefix, for which no fates test exists.
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk-on topics
