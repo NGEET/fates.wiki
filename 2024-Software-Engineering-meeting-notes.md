@@ -1,3 +1,42 @@
+# October 27, 2024
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] Low humidity discontinuity discussion (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Celebrations :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 5 November
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 13 November
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Annemarie Eckes-Shephard, 7 November
+- [AGU Annual Meeting](https://www.agu.org/annual-meeting): December 09-13
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [E3SM API36.1 (E3SM#6639)](https://github.com/E3SM-Project/E3SM/pull/6639), [new patch insertion method (#1155)](https://github.com/NGEET/fates/pull/1155)
+
+*Updates*
+- [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Tested, to be integrated
+
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topics
+
+*** 
+  
 # October 21, 2024
 
 - [x] Wins (1 min)
