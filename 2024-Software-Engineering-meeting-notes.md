@@ -3,7 +3,6 @@
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] Low humidity discontinuity discussion (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
@@ -28,6 +27,9 @@
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Tested, to be integrated
 
 *New*
+- [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): needs reviewer
+- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Fixes #1254, needs reviewer
+- [Large LAI crash fix (#1269)](https://github.com/NGEET/fates/pull/1269): needs reviewer
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
