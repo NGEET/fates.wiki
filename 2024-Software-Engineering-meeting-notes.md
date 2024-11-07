@@ -6,7 +6,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
-### Wins and Celebrations :tada:
+### Wins and Whimsy :tada:
 
 ### Machine status and notices :desktop_computer:
 
@@ -28,11 +28,22 @@
 *Updates*
 - [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): Testing underway
 - [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Needs deconflict and testing
-- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Zachary to review
+  - Consensus check in on moving forward with this integration process.  Agreed to move forward.
 - [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Yiling reviewed and approved.  Jenny to run global low-res check.
-
+- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Zachary to review
+- 
+- Leaf biophysics discussion
+  - Criteria is too stringent, needs to be relaxed.  Number of iterations should be increased.
+  - Solution is smoother now
+  - Need to identify a reasonable convergence tolerance.
+  - Ryan to run new branch in Medlyn smoke test GSWP3, 2000 to try and replicate error Adrianna is seeing with Medlyn out of the box
+- Charlie: need a PR to update nclmax
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- Adrianna: imaginary quadratic solve issue
+- Rosie: finidat issue
+- Rosie: testing + compset concerns from Marianna
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
