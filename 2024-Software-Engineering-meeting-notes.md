@@ -1,3 +1,6 @@
+# November 11, 2024
+- [ ] need for a more forward-facing project board
+
 # November 04, 2024
 
 - [ ] Wins (1 min)
