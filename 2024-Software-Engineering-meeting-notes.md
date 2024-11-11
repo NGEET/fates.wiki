@@ -1,11 +1,12 @@
 # November 11, 2024
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] Need for a more forward-facing project board
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Btran controls](https://docs.google.com/presentation/d/1hlXr4cyG7IBfOyEyFTQSNOm3SKpy51pJS8cHgyFjMq4/edit?usp=sharing) Slide 11
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] Need for a more forward-facing project board
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Btran controls](https://docs.google.com/presentation/d/1hlXr4cyG7IBfOyEyFTQSNOm3SKpy51pJS8cHgyFjMq4/edit?usp=sharing) Slide 11
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -19,24 +20,47 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Ensheng Weng, 21 November
 - [AGU Annual Meeting](https://www.agu.org/annual-meeting): 09-13 December 
 
-### Forward facing project board (Charlie)
+### Forward looking project board (Charlie)
+
+- This came out of a discussion between Charlie and Adrianna.
+- Both forward-looking (planning) and forward-facing (outreach)
+  - A lot of our boards are for current efforts (e.g. PR board, Landuse board)
+  - We want community to know what we are doing and know how to reach us for collabs
+  - Jessie suggested reviewing this at the modeling meeting to encourage used
+- Allowing people to add their own items
+- Greg to sketch out the board which we'll review in this meeting next Monday
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): investigating segfault issue
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): investigating segfault issue.
 - [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Greg reviewed with minor comments/questions.  To be tested.
 - [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Global 100-year check looks good.
+  - Ryan had some clarification on the results and her recommendation.
+- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Greg or Ryan to also review.  Ping Zachary post review.
+- [Grazing](https://github.com/NGEET/fates/pull/1140):  Charlie running sensitivity analysis.  Needs review.
+  - Question to Sam R to calibrate.  Sam used one of human appropriation PPE papers.
+- [Leaf Biophys Unit Tests](https://github.com/NGEET/fates/pull/1262): BTRAN controls discussion.
+  - Rosie: [Sabot et al](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021MS002761) paper for comparison
+  - Ryan to add alternative hypothesis to the PR.
+  - Also: Adrianna's test run resulted in failure.  Ryan to address via bisection for c4 grasses.
 
 *New*
 - [HLM API table update (fates-users-guide#79)](https://github.com/NGEET/fates-users-guide/pull/79): reorganization of table
+- [finidat with cold start fix (CTSM#2870)](https://github.com/ESCOMP/CTSM/pull/2870): Sam working on this
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [100% shrub reproduction crash (#1283)](https://github.com/NGEET/fates/issues/1283): allocation issue.  Ryan to address.
+- [History clean up super task (#1282)](https://github.com/NGEET/fates/issues/1282): use this super task wishlist to collect small history clean up tasks
+- [History order of operations refactor (#1281)](https://github.com/NGEET/fates/issues/1281): Ryan and Greg discussed refactoring history order of operations.  This super task to capture subtasks.
+  - Sam R notes this aligns with his idea of having conceptually aligned history writes.
+- [Charlie's Restart Error](https://github.com/NGEET/fates/issues/1234): Need PRs created from the branches in the [last comment](https://github.com/NGEET/fates/issues/1234#issuecomment-2384236127)
+  - As a reminder, the finidat issue here has to do with TwoStream.  Different from  CTSM#2870.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Walk-on topics
+- No updates
 
 ***
 
@@ -122,7 +146,7 @@
 - [Refactor unit testing scripts (#1245)](https://github.com/NGEET/fates/pull/1245): Tested, to be integrated
 - [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): Adrianna to update per review comments
 - [Inventory init write fix (#1244)](https://github.com/NGEET/fates/pull/1244): Ryan approved, Greg to test
-- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Sam to address Ryan's comments and schedule a meeting to discuss `TODO`s
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/pull/1252): Sam to address Ryan's comments and schedule a meeting to discuss `TODO`s
 
 *New*
 - [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Needs reviewer.  Ryan to reach out to hydro folks.
