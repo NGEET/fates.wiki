@@ -3,6 +3,7 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] Need for a more forward-facing project board
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Btran controls](https://docs.google.com/presentation/d/1hlXr4cyG7IBfOyEyFTQSNOm3SKpy51pJS8cHgyFjMq4/edit?usp=sharing) Slide 11
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
