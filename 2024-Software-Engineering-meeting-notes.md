@@ -23,10 +23,10 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-*Integrated*
-
 *Updates*
 - [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): investigating segfault issue
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Greg reviewed with minor comments/questions.  To be tested.
+- [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Global 100-year check looks good.
 
 *New*
 - [HLM API table update (fates-users-guide#79)](https://github.com/NGEET/fates-users-guide/pull/79): reorganization of table
