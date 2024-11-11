@@ -1,7 +1,7 @@
 # November 11, 2024
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
-- [ ] need for a more forward-facing project board
+- [ ] Need for a more forward-facing project board
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
@@ -18,13 +18,14 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Ensheng Weng, 21 November
 - [AGU Annual Meeting](https://www.agu.org/annual-meeting): 09-13 December 
 
-### Forward facing project board
+### Forward facing project board (Charlie)
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
 
 *Updates*
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247): investigating segfault issue
 
 *New*
 - [HLM API table update (fates-users-guide#79)](https://github.com/NGEET/fates-users-guide/pull/79): reorganization of table
@@ -40,11 +41,11 @@
 
 # November 04, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [X] Wins (1 min)
+- [X] Machine status and meeting notices (5 min)
+- [X] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [X] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [X] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
