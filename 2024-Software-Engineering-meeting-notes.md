@@ -38,6 +38,7 @@
 - [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): Global 100-year check looks good.
   - Ryan had some clarification on the results and her recommendation.
 - [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Greg or Ryan to also review.  Ping Zachary post review.
+- [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197): Greg to test this week.
 - [Grazing](https://github.com/NGEET/fates/pull/1140):  Charlie running sensitivity analysis.  Needs review.
   - Question to Sam R to calibrate.  Sam used one of human appropriation PPE papers.
 - [Leaf Biophys Unit Tests](https://github.com/NGEET/fates/pull/1262): BTRAN controls discussion.
