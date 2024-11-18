@@ -32,7 +32,7 @@
 - [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247), [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197)
 
 *Updates*
-- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Review complete.  Testing underway.  Next to integrate.
+- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Review complete.  Final (re-)testing underway.  Next to integrate.
 
 *New*
 - [FatesPFTIndexSwapper.py fix (#1287)](https://github.com/NGEET/fates/pull/1287)
