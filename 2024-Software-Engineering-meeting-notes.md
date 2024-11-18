@@ -29,13 +29,16 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247), [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197)
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247), [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197), [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268)
 
 *Updates*
-- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Review complete.  Final (re-)testing underway.  Next to integrate.
+- [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273): Final review this week.  Next in queue for testing.
+- [leaf biophys refactor (#1262)](https://github.com/NGEET/fates/pull/1262): ready for review
+- [Refactor per-ageclass (#1252)](https://github.com/NGEET/fates/issues/1252): Ryan double checked units for new `SumMortForHistory` function 
 
 *New*
 - [FatesPFTIndexSwapper.py fix (#1287)](https://github.com/NGEET/fates/pull/1287)
+- [Remove #1254 workaround in hydro tests (CTSM#2882)](https://github.com/ESCOMP/ctsm/pull/2882): quick testing fix and updates ctsm to point at tag for #1268
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
