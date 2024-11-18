@@ -14,7 +14,7 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none planned
-- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 13 November
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 18 December
 
 ### Upcoming meetings and events :spiral_calendar: 
 
