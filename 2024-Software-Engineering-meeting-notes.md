@@ -39,6 +39,8 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [lighnting IO performance (#1285)](https://github.com/NGEET/fates/issues/1285): fates-side tracking issue to E3SM#6742
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ***
