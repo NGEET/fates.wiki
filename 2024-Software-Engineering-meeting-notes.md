@@ -9,7 +9,8 @@
 
 ### Wins and Whimsy :tada:
 
-- Adrianna's first FATES merge and tag
+- Adrianna's first FATES merge and tag.
+- NorESM merged MEGAN-FATES update to their ctsm branch.  Will be merged back to ESCOMP ctsm. 
 
 ### Machine status and notices :desktop_computer:
 
@@ -39,12 +40,21 @@
 *New*
 - [FatesPFTIndexSwapper.py fix (#1287)](https://github.com/NGEET/fates/pull/1287)
 - [Remove #1254 workaround in hydro tests (CTSM#2882)](https://github.com/ESCOMP/ctsm/pull/2882): quick testing fix and updates ctsm to point at tag for #1268
+- [2-stream finidat (#1286)](https://github.com/NGEET/fates/pull/1286): Ryan to redo with cherry-picked commits (avoid Grazing commits)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [lighnting IO performance (#1285)](https://github.com/NGEET/fates/issues/1285): fates-side tracking issue to E3SM#6742
+- [lighnting IO performance (#1285)](https://github.com/NGEET/fates/issues/1285): Fates-side tracking issue to E3SM#6742
+- [100% shrub reproduction crash (#1283)](https://github.com/NGEET/fates/issues/1283): Discussion about potential fix approaches.  Jessie to open a PR to get conversation started.
+- Charlie: had a break through on land use and nutrients issue.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Rosie: making updates to ensemble
+
+### Walk-on topic
+
+- [Dynamic column/land unit areas](https://docs.google.com/presentation/d/1uAvn7mHDhgAmkSPDVKqi7v4gyvnKjosvLjjXi7lTPPY/edit?usp=sharing): discuss Ryan's proposal versus original design idea
 
 ***
 
