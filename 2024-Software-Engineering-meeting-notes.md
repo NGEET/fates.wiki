@@ -9,7 +9,7 @@
 
 ### Wins and Whimsy :tada:
 
-- Adrianna's first merge and tag
+- Adrianna's first FATES merge and tag
 
 ### Machine status and notices :desktop_computer:
 
@@ -28,9 +28,14 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Integrated*
+- [Spitfire fuel calc refactor (#1247)](https://github.com/NGEET/fates/pull/1247), [Growth Resp to daily timestep (#1197)](https://github.com/NGEET/fates/pull/1197)
+
 *Updates*
+- [calculate sapwood cross-sectional area (#1268)](https://github.com/NGEET/fates/pull/1268): Review complete.  Testing underway.  Next to integrate.
 
 *New*
+- [FatesPFTIndexSwapper.py fix (#1287)](https://github.com/NGEET/fates/pull/1287)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
