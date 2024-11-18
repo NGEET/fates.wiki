@@ -25,7 +25,10 @@
 ### [Activity planning board](https://github.com/orgs/NGEET/projects/15)
 
 - Initial thoughts
-- Archiving and converting items to issues?
+  - Advertise board at modelling meeting and in newletter
+  - Inviting people to contribute?
+    - Greg to generate google form for people to have their project added
+- Archiving and converting items to issues?  Consensus: yes
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -40,7 +43,7 @@
 *New*
 - [FatesPFTIndexSwapper.py fix (#1287)](https://github.com/NGEET/fates/pull/1287)
 - [Remove #1254 workaround in hydro tests (CTSM#2882)](https://github.com/ESCOMP/ctsm/pull/2882): quick testing fix and updates ctsm to point at tag for #1268
-- [2-stream finidat (#1286)](https://github.com/NGEET/fates/pull/1286): Ryan to redo with cherry-picked commits (avoid Grazing commits)
+- [2-stream finidat fix (#1286)](https://github.com/NGEET/fates/pull/1286): Ryan to redo with cherry-picked commits (avoid Grazing commits)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
