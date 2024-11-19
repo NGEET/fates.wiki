@@ -1,3 +1,37 @@
+# November 25, 2024
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] Activity planning board feedback (10 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 18 December
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): AGU Lightning Talks, 5 December
+- [AGU Annual Meeting](https://www.agu.org/annual-meeting): 09-13 December 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [total fuel incorrect (#1288)](https://github.com/NGEET/fates/issues/1288)
+- [Logging direct mort condition check bug (#1289)](https://github.com/NGEET/fates/issues/1289)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topic
+
+***
+
 # November 18, 2024
 
 - [x] Wins (1 min)
