@@ -11,3 +11,6 @@ Scripting involved in testing, automation and generation of run-time environment
 
 For more information on the FATES model, see our [User's Guide](https://fates-users-guide.readthedocs.io/en/latest/) and [technical documentation](https://fates-docs.readthedocs.io/en/latest/index.html).  Please submit any questions you may have to the [FATES Github Discussions board](https://github.com/NGEET/fates/discussions).  You can also join the [FATES Google Group](https://groups.google.com/g/fates_model) to receive email updates about forthcoming release tags, regular meeting notifications, and other important announcements.
 
+## Planned model activities and current development
+
+For a high-level overview of planned FATES modeling and development activities please see the [FATES activity planning board](https://github.com/orgs/NGEET/projects/15).  If you would like to submit an item to the board, please fill out [this google form](https://forms.gle/gbK2R7yHsB4MZxfm9).
