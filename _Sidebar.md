@@ -6,6 +6,8 @@
 
 [FATES Developer's Guide](https://fates-users-guide.readthedocs.io/en/latest/developer/developer-guide.html)
 
+[FATES Activity Planning Board](https://github.com/orgs/NGEET/projects/15/views/1)
+
 ## Tutorials
 
 [2024 FATES Tutorial @ LBNL](https://go.lbl.gov/fates-tutorial-2024)
