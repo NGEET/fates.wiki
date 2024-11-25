@@ -2,6 +2,12 @@
 
 Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to receive email updates about forthcoming release tags, regular meeting notifications, and other important announcements.
 
+## 2025
+
+| Date   | Speaker         | Topic        |
+| :---:  | :---            | :---         |
+| 02 Jan | *Canceled* | |
+
 ## 2024
 
 | Date   | Speaker         | Topic        |
@@ -32,34 +38,34 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 
 ## 2023
 
-| Date   | Speaker        | Topic        |
-| :---:  | :---           | :---         |
-| 05 Jan | No speaker      | Office hours |
-| 19 Jan | Marcos Longo    | Regional scale trait and allometry to inform tropical pfts |
-| 02 Feb | Nick Smith      | C4 photosynthesis  |
-| 16 Feb | *Canceled*      |   |
-| 02 Mar | Linnia Hawkins, Katie Dagon, Dan Kennedy | CLM PPE, calibration and benchmarking discussion |
-| 16 Mar | _No speaker_    | Office Hours |
-| 30 Mar | Nuno Carvalhais | Max Planck Institute for BGC |
-| 13 Apr | Lingcheng Li    | Coexistence and machine learning |
-| 27 Apr | Shijie Shu, Charlie Koven, Gregory Lemieux | Land use updates |
-| 11 May | *Cancelled*     | |
-| 25 May | Julia Maria Chacon-Labella | [Trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue) |
-| 08 Jun | Xiulin Gao      | Oak/grass simulations in California |
-| 22 Jun | *Cancelled*     |  |
-| 06 Jul | *Cancelled*     | *Global carbon budget meeting* |
-| 20 Jul | Adam Hanbury-Brown | Recruitment and/or regeneration |
-| 03 Aug | *No speaker*    | Office hours |
-| 17 Aug | *Cancelled*     |  |
-| 31 Aug | Zachary Robbins and Chonggang Xu |  |
-| 14 Sep | Rosie Fisher    | Global calibration updates |
-| 28 Sep | Chaopeng Shen and Doaa Aboelyazeed | [Differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf) |
-| 12 Oct | Ryan Knox and Adrianna Foster | Two-stream update and ILAMB results |
-| 26 Oct | Bharat Sharma     | ELM-FATES at ORNL and Duke FACE sites |
-| 09 Nov | Sophia Macarawich | Paleoclimate FATES work |
-| 23 Nov | *Cancelled*       | *Thanksgiving holiday* |
-| 07 Dec | Multiple speakers | AGU lightning round |
-| 21 Dec | *Cancelled*       | *Winter break* |
+| Date   | Speaker                                    | Topic                                                                                                                                                                                                |
+|:------:|:-------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 05 Jan | No speaker                                 | Office hours                                                                                                                                                                                         |
+| 19 Jan | Marcos Longo                               | Regional scale trait and allometry to inform tropical pfts                                                                                                                                           |
+| 02 Feb | Nick Smith                                 | C4 photosynthesis                                                                                                                                                                                    |
+| 16 Feb | *Canceled*                                 |                                                                                                                                                                                                      |
+| 02 Mar | Linnia Hawkins, Katie Dagon, Dan Kennedy   | CLM PPE, calibration and benchmarking discussion                                                                                                                                                     |
+| 16 Mar | _No speaker_                               | Office Hours                                                                                                                                                                                         |
+| 30 Mar | Nuno Carvalhais                            | Max Planck Institute for BGC                                                                                                                                                                         |
+| 13 Apr | Lingcheng Li                               | Coexistence and machine learning                                                                                                                                                                     |
+| 27 Apr | Shijie Shu, Charlie Koven, Gregory Lemieux | Land use updates                                                                                                                                                                                     |
+| 11 May | *Cancelled*                                |                                                                                                                                                                                                      |
+| 25 May | Julia Maria Chacon-Labella                 | [Trait scaling](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(22)00274-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0169534722002749%3Fshowall%3Dtrue) |
+| 08 Jun | Xiulin Gao                                 | Oak/grass simulations in California                                                                                                                                                                  |
+| 22 Jun | *Cancelled*                                |                                                                                                                                                                                                      |
+| 06 Jul | *Cancelled*                                | *Global carbon budget meeting*                                                                                                                                                                       |
+| 20 Jul | Adam Hanbury-Brown                         | Recruitment and/or regeneration                                                                                                                                                                      |
+| 03 Aug | *No speaker*                               | Office hours                                                                                                                                                                                         |
+| 17 Aug | *Cancelled*                                |                                                                                                                                                                                                      |
+| 31 Aug | Zachary Robbins and Chonggang Xu           |                                                                                                                                                                                                      |
+| 14 Sep | Rosie Fisher                               | Global calibration updates                                                                                                                                                                           |
+| 28 Sep | Chaopeng Shen and Doaa Aboelyazeed         | [Differentiable physics-informed ecosystems modeling](https://bg.copernicus.org/articles/20/2671/2023/bg-20-2671-2023.pdf)                                                                           |
+| 12 Oct | Ryan Knox and Adrianna Foster              | Two-stream update and ILAMB results                                                                                                                                                                  |
+| 26 Oct | Bharat Sharma                              | ELM-FATES at ORNL and Duke FACE sites                                                                                                                                                                |
+| 09 Nov | Sophia Macarawich                          | Paleoclimate FATES work                                                                                                                                                                              |
+| 23 Nov | *Cancelled*                                | *Thanksgiving holiday*                                                                                                                                                                               |
+| 07 Dec | Multiple speakers                          | AGU lightning round                                                                                                                                                                                  |
+| 21 Dec | *Cancelled*                                | *Winter break*                                                                                                                                                                                       |
 
 ## 2022 
 
@@ -93,3 +99,4 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 - Models
   - History of FATES and ED2
   - NorESM team (user friendly fates interface)
+- Tom Buckley

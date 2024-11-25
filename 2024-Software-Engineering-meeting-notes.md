@@ -1,10 +1,10 @@
 # November 25, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -20,14 +20,30 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Update*
+
+- [CNP allocation](https://github.com/NGEET/fates/pull/1290): regression testing done.  Greg may add a unit test.
+- [radiation singularity fix](https://github.com/NGEET/fates/pull/1277): Ryan reviewing results
+- [leaf biophys refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Discussion about capping
+
+*New*
+- [#1289 bug fix](https://github.com/NGEET/fates/pull/1291): Shijie submitted fix
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [total fuel incorrect (#1288)](https://github.com/NGEET/fates/issues/1288)
 - [Logging direct mort condition check bug (#1289)](https://github.com/NGEET/fates/issues/1289)
+  - Consensus: create a temporary variable per Adrianna's suggestion
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: Discussion of recent results
+
 ### Walk-on topic
+
+- Rosie: stomatal conductance and hydro model discussion
+  - Adrianna is point of contact for upcoming fates work for Danica's grad student
+  - Invite Tom Buckley to fates modeling meeting: https://onlinelibrary.wiley.com/doi/10.1111/pce.15030
 
 ***
 
