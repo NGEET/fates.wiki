@@ -24,7 +24,7 @@
 
 - [CNP allocation](https://github.com/NGEET/fates/pull/1290): regression testing done.  Greg may add a unit test.
 - [radiation singularity fix](https://github.com/NGEET/fates/pull/1277): To be integrated.
-- [E3SM API37 (E3SM#6732)](https://github.com/E3SM-Project/E3SM/pull/6762): To be integrated.
+- [E3SM API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): To be integrated.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
