@@ -28,8 +28,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [total fuel incorrect (#1288)](https://github.com/NGEET/fates/issues/1288)
-- [Logging direct mort condition check bug (#1289)](https://github.com/NGEET/fates/issues/1289)
+- [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
