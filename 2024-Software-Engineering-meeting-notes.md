@@ -22,9 +22,11 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Integrated*
+- [CNP allocation](https://github.com/NGEET/fates/pull/1290)
+
 *Update*
 
-- [CNP allocation](https://github.com/NGEET/fates/pull/1290): regression testing done.  Greg may add a unit test.
 - [radiation singularity fix](https://github.com/NGEET/fates/pull/1277): To be integrated.
 - [E3SM API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): To be integrated.
 
