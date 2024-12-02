@@ -6,7 +6,6 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] Patch Allocations and Boundary Arrays in Satphen, Fixed Biogeo and nocomp
   - [maxpatch_total](https://github.com/NGEET/fates/blob/7076e6895e86b217a64234e7be4d7e31b4dda4ba/main/FatesInterfaceMod.F90#L792-L830)
-  - [unique sp allocations](https://github.com/NGEET/fates/blob/7076e6895e86b217a64234e7be4d7e31b4dda4ba/main/FatesInterfaceMod.F90#L584-L588)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
