@@ -1,12 +1,11 @@
 # December 02, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Patch Allocations and Boundary Arrays in Satphen, Fixed Biogeo and nocomp
-  - [maxpatch_total](https://github.com/NGEET/fates/blob/7076e6895e86b217a64234e7be4d7e31b4dda4ba/main/FatesInterfaceMod.F90#L792-L830)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Patch Allocations and Boundary Arrays in Satphen, Fixed Biogeo and nocomp
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -18,6 +17,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): AGU Lightning Talks, 5 December
+  - Charlie to to solicit presentations
 - [AGU Annual Meeting](https://www.agu.org/annual-meeting): 09-13 December 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
@@ -29,13 +29,25 @@
 
 - [radiation singularity fix](https://github.com/NGEET/fates/pull/1277): To be integrated.
 - [E3SM API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): To be integrated.
+- [leaf biophys refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Adrianna confirms she isn't seeing any new crashes.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995)
+  - Greg and Ryan to ask clarifying questions
+  - Suggest toggling the hard-coded switch to get more diagnostics
+- SP mode + finidat case failure (Adrianna)
+  - Height coming from hlm is zero for some reason in sp mode when running a case copied from a previous case
+    - Restarting from original case does not have this problem
+  - Adrianna to create an issue (if necessary)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna to send python code to Jessie for sparse grid mapping 
+
+### Patch allocation and boundary arrays discussion (Ryan)
+
+- [maxpatch_total](https://github.com/NGEET/fates/blob/7076e6895e86b217a64234e7be4d7e31b4dda4ba/main/FatesInterfaceMod.F90#L792-L830)
 
 ### Walk-on topic
 
