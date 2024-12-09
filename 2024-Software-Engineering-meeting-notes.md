@@ -1,3 +1,7 @@
+# December 09, 2024
+
+*Cancelled due to AGU*
+
 # December 02, 2024
 
 - [x] Wins (1 min)
