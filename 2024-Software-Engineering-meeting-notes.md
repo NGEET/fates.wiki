@@ -9,6 +9,7 @@
 ### Wins and Whimsy :tada:
 
 - Former tutorial student requested to use fates tutorial for [Ghent University vegetation moduleing course](https://studiekiezer.ugent.be/studiefiche/en/I002696/2021)
+  - Jessie and Greg to reply.  Add Ryan into the reply and adrianna
 
 ### Machine status and notices :desktop_computer:
 
@@ -18,6 +19,8 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Next meeting January 16? 
+  - Consensus: yes
+  - Jessie to reschedule with Anne-Marie
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -33,22 +36,40 @@
 *New*
 - [parameter switch migration](https://github.com/NGEET/fates/pull/1300)
   - To be coordinated with [ESCOMP/CTSM#2904](https://github.com/ESCOMP/CTSM/pull/2904)
-    - CTSM PRs waiting on 
+    - CTSM PRs waiting on high priority PR ahead of this
   - E3SM-side pull request TBD
+  - CK: Should we update defaults at the same time?  E.g. Medlyn.
+    - RK: Jenny has update to default.
+    - GL: We can, although there is an opportunity to bring this in on the ctsm `b4b-dev` branch if we don't
+      - That said, doing so is dependent on some other ctsm queue factors
+  - CK: how should we handle real number parameters that are switch dependent?  How to make the user aware?
+    - Differences between defaults for the host land models will eventually exist in parameter file
+  - RK: This is a short-term solution.  Should we accelerate moving to migrating parameter file to xml?
+    - This would allow us to nest and check parameters based on the switch 
+    - Consensus is moves this forward as it solves current testing issues.  Conduct 
 - [Don't zero `patch%fuel%frac_burnt`](https://github.com/NGEET/fates/pull/1302): needs review
   - Fixes issue [#1301](https://github.com/NGEET/fates/issues/1301)
-- [Fix cmake for functional tests](https://github.com/NGEET/fates/pull/1303)
+  - CK: Fuel amount conditional on patch age. Adrianna to review.
+- [Fix cmake for functional tests](https://github.com/NGEET/fates/pull/1303) 
+  - AF: note that if you are running with latest ctsm tag, functional tests will break without this PR
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995): feedback to our questions recieved, to be reviewed
-- [FDI calculation](https://github.com/NGEET/fates/issues/1298)
-- [fire calculations regardless of event](https://github.com/NGEET/fates/issues/1299)
+- [FDI calculation](https://github.com/NGEET/fates/issues/1298): discuss next time
+- [fire calculations regardless of event](https://github.com/NGEET/fates/issues/1299): discuss next time
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- deferred for walk on topic
 
 ### Walk-on topic
+
+- Rosie: previewed FATES diagnostic work
+  - TVEG issue discussion: sp mode looks ok, nocomp is too low.
+    - RF: running with default parameters
+    - RK: `hlm_hio_ignore_val` should not be averaged in
+    - CK: make a map of equivalent host land model to see how it compares.  Should align with fates.
 
 ***
 
