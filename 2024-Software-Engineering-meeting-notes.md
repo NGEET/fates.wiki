@@ -1,15 +1,15 @@
 # December 16, 2024
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
 - Former tutorial student requested to use fates tutorial for [Ghent University vegetation moduleing course](https://studiekiezer.ugent.be/studiefiche/en/I002696/2021)
-  - Jessie and Greg to reply.  Add Ryan into the reply and adrianna
+  - Jessie and Greg to reply.  Add Ryan and Adrianna to the reply as they are interested in the course content as well.
 
 ### Machine status and notices :desktop_computer:
 
