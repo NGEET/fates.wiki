@@ -43,7 +43,7 @@
 
 - [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995): feedback to our questions recieved, to be reviewed
 - [FDI calculation](https://github.com/NGEET/fates/issues/1298)
-<!-- - [](https://github.com/NGEET/fates/issues/1299): see #1301 -->
+- [fire calculations regardless of event](https://github.com/NGEET/fates/issues/1299)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
