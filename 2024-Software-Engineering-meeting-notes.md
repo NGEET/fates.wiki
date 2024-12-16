@@ -21,15 +21,22 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+Greg and Ryan to schedule longer outlook planning session for PR board in the new year
+
 *Integrated*
 - [#1289 bug fix](https://github.com/NGEET/fates/pull/1291)
 
 *Update*
 - [E3SM API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): Gautam confirmed to be integrated this week.
+- [Refactor rate of spread](https://github.com/NGEET/fates/pull/1297): testing is b4b, but needs review
 
 *New*
 - [parameter switch migration](https://github.com/NGEET/fates/pull/1300)
   - To be coordinated with [ESCOMP/CTSM#2904](https://github.com/ESCOMP/CTSM/pull/2904)
+  - E3SM-side pull request TBD
+- [Don't zero `patch%fuel%frac_burnt`](https://github.com/NGEET/fates/pull/1302): needs review
+  - Fixes issue [#1301](https://github.com/NGEET/fates/issues/1301)
+- [Fix cmake for functional tests](https://github.com/NGEET/fates/pull/1303)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
