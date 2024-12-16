@@ -1,3 +1,47 @@
+# December 16, 2024
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+- Former tutorial student requested to use fates tutorial for [Ghent University vegetation moduleing course](https://studiekiezer.ugent.be/studiefiche/en/I002696/2021)
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 18 December
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Next meeting January 16? 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [#1289 bug fix](https://github.com/NGEET/fates/pull/1291)
+
+*Update*
+- [E3SM API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): Gautam confirmed to be integrated this week.
+
+*New*
+- [parameter switch migration](https://github.com/NGEET/fates/pull/1300)
+  - To be coordinated with [ESCOMP/CTSM#2904](https://github.com/ESCOMP/CTSM/pull/2904)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995): feedback to our questions recieved, to be reviewed
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### Walk-on topic
+
+***
+
 # December 09, 2024
 
 *Cancelled due to AGU*
