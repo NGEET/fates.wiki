@@ -33,6 +33,7 @@ Greg and Ryan to schedule longer outlook planning session for PR board in the ne
 *New*
 - [parameter switch migration](https://github.com/NGEET/fates/pull/1300)
   - To be coordinated with [ESCOMP/CTSM#2904](https://github.com/ESCOMP/CTSM/pull/2904)
+    - CTSM PRs waiting on 
   - E3SM-side pull request TBD
 - [Don't zero `patch%fuel%frac_burnt`](https://github.com/NGEET/fates/pull/1302): needs review
   - Fixes issue [#1301](https://github.com/NGEET/fates/issues/1301)
@@ -41,6 +42,8 @@ Greg and Ryan to schedule longer outlook planning session for PR board in the ne
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [inventory restart question (fates-tutorial#64)](https://github.com/NGEET/fates-tutorial/discussions/64#discussioncomment-11403995): feedback to our questions recieved, to be reviewed
+- [FDI calculation](https://github.com/NGEET/fates/issues/1298)
+<!-- - [](https://github.com/NGEET/fates/issues/1299): see #1301 -->
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
