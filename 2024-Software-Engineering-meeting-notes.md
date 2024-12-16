@@ -21,7 +21,7 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-Greg and Ryan to schedule longer outlook planning session for PR board in the new year
+- Greg and Ryan to schedule longer outlook planning session for PR board in the new year
 
 *Integrated*
 - [#1289 bug fix](https://github.com/NGEET/fates/pull/1291)
