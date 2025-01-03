@@ -4,6 +4,7 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Mock patches for functional testing
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
@@ -24,6 +25,8 @@
 
 - [FDI calculation](https://github.com/NGEET/fates/issues/1298)
 - [fire calculations regardless of event](https://github.com/NGEET/fates/issues/1299)
+
+## Mock patches for functional testing (Adrianna)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
