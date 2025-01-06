@@ -11,12 +11,12 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): 
-- [NERSC](https://www.nersc.gov/live-status/motd/):
+- [CISL](https://arc.ucar.edu/articles): 11-12 February
+- [NERSC](https://www.nersc.gov/live-status/motd/): 15 January
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 16 January, TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 16 January, Annemarie Eckes-Shephard	
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
