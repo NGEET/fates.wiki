@@ -30,10 +30,10 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-- [FDI calculation](https://github.com/NGEET/fates/issues/1298)
-- [fire calculations regardless of event](https://github.com/NGEET/fates/issues/1299)
+- [FDI calculation (#1298)](https://github.com/NGEET/fates/issues/1298)
+- [fire calculations regardless of event (#1299)](https://github.com/NGEET/fates/issues/1299)
 
-## Synthetic patches for functional testing (Adrianna)
+### Synthetic patches for functional testing (Adrianna)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
