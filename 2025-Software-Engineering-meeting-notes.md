@@ -1,11 +1,11 @@
 # Janurary 6, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Synthetic patches for functional testing
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Synthetic patches for functional testing
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -31,14 +31,28 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [FDI calculation (#1298)](https://github.com/NGEET/fates/issues/1298)
+  - Xuilin, NGEE-tropics phase 3 has a bunch of work planned (Lara)
+  - Adrianna to bring this to the CA meeting
+    - Jennifer will give Lara a heads up about discussing this at a future meeting 
 - [fire calculations regardless of event (#1299)](https://github.com/NGEET/fates/issues/1299)
+  - Adrianna: do we want to avoid calculating values when there is no fire?
+    - Sam: not doing so will improve computation.  Maybe improve history output.
+    - Sam: some of the fire outputs were weighted by burned area, but not all outputs.
+    - Rosie: you might want to know the potential effects regardless of fire active or not (are you looking "upstream" or "downstream") .
 - [PVT run FAIL (CTSM#2919)](https://github.com/ESCOMP/issues/2919)
 
-### Synthetic patches for functional testing (Adrianna)
+### Synthetic (aka "dummy") patches for functional testing (Adrianna)
+
+- Adrianna developing "dummy" patches for use with funtional and unit tests
+- Idealized biomes with simplistic, well-defined values
+- Motivated by future work to conduct with Danica as well as creating unit tests for cohort sorting, patch insertion, etc.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- no new updates due to break
+
 ### Walk-on topic
 
+- Rosie: NorESM working on repo to keep recipes for simulations being run.  Maybe preview next week.
 
 ***
