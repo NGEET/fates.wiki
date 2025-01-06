@@ -26,12 +26,13 @@
 *Update*
 - [Land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273): Deconflicted and reviewed.  Build test failing.
 - [e3sm API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762): Waiting on integration
-- [ctsm hydro test update (CTSM#2882)](https://github.com/ESCOMP/CTSM/pull/2882): On hold due to izumi nag compiler test fails
+- [ctsm hydro test update (CTSM#2882)](https://github.com/ESCOMP/CTSM/pull/2882): On hold due to izumi nag compiler test fails ([CTSM#2924](https://github.com/ESCOMP/CTSM/issues/2924))
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [FDI calculation (#1298)](https://github.com/NGEET/fates/issues/1298)
 - [fire calculations regardless of event (#1299)](https://github.com/NGEET/fates/issues/1299)
+- [PVT run FAIL (CTSM#2919)](https://github.com/ESCOMP/issues/2919)
 
 ### Synthetic patches for functional testing (Adrianna)
 
