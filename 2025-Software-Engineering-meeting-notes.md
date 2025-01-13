@@ -4,9 +4,11 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Synthetic patches for functional testing update
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+- CTSM temp branch merged into `master`
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,9 +22,16 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-
+- [e3sm API37 (E3SM#6762)](https://github.com/E3SM-Project/E3SM/pull/6762), [ctsm hydro test update (CTSM#2882)](https://github.com/ESCOMP/CTSM/pull/2882)
 
 *Update*
+- [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): regression testing underway
+- [Grazing](https://github.com/NGEET/fates/pull/1140): Greg to deconflict and create pull request to PR'
+- [use_fates_luh passing order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898): discussion about `use_fates_potentialveg` name change
+- [Large LAI crash fix (#1269)](https://github.com/NGEET/fates/pull/1269): Ryan refactoring updates
+
+*New*
+- [fix veg temp weighting (#1306)](https://github.com/NGEET/fates/pull/1306): reviewed, Greg to test
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
