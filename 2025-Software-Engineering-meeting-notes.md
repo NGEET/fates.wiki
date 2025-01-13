@@ -22,6 +22,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 16 January, Annemarie Eckes-Shephard	
+  - Ryan to conduct informal poll on using patches.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -61,7 +62,6 @@
   - Charlie: ELM using ZengWang?  Rosie: yes
   - Ryan: create quick PR to make sure ZengWang is default if fates is on?  Greg to address.
   - Jessie will reach out to Adrianna for latest parameter file and create a new smoke test
-
 
 ***
 
