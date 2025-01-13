@@ -1,7 +1,7 @@
 # Janurary 13, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] Synthetic patches functional testing update (10 min)
@@ -9,6 +9,10 @@
 
 ### Wins and Whimsy :tada:
 - CTSM temp branch merged into `master`
+- ctsm5.0.18 has history `time` being on the middle of time bounds
+  - Marcos: will this be reflected in e3sm?
+    - Greg will reach out to e3sm folks
+- Rosie: New FATES post-doc hire.  Will be working on dwarf shrub parameterization.
 
 ### Machine status and notices :desktop_computer:
 
@@ -26,21 +30,37 @@
 
 *Update*
 - [fates hydro solver param update (#1263)](https://github.com/NGEET/fates/pull/1263): regression testing underway
-- [Grazing](https://github.com/NGEET/fates/pull/1140): Greg to deconflict and create pull request to PR'
+  - Greg to create xml patch file
+- [veg temp weight fix (#1306)](https://github.com/NGEET/fates/pull/1306): Needs a second reviewer
+- [leaf biophys refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg and Marcos reviewing
+- [Grazing](https://github.com/NGEET/fates/pull/1140): Greg to deconflict, ok to push directly per Charlie
+  - Jennifer to quick review this as well.
+  - Discussion about reasonableness of original values.  Consider these highly uncertain for now.  Bring these in with zero values now.
+- [nocomp patch cleanup](https://github.com/NGEET/fates/pull/1226): TL;DR, de-scoped a lot of changes.  Mostly cleanup and "hardening" to make sure everything is consistent. 
 - [use_fates_luh passing order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898): discussion about `use_fates_potentialveg` name change
 - [Large LAI crash fix (#1269)](https://github.com/NGEET/fates/pull/1269): Ryan refactoring updates
+- [two-stream finidat fix (#1286)](https://github.com/NGEET/fates/pull/1269): WIP, needs cleanup
 
 *New*
 - [fix veg temp weighting (#1306)](https://github.com/NGEET/fates/pull/1306): reviewed, Greg to test
+- [two-stream area adjustment calculation (#1310)](https://github.com/NGEET/fates/pull/1310): WIP
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [`allom_h2cd` check during read (#1308)](https://github.com/NGEET/fates/discussions/1308)
 
 ### Synthetic patches for functional testing update (Adrianna)
-- `insert_cohort` not preserving sorted order inherently
+- `insert_cohort` not preserving sorted order inherently - deferred
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- deferred
 
 ### Walk-on topic
+- Rosie: https://github.com/ESCOMP/CTSM/issues/2932
+  - Boundary conditions are different between clm6 and fates
+  - Displacement height needs to be fixed, biasing SP results.  Is Meier2022 the default?  Check in with Adrianna.
+  - Charlie: ELM using ZengWang?  Rosie: yes
+  - Ryan: create quick PR to make sure ZengWang is default if fates is on?
+  - Jessie will reach out to Adrianna for latest parameter file and create a new smoke test
 
 
 ***
