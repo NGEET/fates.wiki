@@ -4,7 +4,7 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Synthetic patches for functional testing update
+- [ ] Synthetic patches functional testing update (10 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
@@ -35,7 +35,8 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-### Synthetic (aka "dummy") patches for functional testing (Adrianna)
+### Synthetic patches for functional testing update (Adrianna)
+- `insert_cohort` not preserving sorted order inherently
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
