@@ -2,10 +2,10 @@
 
 - [x] Wins (1 min)
 - [x] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Synthetic patches functional testing update (10 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Synthetic patches functional testing update (10 min) - deferred
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 - CTSM temp branch merged into `master`
@@ -59,7 +59,7 @@
   - Boundary conditions are different between clm6 and fates
   - Displacement height needs to be fixed, biasing SP results.  Is Meier2022 the default?  Check in with Adrianna.
   - Charlie: ELM using ZengWang?  Rosie: yes
-  - Ryan: create quick PR to make sure ZengWang is default if fates is on?
+  - Ryan: create quick PR to make sure ZengWang is default if fates is on?  Greg to address.
   - Jessie will reach out to Adrianna for latest parameter file and create a new smoke test
 
 
