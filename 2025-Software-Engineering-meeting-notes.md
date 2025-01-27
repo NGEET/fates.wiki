@@ -17,6 +17,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
   - FATES tool poll results
+- Mingjie and Jessie wind mortality meeting this Wednesday 11.30  -  others welcome
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
