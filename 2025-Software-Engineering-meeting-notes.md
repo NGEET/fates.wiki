@@ -27,9 +27,11 @@
 *Update*
 - [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): derecho testing looks good, waiting on izumi and ctsm5.3.021 tag completion
   - [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273), [AllVars update (CTSM#2936)](https://github.com/ESCOMP/CTSM/pull/2936), and [use_fates_luh order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898) to be combined into #2934
-- [Grazing](https://github.com/NGEET/fates/pull/1140): Charlie update with PRT2 build fix.  Greg retesting.
+- [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Charlie update with PRT2 build fix.  Greg retesting.
+- [nocomp patch refactor (#262)](https://github.com/NGEET/fates/pull/#1262): Needs review.
 
 *New*
+- [nocomp patch refactor (#1315)](https://github.com/NGEET/fates/pull/#1315): Ryan to run 100-year smoke test to make sure things don't break
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [z0mr parameters (#1316)](https://github.com/NGEET/fates/discussions/1316)
