@@ -27,6 +27,7 @@
 *Update*
 - [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): derecho testing looks good, waiting on izumi and ctsm5.3.021 tag completion
   - [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273), [AllVars update (CTSM#2936)](https://github.com/ESCOMP/CTSM/pull/2936), and [use_fates_luh order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898) to be combined into #2934
+- [Grazing](https://github.com/NGEET/fates/pull/1140): Charlie update with PRT2 build fix.  Greg retesting.
 
 *New*
 
