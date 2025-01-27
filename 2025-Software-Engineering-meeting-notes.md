@@ -17,12 +17,17 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
   - FATES tool poll results
+    - modify_params had highest uptake, batchpatch, consistent with Ryan's expectations
+    - immediate take away: don't change anything, look
+   - office hours: Greg to send out notice
 - Mingjie and Jessie wind mortality meeting this Wednesday 11.30  -  others welcome
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
 - [Crown depth checks (#1314)](https://github.com/NGEET/fates/discussions/1314)
+  - Marcos: should we add more alllometry checks?  
+  - Charlie: sapwood allometry?
 
 *Update*
 - [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): derecho testing looks good, waiting on izumi and ctsm5.3.021 tag completion
@@ -35,10 +40,24 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [z0mr parameters (#1316)](https://github.com/NGEET/fates/discussions/1316)
+  - Adrianna is calibrating this, but consensus is that we should update them
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- Jessica: ran CLM calibration parameter file in ELM.  At preliminary review, it looks good.
+- Adrianna: rerunning following `htop` issue fix (Adrianna to make formal issue).
 
 ### Walk-on topic
+- Charlie: land use spin up 
+  - Default decomp value in ELM is very agressive, Charlie adjusted and spin up works much better
+  - Might be due to of the decomp method "scheme" 
+  - Default value in CLM is more reasonable relative to updated value
+- Rosie: Meier2022
+  - ELM 
+  - Ryan: making the code more "defensive"
+    - Initializing fates code with "nan"
+    - Don't allocate if not used
+    - Adrianna: API that doesn't allow HLM to have access to data structures
+    - Greg: look for API update issue/discussion
 
 ***
 
