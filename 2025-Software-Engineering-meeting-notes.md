@@ -1,10 +1,10 @@
 # Janurary 27, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -26,7 +26,9 @@
 
 *Integrated*
 - [Crown depth checks (#1314)](https://github.com/NGEET/fates/discussions/1314)
-  - Marcos: should we add more alllometry checks?  
+  - Marcos: should we add more alllometry checks?
+    - Greg: definitely worthwhile to add more checks for user conveience.
+      - One option would be to move convienence checks (i.e. not things that could crash the model) upstream to fates tooling that changes the parameter file. 
   - Charlie: sapwood allometry?
 
 *Update*
