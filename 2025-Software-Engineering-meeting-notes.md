@@ -22,8 +22,11 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
+- [Crown depth checks (#1314)](https://github.com/NGEET/fates/discussions/1314)
 
 *Update*
+- [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): derecho testing looks good, waiting on izumi and ctsm5.3.021 tag completion
+  - [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273), [AllVars update (CTSM#2936)](https://github.com/ESCOMP/CTSM/pull/2936), and [use_fates_luh order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898) to be combined into #2934
 
 *New*
 
