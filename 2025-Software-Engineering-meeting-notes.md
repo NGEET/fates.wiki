@@ -2,6 +2,7 @@
 
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
+- [ ] Code of conduct
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
