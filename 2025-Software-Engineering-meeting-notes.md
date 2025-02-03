@@ -1,24 +1,29 @@
 # February 03, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] Upcoming Meetings (5 min)
-- [ ] [Code of Conduct](https://github.com/NGEET/fates/blob/main/CODE_OF_CONDUCT.md) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [Code of Conduct](https://github.com/NGEET/fates/blob/main/CODE_OF_CONDUCT.md) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+- Land use fixes integrated
 
 ### Machine status and notices :desktop_computer:
 
 - UCAR HPC: `izumi` experiencing issues since Friday
 - [CISL](https://arc.ucar.edu/articles): 11-12 February, derecho
-- [NERSC](https://www.nersc.gov/live-status/motd/): 27-31 January, Full site power down
+- [NERSC](https://www.nersc.gov/live-status/motd/): 19 February
 
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 February, *TBD*
+  - Rosie to reach out to Tom Buckley
+  - Ryan: project coordination meeting update?
+    - Jennifer suggested doing this later as a report back from the CESM-LMWG and E3SM all hands
+  - Charlie will be out next week
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -27,7 +32,7 @@
 
 *Update*
 - [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): Waiting on izumi to come back up to check test results, to be tagged ctsm5.3.022
-- [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Fixes restested and passing now.  Still needs baseline comparison.
+- [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Fixes restested and passing now.  Still needs baseline comparison.  Jennifer reviewed and Charlie addressed comments.
 - [parameter migration to namelist (CTSM#2904)](https://github.com/ESCOMP/CTSM/pull/2904): waiting on ctsm5.3.022
   - Includes parameter file updates PRs
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): scortch height question
@@ -35,14 +40,26 @@
 *New*
 - [Update `fates_turb_z0mr` (#1319)](https://github.com/NGEET/fates/pull/1319): addresses #1316
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): addresses ESCOMP/ctsm#2325
+- [spitfire fire behavior refactor (#1326)](https://github.com/NGEET/fates/pull/1326): should be b4b
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Add NBP into `bc_out` (#1320)](https://github.com/NGEET/fates/discussions/1320)
+  - The carbon from this is only partially handled.  We need to update this to pass the the HLM to the flux coupler.
+  - Came up in the context of Grazing (#1140)
+  - Not high priority, need to coordinate with fire emissions 
 - htop issue: https://github.com/ESCOMP/CTSM/issues/2932#issuecomment-2605781603
+  - Adrianna to get to this.  No questions currently.
+- [FDI calculation (#1298)](https://github.com/NGEET/fates/issues/1298)
+  - Marcos: FDI flag for different approaches?
+    - Adrianna: yes, there is a Canadian FDI calculation, but Thonicke hardcode
+  - Action: Adrianna to test the update to match Thonicke
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- no updates
 
 ### Walk-on topic
+- Rosie: Land use tool needs to wor for unstructed grids.  Rosie has someone to work on this.
+  
 
 ***
 
