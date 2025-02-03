@@ -36,7 +36,8 @@
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): addresses ESCOMP/ctsm#2325
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [`FATES_C13DISC_SZPF` restart issue (#1324)](https://github.com/NGEET/fates/discussions/1324)
+- [Add NBP into `bc_out` (#1320)](https://github.com/NGEET/fates/discussions/1320)
+- htop issue: https://github.com/ESCOMP/CTSM/issues/2932#issuecomment-2605781603
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
