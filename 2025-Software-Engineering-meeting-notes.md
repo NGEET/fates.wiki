@@ -12,7 +12,8 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): 11-12 February
+- UCAR HPC: izumi experiencing issues since Friday
+- [CISL](https://arc.ucar.edu/articles): 11-12 February, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): 27-31 January, Full site power down
 
 ### Upcoming meetings and events :spiral_calendar: 

@@ -8,6 +8,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | :---:  | :---            | :---         |
 | 02 Jan | *Canceled* | |
 | 16 Jan | Annemarie Eckes-Shephard | Demography MIP |
+| 30 Jan | *Assorted Speakers* | Office Hours |
 
 ## 2024
 
