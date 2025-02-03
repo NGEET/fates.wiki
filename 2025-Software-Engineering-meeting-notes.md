@@ -12,23 +12,31 @@
 
 ### Machine status and notices :desktop_computer:
 
-- UCAR HPC: izumi experiencing issues since Friday
+- UCAR HPC: `izumi` experiencing issues since Friday
 - [CISL](https://arc.ucar.edu/articles): 11-12 February, derecho
 - [NERSC](https://www.nersc.gov/live-status/motd/): 27-31 January, Full site power down
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 February, *TBD*
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
+- [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273)
 
 *Update*
+- [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): Waiting on izumi to come back up to check test results, to be tagged ctsm5.3.022
+- [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Fixes restested and passing now.  Still needs baseline comparison.
+- [parameter migration to namelist (CTSM#2904)](https://github.com/ESCOMP/CTSM/pull/2904): waiting on ctsm5.3.022
+  - Includes parameter file updates PRs
 
 *New*
+- [Update `fates_turb_z0mr` (#1319)](https://github.com/NGEET/fates/pull/1319): addresses #1316
+- [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): addresses ESCOMP/ctsm#2325
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [`FATES_C13DISC_SZPF` restart issue (#1324)](https://github.com/NGEET/fates/discussions/1324)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
