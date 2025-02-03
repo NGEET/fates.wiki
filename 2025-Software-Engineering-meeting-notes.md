@@ -30,6 +30,7 @@
 - [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Fixes restested and passing now.  Still needs baseline comparison.
 - [parameter migration to namelist (CTSM#2904)](https://github.com/ESCOMP/CTSM/pull/2904): waiting on ctsm5.3.022
   - Includes parameter file updates PRs
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): scortch height question
 
 *New*
 - [Update `fates_turb_z0mr` (#1319)](https://github.com/NGEET/fates/pull/1319): addresses #1316
