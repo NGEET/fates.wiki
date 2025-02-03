@@ -9,6 +9,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 02 Jan | *Canceled* | |
 | 16 Jan | Annemarie Eckes-Shephard | Demography MIP |
 | 30 Jan | *Assorted Speakers* | Office Hours |
+| 13 Feb | *TBD* | *TBD*|
 | 27 Feb | *Canceled* | *Overlaps with CESM-LMWG and E3SM all hands*|
 | 13 Mar | Jennifer Holm, Charlie Koven, Rosie Fisher, Adrianna Foster | E3SM, NGEE-Tropics/Arctic, NorESM, CESM updates and report back |
 
