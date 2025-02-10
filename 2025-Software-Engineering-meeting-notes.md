@@ -5,7 +5,7 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [ML Canopy Planning](https://docs.google.com/presentation/d/1sRpVhbzkimbnYTRVj4UWPLX9TgqYMKimkysiXpwjFks/edit?usp=sharing)
+- [ ] [ML Canopy Planning](https://docs.google.com/presentation/d/1sRpVhbzkimbnYTRVj4UWPLX9TgqYMKimkysiXpwjFks/edit?usp=sharing) (15 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
@@ -29,13 +29,16 @@
 
 *Update*
 - [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
-- [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/1315): long term test status
+- [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/1315): Ryan to run long term test status
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
 
 *New*
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [tree damage module test update (#2959)](https://github.com/ESCOMP/CTSM/issues/2959)
+
+### Multi-layer canopy planning
+
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
