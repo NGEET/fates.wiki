@@ -9,7 +9,7 @@
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
-- Adrianna has fates repo privledges
+- Adrianna has been given expanded fates repo priviledges
 - New github issue templates
 
 ### Machine status and notices :desktop_computer:
@@ -32,6 +32,7 @@
 - [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
 - [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/1315): Ryan to run long term test status
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
+- [nocomp patch cleanup (#1226)](https://github.com/NGEET/fates/pull/#1226): Greg reviewed.  So minor cleanup TBD.  To be tested.
 
 *New*
 - [sp mode data driver (CTSM#2952)](https://github.com/ESCOMP/CTSM/pull/2952): fixes ESCOMP/ctsm#2945 (htop issue)
@@ -165,10 +166,10 @@
 - [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937): derecho testing looks good, waiting on izumi and ctsm5.3.021 tag completion
   - [land use fixes (#1273)](https://github.com/NGEET/fates/pull/1273), [AllVars update (CTSM#2936)](https://github.com/ESCOMP/CTSM/pull/2936), and [use_fates_luh order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898) to be combined into #2934
 - [Grazing (#1140)](https://github.com/NGEET/fates/pull/1140): Charlie update with PRT2 build fix.  Greg retesting.
-- [nocomp patch refactor (#262)](https://github.com/NGEET/fates/pull/#1262): Needs review.
+- [nocomp patch cleanup (#1226)](https://github.com/NGEET/fates/pull/#1226): Needs review.
 
 *New*
-- [nocomp patch refactor (#1315)](https://github.com/NGEET/fates/pull/#1315): Ryan to run 100-year smoke test to make sure things don't break
+- [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/#1315): Ryan to run 100-year smoke test to make sure things don't break
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [z0mr parameters (#1316)](https://github.com/NGEET/fates/discussions/1316)
