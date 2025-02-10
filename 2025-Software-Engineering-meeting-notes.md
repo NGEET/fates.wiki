@@ -1,3 +1,48 @@
+# February 10, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+- Adrianna has fates repo privledges
+- New github issue templates
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): 11-12 February, derecho
+- [NERSC](https://www.nersc.gov/live-status/motd/): 19 February
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 February, *TBD*
+  - Rosie to reach out to Tom Buckley
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Meier2022 fix (CTSM#2934)](https://github.com/ESCOMP/CTSM/pull/2937), [AllVars update (CTSM#2936)](https://github.com/ESCOMP/CTSM/pull/2936), [use_fates_luh order (CTSM#2898)](https://github.com/ESCOMP/CTSM/pull/2898) 
+
+*Update*
+- [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
+- [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/1315): long term test status
+- [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
+
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [tree damage module test update (#2959)](https://github.com/ESCOMP/CTSM/issues/2959)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topic
+  
+
+***
+
 # February 03, 2025
 
 - [x] Wins (1 min)
