@@ -20,7 +20,8 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 February, *TBD*
-  - Rosie to reach out to Tom Buckley
+  - Consensus: cancel, Greg to send out notice
+  - Rosie has reached out to Tom Buckley
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -33,17 +34,32 @@
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
 
 *New*
+- [sp mode data driver (CTSM#2952)](https://github.com/ESCOMP/CTSM/pull/2952): fixes ESCOMP/ctsm#2945 (htop issue)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [tree damage module test update (#2959)](https://github.com/ESCOMP/CTSM/issues/2959)
+  - Related: Adrianna to reach out to Jessie to ask about the associated/deprecated damage site-level variables
 
 ### Multi-layer canopy planning
-
+- Ryan: stakeholders?
+  - Gordon
+  - Gautam 
+  - Adrianna and Danica: grant funded work, connect Sam L's ctsm branch to FATES.  Working on site-level data collection for validation.
+    - Timeline: through to 2028
+    - Includes NCAR NEON stuff as well
+- goal: FATES changes to be model agnostic
+- action: Ryan and Adrianna to meet to discuss
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- Adrianna: once SP bug fixed (via escomp/ctsm#2952), will rerun calibration
+   - three paper ideas based on this work
+- Rosie: new post-doc to help with FATES calibration 
+  - Adrianna to share calibration script location
 
 ### Walk-on topic
-  
+- Rosie: Matvey thinks that Leung dust scheme (new scheme) might have been built on top of Meier2022
+  - Adrianna: Zender is the old dust scheme
+    - We should check in with Erik about Leung
 
 ***
 
