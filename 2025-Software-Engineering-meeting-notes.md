@@ -5,6 +5,7 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [ML Canopy Planning](https://docs.google.com/presentation/d/1sRpVhbzkimbnYTRVj4UWPLX9TgqYMKimkysiXpwjFks/edit?usp=sharing)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
