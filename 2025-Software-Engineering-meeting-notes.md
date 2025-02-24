@@ -19,6 +19,8 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
   - Greg to send out reply-all to previous notice about this weeks usual meeting being canceled
+  - Marcos: suggested to move Steven's presentation to April 24 to encourage attendance (avoid scheduleing conflicts with Eastern DVGM meeting)
+  - Greg to send out notice for API 38 update.  Bring this up during 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -31,15 +33,16 @@
   - perlmutter python `create_test`
 - [API37.1 update (E3SM#7027)](https://github.com/E3SM-Project/E3SM/pull/7027): ready for testing
 - [parameter switch migration (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): ready for testing (post e3sm#7027)
-- [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
 
 *New*
-  - [Seedbank by pft output (#1338)](https://github.com/NGEET/fates/pull/1338)
+  - [Seedbank by pft output (#1338)](https://github.com/NGEET/fates/pull/1338)A
+    - Jessie to take a look into this.  Recommending that we wait until after #1262.
   - [Harvesting bugfix (#1339)](https://github.com/NGEET/fates/pull/1339)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [file write error (#1333)](https://github.com/NGEET/fates/issues/1333)
+  - Jessie: Possibly climate forcing data issue? 
 - [ncvarsort.py not preserving order (#1335)](https://github.com/NGEET/fates/issues/1335)
 - [Add electron transport formulation (#1337)](https://github.com/NGEET/fates/issues/1337)
 
