@@ -18,20 +18,26 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
-  - Greg to sent out notice about this weeks usual meeting being canceled
+  - Greg to send out reply-all to previous notice about this weeks usual meeting being canceled
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-- [nocomp patch cleanup (#1226)](https://github.com/NGEET/fates/pull/#1226)
+- 10 pull requests merged in the last two weeks
+  - [Parameter file migration (#1300)](https://github.com/NGEET/fates/pull/1300): integrated and associated escomp#ctsm2904 to be integrated soon
 
 *Update*
+- [luh reorder update (E3SM#7032)](https://github.com/E3SM-Project/E3SM/pull/7032): under test, should be b4b
+  - perlmutter python `create_test`
+- [API37.1 update (E3SM#7027)](https://github.com/E3SM-Project/E3SM/pull/7027): ready for testing
+- [parameter switch migration (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): ready for testing (post e3sm#7027)
 - [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
-
+- [file write error (#1333)](https://github.com/NGEET/fates/issues/1333)
+- [ncvarsort.py not preserving order (#1335)](https://github.com/NGEET/fates/issues/1335)
+- [Add electron transport formulation (#1337)](https://github.com/NGEET/fates/issues/1337)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
