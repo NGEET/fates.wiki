@@ -34,6 +34,10 @@
 - [cohort insertion and sort refactor (#1317)](https://github.com/NGEET/fates/pull/1317): pulled out non-b4b part and created [#1327](https://github.com/NGEET/fates/pull/1327)
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Greg reviewed.  To be tested.
 
+*New*
+  - [Seedbank by pft output (#1338)](https://github.com/NGEET/fates/pull/1338)
+  - [Harvesting bugfix (#1339)](https://github.com/NGEET/fates/pull/1339)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [file write error (#1333)](https://github.com/NGEET/fates/issues/1333)
 - [ncvarsort.py not preserving order (#1335)](https://github.com/NGEET/fates/issues/1335)
