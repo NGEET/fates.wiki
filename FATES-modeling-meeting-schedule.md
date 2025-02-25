@@ -13,7 +13,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 27 Feb | *Canceled* | *Overlaps with CESM-LMWG and E3SM all hands*|
 | 13 Mar | Jennifer Holm, Charlie Koven, Rosie Fisher, Adrianna Foster | E3SM, NGEE-Tropics/Arctic, NorESM, CESM updates and report back |
 | 27 Mar | Qing Zhu | Modeling fire risks and impacts at climate scale |
-| 10 Apr | Steven De Hertog | Congoflux simulations  |
+| 24 Apr | Steven De Hertog | Congoflux simulations  |
 
 ## 2024
 
