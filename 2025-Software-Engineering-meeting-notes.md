@@ -1,16 +1,43 @@
-# March 3, 2025
+# March 10, 2025
 
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Report in on LMWG and E3SM all hands
-     -  Utilizing "E3SM Diags", the model diagnostics package more, in order to report performance progress of FATES. Can ask for tutorial from Jill or Xylar. 
-     - https://acme-climate.atlassian.net/wiki/spaces/DOC/pages/774013247/E3SM-Unified+conda+environment 
-- [ ] Discussion on tracking progress in calibrations and benchmarking
-- [ ] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none planned
+- [NERSC](https://www.nersc.gov/live-status/motd/): 26 March, perlmutter
+
+### Upcoming meetings and events :spiral_calendar: 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on topic
+
+***
+
+# March 3, 2025
+
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Report in on LMWG and E3SM all hands
+- [x] Discussion on tracking progress in calibrations and benchmarking
+- [x] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 - API38 integrated and tagged (still waiting on e3sm side)
@@ -29,7 +56,7 @@
 - [parameter migration to namelist (CTSM#2904)](https://github.com/ESCOMP/CTSM/pull/2904), [two-stream patch area conservation (#1310)](https://github.com/NGEET/fates/pull/1310), [johnson & berry namelist and parameter file update (#1344)](https://github.com/NGEET/fates/pull/1344)
 
 *Updates*
-- [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Needs deconflict and testing.
+- [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Needs deconflict and testing.  Next tag.
 
 *New*
 - [harvesting unoccupied canopy area bugfix (#1339)](https://github.com/NGEET/fates/pull/1339): Greg to review
@@ -41,22 +68,32 @@
 - [Cold-deciduous climate enveloping (#1345)](https://github.com/NGEET/fates/issues/1345)
 
 ### E3SM and LMWG report back
-
-### XML parameters
+- E3SM: focusing on V3
+  - Utilizing [E3SM Diags](https://acme-climate.atlassian.net/wiki/spaces/DOC/pages/774013247/E3SM-Unified+conda+environment), the model diagnostics package more, in order to report performance progress of FATES. Can ask for tutorial from Jill or Xylar. 
+    - Includes benchmarking as well as diagnostics (includes ILAMB)
+    - Related: NorESM looking at utilizing [cupid](https://github.com/NCAR/CUPiD/). 
+  - Ryan: GPU push
+    - E3SM is not concerned with FATES converting to C++.  There currently exists multiple ways to integrate existing fortran code with C+
+- LMWG
+  - FATES crop model work seen as necessary for full CLM adoption 
+    - Concerns about fates CPU performance cost
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- Ryan: centralized work tracking and data sharing repository?
+  - Initially attempted to centralize, but diverged due to different focus.
+- Rosie: no-comp GPP with Medlyn in amazon issue discussion
+  - Marcos: driest parts of the amazon seems to diverge the most
 
-### Walk-on topic
-
+***
 
 # February 24, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [X] Wins (1 min)
+- [X] Machine status and meeting notices (5 min)
+- [X] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [X] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [X] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [X] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
