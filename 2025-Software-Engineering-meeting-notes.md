@@ -16,13 +16,26 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none planned
-- [NERSC](https://www.nersc.gov/live-status/motd/): 19 March, perlmutter
+- [NERSC](https://www.nersc.gov/live-status/motd/): 26 March, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar: 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Integrated*
+- [parameter migration to namelist (CTSM#2904)](https://github.com/ESCOMP/CTSM/pull/2904), [two-stream patch area conservation (#1310)](https://github.com/NGEET/fates/pull/1310), [johnson & berry namelist and parameter file update (#1344)](https://github.com/NGEET/fates/pull/1344)
+
+*Updates*
+- [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Needs deconflict and testing.
+
+*New**
+- [harvesting unoccupied canopy area bugfix (#1339)](https://github.com/NGEET/fates/pull/1339): Greg to review
+- [GetNutrientTargetCNP update (#1348)](https://github.com/NGEET/fates/pull/1348)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [E3SM DEBUG floating invalid (e3sm#7049)](https://github.com/E3SM-Project/E3SM/issues/7049): fix in progress
+- [Add electron transport formulation (#1337)](https://github.com/NGEET/fates/issues/1337)
+- [Cold-deciduous climate enveloping (#1345)](https://github.com/NGEET/fates/issues/1345)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
