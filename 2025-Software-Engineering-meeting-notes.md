@@ -33,7 +33,7 @@
 - [GetNutrientTargetCNP update (#1348)](https://github.com/NGEET/fates/pull/1348)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [E3SM DEBUG floating invalid (e3sm#7049)](https://github.com/E3SM-Project/E3SM/issues/7049): fix in progress
+- [E3SM DEBUG floating invalid (e3sm#7049)](https://github.com/E3SM-Project/E3SM/issues/7049): Non-FATES problem, holding up fates integration and debug usage, fix in progress
 - [Add electron transport formulation (#1337)](https://github.com/NGEET/fates/issues/1337)
 - [Cold-deciduous climate enveloping (#1345)](https://github.com/NGEET/fates/issues/1345)
 
