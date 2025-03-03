@@ -13,7 +13,7 @@
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
-
+- API38 integrated and tagged (still waiting on e3sm side)
 
 ### Machine status and notices :desktop_computer:
 
@@ -21,6 +21,7 @@
 - [NERSC](https://www.nersc.gov/live-status/motd/): 26 March, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar: 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -30,7 +31,7 @@
 *Updates*
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262): Needs deconflict and testing.
 
-*New**
+*New*
 - [harvesting unoccupied canopy area bugfix (#1339)](https://github.com/NGEET/fates/pull/1339): Greg to review
 - [GetNutrientTargetCNP update (#1348)](https://github.com/NGEET/fates/pull/1348)
 
@@ -38,6 +39,10 @@
 - [E3SM DEBUG floating invalid (e3sm#7049)](https://github.com/E3SM-Project/E3SM/issues/7049): Non-FATES problem, holding up fates integration and debug usage, fix in progress
 - [Add electron transport formulation (#1337)](https://github.com/NGEET/fates/issues/1337)
 - [Cold-deciduous climate enveloping (#1345)](https://github.com/NGEET/fates/issues/1345)
+
+### E3SM and LMWG report back
+
+### XML parameters
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
