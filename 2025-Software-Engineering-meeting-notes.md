@@ -1,12 +1,12 @@
 # March 10, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
 
 ### Wins and Whimsy :tada:
 
