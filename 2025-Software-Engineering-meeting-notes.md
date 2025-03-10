@@ -15,11 +15,27 @@
 - [NERSC](https://www.nersc.gov/live-status/motd/): 26 March, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar: 
+
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Integrated*
+- [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262), [spitfire fire behavior refactor (#1326)](https://github.com/NGEET/fates/pull/1326), [fix FATES branch runs (CTSM#2955)](https://github.com/ESCOMP/CTSM/pull/2955)
+
+*Updated*
+- [luh reorder update (E3SM#7032)](https://github.com/E3SM-Project/E3SM/pull/7032): tested, waiting integration
+- [E3SM API37.1 (E3SM#7027)](https://github.com/E3SM-Project/E3SM/pull/7027): need issue #1354 resolved
+
+*New*
+- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [ELM-FATES CNP mass balance error (#1354)](https://github.com/NGEET/fates/issues/1354)
+- [Carbon balance error API 38 (#1352)](https://github.com/NGEET/fates/issues/1352)
+- [Land use x PFT hist var issue (#1351)](https://github.com/NGEET/fates/issues/1351)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
