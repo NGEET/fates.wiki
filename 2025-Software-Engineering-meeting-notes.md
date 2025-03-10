@@ -5,8 +5,8 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
 
 ### Wins and Whimsy :tada:
 
@@ -25,12 +25,14 @@
 - [leaf biophysics refactor (#1262)](https://github.com/NGEET/fates/pull/1262), [spitfire fire behavior refactor (#1326)](https://github.com/NGEET/fates/pull/1326), [fix FATES branch runs (CTSM#2955)](https://github.com/ESCOMP/CTSM/pull/2955)
 
 *Updated*
+- [ncl max increase (#1315)](https://github.com/NGEET/fates/pull/1315): run long term test status
 - [luh reorder update (E3SM#7032)](https://github.com/E3SM-Project/E3SM/pull/7032): tested, waiting integration
 - [E3SM API37.1 (E3SM#7027)](https://github.com/E3SM-Project/E3SM/pull/7027): need issue #1354 resolved
 
 *New*
 - [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
-- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): Jessie as reviewer?
+  - Needs elm-specific calls reworked
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -38,9 +40,9 @@
 - [Carbon balance error API 38 (#1352)](https://github.com/NGEET/fates/issues/1352)
 - [Land use x PFT hist var issue (#1351)](https://github.com/NGEET/fates/issues/1351)
 
-### XML parameter file 
-
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### XML parameter file 
 
 ### Walk-on topic
 
