@@ -42,7 +42,24 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### XML parameter file 
+### XML parameter file discussion
+
+- Pros: 
+  - CIME makes use of python XML base functionality
+  - FOX as existing HLM fortran
+  - fortran code on fates-side that reads in parameters is complicated (since we avoid HLM IO), would simplify any necessary maintenance
+  - allows us to expand the features that we could control in the parameter file (e.g. metadata)
+Cons:
+  - netcdf provides dimensionality fail-safes that we currently "get for free"
+    - we'd have to take on this functionality ourselves
+  - We'd need to pull FoX into FATES to make available to all HLMs
+- Questions
+  - parameter ensembles?
+    - xarray allows for modification of netcdf emsembles easily
+  - Would the developer's experience in add parameters be simpler (i.e. RegisterParam)
+- ED2 (via Mike Dietz) implemented XML fortran
+
+  
 
 ### Walk-on topic
 
