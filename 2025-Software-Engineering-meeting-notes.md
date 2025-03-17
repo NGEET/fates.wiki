@@ -58,31 +58,25 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *New*
-- Crown fire Scottt & Reinhardt
+- [Crown fire Scottt & Reinhardt]()
   - Adrianna: Xiulin took old PR and bring it up to date with main
     - Recommending closing the two older PRs: closed with comment.
-- Prescribed Fire
-  - Sam and Adrianna reviewing
-- Competitive Exclusion to -1
-  - Rosie to review and sign off.
-- Default logging parameters
-  - Main update: Change default logging direct fraction to be one to make sure secondary forest generated is more distinct from primary.
-- Spitfire refactor on mortality
+- [Prescribed Fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam R and Adrianna are reviewing.
+- [Competitive Exclusion to -1 (#1358)](https://github.com/NGEET/fates/pull/1358): Rosie to review and sign off.
+- [Default logging parameters (#1359)](https://github.com/NGEET/fates/pull/1359): Main update: Change default logging direct fraction to be one to make sure secondary forest generated is more distinct from primary.
+- [Spitfire refactor on mortality (#1357)](https://github.com/NGEET/fates/pull/1357): This should come in after prescribed fire #1360.
 
 *Next*
-- GetNutrienTargetCNP for Deciduous (Bharat Sharma)
+- [GetNutrienTargetCNP for Deciduous (Bharat Sharma)](https://github.com/NGEET/fates/pull/1350): Ryan testing now.
 
 *Updated*
-- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
-- Seed bank
-  - Jessie reviewed.  Looks ok.  Needs deconflict.  Ryan to 
-- NCL max 
-  - Initial function 
-  - Length? 
+- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350): Greg to reach out to Alistair about reviewing
+- [Seed bank (#1338)](https://github.com/NGEET/fates/pull/1338): Jessie reviewed.  Looks ok.  Needs deconflict.  Ryan to help.
+- [NCL max (#1315)](https://github.com/NGEET/fates/pull/1315): Length of smoke test?  Greg and Ryan to discuss.
+- [harvesting unoccupied canopy area bugfix (#1339)](https://github.com/NGEET/fates/pull/1339): Reviewed, ready for testing.
 
 *In-Progress*
-- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
-  - Needs elm-specific calls reworked: Greg self-assigned
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): Needs elm-specific calls reworked: Greg self-assigned
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
