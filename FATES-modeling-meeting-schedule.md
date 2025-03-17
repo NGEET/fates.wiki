@@ -13,7 +13,10 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 27 Feb | *Canceled* | *Overlaps with CESM-LMWG and E3SM all hands*|
 | 13 Mar | Jennifer Holm, Charlie Koven, Rosie Fisher, Adrianna Foster | E3SM, NGEE-Tropics/Arctic, NorESM, CESM updates and report back |
 | 27 Mar | Qing Zhu | Modeling fire risks and impacts at climate scale |
+| 10 Apr | *TBD* | *TBD* |
 | 24 Apr | Steven De Hertog | Congoflux simulations  |
+| 08 May | *TBD* | *TBD* |
+| 22 May | *TBD* | *TBD* |
 
 ## 2024
 
@@ -40,8 +43,8 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 24 Oct | Luke Oberhagemann | [Sources of Uncertainty in the Global Fire Model SPITFIRE](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-1914/) |
 | 07 Nov | *Assorted Speakers* | Office Hours / discussion of some recent developments |
 | 21 Nov | Ensheng Weng | [Modeling compositional dynamics in tropical forests with BiomeE](https://gmd.copernicus.org/articles/15/8153/2022/) |
-| 05 Dec | *TBD*  | *AGU Lightning Talks* |
-| 19 Dec | *TBD*  |  |
+| 05 Dec | *Various speakers*  | *AGU Lightning Talks* |
+| 19 Dec | *Canceled*  |  |
 
 ## 2023
 
