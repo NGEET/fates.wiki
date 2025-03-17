@@ -1,11 +1,11 @@
 # March 17, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -17,13 +17,23 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Qing Zhu, Modeling fire risks and impacts at climate scale
+  - Nothing planned April 10
+  - Marcos: will reach out to author: https://www.science.org/doi/10.1126/science.adl5414
+  - Ryan: Buckley? 
+    - Rosie: waiting until Danica is back in May/June
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *New*
 - Crown fire Scottt & Reinhardt
+  - Adrianna: Xiulin took old PR and bring it up to date with main
+    - Recommending closing the two older PRs: closed with comment.
 - Prescribed Fire
+  - Sam and Adrianna reviewing
 - Competitive Exclusion to -1
+  - Rosie to review and sign off.
+- Default logging parameters
+  - Main update: Change default logging direct fraction to be one to make sure secondary forest generated is more distinct from primary.
 - Spitfire refactor on mortality
 
 *Next*
@@ -31,36 +41,35 @@
 
 *Updated*
 - [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
+- Seed bank
+  - Jessie reviewed.  Looks ok.  Needs deconflict.  Ryan to 
+- NCL max 
+  - Initial function 
+  - Length? 
 
 *In-Progress*
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
-  - Needs elm-specific calls reworked
+  - Needs elm-specific calls reworked: Greg self-assigned
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [unify complexity mode namelist option (#1361)](https://github.com/NGEET/fates/issues/1361)
+  - Ryan: Is prescribe physiology exclusive to reduced complexity modes?
+    - Jessie: theoretically no, they could be used together
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### XML parameter file discussion
-
-- Pros: 
-  - CIME makes use of python XML base functionality
-  - FOX as existing HLM fortran
-  - fortran code on fates-side that reads in parameters is complicated (since we avoid HLM IO), would simplify any necessary maintenance
-  - allows us to expand the features that we could control in the parameter file (e.g. metadata)
-Cons:
-  - netcdf provides dimensionality fail-safes that we currently "get for free"
-    - we'd have to take on this functionality ourselves
-  - We'd need to pull FoX into FATES to make available to all HLMs
-- Questions
-  - parameter ensembles?
-    - xarray allows for modification of netcdf emsembles easily
-  - Would the developer's experience in add parameters be simpler (i.e. RegisterParam)
-- ED2 (via Mike Dietz) implemented XML fortran
-
+- Rosie: no new update since Thursday modeling meeting updates.  Kicking off new tests.  Working on dry deposition as well.
+- Adrianna: getting ready to kick off another "one-at-a-time" calibration run using new `fnps` parameter
+- Jessie: Kasey (ORNL) different allometries for pfts depending on regional (i.e. continent)
+  - Implementation idea: bounds on where seeds for specific pfts can not recruit.  Potential ForestGEO collab.
+  - Adrianna: this seems like it would benefit GPP calibration as well (seeing region balance shift of GPP for tropical evergreen trees, Asian vs Amazon)
+  - Rosie: related paper: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024EF005225
   
-
-### Walk-on topic
-
+### Walk-on topics
+- Rosie: fates-specific surface dataset (to facilitate the above region specific pft discussion)
+  - Charlie: move LAI data out of surface dataset and let fates use directly (similar to land use data)
+  
 ***
 
 # March 10, 2025
