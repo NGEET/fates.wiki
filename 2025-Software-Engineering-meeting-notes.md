@@ -20,14 +20,19 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-*Integrated*
-- 
+*New*
+- Crown fire Scottt & Reinhardt
+- Prescribed Fire
+- Competitive Exclusion to -1
+- Spitfire refactor on mortality
+
+*Next*
+- GetNutrienTargetCNP for Deciduous (Bharat Sharma)
 
 *Updated*
 - [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
 
 *New*
-- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
   - Needs elm-specific calls reworked
 
