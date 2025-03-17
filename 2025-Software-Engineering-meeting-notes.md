@@ -32,7 +32,7 @@
 *Updated*
 - [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350)
 
-*New*
+*In-Progress*
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353)
   - Needs elm-specific calls reworked
 
