@@ -16,7 +16,7 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 13 March, project report back
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Qing Zhu, Modeling fire risks and impacts at climate scale
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
