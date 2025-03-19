@@ -13,8 +13,8 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): none planned
-- [NERSC](https://www.nersc.gov/live-status/motd/): 26 March, perlmutter
+- [CISL](https://arc.ucar.edu/articles): Tue 1 April
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 26 March
 
 ### Upcoming meetings and events :spiral_calendar: 
 
