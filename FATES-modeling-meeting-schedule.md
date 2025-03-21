@@ -15,7 +15,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 27 Mar | *TBD* | *TBD* |
 | 10 Apr | *TBD* | *TBD* |
 | 24 Apr | Steven De Hertog | Congoflux simulations  |
-| 08 May | *TBD* | *TBD* |
+| 08 May | Qing Zhu | Modeling fire risks and impacts at climate scale |
 | 22 May | *TBD* | *TBD* |
 
 ## 2024
