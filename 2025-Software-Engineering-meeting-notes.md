@@ -28,7 +28,7 @@
 *Testing*
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): Ryan running final tests
   - [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949): associated ctsm pull request
-  - Running into testing issues on izumi.  We troubleshot this during standup today.
+  - Running into testing issues on izumi.  We troubleshot this during standup today.  Issue appeared to be license server needing a restart.
 - [NCL max (#1315)](https://github.com/NGEET/fates/pull/1315): smoke tests run, but results need review
 
 *Reviews*
