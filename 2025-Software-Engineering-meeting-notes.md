@@ -18,15 +18,30 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Qing Zhu, Modeling fire risks and impacts at climate scale
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
+  - Qing Zhu moved to later date
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [GetNutrientTargetCNP update (#1348)](https://github.com/NGEET/fates/pull/1348)
+
+*Updated*
+- [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): Ryan running final tests
+  - [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949): associated ctsm pull request
+  - Running into testing issues on izumi.  We addressed this during standup today.
+  
+*New*
+- [update LUH2 tests (ctsm#3022)](https://github.com/ESCOMP/CTSM/pull/3022): simple update to add output to LUH2 tests
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Trimming with mid-points
   
 ### FATES specific surface dataset discussion
+- [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
   
 ### Walk-on topics
   
