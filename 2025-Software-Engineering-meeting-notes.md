@@ -28,7 +28,7 @@
 *Testing*
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): Ryan running final tests
   - [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949): associated ctsm pull request
-  - Running into testing issues on izumi.  We addressed this during standup today.
+  - Running into testing issues on izumi.  We troubleshot this during standup today.
 - [NCL max (#1315)](https://github.com/NGEET/fates/pull/1315): smoke tests run, but results need review
 
 *Reviews*
@@ -39,6 +39,7 @@
   
 *New*
 - [update LUH2 tests (ctsm#3022)](https://github.com/ESCOMP/CTSM/pull/3022): simple update to add output to LUH2 tests
+- [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Reconcile parameter and scales driving leaf phenology and mortality (#1363)](https://github.com/NGEET/fates/issues/1363)
@@ -46,10 +47,7 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Trimming with mid-points
-  
 ### FATES specific surface dataset discussion
-- [ ] Related pull request: [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
   
 ### Walk-on topics
   
