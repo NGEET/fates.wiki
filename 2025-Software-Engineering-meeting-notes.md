@@ -30,18 +30,24 @@
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): Ryan running final tests
   - [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949): associated ctsm pull request
   - Running into testing issues on izumi.  We addressed this during standup today.
+- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350): Greg to reach out to Alistair about reviewing
+- [Prescribed Fire (#1360)](https://github.com/NGEET/fates/pull/1360): Xiulin has responded to Sam's review notes.  Comments need resolving.
+- [NCL max (#1315)](https://github.com/NGEET/fates/pull/1315): smoke tests run, but results need review
+- [Leaf phenology parameter simplification (#1355)](https://github.com/NGEET/fates/pull/1355): Greg has approved.  To be coordinated with other parameter file pull requests.
   
 *New*
 - [update LUH2 tests (ctsm#3022)](https://github.com/ESCOMP/CTSM/pull/3022): simple update to add output to LUH2 tests
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Reconcile parameter and scales driving leaf phenology and mortality (#1363)](https://github.com/NGEET/fates/issues/1363)
+- [Error calculating carbon flux due to fire mortality (#1365)](https://github.com/NGEET/fates/issues/1365)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Trimming with mid-points
   
 ### FATES specific surface dataset discussion
-- [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
+- [ ] Related pull request: [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
   
 ### Walk-on topics
   
@@ -83,7 +89,7 @@
 - [Spitfire refactor on mortality (#1357)](https://github.com/NGEET/fates/pull/1357): This should come in after prescribed fire #1360.
 
 *Next*
-- [GetNutrienTargetCNP for Deciduous (Bharat Sharma)](https://github.com/NGEET/fates/pull/1350): Ryan testing now.
+- [GetNutrienTargetCNP for Deciduous (#1348)](https://github.com/NGEET/fates/pull/1348): Ryan testing now.
 
 *Updated*
 - [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350): Greg to reach out to Alistair about reviewing
