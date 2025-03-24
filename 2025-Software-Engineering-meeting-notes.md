@@ -1,12 +1,12 @@
 # March 24, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] FATES-specific surface dataset
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] FATES-specific surface dataset
 
 ### Wins and Whimsy :tada:
 
@@ -19,6 +19,8 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
   - Qing Zhu moved to later date
+  - April 10 Eastern regional DVGM overlap. 
+  - Greg to cancel this week.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -29,6 +31,9 @@
 - [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321): Ryan running final tests
   - [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949): associated ctsm pull request
   - Running into testing issues on izumi.  We troubleshot this during standup today.  Issue appeared to be license server needing a restart.
+  - Ryan: clean up misleading text in future PR.  Make comment 
+  - Charlie: make two-stream the default?
+    - Ryan: Conduct a performance test.  Greg made an issue #136?
 - [NCL max (#1315)](https://github.com/NGEET/fates/pull/1315): smoke tests run, but results need review
 
 *Reviews*
@@ -36,20 +41,33 @@
 - [Prescribed Fire (#1360)](https://github.com/NGEET/fates/pull/1360): Xiulin has responded to Sam's review notes.  Comments need resolving.
 - [Leaf phenology parameter simplification (#1355)](https://github.com/NGEET/fates/pull/1355): Greg has approved.  To be coordinated with other parameter file pull requests.
 - [Default logging parameters (#1359)](https://github.com/NGEET/fates/pull/1359): reviewer?
+- Ryan to double check the age-class comments.  DONE.  Good to go.
   
 *New*
 - [update LUH2 tests (ctsm#3022)](https://github.com/ESCOMP/CTSM/pull/3022): simple update to add output to LUH2 tests
-- [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364)
+- [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364): discussion with visual aids next week wrt trimming porttion
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Error calculating carbon flux due to fire mortality (#1365)](https://github.com/NGEET/fates/issues/1365): Charlie to review and respond
 - [Reconcile parameter and scales driving leaf phenology and mortality (#1363)](https://github.com/NGEET/fates/issues/1363)
-- [Error calculating carbon flux due to fire mortality (#1365)](https://github.com/NGEET/fates/issues/1365)
+  - TL;DR: Difference in timescales for hydro mort and enviro mort could result in deciduous pfts dying in conditions that they should be protected against 
+    - From an ideal, simplified case deciduous should be nearly perfectly sheilded from hydraulic failure.  Not so for evergreens that can "take more risk."
+  - Ryan: would it be hard to kill deciduous plants?
+  - Rosie: Hydraulic disassociation from the soil? 
+  - Marcos: calibration results for drought deciduous pfts?
+    - Rosie seeing that they are dying, but not sure about the mortality type
+  - Charlie: 
+  - Marcos: change deciduosness and see how this fairs
+  - Aside: Marcos also seeing a lot of termination mortality.  Likely unrelated.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- deferred due to time
+
 ### FATES specific surface dataset discussion
-  
-### Walk-on topics
+
+- deferred until next week (missing to many folks)
   
 ***
 
