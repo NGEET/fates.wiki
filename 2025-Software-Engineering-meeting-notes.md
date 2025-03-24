@@ -37,6 +37,7 @@
   
 *New*
 - [update LUH2 tests (ctsm#3022)](https://github.com/ESCOMP/CTSM/pull/3022): simple update to add output to LUH2 tests
+- [Default logging parameters (#1359)](https://github.com/NGEET/fates/pull/1359): reviewer?
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Reconcile parameter and scales driving leaf phenology and mortality (#1363)](https://github.com/NGEET/fates/issues/1363)
