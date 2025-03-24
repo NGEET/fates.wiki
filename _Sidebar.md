@@ -34,7 +34,7 @@
 
 ## Host land model links
 
-[FATES API and Host Land Model compatibility table](https://fates-users-guide.readthedocs.io/en/latest/user/Table-of-FATES-API-and-HLM-STATUS.html)
+[FATES API and Host Land Model compatibility table](https://fates-users-guide.readthedocs.io/en/latest/user/release-tags-compat-table.html)
 
 [E3SM Github Repository](https://github.com/E3SM-Project/E3SM/)
 
