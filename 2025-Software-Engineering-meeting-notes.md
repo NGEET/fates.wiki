@@ -6,7 +6,6 @@
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Trimming with [mid-points](https://github.com/NGEET/fates/blob/sci.1.82.0_api.38.0.0/biogeochem/EDPhysiologyMod.F90#L757) versus actual LAI values (Ryan/Greg 10 minutes)
 - [ ] FATES-specific surface dataset
 
 ### Wins and Whimsy :tada:
