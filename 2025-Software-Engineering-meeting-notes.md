@@ -1,3 +1,48 @@
+# March 31, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Trimming with [mid-points](https://github.com/NGEET/fates/blob/sci.1.82.0_api.38.0.0/biogeochem/EDPhysiologyMod.F90#L757) versus actual LAI values (10 minutes)
+- [ ] FATES-specific surface dataset
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tue 1 April
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 16 April
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+
+*Testing*
+
+*Reviews*
+  
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [potential logging bug (#1367)](https://github.com/NGEET/fates/issues/1367)
+- [change use_fates_potentialveg (#1318)](https://github.com/NGEET/fates/discussions/1318)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Trimming with midpoints
+
+### FATES specific surface dataset discussion
+  
+***
+
 # March 24, 2025
 
 - [x] Wins (1 min)
