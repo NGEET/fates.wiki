@@ -56,9 +56,12 @@
 
 ### Walk on topics
 
-- slamax, slatop being the same?
+- Adrianna: slamax, slatop being the same ok?
   - Marcos: this means there will be no plasticity.
     - Charlie: Typically for grasses/shrubs
+- Rosie: SLA unit conversion sheet and paper results comparison
+  - Marcos: qualitatively the numbers look correct relative to his recent TRY analysis
+  - Jennifer: recommending making a synthesis table of all the SLA/LMA results that group has
   
 ***
 
