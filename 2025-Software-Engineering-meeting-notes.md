@@ -1,15 +1,11 @@
 # March 31, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Trimming with [mid-points](https://github.com/NGEET/fates/blob/sci.1.82.0_api.38.0.0/biogeochem/EDPhysiologyMod.F90#L757) versus actual LAI values (10 minutes)
-- [ ] FATES-specific surface dataset
-
-### Wins and Whimsy :tada:
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,27 +15,50 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
+  - Probably make this office hours
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-*Integrated*
+*Integrated* 
+- [restart fixes for two-stream (#1321)](https://github.com/NGEET/fates/pull/1321), [FATES two-stream restart fixes (ctsm#2949)](https://github.com/ESCOMP/CTSM/pull/2949)
 
 *Testing*
+- [Johnson & Berry electron transpot (#1350)](https://github.com/NGEET/fates/pull/1350): Alistair to review.  Greg walked him through the process last week.
+- Greg to use his discretion on how to integrate the upcoming parameter file changes
 
 *Reviews*
+- [Prescribed Fire (#1360)](https://github.com/NGEET/fates/pull/1360)
+  - Ryan: is there another way that we could capture these prescribed parameters?
+    - Charlie: we could put it on the landuse file or make a specific prescribed fire file
+      - Consensus is that this might be a good idea as prescribed fire is site/region specific
+      - Greg: this would require new/updated infrastucture.  What does Xiulin's timeline look like; can she wait?
+  - Marcos: combine upper/lower along a fire dimension
+  - Ryan: Worthwhile to invite Xiulin speak on this?  Consensus is yes.  Charlie will reach out to her and Lara.
   
 *New*
+- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371)
+  - The localization number can be integer for now, but in future for landuse specific nocomp, it should a real number. 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [NEON-FATES-NIWO failing run (ctsm#3038)](https://github.com/ESCOMP/CTSM/issues/3038)
+    - Seeing negative `coszen` value, which is causing crash.  Possibly valid coszen due to sun being below zenith if site is on ridge?
+    - Likely due to recent two-stream fix with ctsm5.3.034.
+- [FATES errsol balance error with cam7 (ctsm#3043)](https://github.com/ESCOMP/CTSM/issues/3043)
+  - Some part of the model thinks that there is no reflected radiation (`fsr = 0`).  Likely due to recent two-stream fix with ctsm5.3.034.
 - [potential logging bug (#1367)](https://github.com/NGEET/fates/issues/1367)
 - [change use_fates_potentialveg (#1318)](https://github.com/NGEET/fates/discussions/1318)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-### Trimming with midpoints
+- Rosie: Working on hand tuning.
+- Adrianna: currently working on other deliverables not related to global calibration 
 
-### FATES specific surface dataset discussion
+### Walk on topics
+
+- slamax, slatop being the same?
+  - Marcos: this means there will be no plasticity.
+    - Charlie: Typically for grasses/shrubs
   
 ***
 
@@ -51,9 +70,7 @@
 - [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [x] FATES-specific surface dataset
-
-### Wins and Whimsy :tada:
+- [ ] FATES-specific surface dataset
 
 ### Machine status and notices :desktop_computer:
 
@@ -125,8 +142,6 @@
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
-### Wins and Whimsy :tada:
-
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none planned
@@ -193,8 +208,6 @@
 - [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 - [x] [XML Parameters](https://docs.google.com/document/d/1ufKlQzQAtBQLFwICfnv59Kp7QslgdUT2CIfuh0D5mIM/edit?usp=sharing) (10 minutes)
-
-### Wins and Whimsy :tada:
 
 ### Machine status and notices :desktop_computer:
 
