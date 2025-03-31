@@ -61,6 +61,7 @@
     - Charlie: Typically for grasses/shrubs
 - Rosie: SLA unit conversion sheet and paper results comparison
   - Marcos: qualitatively the numbers look correct relative to his recent TRY analysis
+    - Be mindful of where in the canopy the measurement was made, which can skew results. 
   - Jennifer: recommending making a synthesis table of all the SLA/LMA results that group has
   
 ***
