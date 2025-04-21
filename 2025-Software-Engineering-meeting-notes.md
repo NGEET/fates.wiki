@@ -7,6 +7,10 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
+### Wins and Whimsy :tada:
+
+- Successful ESS-PI and ESS-CIWG meetings
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tue 6 May
@@ -20,12 +24,22 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated* 
+- [sp mode data driver (CTSM#2952)](https://github.com/ESCOMP/CTSM/pull/2952), [excess respiration unit fix (#1372)](https://github.com/NGEET/fates/pull/1372), 
+[Seed bank (#1338)](https://github.com/NGEET/fates/pull/1338)
 
 *Testing*
+- [trivial radiation transmission fix (#1376)](https://github.com/NGEET/fates/pull/1376)
+- [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): waiting on #1376 integration
+- [increase ncl max (#1315)](https://github.com/NGEET/fates/pull/1315)
 
 *Reviews*
+- [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam and Adrianna have reviewed.  Xiulin has addressed recommendations.  To be tested.
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): ready for re-review
   
 *New*
+- [Add bc_out vars for HLM NBP and TOTECOSYSC (#1382)](https://github.com/NGEET/fates/pull/1382)
+- [10-day memory migration (#1389)](https://github.com/NGEET/fates/pull/1389): should be b4b
+- [pft-specific cold deciduous parameters (#1392)](https://github.com/NGEET/fates/pull/1392)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
