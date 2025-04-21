@@ -14,14 +14,22 @@
 
 ### ESS-PI meeting recap 
 
+- Ryan: Debjani Seehee (sp?) biogeochemical cycling work (lack of nutrient mineralize death spirals)
+  - Jennifer: her U.S. digital soil maps are great 
+- Jessica: Chongang showed results of stem respiration turned on with fates
+- Greg: Root phenology breakout presentation about decoupling root and leaf phenology
+- Jennifer: seperate disturbance timescales for above and belowground?
+- Ryan: anyone talking with Ben Sulman?  Maybe invite him to talk.
+  - Greg: He gave a lightning version of his ELM-PFLOTRAN alquimia talk
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tue 6 May
-- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 21 April
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 21 May
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Steven de Hertog
 - NGEE-Tropics Annual Meeting: 20-22 May
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
@@ -38,22 +46,38 @@
 *Reviews*
 - [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063): Needs review.  To be integrated prior to [#1350](https://github.com/NGEET/fates/pull/1350)
 - [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam and Adrianna have reviewed.  Xiulin has addressed recommendations.  Charlie talked to Xiulin about parameters.
+  - Concern about brining in all these parameters.  What about getting them into a landuse data set?
+  - Discuss further with Adrianna and Sam
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): Ready for re-review
   
 *New*
 - [Add bc_out vars for HLM NBP and TOTECOSYSC (#1382)](https://github.com/NGEET/fates/pull/1382)
+  - Corresponding e3sm pr.  We need a ctsm version, but this isn't copy/paste due to structural differences.
 - [10-day memory migration (#1389)](https://github.com/NGEET/fates/pull/1389): should be b4b
+  - Didn't incorporate into the running mean module, due to circular reference 
 - [pft-specific cold deciduous parameters (#1392)](https://github.com/NGEET/fates/pull/1392)
+  - Charlie: suggest using nans for evergreen
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [canopy sorting problems with nclmax > 2 (#1388)](https://github.com/NGEET/fates/issues/1388)
-- [alternative models for cold deciduos phenology (#1390)](https://github.com/NGEET/fates/issues/1390)
+  - Very odd situation in which top two canopy layers were removed.  Ryan fixed the logic to make sure that we 
+  - Charlie thinks he might have seen something like this in his sort routine alternate he has initially working on.  Charlie likes Ryan's fix better.
+- [alternative models for cold deciduos phenology (#1390)](https://github.com/NGEET/fates/issues/1390): consensus is that this would be a good update
+  - Would be more relvant for someone conducting updates for the boreal region
 - [inventory file read error during gridded sim (#1391)](https://github.com/NGEET/fates/issues/1391)
-- [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393)
+  - ED2 fix used a MPI_barrier to avoid this
+  - Could the issue be the ctrl file itself?
+  - Switch to netcdf?
+  - Run restart file and hack the file?
+  - Related: Yilin to ask Gautam about getting someone to help couple ELM and ParFlow
+- [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393): somehow code is allowing trim factors below 30%
+  - Charlie has a quick fix to address this
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Jessie: tropical run with Rosie's parameter file with continent and pft specific allometries
+- Ryan: BCI calibration using OLMT on perlmutter
 
 ### Walk on topics
 
