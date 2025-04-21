@@ -1,6 +1,7 @@
 # April 21, 2025
 
 - [ ] Wins (1 min)
+- [ ] ESS-PI meeting review
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
@@ -10,6 +11,8 @@
 ### Wins and Whimsy :tada:
 
 - Successful ESS-PI and ESS-CIWG meetings
+
+### ESS-PI meeting recap 
 
 ### Machine status and notices :desktop_computer:
 
@@ -34,7 +37,7 @@
 
 *Reviews*
 - [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063): Needs review.  To be integrated prior to [#1350](https://github.com/NGEET/fates/pull/1350)
-- [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam and Adrianna have reviewed.  Xiulin has addressed recommendations.  To be tested.
+- [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam and Adrianna have reviewed.  Xiulin has addressed recommendations.  Charlie talked to Xiulin about parameters.
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): Ready for re-review
   
 *New*
@@ -48,7 +51,6 @@
 - [alternative models for cold deciduos phenology (#1390)](https://github.com/NGEET/fates/issues/1390)
 - [inventory file read error during gridded sim (#1391)](https://github.com/NGEET/fates/issues/1391)
 - [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393)
-
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
