@@ -29,12 +29,13 @@
 
 *Testing*
 - [trivial radiation transmission fix (#1376)](https://github.com/NGEET/fates/pull/1376)
-- [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): waiting on #1376 integration
+- [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): Waiting on #1376 integration
 - [increase ncl max (#1315)](https://github.com/NGEET/fates/pull/1315)
 
 *Reviews*
+- [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063): Needs review.  To be integrated prior to [#1350](https://github.com/NGEET/fates/pull/1350)
 - [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): Sam and Adrianna have reviewed.  Xiulin has addressed recommendations.  To be tested.
-- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): ready for re-review
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386): Ready for re-review
   
 *New*
 - [Add bc_out vars for HLM NBP and TOTECOSYSC (#1382)](https://github.com/NGEET/fates/pull/1382)
@@ -42,6 +43,11 @@
 - [pft-specific cold deciduous parameters (#1392)](https://github.com/NGEET/fates/pull/1392)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [canopy sorting problems with nclmax > 2 (#1388)](https://github.com/NGEET/fates/issues/1388)
+- [alternative models for cold deciduos phenology (#1390)](https://github.com/NGEET/fates/issues/1390)
+- [inventory file read error during gridded sim (#1391)](https://github.com/NGEET/fates/issues/1391)
+- [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393)
 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
