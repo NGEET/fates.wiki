@@ -1,11 +1,11 @@
 # April 28, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -18,6 +18,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 8 May, Qing Zhu
+  - Ryan: Ben Sulman TBD 
 - NGEE-Tropics Annual Meeting: 20-22 May
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
@@ -34,20 +35,46 @@
 *Reviews*
 - [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063)
 - [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): how to handle parameters?
-  
+  - Adrianna: Fire development branch?
+  - Adrianna: how does this comport with Rosie's observed fire work?
+    - Charlie: very different (Rosie's is more global carbon cycle)
+  - Consensus is to bring this in as normal
+    - Coordinate with the eventual parameter file update
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393)
   - Charlie has a quick fix to address this
 
+### Code freeze coordination preview discussion
+
+- Code freeze release date: late summer 2025
+- Currently in code "chill"
+  - B4B changes and parameter file updates for calibration
+- Will to send out a meeting invite
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- Adrianna: no update
+- Jessie and Rosie are out 
 
 ### Walk on topics
 
-***
+- Marcos: soil depth discussion
+  - CLM can define the bedrock depths, but not with ELM
+  - variable: `zbedrock`
+  - discussion: https://github.com/E3SM-Project/E3SM/discussions/7297
+    - Marcos to make fates-side discussion
+  - Marcos to initially hardcode update in ELM to run analysis.
+    - If analysis shows that this makes a difference, he will 
+  - Ryan: https://github.com/NGEET/fates/issues/732
+  - Ryan: we should prioritize this
+  - Greg to test https://github.com/ESCOMP/CTSM/pull/1902
+    - Katie seems to suggest that this should be working: https://github.com/NGEET/fates/issues/732
+- Adrianna: grad student leaf layer cohort question
+  - Ryan: leaf layers should always start with index 1 for each cohort (the figure provided was incorrect)
 
+***
 # April 21, 2025
 
 - [x] Wins (1 min)
