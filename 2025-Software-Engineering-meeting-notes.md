@@ -1,12 +1,62 @@
 # April 21, 2025
 
 - [ ] Wins (1 min)
-- [ ] ESS-PI meeting review
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tue 6 May
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 21 May
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+- NGEE-Tropics Annual Meeting: 20-22 May
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated* 
+- [trivial radiation transmission fix (#1376)](https://github.com/ngeet/fates/pull/1376), [vegetation bin indexing (#1364)](https://github.com/NGEET/fates/pull/1364), 
+[leaf sun-shade fraction (#1377)](https://github.com/NGEET/fates/pull/1377)
+
+*Testing*
+- [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918): Waiting on #1376 integration
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252#discussion_r1932964386)
+  - Coordinate with [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058)
+
+*Reviews*
+- [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063)
+- [Prescribed fire (#1360)](https://github.com/NGEET/fates/pull/1360): how to handle parameters?
+  
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [`fates_trim_limit` not enforced (#1393)](https://github.com/NGEET/fates/issues/1393)
+  - Charlie has a quick fix to address this
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+
+### Walk on topics
+
+***
+
+# April 21, 2025
+
+- [x] Wins (1 min)
+- [x] ESS-PI meeting review
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
