@@ -9,6 +9,7 @@
 
 ### Wins and Whimsy :tada:
 
+- Ryan: spending hands-on time with OLMT
 
 ### Machine status and notices :desktop_computer:
 
