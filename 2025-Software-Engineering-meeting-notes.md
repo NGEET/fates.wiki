@@ -17,7 +17,7 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 8 May, Qing Zhu
 - NGEE-Tropics Annual Meeting: 20-22 May
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
