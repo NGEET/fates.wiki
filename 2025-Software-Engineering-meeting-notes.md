@@ -32,6 +32,8 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [Fuel consumed not zeroed when no fire (#1400)](https://github.com/NGEET/fates/issues/1400)
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk on topics
