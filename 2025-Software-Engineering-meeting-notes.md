@@ -1,17 +1,17 @@
 # May 05, 2025
 
-- [ ] Wins (1 min)
-  - [E3SM API 39](https://github.com/E3SM-Project/E3SM/pull/6918)
-- [ ] Machine status and meeting notices (5 min)
-  - Perlmutter: 06/18/25 6:00-22:00 PDT Scheduled Maintenance
-  - Derecho: No known outages planned?
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [CLM6 Freeze](https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?usp=sharing) (10 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [CLM6 Freeze](https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?usp=sharing) (10 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+- [E3SM API 39](https://github.com/E3SM-Project/E3SM/pull/6918)
+- Adrianna: personally defined PFTs working in nocomp-fbg mode
+  - Potential presentation at FATES modeling meeting
 
 ### Machine status and notices :desktop_computer:
 
@@ -22,25 +22,36 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 8 May, Qing Zhu
 - NGEE-Tropics Annual Meeting: 20-22 May
+- Jennifer: MRV talk tomorrow.  Where to advertise?
+  - Consensus is that its ok for Jennifer to advertise on the FATES modeling meeting list
 
-### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1
 
 *Integrated* 
 - [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918)
 
-*Testing*
+*On Hold*
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252): waiting on `ctsm5.3.042` tag completion
   - [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058) and [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063) to come in together as `ctsm5.3.043`
 
-*Reviews*
+*Testing*
+- [Leaf phenology parameter simplification (#1355)](https://github.com/NGEET/fates/pull/1355): This should be b4b.  Test next without other non-b4b parameter file updates to confirm.
+  - [Competitive Exclusion to -1 (#1358)](https://github.com/NGEET/fates/pull/1358) and [default logging parameters (#1359)](https://github.com/NGEET/fates/pull/1359): non-b4b?
+
+*Prioritization*
+- Ryan: Phenology change priotization relative to the CLM6-FATES code freeze? 
+  - Marcos: The science updates should come in *after* the code freeze.
+- [Facilitate crops in SP mode (#817)](https://github.com/NGEET/fates/pull/817)
+  - Adrianna: This should work.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Fuel consumed not zeroed when no fire (#1400)](https://github.com/NGEET/fates/issues/1400)
+  - Adrianna: this will impact diagnostics, but does not actually impact the internal spitfire calculations.
+    - Should be a simple PR fix, but Xiulin noted there are other spitfire variables that have similar issues.  Adrianna asked for list of these to wrap into one PR fix.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
-
-### Walk on topics
+- deferred
 
 
 ***

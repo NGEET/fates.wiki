@@ -18,6 +18,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 08 May | Qing Zhu | Modeling fire risks and impacts at climate scale |
 | 22 May | *TBD* | Cancelling, NGEE-Tropics Annual Meeting |
 | 05 Jun | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
+| *TBD*  | Adrianna Foster | User-defined PFTs |
 
 ## 2024
 
