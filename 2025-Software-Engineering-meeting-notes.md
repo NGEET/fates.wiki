@@ -1,6 +1,7 @@
 # May 05, 2025
 
 - [ ] Wins (1 min)
+  - [E3SM API 39](https://github.com/E3SM-Project/E3SM/pull/6918)
 - [ ] Machine status and meeting notices (5 min)
   - Perlmutter: 06/18/25 6:00-22:00 PDT Scheduled Maintenance
   - Derecho: No known outages planned?
