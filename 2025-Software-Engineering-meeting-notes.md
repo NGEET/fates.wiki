@@ -6,6 +6,7 @@
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] [CLM6 Freeze](https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?usp=sharing)
 
 ### Wins and Whimsy :tada:
 
