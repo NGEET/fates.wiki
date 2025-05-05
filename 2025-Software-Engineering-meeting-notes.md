@@ -1,3 +1,43 @@
+# May 05, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tue 6 May
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wed 21 May
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 8 May, Qing Zhu
+- NGEE-Tropics Annual Meeting: 20-22 May
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated* 
+- [Update to API 39 (E3SM#6918)](https://github.com/E3SM-Project/E3SM/pull/6918)
+
+*Testing*
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252): waiting on `ctsm5.3.042` tag completion
+  - [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058) and [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063) to come in together as `ctsm5.3.043`
+
+*Reviews*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk on topics
+
+
+***
 # April 28, 2025
 
 - [x] Wins (1 min)
