@@ -1,13 +1,15 @@
 # May 12, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+- #1252 is in!
+- Rosie and Sam R were able to meet IRL last week.
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,8 +22,9 @@
   - Changed to one day, virtual
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 22 May, TBD
   - Originally slated to be cancled due to NGEET annual meeting.  Reinstate?
+  - Consensus: leave as canceled
 
-### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated* 
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252), [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058), [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063)
@@ -31,25 +34,44 @@
   - Tested #1358 + #1359 parameter updates together.  Results approved.
   - [Update fates default param (API 40)(CTSM#3087)](https://github.com/ESCOMP/CTSM/pull/3087) to be updated and coordinated with #1406
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): waiting on Bharat to re-test with e3sm#7182
+  - Ryan to make update to facilitate working with ctsm. 
+  - Greg to reach out to Bharat next week if necessary.
+  - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): Coordinate with L2F.  Ryan to review, low priority.
 
 *Testing*
 - [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag
 
 *Reviews*
-- [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): ready for review, low priority
-  - Needs to come in prior to #1353, but does not technically need to be coordinated.  Wait until Bharat tests?
 
 *Prioritization and [CLM6 freeze](https://github.com/orgs/NGEET/projects/17)*
-
+- On track.  Three required pull requests complete.  
+- Reviewed [#817](https://github.com/NGEET/fates/pull/817) with Rosie.  Agreed that we can close this as this is working in NorESM and CTSM without #817.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-### 
+- [Biophysical variables by land use type? (#1404)](https://github.com/NGEET/fates/issues/1404)
+  - Charlie just create [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/issues/1407) to address this
+  - Sam R to review.
+  - Charlie was unsure if the location of the call was ok with everyone.
+    - Ryan and Greg thinks this is an ok compromise for now. 
+
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-- Adrianna: `CRUJRA` versus `GSWP3` comparison
+- Adrianna: CRUJRA versus GSWP3 comparison
+  - GPP is higher with the former than the latter (was already high with GSWP3)
+- Charlie: Used Rosie's parameter file and re-ran some land use cases.  C3 grasses is failing (again).
+  - Charlie is ok with the c3 being overproductive giving that he's enabling grazing.
+    - Rosie recalls that she was seeing overproductive c3 in tibet.  She may have tweaked parameters to suppress this.
+  - Charlie thinks that he'll need to iterate on this a bit.
 
+### Walk-on Topics
+
+- Rosie: FATES crashing with 2 deg simulations, but not 1 deg sims.  Haven't run with this resolution before.
+  - Matvey thought it may be related to bcleaf being zero?
+    - Ryan was uncertain about this.
+    - FYI, Matvey is away this week. 
+    
 
 ***
 # May 05, 2025
