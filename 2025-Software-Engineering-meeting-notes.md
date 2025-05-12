@@ -1,3 +1,49 @@
+# May 12, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [CLM6 Freeze](https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?usp=sharing) (10 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 3 June (regular)
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 21 May
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- NGEE-Tropics Annual Meeting: Wed 21 May
+  - Changed to one day, virtual
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 22 May, TBD
+  - Originally slated to be cancled due to NGEET annual meeting.  Reinstate?
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1
+
+*Integrated* 
+- [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252), [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058), [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063)
+
+*On Hold*
+
+*Testing*
+
+*Prioritization*
+
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [CLM6 freeze](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Adrianna: `CRUJRA` versus `GSW3P` comparison
+
+
+***
 # May 05, 2025
 
 - [x] Wins (1 min)
