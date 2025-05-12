@@ -13,7 +13,7 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tuesday 3 June (regular)
-- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 21 May
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 21 May (regular)
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -28,8 +28,17 @@
 - [Refactor per-ageclass history (#1252)](https://github.com/NGEET/fates/pull/1252), [update AllVars history (CTSM#3058)](https://github.com/ESCOMP/CTSM/pull/3058), [Electron transport namelist pass fix (CTSM#3063)](https://github.com/ESCOMP/CTSM/pull/3063)
 
 *On Hold*
+- [API 40 default parameter update (#1406)](https://github.com/NGEET/fates/pull/1406): "Super" PR.  Needs B4B #1355 remote branch merged in.
+  - Tested #1358 + #1359 parameter updates together.  Results approved.
+  - [Update fates default param (API 40)(CTSM#3087)](https://github.com/ESCOMP/CTSM/pull/3087) to be updated and coordinated with #1406
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): waiting on Bharat to re-test with e3sm#7182
 
 *Testing*
+  - [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag
+
+*Reviews*
+- [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): ready for review, low priority
+  - Needs to come in prior to #1353, but does not technically need to be coordinated.  Wait until Bharat tests?
 
 *Prioritization*
 
@@ -40,7 +49,7 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
-- Adrianna: `CRUJRA` versus `GSW3P` comparison
+- Adrianna: `CRUJRA` versus `GSWP3` comparison
 
 
 ***
