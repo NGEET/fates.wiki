@@ -5,7 +5,6 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [CLM6 Freeze](https://docs.google.com/document/d/1G_aNLoV3OTHVFIdKb6KUQDaJA8z3K3-wxzFaHISHBfg/edit?usp=sharing) (10 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
@@ -34,18 +33,18 @@
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): waiting on Bharat to re-test with e3sm#7182
 
 *Testing*
-  - [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag
+- [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag
 
 *Reviews*
 - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): ready for review, low priority
   - Needs to come in prior to #1353, but does not technically need to be coordinated.  Wait until Bharat tests?
 
-*Prioritization*
+*Prioritization and [CLM6 freeze](https://github.com/orgs/NGEET/projects/17)*
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-### [CLM6 freeze](https://github.com/orgs/NGEET/projects/17)
+### 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
