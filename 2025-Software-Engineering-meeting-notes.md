@@ -38,6 +38,7 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk-on Topics
+- https://github.com/NorESMhub/CTSM/pull/137
 
 ***
 
