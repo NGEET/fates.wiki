@@ -34,6 +34,8 @@
 - [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): Greg connected with Bharat and got the parameter file he was using to replicate his test case (AD spin up only).
   - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): Has a circular dependency error that needs to be addressed.
 
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Error in logging when restart from previous simulation w/out logging in API37 (#1410)](https://github.com/NGEET/fates/issues/1410)
