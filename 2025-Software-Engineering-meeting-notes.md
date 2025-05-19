@@ -1,12 +1,12 @@
 # May 19, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -25,7 +25,12 @@
 
 *Testing*
 - [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag (ctsm5.3.045)
-- [use `trim_limit` as floor of trimming (#1395)](https://github.com/NGEET/fates/pull/1395): Approved.  In testing queue.
+  - One of our sp mode tests we call the dry deposition scheme, which uses `itypes`, causing test failure
+  - Charlie: which traits?
+    - Ryan: not sure, Wesley table?
+  - Rosie: NorESM has an update to directly associate dry dep pfts to fates pfts.  Matvey will push that back to ctsm at some point in the future
+    - Ryan: Create issue to track this and note NorESM update
+- [use `trim_limit` as floor of trimming (#1395)](https://github.com/NGEET/fates/pull/1395): Approved.  In testing queue.  Charlie to review one minor question.
 
 *On Hold*
 - [API 40 default parameter update (#1406)](https://github.com/NGEET/fates/pull/1406) and [Update fates default param (API 40)(CTSM#3087)](https://github.com/ESCOMP/CTSM/pull/3087) to be tested once ctsm5.3.045
@@ -35,6 +40,7 @@
   - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): Has a circular dependency error that needs to be addressed.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- No updates
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -42,9 +48,15 @@
 - [Expand `rmean_type` for other aggregation metrics (#1408)](https://github.com/NGEET/fates/issues/1408)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+- deferred
 
 ### Walk-on Topics
 - Balance check issue for NBP in CTSM https://github.com/NorESMhub/CTSM/pull/137
+  - Related: https://github.com/NGEET/fates/pull/1382
+  - TL;DR fates balance check is daily, but NorESM/CTSM has half-hourly check.  Do we need a virtual NPP pool?
+    - This has implications for AR and fire fluxes as well
+  - We need to flow chart this out
+  - Ryan: note that there is interest in NGEET that would provide high-frequency data which they want to represent in the model. 
 
 ***
 
