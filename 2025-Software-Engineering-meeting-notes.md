@@ -38,7 +38,7 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk-on Topics
-- https://github.com/NorESMhub/CTSM/pull/137
+- Balance check issue for NBP in CTSM https://github.com/NorESMhub/CTSM/pull/137
 
 ***
 
