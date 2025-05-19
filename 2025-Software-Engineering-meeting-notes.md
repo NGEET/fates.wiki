@@ -25,6 +25,7 @@
 
 *Testing*
 - [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag (ctsm5.3.045)
+- [use `trim_limit` as floor of trimming (#1395)](https://github.com/NGEET/fates/pull/1395): Approved.  In testing queue.
 
 *On Hold*
 - [API 40 default parameter update (#1406)](https://github.com/NGEET/fates/pull/1406) and [Update fates default param (API 40)(CTSM#3087)](https://github.com/ESCOMP/CTSM/pull/3087) to be tested once ctsm5.3.045
@@ -34,6 +35,9 @@
   - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): Has a circular dependency error that needs to be addressed.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Error in logging when restart from previous simulation w/out logging in API37 (#1410)](https://github.com/NGEET/fates/issues/1410)
+- [Expand `rmean_type` for other aggregation metrics (#1408)](https://github.com/NGEET/fates/issues/1408)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
