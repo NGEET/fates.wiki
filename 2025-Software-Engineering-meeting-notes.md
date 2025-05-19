@@ -1,3 +1,46 @@
+# May 19, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 3 June (regular)
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 21 May (regular)
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- NGEE-Tropics Annual Meeting: Wed 21 May
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 05 June, Jenny Kowalczyck
+   - Send out cancellation notice for 22 May
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Testing*
+- [Initializing itype as `spval` for fates patches (CTSM#2935)](https://github.com/ESCOMP/CTSM/pull/2935): Ryan testing, next ctsm tag (ctsm5.3.045)
+
+*On Hold*
+- [API 40 default parameter update (#1406)](https://github.com/NGEET/fates/pull/1406) and [Update fates default param (API 40)(CTSM#3087)](https://github.com/ESCOMP/CTSM/pull/3087) to be tested once ctsm5.3.045
+
+*Stuck*
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): Greg connected with Bharat and got the parameter file he was using to replicate his test case (AD spin up only).
+  - [Pass nutrient supplemenation parameters (E3SM#7182)](https://github.com/E3SM-Project/E3SM/pull/7182): Has a circular dependency error that needs to be addressed.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Walk-on Topics
+
+***
+
 # May 12, 2025
 
 - [x] Wins (1 min)
