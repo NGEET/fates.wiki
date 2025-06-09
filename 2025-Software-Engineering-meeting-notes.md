@@ -27,6 +27,9 @@
 - [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg deconflicting against recent history refactor.  Adrianna and Sam R to approve.
 - [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412): Test independently and merge into #1360
 
+*Stuck*
+- [increase ncl max from 2 to 3 (#1315)](https://github.com/NGEET/fates/pull/1315): Ryan working on addressing promotion edge case 
+
 *Under review*
 - [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382): Ryan reviewed.  To discuss.
   - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
