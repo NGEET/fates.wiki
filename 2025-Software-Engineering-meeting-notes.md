@@ -9,6 +9,7 @@
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+- Acknowledging efforts of the calibration team
 
 ### Machine status and notices :desktop_computer:
 
