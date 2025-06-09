@@ -29,10 +29,10 @@
 - [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412): Test independently and merge into #1360
 
 *Under review*
-- [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382)
+- [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382): Ryan reviewed.  To discuss.
   - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
-  - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137)
-- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371)
+  - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137): Will Rosie/Matvey create PR to ESCOMP?
+- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): To be approved soon.
 - [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
 - [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407)
 
