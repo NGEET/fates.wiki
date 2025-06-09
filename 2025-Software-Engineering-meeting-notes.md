@@ -50,6 +50,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Roundoff error too large when running land use and `ne30` grid (#1417)](https://github.com/NGEET/fates/issues/1417)
+- [Potential bug in logging model](https://github.com/NGEET/fates/issues/1367)
 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
