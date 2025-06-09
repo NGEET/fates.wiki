@@ -22,8 +22,10 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
-- [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412)
-- [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350)
+- [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350): Ready for regression testing.
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg to start testing soon.  Adrianna and Sam R to approve.
+  - Needs HLM-side PR drafts
+- [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412): Test independently and merge into #1360
 
 *Under review*
 - [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382)
@@ -33,12 +35,13 @@
 - [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
 - [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407)
 
-
 *New*
-- [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419)
+- [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419): simple PR to be merged into #1412 or #
 - [Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414)
 - [Btran (of ftc) based drought deciduous phenology thresholds (#1411)](https://github.com/NGEET/fates/pull/1411)
 
+*Draft*
+- [Crown fire Scott & Reinhardt 2001 (#1362)](https://github.com/NGEET/fates/pull/1362/): Xiulin actively working on this
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - No updates
