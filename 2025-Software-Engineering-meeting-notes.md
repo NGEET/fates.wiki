@@ -22,7 +22,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
-- [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350): Ready for regression testing.
+- [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350): Ready for regression testing.  Gives answers that are just as sensible as FvCB in this [notebook](https://colab.research.google.com/drive/1fPt7NklBwI-Eq5gE_MvToUSv_JZlsUN-?usp=sharing)
 - [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg to start testing soon.  Adrianna and Sam R to approve.
   - Needs HLM-side PR drafts
 - [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412): Test independently and merge into #1360
