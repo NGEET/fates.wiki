@@ -22,16 +22,29 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
+- [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412)
 
-*On Hold*
+*Under review*
+- [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382)
+  - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
+  - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137)
+- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371)
+- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
+- [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407)
+
 
 *New*
+- [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419)
+- [Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414)
+- [Btran (of ftc) based drought deciduous phenology thresholds (#1411)](https://github.com/NGEET/fates/pull/1411)
 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - No updates
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Roundoff error too large when running land use and `ne30` grid (#1417)](https://github.com/NGEET/fates/issues/1417)
 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
