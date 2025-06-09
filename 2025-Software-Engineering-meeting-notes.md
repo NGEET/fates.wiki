@@ -33,11 +33,11 @@
   - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137): Will Rosie/Matvey create PR to ESCOMP?
 - [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): To be approved soon.
 - [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
-- [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407)
+- [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407): Sam reviewed.  Relative location on CLM6 freeze priority queue?
 
 *New*
 - [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419): simple PR to be merged into #1412 or #
-- [Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414)
+- [Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414): New simple b4b PR. 
 - [Btran (of ftc) based drought deciduous phenology thresholds (#1411)](https://github.com/NGEET/fates/pull/1411)
 
 *Draft*
