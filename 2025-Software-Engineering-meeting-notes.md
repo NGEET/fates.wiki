@@ -19,11 +19,21 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD, Jenny Kowalczyck
+  - Other future talks?
+    - (Ryan) Nick Smith, Trevor Keenan?
+    - Jennifer to check in with Trevor about the GEE-FATES work
+    - (Greg) Pierre Gentine presented differentiable land mode at [GEWEX ML4LM](https://www.gewex.org/project/ml4lm/2025-ml4lm-webinar-series/) (advertised by ILMF newlist)
+      - https://arxiv.org/abs/2411.09654
+    - Julian Lamour about JB implementation?
+- Marcos: More european FATES users (e.g. Ghent); should we revisit the meeting times for various meetings?
+  - (Greg) Rosie's CET meeting still going?
+  - (Ryan) Survey FATES users?
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
 - [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350): Ready for regression testing.  Gives answers that are just as sensible as FvCB in this [notebook](https://colab.research.google.com/drive/1fPt7NklBwI-Eq5gE_MvToUSv_JZlsUN-?usp=sharing)
+  - Ryan: technote update?  Jessie: Julien provided PDF explainer.
 - [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg deconflicting against recent history refactor.  Adrianna and Sam R to approve.
 - [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412): Test independently and merge into #1360
 
@@ -35,13 +45,18 @@
   - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
   - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137): Will Rosie/Matvey create PR to ESCOMP?
 - [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): To be approved soon.
-- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
+- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397): Ryan and Matvey having a discussion wrt do_alb pull request.
 - [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407): Sam reviewed.  Relative location on CLM6 freeze priority queue?
 
 *New*
 - [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419): simple PR to be merged into #1412 or #
 - [Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414): New simple b4b PR. 
-- [Btran (of ftc) based drought deciduous phenology thresholds (#1411)](https://github.com/NGEET/fates/pull/1411)
+- [Btran (of ftc) based drought deciduous phenology thresholds (#1411)](https://github.com/NGEET/fates/pull/1411): Replaced soil moisture threshold with BTRAN
+  - Motivation: should help address hydraulic failure mortality issue (#1363)
+  - Ryan: instaneous or smoothed?  A: Smoothed.
+  - This looks bigger than it actually is as it builds on four other PRs
+  - Seperate PR: reconcile `fates_mort_hf_flc_threshold` and `fates_mort_hf_sm_threshold` given #1411 changes?
+  - Future discussion: Get rid of matrix potential options in favor or btran?
 
 *Draft*
 - [Crown fire Scott & Reinhardt 2001 (#1362)](https://github.com/NGEET/fates/pull/1362/): Xiulin actively working on this
@@ -53,11 +68,19 @@
 
 - [Roundoff error too large when running land use and `ne30` grid (#1417)](https://github.com/NGEET/fates/issues/1417)
 - [Potential bug in logging model](https://github.com/NGEET/fates/issues/1367)
-
+  - Jessie: can make PR that fixes harvest tag, but history variable isn't updating (`hio_m7_si_scpf`)
+    - `lmort_direct` doesn't seemed to be passed to history correctly
+    - Potentially due to `LoggingMortality_frac`
+    - Check in with landuse folks to see if `m7` is reporting non zero for expected logging 
+    - Jessie to make a draft PR to handle the harvest tag initialization issue. Add in fix to `lmort_direct` (as needed).
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Walk-on Topics
+
+- Allometry discussion (Ryan and Elyas)
+  - Jessie's [continent specific slides](https://docs.google.com/presentation/d/1wrwdl-DW1UwESPeY-zrkIDIs1VrX4kYqwTznTsSOwn8/edit?usp=sharing)
+  - 
 
 ***
 

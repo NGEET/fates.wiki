@@ -113,3 +113,5 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
   - History of FATES and ED2
   - NorESM team (user friendly fates interface)
 - Tom Buckley
+- Trevor Kennan (GEE-FATES?)
+- Pierre Gentine, [DifferLand Model](https://zenodo.org/records/14009133)
