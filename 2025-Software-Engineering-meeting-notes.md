@@ -23,6 +23,7 @@
 
 *Testing*
 - [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412)
+- [Add Johnson and Berry 2021 electron transport model option (#1350)](https://github.com/NGEET/fates/pull/1350)
 
 *Under review*
 - [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382)
