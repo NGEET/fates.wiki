@@ -24,6 +24,9 @@
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
+- SP mode tag freeze
+- CESM3 answer changing freeze has shifted to November
+
 ### [Moss model](https://www.sciencedirect.com/science/article/pii/S030438001930273X) integration discussion
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
