@@ -5,7 +5,7 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
-- [ ] Moss model integration discussion
+- [ ] [Moss model](https://www.sciencedirect.com/science/article/pii/S030438001930273X) integration discussion
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
@@ -24,7 +24,7 @@
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
-### Moss-model integration discussion
+### [Moss model](https://www.sciencedirect.com/science/article/pii/S030438001930273X) integration discussion
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
