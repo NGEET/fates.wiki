@@ -18,7 +18,10 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): TBD, Jenny Kowalczyck
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 3 July, Jenny Kowalczyck
+- Handover/Offboarding meeting planning
+  - No comp calibration
+  - Phenology updates
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
