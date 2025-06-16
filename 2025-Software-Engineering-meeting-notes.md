@@ -52,10 +52,10 @@
 - [Software design doc](https://docs.google.com/document/d/1FookQBy-MPI_J5swU0yhjIBlskLSD40UB4_om-JNZTw)
 - [samsrabin/fates PR #2: [WIP] Moss](https://github.com/samsrabin/fates/pull/2/files)
 
-**General idea:** Moss has some maximum photosynthetic rate that is reduced by multiplicative factors representing light and moisture availability. Moss layer can build up over time.
+**General idea:** Moss has some maximum photosynthetic rate that is reduced by multiplicative factors representing light and moisture availability. Moss layer can build up over time and contributes to fuel. We'd like to have at least two moss PFTs that have different "preferences" regarding shade. Stretch goals include (a) nitrogen limitation, (b) effects of moss on tree regeneration.
 
 **Major questions:**
-- How to handle water (interception, evapotranspiration, limitation)? **Will check if LiBry can offer anything here.**
+- How to handle water (interception, limitation)? BTRAN doesn't really work because it's all about roots, which mosses don't have. **Will check if LiBry can offer anything here.**
 - How to handle fraction area coverage: Assume 100%? Treat like grass? 100% assumption complicates comparisons with observations, which are mostly just % cover (not biomass).
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
