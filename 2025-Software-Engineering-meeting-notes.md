@@ -50,8 +50,11 @@
 - [Foster et al. (2019, _Ecological Modelling_)](https://www.sciencedirect.com/science/article/pii/S030438001930273X)
 - [Hansen, Foster, et al. (2023, _GMD_)](https://gmd.copernicus.org/articles/16/2011/2023/)
 - [Software design doc](https://docs.google.com/document/d/1FookQBy-MPI_J5swU0yhjIBlskLSD40UB4_om-JNZTw)
+- [samsrabin/fates PR #2: [WIP] Moss](https://github.com/samsrabin/fates/pull/2/files)
 
-Major questions:
+**General idea:** Moss has some maximum photosynthetic rate that is reduced by multiplicative factors representing light and moisture availability. Moss layer can build up over time.
+
+**Major questions:**
 - How to handle water (interception, evapotranspiration, limitation)? **Will check if LiBry can offer anything here.**
 - How to handle fraction area coverage: Assume 100%? Treat like grass? 100% assumption complicates comparisons with observations, which are mostly just % cover (not biomass).
 
