@@ -46,7 +46,14 @@
 - SP mode tag freeze
 - CESM3 answer changing freeze has shifted to November
 
-### [Moss model](https://www.sciencedirect.com/science/article/pii/S030438001930273X) integration discussion
+### Moss model integration discussion
+- [Foster et al. (2019, _Ecological Modelling_)](https://www.sciencedirect.com/science/article/pii/S030438001930273X)
+- [Hansen, Foster, et al. (2023, _GMD_)](https://gmd.copernicus.org/articles/16/2011/2023/)
+- [Software design doc](https://docs.google.com/document/d/1FookQBy-MPI_J5swU0yhjIBlskLSD40UB4_om-JNZTw)
+
+Major questions:
+- How to handle water (interception, evapotranspiration, limitation)? **Will check if LiBry can offer anything here.**
+- How to handle fraction area coverage: Assume 100%? Treat like grass? 100% assumption complicates comparisons with observations, which are mostly just % cover (not biomass).
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
