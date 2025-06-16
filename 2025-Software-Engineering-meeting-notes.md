@@ -25,6 +25,17 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*Integrated*
+- [Add Johnson and Berry 2021 electron transport model option](https://github.com/NGEET/fates/pull/1350), [SPITFIRE refactor of mortality](https://github.com/NGEET/fates/pull/1357)
+
+*Under Review*
+
+
+*New*
+- [Event based logging mortality fix #1422](https://github.com/NGEET/fates/pull/1422)
+- [Fix some bugs in testing #1423](https://github.com/NGEET/fates/pull/1423)
+- [promotion/demotion refactor and nclmax = 3 #1424](https://github.com/NGEET/fates/pull/1424)
+
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 - SP mode tag freeze
