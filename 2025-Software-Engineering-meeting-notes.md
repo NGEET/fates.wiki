@@ -20,8 +20,9 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 3 July, Jenny Kowalczyck
 - Handover/Offboarding meeting planning
-  - No comp calibration
-  - Phenology updates
+  - No comp calibration: Jessie to look at the week of June 24
+  - Phenology updates: Greg and Ryan to coordinate
+  - Party: Thursday June 26
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -44,6 +45,10 @@
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 - SP mode tag freeze
+  - Related: Charlie is tentatively planning on runngin TRENDY.  Coordination?
+    - Adrianna is running TRENDY for bigleaf.  She'll share the driver data and other common scripts, etc.
+      - Driver data is identical
+    - Q: what resolution?  0.5 deg?  Still TBD.
 - CESM3 answer changing freeze has shifted to November
 
 ### Moss model integration discussion
@@ -58,11 +63,25 @@
 - How to handle water (interception, limitation)? BTRAN doesn't really work because it's all about roots, which mosses don't have. **Will check if LiBry can offer anything here.**
 - How to handle fraction area coverage: Assume 100%? Treat like grass? 100% assumption complicates comparisons with observations, which are mostly just % cover (not biomass).
 
+**Followup**
+- Hui Tang's work?
+  - [Slides](https://docs.google.com/presentation/d/1O4GvH7MKlAb7nfH4vjdqbRmsr1jbrccZ/edit?slide=id.p1#slide=id.p1)
+  - [Personal FATES fork](https://github.com/huitang-earth/fates/tree/MossLichen_sci.1.43.2_api.14.2.0_soil) 
+  - Recommendation: Reach out to Rosie about this
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- No major issues to discuss
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
+- No updates
+
 ### Walk-on Topics
+
+- Marcos: simplifying the hydraulic mortality parameters to a single parameter
+  - The formulation between fates hydro on is different from hydro off; Is this what we want?
+    - Off: step function, not linear.
 
 ***
 
