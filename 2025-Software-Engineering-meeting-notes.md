@@ -64,6 +64,7 @@
 - How to handle fraction area coverage: Assume 100%? Treat like grass? 100% assumption complicates comparisons with observations, which are mostly just % cover (not biomass).
 
 **Followup**
+
 Hui Tang's work?
 - [Slides](https://docs.google.com/presentation/d/1O4GvH7MKlAb7nfH4vjdqbRmsr1jbrccZ/edit?slide=id.p1#slide=id.p1)
 - [Personal FATES fork](https://github.com/huitang-earth/fates/tree/MossLichen_sci.1.43.2_api.14.2.0_soil) 
