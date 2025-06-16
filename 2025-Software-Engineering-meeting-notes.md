@@ -29,7 +29,12 @@
 - [Add Johnson and Berry 2021 electron transport model option](https://github.com/NGEET/fates/pull/1350), [SPITFIRE refactor of mortality](https://github.com/NGEET/fates/pull/1357)
 
 *Under Review*
-
+- [Add variables needed for NBP and TOTECOSYSC to bc_out structure (#1382)](https://github.com/NGEET/fates/pull/1382): Ryan created PR to this branch.
+  - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
+  - [NBP outputs (NorESMhub/CTSM#137)](https://github.com/NorESMhub/CTSM/pull/137): Matvey started reviewing last week.  Check in on timing of PR back to ESCOMP with Rosie.
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Sam has re-reviewed and Xiulin has implemented recommended fixes.  
+  - Greg to deconflict against `main` which now includes the SPITFIRE mortality refactor
+- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): Greg merged [#1415](https://github.com/NGEET/fates/pull/1415) and reconciled differences.  Needs validation from Charlie.
 
 *New*
 - [Event based logging mortality fix #1422](https://github.com/NGEET/fates/pull/1422)
