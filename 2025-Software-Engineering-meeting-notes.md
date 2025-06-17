@@ -1,3 +1,40 @@
+# June 25, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Fire model update
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): 
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 18 June
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 3 July, Jenny Kowalczyck
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+### Fire model update
+
+### Walk-on Topics
+
+***
+
 # June 16, 2025
 
 - [x] Wins (1 min)
