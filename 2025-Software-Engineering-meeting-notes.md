@@ -33,6 +33,10 @@
 *Updates*
 - [Removing non doalb call of wrap_canopy_radiation for fates](https://github.com/ESCOMP/CTSM/pull/3051)
 - [Add variables needed for NBP and TOTECOSYSC to bc_out structure](https://github.com/NGEET/fates/pull/1382),[Add NBP, TOTECOSYSC, and related summary variables for FATES configurations](https://github.com/E3SM-Project/E3SM/pull/7231),[elm, understanding components of column level summary stocks](https://github.com/E3SM-Project/E3SM/issues/7432)
+- [Prescribed Fire](https://github.com/NGEET/fates/pull/1360)
+
+New
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
