@@ -16,6 +16,7 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): 
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 23 July
 
 ### Upcoming meetings and events :spiral_calendar: 
 
@@ -27,27 +28,48 @@
 - [Fix some bugs in testing #1423](https://github.com/NGEET/fates/pull/1423)
 
 *Testing*
-- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): Charlie approved updates.  Greg to test.
-- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg deconflicted.  In testing queue.
+- [Nocomp seed localization (#1371)](https://github.com/NGEET/fates/pull/1371): Charlie approved updates.  Greg testing.
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Greg deconflicted.  In testing queue.  Requires default parameter file update.
 
 *Updates*
-- [Removing non doalb call of wrap_canopy_radiation for fates](https://github.com/ESCOMP/CTSM/pull/3051)
-- [Add variables needed for NBP and TOTECOSYSC to bc_out structure](https://github.com/NGEET/fates/pull/1382),[Add NBP, TOTECOSYSC, and related summary variables for FATES configurations](https://github.com/E3SM-Project/E3SM/pull/7231),[elm, understanding components of column level summary stocks](https://github.com/E3SM-Project/E3SM/issues/7432)
-- [Prescribed Fire](https://github.com/NGEET/fates/pull/1360)
+- [Removing non doalb call of wrap_canopy_radiation for fates](https://github.com/ESCOMP/CTSM/pull/3051): Ryan working to clarify issues that Matvey is seeing this week. 
+- [Add variables needed for NBP and TOTECOSYSC to bc_out structure](https://github.com/NGEET/fates/pull/1382),[Add NBP, TOTECOSYSC, and related summary variables for FATES configurations](https://github.com/E3SM-Project/E3SM/pull/7231)
+  - Greg sent Rosie an email to get input on bringing NorESM/ctsm PR back to origin
+  - [elm, understanding components of column level summary stocks](https://github.com/E3SM-Project/E3SM/issues/7432): Ryan created to get clarification.
 - [nclmax=3](https://github.com/NGEET/fates/pull/1424)
+  - Comparison against 2 canopy layers (baseline)
+    - Higher stomatal conductance, veg carbon is kind of a wash.
+    - (Jennifer) Trimming dynamics with 3 layers?
+    - (Jessica) Related: Seed germination rate is too high in default and has been a problem.  Order of mag lower? 
 
 *New*
-[Parameter File Repo](https://github.com/NGEET/fates/pull/1425)
+- [Parameter File Tool repo](https://github.com/NGEET/fates/pull/1425): drafted
+  - Concern: decentralization will require duplication of code (testing or shared utilities) among test
+  - Consensus: Don't separate out the tools into separate repositories.  Condense landusedata and other fates tools into the same tool repository.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- No new issues
+- (Charlie) Tool issue forthcoming
+
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Fire model update
 
+- Edge area diagnostics added.  New testing.
+- Timeline: Merge this into main branch soon?
+  - Will include a feature switch
+- More updates
+
 ### Walk-on Topics
+
+- (Ryan) Trimming code update to include more terms
+  - Will not impact sp mode
+- (Adrianna) SP mode calibration simulations running
+- (Charlie) TRENDY forcing file update?
+  - Adrianna: waiting a week to find issues in the file
 
 ***
 

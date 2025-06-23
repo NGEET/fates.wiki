@@ -18,8 +18,10 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 08 May | Qing Zhu | Modeling fire risks and impacts at climate scale |
 | 22 May | *Canceled* | Cancelling, post NGEE-Tropics Annual Meeting |
 | 05 Jun | *Canceled* | |
-| *TBD*  | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
-| *TBD*  | Adrianna Foster | User-defined PFTs |
+| 19 Jun | *Canceled* | *Federal Holiday* |
+| 03 Jul | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
+| 17 Jul | Adrianna Foster | User-defined PFTs |
+| *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
 
 ## 2024
 
