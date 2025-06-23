@@ -36,6 +36,8 @@
 - [Prescribed Fire](https://github.com/NGEET/fates/pull/1360)
 - [nclmax=3](https://github.com/NGEET/fates/pull/1424)
 
+*New*
+[Parameter File Repo](https://github.com/NGEET/fates/pull/1425)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
