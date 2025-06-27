@@ -6,6 +6,7 @@
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Solar diffuse radiation in CLM
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 - [ ] Fire model update
 
@@ -25,6 +26,8 @@
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### Solar diffuse radiation in CLM (Charlie)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
