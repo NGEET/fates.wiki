@@ -32,7 +32,9 @@
   - None
 
 - Updated
+  - [NBP fates side updates in final testing](https://github.com/NGEET/fates/pull/1382)
   - [nclmax=3](https://github.com/NGEET/fates/pull/1315)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
