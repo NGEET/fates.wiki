@@ -55,15 +55,24 @@
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
+- Deferred, no new updates.  NBP is next relavent item.
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Remove unused turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
   - Should this be used, was it an oversight?  This is a commonly available observed trait.
   - This might be a good discussion point in the modeling meeting
 
-### Solar diffuse radiation in CLM (Charlie)
+### Solar diffuse radiation in ELM and CLM
+
+- Adrianna: default CLM-DATM allows model to determine diffuse or direct, but for TRENDY we need to run both explicitly
+  - Charlie: Does this capability exist in ELM?
+    - Reach out to Xiaojuan Yang who has been doing TRENDY runs with ELM
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+
+- Adrianna: calibration algorithm is in the works.  Was written in tensorflow, but changing to scipy.
+  - Issue: Want to be able to hold certain paramater values static during investigation which turns out to be very difficult to do tensorflow.
 
 ### Fire model update
 
@@ -71,8 +80,6 @@
   - Purely diagnostic output currently
   - Working on unit testing
   - Sam to draft a pull request
-
-### Walk-on Topics
 
 ***
 
