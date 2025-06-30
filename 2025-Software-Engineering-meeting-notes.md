@@ -23,9 +23,22 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+- Merged Recently
+  - [PR Template Update protecting SP](https://github.com/NGEET/fates/pull/1430)
+  - [Nocomp Seed Localization](https://github.com/NGEET/fates/pull/1371)
+  - [Have external seed rain only fall on a given PFT's nocomp patches](https://github.com/NGEET/fates/pull/1415)
+
+- New
+  - None
+
+- Updated
+  - [nclmax=3](https://github.com/NGEET/fates/pull/1315)
+
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Remove unused turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
 
 ### Solar diffuse radiation in CLM (Charlie)
 
