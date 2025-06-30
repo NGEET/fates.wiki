@@ -1,14 +1,14 @@
 # June 30, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Solar diffuse radiation in CLM
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Fire model update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Solar diffuse radiation in CLM
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Fire model update
 
 ### Wins and Whimsy :tada:
 
@@ -20,22 +20,37 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 3 July, Jenny Kowalczyck
+  - Charlie: Jenny confirmed
+  - Marcos added as future TBD
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-- Merged Recently
+*Merged Recently*
   - [PR Template Update protecting SP](https://github.com/NGEET/fates/pull/1430)
   - [Nocomp Seed Localization](https://github.com/NGEET/fates/pull/1371)
   - [Have external seed rain only fall on a given PFT's nocomp patches](https://github.com/NGEET/fates/pull/1415)
 
-- New
-  - None
+*New*
+  - [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426)
+    - wget downloading from drop box currently and functionality is working, but we really should install git LFS
+      - ctsm uses LFS for images and testing files only
+      - Charlie: put these in ctsm?
+        - Adrianna: keeping tests and necessary files located with the repo is preferred.  Reduces workflow update complication.
+    - Our "grandfathered" plan doesn't have a free git LFS allocation.  Greg to check if we can just install it or if we need to add money to the budget. 
+    - Ryan: maybe we could use this to hold parameter netcdf files :thinking_face
+    - Plan B: load the file to a "testing" directory on the CESM input data svn repo
+  - [Updates to hydraulic failure mortality (#1427)](https://github.com/NGEET/fates/pull/1427): imposes consistency between hydro and non-hydro run modes
+    - Condenses two parameters into a new single parameter
+    - Ask Chonggang or Jenny for review
+    - This should accompany an update to the technical documentation
+    - This shouldn't affect SP mode, but will likely affect no-comp 
 
-- Updated
-  - [NBP fates side updates in final testing](https://github.com/NGEET/fates/pull/1382)
-  - [Unnecessary bc in final testing](https://github.com/NGEET/fates/pull/1414)
-  - [Removing smoothing parameter in final testing](https://github.com/NGEET/fates/pull/1419)
-  - [nclmax=3](https://github.com/NGEET/fates/pull/1424)
+*Updated*
+  - [NBP fates side updates in final testing](https://github.com/NGEET/fates/pull/1382): Ready for testing
+  - [Unnecessary bc in final testing](https://github.com/NGEET/fates/pull/1414): Ready for testing
+  - [Removing smoothing parameter in final testing](https://github.com/NGEET/fates/pull/1419): Ready for testing, to be integrated with other parameter pull request updates
+    - ETA is 3 weeks due to other priorities and vacations
+  - [nclmax=3](https://github.com/NGEET/fates/pull/1424): Ryan running testing, but looking for reviewers
 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
@@ -43,12 +58,19 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Remove unused turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
+  - Should this be used, was it an oversight?  This is a commonly available observed trait.
+  - This might be a good discussion point in the modeling meeting
 
 ### Solar diffuse radiation in CLM (Charlie)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
 ### Fire model update
+
+- Edge forest branch up-to-date with latest fates tag
+  - Purely diagnostic output currently
+  - Working on unit testing
+  - Sam to draft a pull request
 
 ### Walk-on Topics
 

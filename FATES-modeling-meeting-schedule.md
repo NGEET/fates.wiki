@@ -118,3 +118,4 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 - Tom Buckley
 - Trevor Kennan (GEE-FATES?)
 - Pierre Gentine, [DifferLand Model](https://zenodo.org/records/14009133)
+- [Turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
