@@ -33,6 +33,8 @@
 
 - Updated
   - [NBP fates side updates in final testing](https://github.com/NGEET/fates/pull/1382)
+  - [Unnecessary bc in final testing](https://github.com/NGEET/fates/pull/1414)
+  - [Removing smoothing parameter in final testing](https://github.com/NGEET/fates/pull/1419)
   - [nclmax=3](https://github.com/NGEET/fates/pull/1315)
 
 
