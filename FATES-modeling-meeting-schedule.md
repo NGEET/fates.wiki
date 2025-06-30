@@ -22,6 +22,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 03 Jul | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
 | 17 Jul | Adrianna Foster | User-defined PFTs |
 | *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
+| *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
 
 ## 2024
 
