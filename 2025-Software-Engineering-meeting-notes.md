@@ -25,6 +25,9 @@
 
 *New*
 
+ - [(WIP) Moss](https://github.com/NGEET/fates/pull/1434)
+ - [(WIP) Track Forest Edge Diagnostics](https://github.com/NGEET/fates/pull/1432)
+ - [Remove Trunk Product Site Variable](https://github.com/NGEET/fates/pull/1433)
 *Updated*
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
