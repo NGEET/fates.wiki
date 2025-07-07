@@ -23,6 +23,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 17 Jul | Adrianna Foster | User-defined PFTs |
 | *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
+| Potential TBD | Danyang Yu | Congo-flux and Amazon sites, multi-tower |
 
 ## 2024
 
