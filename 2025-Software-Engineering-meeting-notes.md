@@ -28,6 +28,8 @@
 *Updated*
 - [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424): Greg reviewing
   - Hold a PR walkthrough meeting?
+- [remove trunk_product_site variable (#1433)](https://github.com/NGEET/fates/pull/1433): Approved, in testing queue
+- [Fixes to vegc canlayer diagnostics #1438](https://github.com/NGEET/fates/pull/1438): Approved, in testing queue
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
