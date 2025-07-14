@@ -23,14 +23,12 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *New*
-- [Fixes to vegc canlayer diagnostics (#1438)](https://github.com/NGEET/fates/pull/1438)
+- [Fixes to vegc canlayer diagnostics #1438](https://github.com/NGEET/fates/pull/1438): Approved, in testing queue
 
 *Updated*
 - [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424): Greg reviewing
   - Hold a PR walkthrough meeting?
 - [remove trunk_product_site variable (#1433)](https://github.com/NGEET/fates/pull/1433): Approved, in testing queue
-- [Fixes to vegc canlayer diagnostics #1438](https://github.com/NGEET/fates/pull/1438): Approved, in testing queue
-
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -40,10 +38,34 @@
 
 - Deferred, no new updates.  NBP is next relavent item.
 
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) '
+
+- Continent specific allometries
+  - Comparison to GEDI: patchy differences 
+    - Using crown area weighted height as comparison metric
+    - Jessie using newer product in which aggregation is already handled
+    - Marcos: check to see what GEDI uses for height
+      - Recommends using rh-98 as opposed to rh-95
+    - Charlie: create new diagnostic output for better comparison?
+      - Related: May need similar new output for TRENDY comparison
+  - FATES continental to pantropical PFT comparison: subtle differences
 
 ### Fire model update
 
+- Diagnostic edge forest PR is close to done
+- Still need to look at scientific results 
+- Review request: Charlie and Marcos
+
+### Walk-on topics
+
+- Jessie: Spatially-explicit PFT Parameters (Adrianna's email)
+  - Sean Swenson working on this using FATES
+  - Goal: Much more finely resolved spatial variation
+  - Implementation detail still TBD
+    - Invite Sean to the FATES meeting for a presentation?  Discuss in the email thread.
+  - Ryan: do we want the e-factor to be temporally varying as well?
+    - Related: Elyas discussion
+- Ryan: NESAP proposal with Damian Rousson (CLaSS group lead) to use fiats for FATES photosynthesis emulation
 
 ***
 
