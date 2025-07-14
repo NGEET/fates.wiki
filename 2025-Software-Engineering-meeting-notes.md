@@ -4,8 +4,8 @@
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 - [ ] Fire model update
 
@@ -22,18 +22,21 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Integrated*
-
 *New*
+- [Fixes to vegc canlayer diagnostics (#1438)](https://github.com/NGEET/fates/pull/1438)
 
 *Updated*
+- [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424): Greg reviewing
+  - Hold a PR walkthrough meeting?
 
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Carbon Biomass by Layer History Diagnostic (#1437)](https://github.com/NGEET/fates/issues/1437)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 - Deferred, no new updates.  NBP is next relavent item.
-
-### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) 
 
@@ -65,13 +68,11 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Merged Recently*
-
 *New*
-
  - [(WIP) Moss](https://github.com/NGEET/fates/pull/1434)
  - [(WIP) Track Forest Edge Diagnostics](https://github.com/NGEET/fates/pull/1432)
  - [Remove Trunk Product Site Variable](https://github.com/NGEET/fates/pull/1433)
+ 
 *Updated*
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
