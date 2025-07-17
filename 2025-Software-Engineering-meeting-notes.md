@@ -24,7 +24,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Ready for Review*
-- [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426)
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
