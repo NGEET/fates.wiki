@@ -1,3 +1,44 @@
+# July 21, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Fire model update (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): 22-23 July
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 23 July
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 31 July, TBD
+- [CLM meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science): 22 July, Sean Swenson, spatially-explicit PFTs 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Ready for Review*
+- [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Fire model update
+
+### Walk-on topics
+
+***
+
 # July 14, 2025
 
 - [x] Wins (1 min)
@@ -38,7 +79,7 @@
 
 - Deferred, no new updates.  NBP is next relavent item.
 
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions) '
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
 - Continent specific allometries
   - Comparison to GEDI: patchy differences 
