@@ -120,3 +120,4 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 - Trevor Kennan (GEE-FATES?)
 - Pierre Gentine, [DifferLand Model](https://zenodo.org/records/14009133)
 - [Turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
+- Yixin Ma [ED2 paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JG008814)

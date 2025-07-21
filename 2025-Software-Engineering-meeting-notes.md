@@ -1,15 +1,17 @@
 # July 21, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Fire model update (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (10 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Fire model update (10 min)
 
 ### Wins and Whimsy :tada:
+
+- Ryan: apprecation for colleagues
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,6 +21,9 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 31 July, TBD
+  - Marcos to check in with Danyang soon.
+  - Ryan and Marcos are 
+  - Marcos: Yixin Ma has ED2 paper pubished recently
 - [CLM meeting](https://github.com/ESCOMP/CTSM/wiki/Meeting-Notes-2025-Science): 22 July, Sean Swenson, spatially-explicit PFTs 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
@@ -29,22 +34,32 @@
 [Fixes to vegc canlayer diagnostics #1438](https://github.com/NGEET/fates/pull/1438), 
 [remove trunk_product_site variable (#1433)](https://github.com/NGEET/fates/pull/1433)
 
+*Updates*
+  - [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426): Greg ran into an issue trying a simle implementation test (see issue #1441 below)
+- [dynamic L2FR (#1353)](https://github.com/NGEET/fates/pull/1353): Ryan will work on this to avoid it going stale.  Also see walk on discussion below.
+
 *Ready for Review*
-- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432)
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): Adrianna to be tagged for unit testing review.  Marcos and Charlie to review the rest.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 - [Methods (eventually?) needed to deallocate all parameter-related arrays (#1440)](https://github.com/NGEET/fates/issues/1440)
+  - Consensus is to move PRT params back to the main param type
 - [unit and functional testing fail to run on derecho (#1441)](https://github.com/NGEET/fates/issues/1441)
+    - Greg to attempt running on a fresh checkout.  Also try running with associated CTSM PR ([#3251](https://github.com/ESCOMP/CTSM/pull/3251))
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-
+- Progress review shows that we are on track.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
 ### Fire model update
+- No new discussion outside of forest edge tracking
 
 ### Walk-on topics
+
+- Ryan: nutrient development branch?
+  - Will: concerned about divergence of branches.  Notes the Sam Levis will be working on bringing FATES nutrients to CLM in the near future.
 
 ***
 
