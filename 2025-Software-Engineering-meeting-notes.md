@@ -28,6 +28,9 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+- [Methods (eventually?) needed to deallocate all parameter-related arrays (#1440)](https://github.com/NGEET/fates/issues/1440)
+- [unit and functional testing fail to run on derecho (#1441)](https://github.com/NGEET/fates/issues/1441)
+
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 
