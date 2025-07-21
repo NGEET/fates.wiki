@@ -23,6 +23,12 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*Integrated*
+  - [NBP fates side updates in final testing](https://github.com/NGEET/fates/pull/1382), 
+[Remove unnecessary `bc` argument passing (#1414)](https://github.com/NGEET/fates/pull/1414), 
+[Fixes to vegc canlayer diagnostics #1438](https://github.com/NGEET/fates/pull/1438), 
+[remove trunk_product_site variable (#1433)](https://github.com/NGEET/fates/pull/1433)
+
 *Ready for Review*
 - [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432)
 
