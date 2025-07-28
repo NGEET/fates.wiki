@@ -8,6 +8,7 @@
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 - [ ] Fire model update (10 min)
+- [ ] NBP not equalling delta TOTECOSYSC during trendy spinup (5 mins?)
 
 ### Wins and Whimsy :tada:
 
