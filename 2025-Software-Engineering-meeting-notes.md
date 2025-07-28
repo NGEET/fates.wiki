@@ -41,12 +41,22 @@
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Starting one-at-a-time calibration paper
 
 ### Fire model update
+- Related: NGEET landuse meeting last week: Xiuyi Wu using FATES at Tanguro to engage with edge-effects code
 
-### NBP /= delta TOTECOSYSC during TRENDY spinup
+### NBP /= delta TOTECOSYSC during TRENDY spinup discussion
+- No long-term systematic trend in NBP seen during spin up
+- NPP-based NBP not matching GPP-AR based NBP very slightly different; potentially a time-stepping issue?
+- Hypothesis: model is conserving carbon, but diagnostic output is missing a term (or double counting one)
+  - No obvious single candidate
+- Doesn't seem to be an area difference
+- Charlie is using Rosie's previous calibration cases
+- TL;DR hold off on integrating NBP pull requests
+- Additionally: seeing lots of CWD carbon, little soil carbon.
+  - FATES is not the only model like this, but this points to nocomp calibration necessary
 
-### Walk-on topics
 
 ***
 
