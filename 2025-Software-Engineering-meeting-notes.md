@@ -24,9 +24,15 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Integrated*
-  - [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426)
+- [Unit/functional test improvements to enable CTSM SystemTests (#1426)](https://github.com/NGEET/fates/pull/1426)
 
-*Updates*
+*Testing*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360)
+
+*New*
+- [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443): Based on and supersedes #1353
+  - [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): e3sm-side companion PR
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
