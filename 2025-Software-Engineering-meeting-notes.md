@@ -1,16 +1,14 @@
 # August 04, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Machine Learning Update (5 min)
-- [ ] Fire model update (10 min)
-
-### Wins and Whimsy :tada:
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Machine Learning Update (5 min)
+- [x] Fire model update (10 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,26 +18,51 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 August, TBD
+  - Charlie to reach out to Adam about his recent paper
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Integrated*
+*Review*
+- [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443): Based on and supersedes #1353
+  - [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): e3sm-side companion PR
+  - [Pass nutrient supplementation status to FATES (ctsm#3348)](https://github.com/ESCOMP/CTSM/pull/3348)
+  - Charlie: may not be fully pathological based on current TRENDY results
+    - Should this be an option?  Unsure.
 
 *Testing*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
-- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360)
-
+  - Rosie working on the NorESM side of this.  No conceptual differences in the way this is being handled across HLMs.
+  - Balance check reconciliation discussion
+    - Need a virtual pool of the fluxes.  "Smear" out the fluxes out over the day to avoid things like fire emissions happening at the same time each day.
+    - Rosie to share diagram af concept of the issue
+    - Charlie: ELM product carbon loss flux as at the column-level, not the gridcell level
+  - Charlie: 50-year global periodicity seen in spin-up (offline).  May not be issue, but investigation underway.
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): testing now, ran into some build issues
+  - [FATES API40.1: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): transfered parameter switch to namelist option
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [How to implement a manual static model by disabling growth (#1445)](https://github.com/NGEET/fates/discussions/1445)
+  - Charlie: we can calculate the delta 13 C of GPP (Chonggang implemented), but other than that, this would be a new capability.
+    - Charlie to respond.
+- [Completing the FATES-CLM nitrogen coupling #3378](https://github.com/ESCOMP/CTSM/issues/3378): Sam Levis working on nutrient coupling with FATES
+  - Should work with MIMICS and regular CLM nutrients
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Ryan to get back to discussing doalb with Matvey now that he's back.
+- Adrianna: Discuss CLM compsets items at Thursday meeting
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Adrianna: CLM vs FATES vcmax parameters discussion
+  - FATES is higher than CLM, but levels off with increasing temperature
+  - Rosie: [Martijn Slot](https://scholar.google.fr/citations?user=vCFAm18AAAAJ&hl=en&oi=ao) (NGEET) has a [paper](https://www.researchgate.net/profile/Ting-Wu-34/publication/388162556_Leaf_Photosynthetic_and_Respiratory_Thermal_Acclimation_in_Terrestrial_Plants_in_Response_to_Warming_A_Global_Synthesis/links/67ae9c938311ce680c61d212/Leaf-Photosynthetic-and-Respiratory-Thermal-Acclimation-in-Terrestrial-Plants-in-Response-to-Warming-A-Global-Synthesis.pdf) that has looked at this
+- Adrianna: Little change in GPP with `fates_rad_leaf_rholvis` increase?
+  - Marcos: related to leaf temperature?
+  - Ryan: stronger SLA response?
+  - Rosie: less light getting through to the soil?
+- Rosie: FYI mini-NorESM coupled concentration PPE upcoming
 
 ### Fire model update
-
-### Walk-on topics
+- deferred
 
 
 ***
