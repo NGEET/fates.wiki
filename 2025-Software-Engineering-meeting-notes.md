@@ -1,15 +1,19 @@
 # August 11, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Machine Learning Update (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Machine Learning Update (5 min)
 
 ### Wins and Whimsy :tada:
+
+- Ryan: 500 pull requests closed!
+- Charlie: TRENDY simulations complete
+- Greg: Alternate attempt at fortran unit testing working well (so far)
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,6 +24,9 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 August, TBD
   - Adam invite update?
+  - Ryan: Reach out to Dennis about JAX?
+    - Charlie: Carl Steefel on paper as well.
+  - Charlie will cancel meeting
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -36,6 +43,11 @@
 - [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424)
 - [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Bharat reviewing
 - [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): reminder to review
+  - Eva's checked out a branch that likely has nocomp on by default
+
+*Future*
+- Development of CTSM-FATES nutrients
+  - Ryan: met with Sam Levis.  It looks like the updates things should be straightforward, as only one demand scheme in ctsm compared to e3sm.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [error during restart in surfrd_veg_all (#1446)
@@ -48,9 +60,18 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
-### Fire model update
+- Rosie: Attempting to keep boreal forest from dying when seed rain is off
+  - Should the carbon starvation scalar be smaller?  Rosie running some tests.
+- Rosie: More snow with fates on than with clm.  Will reach out to Adrianna about relevant parameters.
+  - Charlie: potentially topographic issue given differences seen in Russian lowlands?
+  - Rosie: suspicion is that snow burial is different between the two models.
+- Rosie: 2deg PPE kickoff today
+- Charlie: TRENDY results
+  - "Control" case still showing low frequency variation over time.  Possibly due to landuse secondarylands harvesting threshold?  Charlie setting up a no logging test case.
+  - Working on converting results to TRENDY format
 
 ### Machine learning update (Ryan)
+- deferred
 
 ***
 

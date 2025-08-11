@@ -122,3 +122,4 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 - [Turgor loss point parameter](https://github.com/NGEET/fates/issues/1429)
 - Yixin Ma [ED2 paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JG008814)
 - Adam Hanbury-Brown, Fire and management
+- Dennis Baldocchi, [JAX-CanVeg paper](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2024WR038116)
