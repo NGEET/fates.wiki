@@ -23,8 +23,6 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Review*
-
 *Testing*
 - [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Final testing in progress, new testmods added.
   - [FATES API40.1: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): To be updated soon.  Needs review.
@@ -33,8 +31,17 @@
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): failing exact restart for `NEP`, `NBP`, and `NEE`
   - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
     - Drafted as potential fix, but seeing unexpected `NaN`s post restart timestep.
+    
+*Review*
+- [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424)
+- [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Bharat reviewing
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): reminder to review
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [error during restart in surfrd_veg_all (#1446)
+](https://github.com/NGEET/fates/issues/1446): non-reproducible issue?
+- [unexpected PFT coexistence / tropical trees in alpine site?
+(#1450)](https://github.com/NGEET/fates/discussions/1450): Rosie has responded with potential answer
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
