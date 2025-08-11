@@ -1,3 +1,51 @@
+# August 11, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Machine Learning Update (5 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 20 August
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 14 August, TBD
+  - Adam invite update?
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Review*
+
+*Testing*
+- [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360): Final testing in progress, new testmods added.
+  - [FATES API40.1: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): To be updated soon.  Needs review.
+  
+*Stuck*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): failing exact restart for `NEP`, `NBP`, and `NEE`
+  - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
+    - Drafted as potential fix, but seeing unexpected `NaN`s post restart timestep.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Fire model update
+
+### Machine learning update (Ryan)
+
+***
+
 # August 04, 2025
 
 - [x] Wins (1 min)
