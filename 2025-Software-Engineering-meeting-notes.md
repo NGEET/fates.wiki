@@ -44,6 +44,7 @@
 (#1450)](https://github.com/NGEET/fates/discussions/1450): Rosie has responded with potential answer
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [Define Supported FATES Compsets for CLM6 Release (#3101)](https://github.com/ESCOMP/CTSM/issues/3101): status update set for CTSM SE meeting this Thursday
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
