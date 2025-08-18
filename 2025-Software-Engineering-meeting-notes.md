@@ -27,6 +27,7 @@
 
 *Testing*
 - [FATES API41: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): One test issue to resolve and awaiting review.  Sam Rabin looking into issue.
+- [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424): up next for testing
   
 *Stuck*
 - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): 
@@ -34,7 +35,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451)
 - [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452)
-- ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration #1453](https://github.com/NGEET/fates/issues/1453)
+- ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
 - [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
 - [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
 
