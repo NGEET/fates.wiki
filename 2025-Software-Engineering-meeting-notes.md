@@ -10,6 +10,9 @@
 
 ### Wins and Whimsy :tada:
 
+- Charlie: TRENDY results submitted
+- Jennifer: Alan is going to be picking up some of Jessie's previous work
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none
@@ -19,6 +22,7 @@
 
 - E3SM All-Hands: 25-29 August
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 August, TBD
+  - Charlie: Share TRENDY simulation results?
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -30,18 +34,24 @@
 - [promotion/demotion refactor and nclmax = 3 (#1424)](https://github.com/NGEET/fates/pull/1424): up next for testing
   
 *Stuck*
-- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): 
+- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Greg still working on this. 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451)
-- [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452)
+- [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451): Failed during end of run, Charlie investigating.
+- [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452): Edge case for predominantly rangeland?  Threshold may be too conservative.
+  - Commenting out the error results int
+
+To discuss next week:
 - ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
 - [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
 - [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- CTSM team to schedule meeting to discuss next steps for CLM6 fates supported compsets
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Rosie: NBP not hitting zero?  
+   - Charlie/Adrianna: try adjusting seed rain
 
 ***
 
