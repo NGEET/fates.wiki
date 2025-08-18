@@ -19,20 +19,24 @@
 
 - E3SM All-Hands: 25-29 August
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 August, TBD
-  - Adam invite update?
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Integrated*
+- [API 41 parameter file merge (#1444)](https://github.com/NGEET/fates/pull/1444), [Remove deprecated quadratic smoothing parameters (#1419)](https://github.com/NGEET/fates/pull/1419), [change crop PFT back to cool C3 grass (#1412)](https://github.com/NGEET/fates/pull/1412), [Prescribed fire implementation (#1360)](https://github.com/NGEET/fates/pull/1360)
 
 *Testing*
 - [FATES API41: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): One test issue to resolve and awaiting review.  Sam Rabin looking into issue.
   
 *Stuck*
-- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): failing exact restart for `NEP`, `NBP`, and `NEE`
-  - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
+- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [error during restart in surfrd_veg_all (#1446)](https://github.com/NGEET/fates/issues/1446): non-reproducible issue?
-
+- [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451)
+- [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452)
+- ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration #1453](https://github.com/NGEET/fates/issues/1453)
+- [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
+- [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
