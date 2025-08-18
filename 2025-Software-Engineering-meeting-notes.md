@@ -1,3 +1,45 @@
+# August 18, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none
+- [NERSC](https://www.nersc.gov/live-status/motd/): Wednesday 20 August
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- E3SM All-Hands: 25-29 August
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 August, TBD
+  - Adam invite update?
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Testing*
+- [FATES API41: default paramfile update (ctsm#3372)](https://github.com/ESCOMP/CTSM/pull/3372): One test issue to resolve and awaiting review.  Sam Rabin looking into issue.
+  
+*Stuck*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (E3SM#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): failing exact restart for `NEP`, `NBP`, and `NEE`
+  - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [error during restart in surfrd_veg_all (#1446)](https://github.com/NGEET/fates/issues/1446): non-reproducible issue?
+
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+***
+
 # August 11, 2025
 
 - [x] Wins (1 min)
