@@ -36,10 +36,6 @@
     - Ryan: Does [#7278](https://github.com/E3SM-Project/E3SM/issues/7278) contribute to this?
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451): Failed during end of run, Charlie investigating.
-- [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452): Edge case for predominantly rangeland?  Threshold may be too conservative.
-  - Commenting out the error results int
-
 To discuss next week:
 - ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
 - [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
@@ -93,7 +89,9 @@ To discuss next week:
 - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Greg still working on this. 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
+- [nutrient balance errors during global historical transient runs (#1451)](https://github.com/NGEET/fates/issues/1451): Failed during end of run, Charlie investigating.
+- [patch-too-small error during global transient historical run (#1452)](https://github.com/NGEET/fates/issues/1452): Edge case for predominantly rangeland?  Threshold may be too conservative.
+  - Commenting out the error results int
 
 To discuss next week:
 - ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
