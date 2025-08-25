@@ -10,6 +10,9 @@
 
 ### Wins and Whimsy :tada:
 
+- Charlie: TRENDY results are being processed, seeing boreal cold bias, possibly due to low productivity Rosie was seeing
+- Ryan: Getting FTorch working and 
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none
@@ -19,6 +22,7 @@
 
 - E3SM All-Hands: 25-29 August
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 August, TBD
+  - Cancel
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
