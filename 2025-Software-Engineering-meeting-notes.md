@@ -41,7 +41,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Potential issue in matching model grids and inventory sites when coordinates in different format (#1457)](https://github.com/NGEET/fates/issues/1457)
-
+- [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455): Ryan to create PR to address this building on top of #1456
 
 To discuss next week:
 - ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
