@@ -22,7 +22,8 @@
 
 - E3SM All-Hands: 25-29 August
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 28 August, TBD
-  - Cancel
+  - Likely cancel
+  - Sam Rabin to present in September.  Added to the table.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -42,6 +43,7 @@
 *Review*
 - [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397): This is out of hold per fixes to ctsm/#3051 and ready for review
 - [fixes for history level 1 (#1456)](https://github.com/NGEET/fates/pull/1456): Greg to review next
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): Sam to start building a new branch off of this for science presentation in September.  Please let him know if there are any large changes needed sooner rather than later.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Potential issue in matching model grids and inventory sites when coordinates in different format (#1457)](https://github.com/NGEET/fates/issues/1457)
@@ -53,9 +55,15 @@ To discuss next week:
 - [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- To be reviewed during CTSM software engineering meeting [this Thursday](https://docs.google.com/document/d/1Hjry2ew_C6SXoRG7ChISbm-V1J5exwcyQJzxPz1prK8/edit?tab=t.0#heading=h.24afh2t2ephh)
+- Support FATES compsets [ctsm/#3101](https://github.com/ESCOMP/CTSM/issues/3101) to be reviewed during CTSM software engineering meeting [this Thursday](https://docs.google.com/document/d/1Hjry2ew_C6SXoRG7ChISbm-V1J5exwcyQJzxPz1prK8/edit?tab=t.0#heading=h.24afh2t2ephh)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Rosie: Chetle has nearly finished TRENDY runs
+  - Aside: Jessie starting next Monday!
+  - Seed issue seems to be mostly worked out now; working on timestepping issue.
+  - Charlie: NorESM TRENDY boreal region comparison to ELM-FATES TRENDY runs?
+    - Rosie: NorESM is a little more productive with new calibrations.  SLATOP seems very sensitive.
+  - Charlie: suggest using alternate initialization to fill area: assume full canopy (`fates_recruit_init_density` with negative number )
 
 ***
 
