@@ -5,9 +5,10 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] CLM-FATES one-at-a-time diagram
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] CLM-FATES one-at-a-time diagram
+
 
 ### Wins and Whimsy :tada:
 
