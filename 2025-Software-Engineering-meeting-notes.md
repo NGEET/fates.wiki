@@ -29,6 +29,7 @@
   
 *Stuck*
 - [L2FR and c-only Spinups](https://github.com/NGEET/fates/pull/1443)
+- [E3SM - TOTNBP ](https://github.com/E3SM-Project/E3SM/pull/7231)
 
 *Review*
 - [Do-alb and radiation](https://github.com/ESCOMP/CTSM/pull/3051)
