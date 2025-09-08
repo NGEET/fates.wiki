@@ -28,7 +28,8 @@
 *Testing*
   
 *Stuck*
-    
+    - [L2FR and c-only Spinups](https://github.com/NGEET/fates/pull/1443)
+
 *Review*
 - [Do-alb and radiation](https://github.com/ESCOMP/CTSM/pull/3051)
 
