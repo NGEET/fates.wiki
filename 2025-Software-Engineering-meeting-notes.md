@@ -30,6 +30,7 @@
 *Stuck*
     
 *Review*
+- [Do-alb and radiation](https://github.com/ESCOMP/CTSM/pull/3051)
 
 *New*
 - [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Ready for review.
