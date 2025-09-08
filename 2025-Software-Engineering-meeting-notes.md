@@ -1,3 +1,58 @@
+# September 08, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] CLM-FATES one-at-a-time diagram
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 17 September
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 11 September, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Integrated*
+- [fixes for history level 1 (#1456)](https://github.com/NGEET/fates/pull/1456)
+
+*Testing*
+  
+*Stuck*
+    
+*Review*
+
+*New*
+- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Ready for review.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
+- [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
+- [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### CLM-FATES 1-at-a-time diagram (Adrianna)
+
+***
+
+# September 01, 2025
+
+*Cancelled due to Federal Holiday*
+
+***
+
 # August 25, 2025
 
 - [ ] Wins (1 min)
