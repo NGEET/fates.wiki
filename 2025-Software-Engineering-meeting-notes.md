@@ -8,7 +8,6 @@
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
-
 ### Wins and Whimsy :tada:
   
 ### Machine status and notices :desktop_computer:
@@ -66,6 +65,8 @@
 
 ### Wins and Whimsy :tada:
 
+- Jessie is back!
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): none
@@ -80,14 +81,12 @@
 *Integrated*
 - [fixes for history level 1 (#1456)](https://github.com/NGEET/fates/pull/1456)
 
-*Testing*
-  
 *Stuck*
-- [L2FR and c-only Spinups](https://github.com/NGEET/fates/pull/1443)
-- [E3SM - TOTNBP ](https://github.com/E3SM-Project/E3SM/pull/7231)
+- [L2FR and c-only Spinups](https://github.com/NGEET/fates/pull/1443): Bharat reported back that he's not seeing the results he's expecting.  Anthony and Ryan working to help determine why.  Possibly due to a seperate issue?
+- [E3SM - TOTNBP ](https://github.com/E3SM-Project/E3SM/pull/7231): Greg and Ryan to have a working meeting this week.  Plan is to create an issue and intergrate this if they can't come up with a fix this week since it only affects the first model-timestep after restart and does not propogate (i.e. all other timesteps are b4b).
 
 *Review*
-- [Do-alb and radiation](https://github.com/ESCOMP/CTSM/pull/3051)
+- [Do-alb and radiation](https://github.com/ESCOMP/CTSM/pull/3051): Ryan continuing to work on this.
 
 *New*
 - [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Ready for review.
@@ -100,12 +99,13 @@
 - [Update BCI patch-file name (#1458)](https://github.com/NGEET/fates/issues/1458)
 - [consistency with fates_history_dimlevel NL settings (#1460)](https://github.com/NGEET/fates/issues/1460)
 
+### CLM-FATES 1-at-a-time diagram (Adrianna)
+
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Discussed final list of compsets last week: https://github.com/ESCOMP/CTSM/issues/3101#issuecomment-3254638769
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
-### CLM-FATES 1-at-a-time diagram (Adrianna)
 
 ***
 
