@@ -46,6 +46,7 @@
 - [consistency with fates_history_dimlevel NL settings (#1460)](https://github.com/NGEET/fates/issues/1460)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Discussed final list of compsets last week: https://github.com/ESCOMP/CTSM/issues/3101#issuecomment-3254638769
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
