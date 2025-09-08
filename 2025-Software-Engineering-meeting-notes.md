@@ -38,6 +38,8 @@
 - ["isnew" and the intersection of hi-frequency flux diagnostics and growth respiration (#1453)](https://github.com/NGEET/fates/issues/1453)
 - [Add graceful fails to prevent P-coupling with CLM (#1454)](https://github.com/NGEET/fates/issues/1454)
 - [Incorrectly grouped history variables (#1455)](https://github.com/NGEET/fates/issues/1455)
+- [Inconsistency in longitude format for inventory(#1457)](https://github.com/NGEET/fates/issues/1457)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
