@@ -40,7 +40,7 @@
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [Define Supported FATES Compsets for CLM6 Release (ctsm#3101)](https://github.com/ESCOMP/CTSM/issues/3101)
-  - Charlie created a land use data tool PR to add script for steady-state land use generation for 
+  - Charlie created a land use data tool PR to generate steady-state land use for `I1850Clm60FatesNoCompFbg` and `I2000Clm60FatesNoCompFbg` compsets
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
