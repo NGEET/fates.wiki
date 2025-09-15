@@ -10,7 +10,7 @@
 
 
 ### Wins and Whimsy :tada:
-
+  
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): None
@@ -25,14 +25,24 @@
 *Review*
 - [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
 - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
+- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+*Discussions*
+- [Does a list of active parameters for static stand structure mode exist? (#1463)](https://github.com/NGEET/fates/discussions/1463) 
+
+*Issues*
+- [Max Btran Value Eqaul to 0.8 in Static Structure Mode (#1461)](https://github.com/NGEET/fates/issues/1461)
+- [CiBisection error (#1462)](https://github.com/NGEET/fates/issues/1462)
+- [Why are bc_in%pop_density and lightning24 per-patch (#1464)](https://github.com/NGEET/fates/issues/1464)
+- [UpdateRxfireBurnWindow and update_nesterov_index() comments have wrong wind units? (#1465)](https://github.com/NGEET/fates/issues/1465)
+
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [Define Supported FATES Compsets for CLM6 Release (ctsm#3101)](https://github.com/ESCOMP/CTSM/issues/3101)
+  - Charlie created a land use data tool PR to add script for steady-state land use generation for 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-
-### CLM-FATES 1-at-a-time diagram (Adrianna)
 
 ***
 
