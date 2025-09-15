@@ -22,10 +22,16 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*Testing*
+- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051): Ready for final ctsm aux_clm tests
+
 *Review*
-- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397)
-- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448)
-- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665)
+- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Needs final review
+  - Fixes [NEP](https://github.com/E3SM-Project/E3SM/pull/7231) exact restart
+    - Issue was termination and fusion of cohorts prior to restart write
+  - Ryan also added fix to [e3sm#7278](https://github.com/E3SM-Project/E3SM/issues/7278) addressing the carbon balance mass exact restart issue
+- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397): Ready for review.
+- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Ready for review.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
