@@ -25,6 +25,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
 | Potential TBD | Danyang Yu | Congo-flux and Amazon sites, multi-tower |
 | 25 Sep | Sam Rabin | Fire, forest edge effect |
+| *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
 
 ## 2024
 

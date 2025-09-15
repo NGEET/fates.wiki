@@ -55,6 +55,7 @@
 - Charlie: shared initial ILAMB benchmarks from TRENDY
   - HLM-FATES showing spatial biases in the tropics biomass 
   - Jessie: Some of the benchmark performance biases could be related to coarser resolution compared to other models
+  - Will: share this at CLM or FATES modeling meetings
 
 ### Walk on topics
 - Discussing meeting coordiation with NorESM folks
