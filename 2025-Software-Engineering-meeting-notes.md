@@ -1,12 +1,12 @@
 # September 15, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
   
@@ -17,7 +17,7 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 25 September, TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 25 September, Sam Rabin, forest edge effect 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -39,6 +39,7 @@
 
 *Issues*
 - [Max Btran Value Eqaul to 0.8 in Static Structure Mode (#1461)](https://github.com/NGEET/fates/issues/1461)
+  - Waiting on the 
 - [CiBisection error (#1462)](https://github.com/NGEET/fates/issues/1462)
 - [Why are bc_in%pop_density and lightning24 per-patch (#1464)](https://github.com/NGEET/fates/issues/1464)
 - [UpdateRxfireBurnWindow and update_nesterov_index() comments have wrong wind units? (#1465)](https://github.com/NGEET/fates/issues/1465)
@@ -48,6 +49,18 @@
   - Charlie created a land use data tool PR to generate steady-state land use for `I1850Clm60FatesNoCompFbg` and `I2000Clm60FatesNoCompFbg` compsets
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Adrianna: Running simulations in which FATES adopts some CLM parameters (e.g. `fff`)
+  - Running stomatal conductance with BTRAN calculated in a similar manner to CLM
+- Jessie: reviewed TRENDY results with NorESM-FATES with Rosie and Chetel and talking about next steps in calibration
+- Charlie: shared initial ILAMB benchmarks from TRENDY
+  - HLM-FATES showing spatial biases in the tropics biomass 
+  - Jessie: Some of the benchmark performance biases could be related to coarser resolution compared to other models
+
+### Walk on topics
+- Discussing meeting coordiation with NorESM folks
+  - Ryan offered to attend NorESM meetings.
+  - Jessie to discuss with Rosie
+
 
 ***
 
