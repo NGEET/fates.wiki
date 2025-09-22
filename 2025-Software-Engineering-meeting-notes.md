@@ -1,15 +1,17 @@
 # September 22, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
 
 ### Wins and Whimsy :tada:
+
+- Ryan: do_alb pull request is on a pathway to completion
   
 ### Machine status and notices :desktop_computer:
 
@@ -19,6 +21,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 25 September, TBD
+  - We will run office hours
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -32,8 +35,6 @@
 *Hold*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Waiting on #1448 integration.  Also needs rebasing against master once e3sm#7665 is integrated
     
-*Review*
-
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 *Issues*
@@ -42,8 +43,13 @@
 - [site%rxfire_area_f* variables never initialized (#1470)](https://github.com/NGEET/fates/issues/1470)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Discuss who will review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37) at the CTSM SE meeting
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- deferred
+
+## [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
+- Ryan: presented progress update on neural network fates 
 
 ***
 
