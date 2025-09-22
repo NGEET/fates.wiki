@@ -48,7 +48,7 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 - deferred
 
-## [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
+### [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
 - Ryan: presented progress update on neural network fates 
 
 ***
