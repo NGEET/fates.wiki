@@ -31,7 +31,7 @@
 - [#1473 Mass Flux Fixes Part 2](https://github.com/NGEET/fates/pull/1473)
 
 *Integrated (or waiting)*
-- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Testing complete.  Waiting on e3sm integrator.
+- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Testing complete.  Waiting on e3sm integrator; should merge to master today.
 - [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Testing complete.  New exact restart issue discovered in elm-fates logging. This has been addressed in [#1473](https://github.com/NGEET/fates/pull/1473)
 
 *Testing*
