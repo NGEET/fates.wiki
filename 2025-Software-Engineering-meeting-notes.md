@@ -32,10 +32,10 @@
 
 *Integrated (or waiting)*
 - [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Testing complete.  Waiting on e3sm integrator.
+- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Testing complete.  New exact restart issue discovered in elm-fates logging. This has been addressed in [#1473](https://github.com/NGEET/fates/pull/1473)
 
 *Testing*
 - [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051) STATUS: Close, re-running on Izumi (Sep 29th)
-- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Testing complete.  New exact restart issue discovered in elm-fates logging. This has been addressed in [#1473](https://github.com/NGEET/fates/pull/1473)
 
 *Hold*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Waiting on #1448 integration.  Also needs rebasing against master once e3sm#7665 is integrated
