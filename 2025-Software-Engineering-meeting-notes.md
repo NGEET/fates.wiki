@@ -1,17 +1,19 @@
 # September 29, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Extra carbon in Greenland
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Extra carbon in Greenland
 
 ### Wins and Whimsy :tada:
 
-- Sam hopefully doesn't have a broken finger!?
+- Rosie gave a FATES talk to S. Korean scientists
+  - LPJ-GUESS folks were there as well.
+- Marcos has a new place!
  
 ### Machine status and notices :desktop_computer:
 
@@ -20,8 +22,8 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 25 September, TBD
-  - We will run office hours
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 9 October, TBD
+- FATES AI/ML meeting kickoff: 16 October.  Ryan to send out meeting invite.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -31,6 +33,7 @@
 
 *New*
 - [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459)
+  - Uses a new bubble sort.  To connect with Charlie about differences in land use sortin.
 - [#1472 Complete N-Coupling with CTSM](https://github.com/NGEET/fates/pull/1472)
 - [#1473 Mass Flux Fixes Part 2](https://github.com/NGEET/fates/pull/1473)
 
@@ -55,9 +58,16 @@
 - Erik or Sam L to review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- TBD
+- Rosie
+  - Experimenting turing off seed rain, but trying to start seed bank with non-zero number.
+  - Fire calibration: root/shoot ratio impacts
+  - Jessie: Atlantic forest label change to rangeland not removing trees?
+  - Q: Should we be multiplying the fluxes out by the fates fraction?
+    - Not seeing flux CO2 adding up
 
 ### Extra carbon in Greenland (Rosie)
+- Rosie: Not a fates issue, but a legacy soil carbon issue 
+  - Due to no equilibration in Greenland
 
 ***
 
