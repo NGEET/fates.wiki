@@ -1,3 +1,57 @@
+# September 29, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+- Sam hopefully doesn't have a broken finger!?
+ 
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 07 October 
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 17 September
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 25 September, TBD
+  - We will run office hours
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Integrated (or waiting)*
+- [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Testing complete.  Waiting on e3sm integrator.
+
+*Testing*
+- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051) STATUS: Close, re-running on Izumi (Sep 29th)
+- [gpp_site restart fix (#1448)](https://github.com/NGEET/fates/pull/1448): Testing complete.  New exact restart issue discovered in elm-fates logging. This has been addressed in [#1473](https://github.com/NGEET/fates/pull/1473)
+
+*Hold*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Waiting on #1448 integration.  Also needs rebasing against master once e3sm#7665 is integrated
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+*Issues*
+- [Create checks on fates_leaf_fnps (#1468)](https://github.com/NGEET/fates/issues/1468): Feature request to address [#1462](https://github.com/NGEET/fates/issues/1462)
+- [Unexpected diffs in RH among patches at a single site (#1469)](https://github.com/NGEET/fates/issues/1469)
+- [site%rxfire_area_f* variables never initialized (#1470)](https://github.com/NGEET/fates/issues/1470)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Discuss who will review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37) at the CTSM SE meeting
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- deferred
+
+### [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
+- Ryan: presented progress update on neural network fates 
+
+***
+
 # September 22, 2025
 
 - [x] Wins (1 min)
@@ -38,9 +92,6 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 *Issues*
-- [Create checks on fates_leaf_fnps (#1468)](https://github.com/NGEET/fates/issues/1468): Feature request to address [#1462](https://github.com/NGEET/fates/issues/1462)
-- [Unexpected diffs in RH among patches at a single site (#1469)](https://github.com/NGEET/fates/issues/1469)
-- [site%rxfire_area_f* variables never initialized (#1470)](https://github.com/NGEET/fates/issues/1470)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Discuss who will review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37) at the CTSM SE meeting
