@@ -34,6 +34,10 @@
 *Hold*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Waiting on #1448 integration.  Also needs rebasing against master once e3sm#7665 is integrated
     
+*Documentation*
+- [Two-stream](https://github.com/NGEET/fates-docs/pull/72)  See: https://fates-users-guide--72.org.readthedocs.build/projects/tech-doc/en/72/fates_tech_note.html#radiation-transfer
+- [Anna's Small Edit](https://github.com/NGEET/fates-docs/pull/71)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 *Issues*
