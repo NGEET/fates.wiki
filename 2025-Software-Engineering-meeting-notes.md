@@ -24,6 +24,11 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*New*
+- [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459)
+- [#1472 Complete N-Coupling with CTSM](https://github.com/NGEET/fates/pull/1472)
+- [#1473 Mass Flux Fixes Part 2](https://github.com/NGEET/fates/pull/1473)
+
 *Integrated (or waiting)*
 - [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665): Testing complete.  Waiting on e3sm integrator.
 
