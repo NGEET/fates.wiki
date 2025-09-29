@@ -51,13 +51,12 @@
 - [site%rxfire_area_f* variables never initialized (#1470)](https://github.com/NGEET/fates/issues/1470)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- Discuss who will review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37) at the CTSM SE meeting
+- Discuss who will review [Charlie's PR](https://github.com/NGEET/tools-fates-landusedata/pull/37) at the CTSM SE meeting - result?
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- deferred
+- TBD
 
-### [FATES NN Emulation of Photosynthesis](https://docs.google.com/presentation/d/1ToWNKBxlUDQa1iSflGUTn57tCj2313LKxD4fj2JNQZc/edit?usp=sharing)
-- Ryan: presented progress update on neural network fates 
+
 
 ***
 
