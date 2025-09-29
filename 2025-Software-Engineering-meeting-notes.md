@@ -7,6 +7,7 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Extra carbon in Greenland
 
 ### Wins and Whimsy :tada:
 
@@ -56,7 +57,7 @@
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 - TBD
 
-
+### Extra carbon in Greenland (Rosie)
 
 ***
 
