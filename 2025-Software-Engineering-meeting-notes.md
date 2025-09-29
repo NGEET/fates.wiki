@@ -33,7 +33,8 @@
 
 *New*
 - [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459)
-  - Uses a new bubble sort.  To connect with Charlie about differences in land use sortin.
+  - Uses a new bubble sort.  To connect with Charlie about differences in psuedo age sorting.
+  - Slide with updates: https://docs.google.com/presentation/d/1D99nUYshtcloFBRFaoDziX7nvRCL1Ei-65gGK29ytTw/edit?slide=id.p#slide=id.p
 - [#1472 Complete N-Coupling with CTSM](https://github.com/NGEET/fates/pull/1472)
 - [#1473 Mass Flux Fixes Part 2](https://github.com/NGEET/fates/pull/1473)
 
