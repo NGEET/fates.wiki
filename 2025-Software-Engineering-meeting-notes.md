@@ -1,3 +1,46 @@
+# October 06, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 07 October 
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 15 October
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 9 October, TBD
+- FATES AI/ML meeting kickoff: 16 October.  Ryan to send out meeting invite.
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*New*
+
+*Integrated (or waiting)*
+- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051)
+
+*Testing*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Greg to rebase against master and run final tests
+
+*Hold*
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- do_alb PR integrated
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+***
+
 # September 29, 2025
 
 - [x] Wins (1 min)
