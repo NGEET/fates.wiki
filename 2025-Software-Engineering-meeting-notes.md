@@ -51,11 +51,14 @@
 - [Add a file to the CMakeLists.txt needed for CTSM unit tests for the decomposition (#1481)](https://github.com/NGEET/fates/issues/1481): Erik to address with pull request
 - [Inconsistent calculation of total_tree_area (#1481)](https://github.com/NGEET/fates/issues/1481)
 
-
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - do_alb PR integrated
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- no updates
+
+### Walk on topics
+- ML/AI meeting preview
 
 ***
 
