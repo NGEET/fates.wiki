@@ -24,6 +24,7 @@
 *New*
 - [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475)
 - [correct wind speed unit (#1476)](https://github.com/NGEET/fates/pull/1476)
+- [refactoring BC's!](https://github.com/NGEET/fates/pull/1477)
 
 *Integrated (or waiting)*
 - [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051)
