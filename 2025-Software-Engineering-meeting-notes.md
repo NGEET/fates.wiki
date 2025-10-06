@@ -16,7 +16,7 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 9 October, TBD
-  - Likely cancel
+  - Likely cancel.  Charlie to send emails.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -38,6 +38,13 @@
 *Hold*
 - [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443): Moved out of stuck.  Asked Bharat to create new issue to discuss update to day leaf off.
   - This will also move ctsm#3348 and e3sm#7542
+  
+*Review*
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): Sam R asked for re-review and clarification from Adrianna and Charlie, respectively
+- [Add some biophysical variables by land-use type (#1407)](https://github.com/NGEET/fates/pull/1407): Charlie to create e3sm-side PR for this.
+
+*Needs Review*
+- [site-level mass flux accounting part 2 (#1473)](https://github.com/NGEET/fates/pull/1473): Greg and Charlie to review.
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
