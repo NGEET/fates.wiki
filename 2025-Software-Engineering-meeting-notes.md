@@ -27,7 +27,7 @@
 - [refactoring BC's!](https://github.com/NGEET/fates/pull/1477)
 
 *Integrated (or waiting)*
-- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051)
+- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051), [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665)
 
 *Testing*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Final testing underway
@@ -35,6 +35,10 @@
 *Hold*
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Add a file to the CMakeLists.txt needed for CTSM unit tests for the decomposition (#1481)](https://github.com/NGEET/fates/issues/1481): Erik to address with pull request
+- [Inconsistent calculation of total_tree_area (#1481)](https://github.com/NGEET/fates/issues/1481)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - do_alb PR integrated
