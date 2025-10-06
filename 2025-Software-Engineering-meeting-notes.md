@@ -8,8 +8,6 @@
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
-### Wins and Whimsy :tada:
-
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tuesday 07 October 
@@ -18,21 +16,28 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 9 October, TBD
+  - Likely cancel
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *New*
 - [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475)
-- [correct wind speed unit (#1476)](https://github.com/NGEET/fates/pull/1476)
-- [refactoring BC's!](https://github.com/NGEET/fates/pull/1477)
+  - Add fortran uniting?
+    - Sam R: it's hard to instantiate a site in the unit testing.  He might setup a site-factory method to add to unit testing (for other work).
+    - Ryan: will test
+- [correct wind speed unit (#1476)](https://github.com/NGEET/fates/pull/1476): Comments only.  Sam R to review.
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): Supersedes previous draft.
 
 *Integrated (or waiting)*
 - [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051), [FATES API 41 updates (#7665)](https://github.com/E3SM-Project/E3SM/pull/7665)
 
 *Testing*
 - [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Final testing underway
+- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397): Ready for testing.
 
 *Hold*
+- [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443): Moved out of stuck.  Asked Bharat to create new issue to discuss update to day leaf off.
+  - This will also move ctsm#3348 and e3sm#7542
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
