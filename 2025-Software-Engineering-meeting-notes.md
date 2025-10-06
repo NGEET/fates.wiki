@@ -23,12 +23,14 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *New*
+- [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475)
+- [correct wind speed unit (#1476)](https://github.com/NGEET/fates/pull/1476)
 
 *Integrated (or waiting)*
 - [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051)
 
 *Testing*
-- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Greg to rebase against master and run final tests
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Final testing underway
 
 *Hold*
     
