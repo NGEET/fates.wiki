@@ -23,23 +23,14 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Integrated*
-- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051), [Event based logging mortality fix #1422](https://github.com/NGEET/fates/pull/1422)
+*Integrated (or waiting)*
+- [radiation refactors - rad_error and rad profile diagnostics (#1397)](https://github.com/NGEET/fates/pull/1397), [Event based logging mortality fix #1422](https://github.com/NGEET/fates/pull/1422), [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231)
 
 *New*
 - [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
 - [added fates_xarray_funcs.py to tools subdirectory (#1486)](https://github.com/NGEET/fates/pull/1486)
 - [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485)
 - [ELM-side changes for outputting biophysics variables by land use type (E3SM#7783)](https://github.com/E3SM-Project/E3SM/pull/7783)
-
-*Testing*
-- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Final testing underway
-
-*Hold*
-  
-*Review*
-
-*Needs Review*
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
