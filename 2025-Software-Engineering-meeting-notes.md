@@ -1,3 +1,61 @@
+# October 13, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+- First tests of [HLM-FATES interface refactor](https://github.com/NGEET/fates/pull/1477) are B4B
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): None planned
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 15 October
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- NGEE-Tropics AI/ML monthly meeting: 16 October, kickoff meeting
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 23 October, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Integrated*
+- [Removing non doalb call of wrap_canopy_radiation for fates (ctsm#3051)](https://github.com/ESCOMP/CTSM/pull/3051), [Event based logging mortality fix #1422](https://github.com/NGEET/fates/pull/1422)
+
+*New*
+- [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
+- [added fates_xarray_funcs.py to tools subdirectory (#1486)](https://github.com/NGEET/fates/pull/1486)
+- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485)
+- [ELM-side changes for outputting biophysics variables by land use type (E3SM#7783)](https://github.com/E3SM-Project/E3SM/pull/7783)
+
+*Testing*
+- [Add NBP, TOTECOSYSC, and related summary variables for FATES configurations (#7231)](https://github.com/E3SM-Project/E3SM/pull/7231): Final testing underway
+
+*Hold*
+  
+*Review*
+
+*Needs Review*
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Update radiation model to two-stream (#1482)](https://github.com/NGEET/fates/issues/1482)
+- [Hitting runtime fail in canopy resistance error check (#1487)](https://github.com/NGEET/fates/issues/1487)
+- [What to do with FATES tests when init_d is negative (#1488)](https://github.com/NGEET/fates/issues/1488)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- no updates
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk on topics
+
+***
+
 # October 06, 2025
 
 - [x] Wins (1 min)
