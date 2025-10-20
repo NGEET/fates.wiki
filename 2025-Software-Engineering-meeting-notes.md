@@ -1,14 +1,17 @@
 # October 20, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
+
+- Greg: Litter flux bc_out refactored.  Testing imminent.
+- Will: Adrianna's 1-at-a-time paper! 
 
 ### Machine status and notices :desktop_computer:
 
@@ -17,21 +20,35 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 23 October, TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 23 October, office hours
+  - Charlie likely won't be in attendance
+  - JSON-based parameter file
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*Integrated*
+- xarray submodule
+  - Ryan: Example scripts/jupyter notebooks to highlight its usage.  Include reference in the documentation.
+    - Greg: see https://github.com/NGEET/fates-users-guide/issues/87
+    - Will: Sam Rabin working on this on the ctsm-side
+
 *New*
 - [Alternative ways for defining soil layers and depth to bedrock, ELM (e3sm#7319)](https://github.com/E3SM-Project/E3SM/pull/7319): FYI
+- [JSON (or XML) based parameters (#1493)](https://github.com/orgs/NGEET/fates/pull/1493)
+  - Ryan: this should improve the modify parameter tooling
+  - Ryan: XML or JSON?  Open up discussion at FATES modeling meeting.
+    - Charlie: we should discuss this with the e3sm team and the NorESM team
+    - Will: we should discuss this at the CTSM SE meeting (FATES update)
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
+- [Hydraulic failure mortality is 0.0 for the whole permafrost region (#1492)](https://github.com/NGEET/fates/issues/1492)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Ryan: FATES release tag timeframe?
+  - Will: discuss at CTSM meeting this week.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-
-### Walk on topics
+- Adrianna: looking for feedback on ShinyApp accompanying her publication: https://gpxqz5-adrianna-foster.shinyapps.io/PPE-viewer/#
 
 ***
 
