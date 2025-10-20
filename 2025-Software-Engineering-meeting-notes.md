@@ -1,4 +1,4 @@
-# October 13, 2025
+# October 20, 2025
 
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
@@ -7,6 +7,43 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 4 - Wednesday 5 November
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 12 November
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 23 October, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*New*
+- [Alternative ways for defining soil layers and depth to bedrock, ELM (e3sm#7319)](https://github.com/E3SM-Project/E3SM/pull/7319): FYI
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk on topics
+
+***
+
+# October 13, 2025
+
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 - First tests of [HLM-FATES interface refactor](https://github.com/NGEET/fates/pull/1477) are B4B
