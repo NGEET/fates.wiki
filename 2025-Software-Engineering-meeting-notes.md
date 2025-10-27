@@ -30,6 +30,8 @@
 
 *Updates*
 - JSON: Ryan's conversation with Dan and Adrianna thumbs up to move formward
+- [https://github.com/ESCOMP/CTSM/pull/3340](https://github.com/ESCOMP/CTSM/pull/3340)
+- Check in on forest edge diagnostic, CTSM off of draft status
 
 *New*
 -[Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
