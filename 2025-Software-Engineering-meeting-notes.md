@@ -46,16 +46,16 @@
 - [Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495): Simple fix, approved.  Greg to test.
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-[migrate great circle tests to use cmake and existing test system (#1496)](https://github.com/NGEET/fates/issues/1496): see above
-[Correct Rothermel ROS model for SPITFIRE (#1494)](https://github.com/NGEET/fates/issues/1494): Xiulin rediscovered an old issue while working on Crown Fire.
-- PR likely forthcoming.
+- [migrate great circle tests to use cmake and existing test system (#1496)](https://github.com/NGEET/fates/issues/1496): see above
+- [Correct Rothermel ROS model for SPITFIRE (#1494)](https://github.com/NGEET/fates/issues/1494): Xiulin rediscovered an old issue while working on Crown Fire.
+  - PR likely forthcoming.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Will added tag timing discussion for CTSM SE meeting this Thursday
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-Charlie: Rosie has made lots of progress.  When should we adopt the parameter updates (wait for JSON update)?
-- Greg: does this affect SP mode testing results?  Need to confirm.
+- Charlie: Rosie has made lots of progress.  When should we adopt the parameter updates (wait for JSON update)?
+  - Greg: does this affect SP mode testing results?  Need to confirm.
 
 ### Walk on topics
 - Ryan: MENS model?  Colorado state.
