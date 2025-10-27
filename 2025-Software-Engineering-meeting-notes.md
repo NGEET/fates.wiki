@@ -23,8 +23,13 @@
 
 
 *Testing*
+- [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348)
+- [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443)
 
 *Updates*
+
+*New*
+-[Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
 
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
