@@ -21,12 +21,13 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 19 Jun | *Canceled* | *Federal Holiday* |
 | 03 Jul | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
 | 17 Jul | Adrianna Foster | User-defined PFTs |
+| 23 Oct  | Ryan Knox | JSON-based FATES parameter file |
 | *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
 | Potential TBD | Danyang Yu | Congo-flux and Amazon sites, multi-tower |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
 | *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
-| *TBD*  | Ryan Knox | JSON-based FATES parameter file |
+
 
 ## 2024
 
