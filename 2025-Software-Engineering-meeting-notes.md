@@ -18,15 +18,18 @@
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 6, TBD
+  - Jennifer: Will ask Shijie about presenting in mid-Nov
+  - Charlie: Will reach out to more people this week.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
-
 
 *Testing*
 - [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348)
 - [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443)
+- Jessie's bug fix
 
 *Updates*
+- JSON: Ryan's conversation with Dan and Adrianna thumbs up to move formward
 
 *New*
 -[Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
