@@ -24,26 +24,42 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
-- [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348)
-- [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443)
-- Jessie's bug fix
+- [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348): Ryan handling some namelist issues.
+  - [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443)
+- [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Greg to rebase and test
 
 *Updates*
-- JSON: Ryan's conversation with Dan and Adrianna thumbs up to move formward
-- [https://github.com/ESCOMP/CTSM/pull/3340](https://github.com/ESCOMP/CTSM/pull/3340)
-- Check in on forest edge diagnostic, CTSM off of draft status
+- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): JSON has been selected per survey results and feedback.
+  - Positive discussion during the modeling meeting on Thursday
+  - Ryan discussed workflow impacts with Dan R (OLMT) and Adrianna.  Adrianna is ok with moving forward.
+  - Possible that we might be able to get this in before the next default parameter file update.
+- [FATES: Diagnostically track forest edge (#3340)](https://github.com/ESCOMP/CTSM/pull/3340): Sam R noted this should be good to go.  Will convert from draft status.
+- [Diagnostically track forest edge (#1432)](https://github.com/NGEET/fates/pull/1432): Sam R to review Ryan's comments.
+- [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459): Jennifer to ask Shijie about status.  Preliminary review or almost ready?
+
+*Reviews*
+- [site-level mass flux accounting part 2 (#1473)](https://github.com/NGEET/fates/pull/1473): Greg and Charlie to review.
+- [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475): Greg to review.
+  - Ryan added testing.  Created issue #1496 noting that it should eventually be converted to the ctsm/cime unit testing framework.
 
 *New*
--[Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
-
+- [Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495): Simple fix, approved.  Greg to test.
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+[migrate great circle tests to use cmake and existing test system (#1496)](https://github.com/NGEET/fates/issues/1496): see above
+[Correct Rothermel ROS model for SPITFIRE (#1494)](https://github.com/NGEET/fates/issues/1494): Xiulin rediscovered an old issue while working on Crown Fire.
+- PR likely forthcoming.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Will added tag timing discussion for CTSM SE meeting this Thursday
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+Charlie: Rosie has made lots of progress.  When should we adopt the parameter updates (wait for JSON update)?
+- Greg: does this affect SP mode testing results?  Need to confirm.
 
 ### Walk on topics
+- Ryan: MENS model?  Colorado state.
+  - Jennifer: microbio explicit, looks good, in development.
 
 ***
 
