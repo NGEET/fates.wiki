@@ -1,3 +1,55 @@
+# November 03, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [ ] Release/developer branch discussion
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday 4 - Wednesday 5 November
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 12 November
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 6, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Testing*
+- [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Tested.  Waiting on integration queue.
+
+*Integrated*
+- [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348), [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443), [Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
+
+*Updates*
+- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): JSON has been selected per survey results and feedback.
+  - Positive discussion during the modeling meeting on Thursday
+  - Ryan discussed workflow impacts with Dan R (OLMT) and Adrianna.  Adrianna is ok with moving forward.
+  - Possible that we might be able to get this in before the next default parameter file update.
+
+*New*
+- [Rothermel model bug fix (#1497)](https://github.com/NGEET/fates/pull/1497): drafted
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- no updates
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Release/developer branch discussion
+
+### Walk on topics
+
+***
+
 # October 27, 2025
 
 - [x] Wins (1 min)
