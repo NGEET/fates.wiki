@@ -1,16 +1,17 @@
 # November 03, 2025
 
-- [ ] Wins (1 min)
- - Ryan's cat Chou Chou cannot read a clock, but has an excellent internal sense of time
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Release/developer branch discussion
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Release/developer branch discussion
 
 ### Wins and Whimsy :tada:
+ - Ryan's cat Chou Chou cannot read a clock, but has an excellent internal sense of time
+ - Ebikes!
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,8 +20,10 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 6, TBD
-
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 6, office hours
+  - Added Shijie to the board  tentatively for Nov 20
+  - Ryan: hold an parallel AGU meeting on Dec 18?
+  
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
 *Testing*
@@ -35,19 +38,30 @@
 
 *New*
 - [Rothermel model bug fix (#1497)](https://github.com/NGEET/fates/pull/1497): drafted
+  - Sam R committed to review once its out of draft, but no earlier than mid-Nov.
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [PAR fraction calculation causes model to crash when using Tree Recruitment Scheme with seedling dynamics (#1499)](https://github.com/NGEET/fates/issues/1499)
 - [First-day host model SMP cause 100% seedling mortality when using the Tree Recruitment Scheme with seedling dynamics (#1500)](https://github.com/NGEET/fates/issues/1500)
+  - Ryan will work on the above two with Rachel
 - [Seedling mortality PAR initialized with wrong variable when using Tree Recruitment Scheme with seedling dynamics (#1501)](https://github.com/NGEET/fates/issues/1501)
+  - Greg to reach out to Adam about this one.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - no updates
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Rosie: testing coupling infrastructure with the new fates parameter file.
+  - Will make PR to bring in hydro failure fix in from NorESM fates fork
 
 ### Release/develop branch discussion
 - [CTSM moving to a release/develop branch structure](https://docs.google.com/document/d/1TgfWW6oTfiPfK9XREiHYpz2-ZBVO9YYqdOWVUe4HFMo/edit?usp=drivesdk)
+  - Consensus seems to be we should create the release once we need the release for CLM6 code freeze
+  - Release branch allows us to build fixes ontop of the release if need be.
+  - Charlie: do we need HLM-specific release branches?
+    - Will: would be good to keep CLM and NorESM close and using the same release
+      - Ryan: we should make sure to get NorESM's fates updates in as well
+    - Jennifer: elm won't need a release from fates for a while
 
 ### Walk on topics
 
