@@ -1,6 +1,7 @@
 # November 03, 2025
 
 - [ ] Wins (1 min)
+ - Ryan's cat Chou Chou cannot read a clock, but has an excellent internal sense of time
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
