@@ -29,22 +29,24 @@
 - [ctsm5.3.083: Pass nutrient supplementation status to FATES (#3348)](https://github.com/ESCOMP/CTSM/pull/3348), [supplementation constraints on dynamic L2FR with CNP (#1443)](https://github.com/NGEET/fates/pull/1443), [Update secondary young frac calculation (#1495)](https://github.com/NGEET/fates/pull/1495)
 
 *Updates*
-- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): JSON has been selected per survey results and feedback.
-  - Positive discussion during the modeling meeting on Thursday
-  - Ryan discussed workflow impacts with Dan R (OLMT) and Adrianna.  Adrianna is ok with moving forward.
-  - Possible that we might be able to get this in before the next default parameter file update.
+- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): Dealing with exact restart issue
 
 *New*
 - [Rothermel model bug fix (#1497)](https://github.com/NGEET/fates/pull/1497): drafted
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [PAR fraction calculation causes model to crash when using Tree Recruitment Scheme with seedling dynamics (#1499)](https://github.com/NGEET/fates/issues/1499)
+- [First-day host model SMP cause 100% seedling mortality when using the Tree Recruitment Scheme with seedling dynamics (#1500)](https://github.com/NGEET/fates/issues/1500)
+- [Seedling mortality PAR initialized with wrong variable when using Tree Recruitment Scheme with seedling dynamics (#1501)](https://github.com/NGEET/fates/issues/1501)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - no updates
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
-### Release/developer branch discussion
+### Release/develop branch discussion
+- [CTSM moving to a release/develop branch structure](https://docs.google.com/document/d/1TgfWW6oTfiPfK9XREiHYpz2-ZBVO9YYqdOWVUe4HFMo/edit?usp=drivesdk)
 
 ### Walk on topics
 
