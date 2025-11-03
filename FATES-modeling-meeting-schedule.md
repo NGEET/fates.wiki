@@ -27,7 +27,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Potential TBD | Danyang Yu | Congo-flux and Amazon sites, multi-tower |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
 | *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
-
+| *TBD*  | Shijie Shu | Forest Management |
 
 ## 2024
 
