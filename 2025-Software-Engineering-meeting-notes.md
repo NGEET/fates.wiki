@@ -10,6 +10,8 @@
 
 ### Wins and Whimsy :tada:
 
+- Jennifer: New postdoc position at UC-Irvine working with FATES!
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): No future plans
@@ -17,7 +19,7 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 20, Shijie Shu (?)
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 20, Shijie Shu
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -28,15 +30,46 @@
 - [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475): Approved.  Moving to testing.
 
 *Updates*
-- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
+- [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): FATES-side mostly feature complete.  Two tools need conversion.  Meeting up with Erik to prototype ctsm-side updates.
 - [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): addressing LUH2 and NoComp+FBG HLM bareground patch issue
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Inconsistencies in TwoStreamMLPEmod (#1505)](https://github.com/NGEET/fates/issues/1505)
+- [Inconsistencies in TwoStreamMLPEmod (#1505)](https://github.com/NGEET/fates/issues/1505): Ryan to address with a getter/setter function to help handle these
+  - Rosie: this was a discovery while Matvey was digging into a different issue with extremely small values
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Bringing NorESM-FATES updates to CLM-FATES discussion
   - Diff: https://github.com/NGEET/fates/compare/main...NorESMhub:fates:noresm
+  - Rosie
+    - most will need bother ctsm and fates code updates
+      - MEGAN and dry deposition updates
+        - giving fates pft flag for coordinating with MEGAN to avoid rewriting megan code in fates
+          - MEGAN doesn't work in mixed up canopies, so would we even want to do this
+          - Ryan: Do we need ctsm-side changes?
+            - Rosie: yes making and passing the MEGAN index mapping across the interface
+      - fco2 fluxes
+        - There are differences in the elm-fates and clm-fates implementation that Matvey 
+  - Will: ctsm wants 
+    - Which parameter file?
+      - Orthogonal to the MEGAN + dry dep
+    - Rosie: keeping up to date sooner rather than later makes life easier for devs
+    - Charlie: has ctsm and noresm-ctsm diverged?
+      - Rosie: mostly infrastructure for compsets
+  - Timeline
+    - Will is targeting freeze for Dec 29
+    - Rosie: running with coupler but not currently tuning
+    - Charlie: is the intent to bring everything from noresm to fates main?
+      - Rosie: yes that's the ideal.  Don't see any reason we shouldn't.
+      - longterm: fire emission coupling - use this as a test case for coordination (post-NorESM3)
+    - Will: getting JSON in would be nice and seems like it would help address the issue
+      - Ryan: needs review
+    - Consensus
+      - JSON: this would be good to get in
+      - fco2: used to create new gridcell level HLM-side variable.  Not necessary for freeze.  
+        - Likely less of a lift to bring in than MEGAN updates.
+        - Charlie: why is the definition different?
+          - Rosie: Way that fates informs the clm variables is different from the elm side
+      - MEGAN: don't rush this, bring in after release
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
