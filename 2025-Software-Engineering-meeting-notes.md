@@ -24,9 +24,12 @@
 *Integrated*
 - [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Tested.  Waiting on integration queue.
 
+*Testing*
+- [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475): Approved.  Moving to testing.
+
 *Updates*
 - [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
-- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): nocomp + fbg bc_out litter flux filtering issue and bareground patch issue
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): addressing LUH2 and NoComp+FBG HLM bareground patch issue
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Inconsistencies in TwoStreamMLPEmod (#1505)](https://github.com/NGEET/fates/issues/1505)
