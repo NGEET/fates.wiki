@@ -1,3 +1,45 @@
+# November 10, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Wins and Whimsy :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): No future plans
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 12 November
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 20, Shijie Shu (?)
+  
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Integrated*
+- [Adding nutrient supplementation status to arguments in FATES dyanamics (#7542)](https://github.com/E3SM-Project/E3SM/pull/7542): Tested.  Waiting on integration queue.
+
+*Updates*
+- [JSON (or XML) based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): nocomp + fbg bc_out litter flux filtering issue and bareground patch issue
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Inconsistencies in TwoStreamMLPEmod (#1505)](https://github.com/NGEET/fates/issues/1505)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Bringing NorESM-FATES updates to CLM-FATES discussion
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk on topics
+
+***
+
 # November 03, 2025
 
 - [x] Wins (1 min)
@@ -62,8 +104,6 @@
     - Will: would be good to keep CLM and NorESM close and using the same release
       - Ryan: we should make sure to get NorESM's fates updates in as well
     - Jennifer: elm won't need a release from fates for a while
-
-### Walk on topics
 
 ***
 
