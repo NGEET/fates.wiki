@@ -36,6 +36,7 @@
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Bringing NorESM-FATES updates to CLM-FATES discussion
+  - Diff: https://github.com/NGEET/fates/compare/main...NorESMhub:fates:noresm
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
