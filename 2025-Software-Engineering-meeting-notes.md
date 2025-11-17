@@ -1,12 +1,12 @@
 # November 17, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -37,16 +37,25 @@
       - Bring in Sam L as well to help given his experience
       - ELM has buildnml as well, so should be portable
     - Will: priority for the release?  Can we integrate this in the perl instead of buildnml?
+      - Use the shell_commands to bring this in for now while we wait for the buildnml conversion
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Small update to units in carbon history variables (#1507)](https://github.com/NGEET/fates/issues/1507)
-- [Negative promotion/demotion area due to double float precision (#1508)](https://github.com/NGEET/fates/issues/1508)
+- deferred
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- NorESM PR planning discussion
+  - priority
+    - mort_scalar_hydrfail update
+    - init_d updates (Jessie might have a PR ready?)
+  - later
+    - places where bc_out added to argument is mass accounting that we can ignore (for now)
+  - already done
+    - secondary young fraction age fix
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- deferred
 
-### Walk on topics
+***
 
 # November 10, 2025
 
