@@ -8,33 +8,41 @@
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
-### Wins and Whimsy :tada:
-
-
-
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): No future plans
-- [NERSC](https://www.nersc.gov/users/status): Wednesday 12 November
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 17 December
 
 ### Upcoming meetings and events :spiral_calendar: 
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday Nov 20, Shijie Shu
+  - December 4 meeting: AGU talks lightning talks as this is the last meeting prior to AGU
+    - Charlie will miss this one
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*Integrated*
-
-
 *Testing*
+- [fix calculation of the distance between model grid and inventory sites (#1475)](https://github.com/NGEET/fates/pull/1475): Greg to test today
+- [site-level mass flux accounting part 2 (#1473)](https://github.com/NGEET/fates/pull/1473): Greg to test this week
+- [Bound treelai if leafc_per_unitarea is tiny (#1506)](https://github.com/NGEET/fates/pull/1506): New simple PR.  Rosie and Ryan approved.  Greg to test this week.
+- [correct wind speed unit (#1476)](https://github.com/NGEET/fates/pull/1476): Comments only. Approved.  Moved to testing.
 
 *Updates*
+- [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
+  - UpdateParamAPI refactor needed?
+    - Consensus is that we can drop support for this and remove it from the code base. 
+  - BuildNML python updates
+    - Ryan: concerned about this work setting precedent for ctsm
+    - Erik: mosart/rtm uses buildnml exlusively (i.e. no perl).  Erik can start on the design and iterate with Ryan.
+      - Bring in Sam L as well to help given his experience
+      - ELM has buildnml as well, so should be portable
+    - Will: priority for the release?  Can we integrate this in the perl instead of buildnml?
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
+- [Small update to units in carbon history variables (#1507)](https://github.com/NGEET/fates/issues/1507)
+- [Negative promotion/demotion area due to double float precision (#1508)](https://github.com/NGEET/fates/issues/1508)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
@@ -42,13 +50,13 @@
 
 # November 10, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Wins and Whimsy :tada:
 
@@ -114,8 +122,7 @@
       - MEGAN: don't rush this, bring in after release
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-
-### Walk on topics
+- deferred
 
 ***
 
