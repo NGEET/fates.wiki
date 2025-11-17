@@ -47,6 +47,7 @@
   - priority
     - mort_scalar_hydrfail update
     - init_d updates (Jessie might have a PR ready?)
+    - init_seed
   - later
     - places where bc_out added to argument is mass accounting that we can ignore (for now)
   - already done
