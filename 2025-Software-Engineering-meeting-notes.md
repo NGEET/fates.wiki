@@ -1,3 +1,61 @@
+# November 24, 2025
+
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): No future plans
+- [NERSC](https://www.nersc.gov/users/status): Wednesday 17 December
+
+### Upcoming meetings and events :spiral_calendar: 
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+  - December 4 meeting: AGU talks lightning talks as this is the last meeting prior to AGU
+
+  
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+*Merged*
+- [1475](https://github.com/NGEET/fates/pull/1475)
+- [1476](https://github.com/NGEET/fates/pull/1476)
+
+*New*
+- [E3SM #7899](https://github.com/E3SM-Project/E3SM/pull/7899)
+- [#1509 - Prom/Dem Bug Fixes](https://github.com/NGEET/fates/pull/1509)
+- [#1510 - NorESM Nocomp Changes](https://github.com/NGEET/fates/pull/1510)
+
+*Testing*
+- [site-level mass flux accounting part 2 (#1473)](https://github.com/NGEET/fates/pull/1473): Greg to test this week
+- [Bound treelai if leafc_per_unitarea is tiny (#1506)](https://github.com/NGEET/fates/pull/1506): New simple PR.  Rosie and Ryan approved.  
+
+*Updates*
+- [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493)
+  - Strawman build-namelist code in place and in testing
+    
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- NorESM PR planning discussion
+  - priority
+    - mort_scalar_hydrfail update
+    - init_d updates (Jessie might have a PR ready?)
+    - init_seed
+  - later
+    - places where bc_out added to argument is mass accounting that we can ignore (for now)
+
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+
+***
+
 # November 17, 2025
 
 - [x] Wins (1 min)
