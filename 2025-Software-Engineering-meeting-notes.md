@@ -18,7 +18,6 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 04 December, AGU lightning talks
   - Send out reminder email 
-
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -28,12 +27,16 @@
 
 *Review*
 - [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): ready for review
+  - [FATES JSON parameter files (ctsm#3570)](https://github.com/ESCOMP/CTSM/pull/3570)
+- [#1509 - Prom/Dem Bug Fixes](https://github.com/NGEET/fates/pull/1509): Ryan to reach out via email.  Greg to review.
 
 *New*
-- [changes for NorESM nocomp simulation efforts (#3570)](https://github.com/ESCOMP/CTSM/pull/3570)
+- [changes for NorESM nocomp simulation efforts (#1510)](https://github.com/NGEET/fates/pull/1510)
     
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [CTSM/FATES enters an 'infinte loop' on Dec. 31 in trying to demote cohorts to balance areas (NorESM/ctsm#171)](https://github.com/NorESMhub/CTSM/issues/171)
+  - NGEET parameterization is fine, but crashes with NorESM parameters
+  - Ryan and Greg to meet with Matvey
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
