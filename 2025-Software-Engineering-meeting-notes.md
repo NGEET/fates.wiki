@@ -1,13 +1,13 @@
 # December 01, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
-- [ ] Question about full-fates and size-based cold-start initialization
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Question about full-fates and size-based cold-start initialization
 
 ### Machine status and notices :desktop_computer:
 
@@ -27,8 +27,9 @@
 
 *Review*
 - [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): ready for review
-  - [FATES JSON parameter files (ctsm#3570)](https://github.com/ESCOMP/CTSM/pull/3570)
-- [#1509 - Prom/Dem Bug Fixes](https://github.com/NGEET/fates/pull/1509): Ryan to reach out via email.  Greg to review.
+  - [FATES JSON parameter files (ctsm#3570)](https://github.com/ESCOMP/CTSM/pull/3570): ctsm-side also ready for review.  Erik tagged for review.
+- [#1509 - Prom/Dem Bug Fixes](https://github.com/NGEET/fates/pull/1509): Greg to review.
+  - Marcos had meeting with Jiameng where she noted that the PR appears to have fixed this issue.  A different probelm came up however that he asked he to make a new issue for. 
 
 *New*
 - [changes for NorESM nocomp simulation efforts (#1510)](https://github.com/NGEET/fates/pull/1510)
@@ -36,11 +37,20 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [CTSM/FATES enters an 'infinte loop' on Dec. 31 in trying to demote cohorts to balance areas (NorESM/ctsm#171)](https://github.com/NorESMhub/CTSM/issues/171)
   - NGEET parameterization is fine, but crashes with NorESM parameters
-  - Ryan and Greg to meet with Matvey
+  - Ryan and Greg to meet with Matvey tomorrow.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- no updates
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- no updates
+
+### Sized-based cold-start initialization for full FATES
+- Ryan: We don't have the logic to use DBH initialization method with full-fates
+  - Proposal: equally divide up the patch areas
+- Marcos: Do we have an immediate need? Recommending that we don't add new capabiliy until we have the need
+  - Ryan: potentialy help with spinup and/or alternate testing
+- Consensus: interesting idea, but not a priority.
 
 
 ***
