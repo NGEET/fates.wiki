@@ -2,6 +2,16 @@
 
 Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to receive email updates about forthcoming release tags, regular meeting notifications, and other important announcements.
 
+## 2026
+
+| Date   | Speaker         | Topic        |
+| :---:  | :---            | :---         |
+| Jan 01 | *Canceled* | *New Year Holiday* |
+| *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
+| *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
+| *TBD*  | Sam Rabin | Fire, forest edge effect |
+| *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
+
 ## 2025
 
 | Date   | Speaker         | Topic        |
@@ -22,12 +32,10 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | 03 Jul | Jenny Kowalczyck | FATES Pan-Amazon Simulations |
 | 17 Jul | Adrianna Foster | User-defined PFTs |
 | 23 Oct  | Ryan Knox | JSON-based FATES parameter file |
-| *TBD*  | Ryan Knox       | Rubisco limitation in the tropics |
-| *TBD*  | Marcos Longo     | Phenology Updates and Improvements |
 | Potential TBD | Danyang Yu | Congo-flux and Amazon sites, multi-tower |
-| *TBD*  | Sam Rabin | Fire, forest edge effect |
-| *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
-| Nov 20? | Shijie Shu | Forest Management |
+| Nov 20 | Shijie Shu | Forest Management |
+| Dec 04 | Multiple people | AGU lightning talks preview | 
+| Dec 18 | *Canceled* | *AGU 2025* |
 
 ## 2024
 
