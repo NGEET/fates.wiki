@@ -10,7 +10,7 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): No future plans
+- [CISL](https://arc.ucar.edu/articles): December 16
 - [NERSC](https://www.nersc.gov/users/status): Wednesday 17 December
 
 ### Upcoming meetings and events :spiral_calendar: 
