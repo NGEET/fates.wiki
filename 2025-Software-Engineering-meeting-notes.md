@@ -10,7 +10,7 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): December 16
+- [CISL](https://arc.ucar.edu/articles): Tuesday 16 December
 - [NERSC](https://www.nersc.gov/users/status): Wednesday 17 December
 
 ### Upcoming meetings and events :spiral_calendar: 
@@ -31,6 +31,7 @@
 - [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- 
 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
@@ -38,8 +39,6 @@
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 - TBD
-
-
 
 ***
 
