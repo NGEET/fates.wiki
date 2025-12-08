@@ -26,7 +26,10 @@
 - [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493): review in progress
   - [FATES JSON parameter files (ctsm#3570)](https://github.com/ESCOMP/CTSM/pull/3570): review in progress
 - [changes for NorESM nocomp simulation efforts (#1510)](https://github.com/NGEET/fates/pull/1510)
-    
+
+*Updates*
+- [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
+   
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 
