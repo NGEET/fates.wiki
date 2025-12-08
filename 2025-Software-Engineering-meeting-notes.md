@@ -34,10 +34,10 @@
 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- no updates
+- TBD
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- no updates
+- TBD
 
 
 
