@@ -26,11 +26,11 @@
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
-*New*
-- [parameter file updates (fates-users-guide#104)](https://github.com/NGEET/fates-users-guide/pull/104)
-
 *Needs Reviews*
 - [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513)
+
+*New*
+- [parameter file updates (fates-users-guide#104)](https://github.com/NGEET/fates-users-guide/pull/104)
 
 ### [parteh switch names](https://github.com/NGEET/fates/pull/1472) 
 
@@ -38,10 +38,12 @@
 - No new issues or discussions
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Discussed at last Thursday 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
 ***
+
 # December 08, 2025
 
 - [ ] Wins (1 min)
