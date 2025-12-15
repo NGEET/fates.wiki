@@ -16,13 +16,18 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
+- AGU25: This week
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 15
+- NGEET AI/ML meeting: Thursday January 08
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
+
+- [parameter file updates (fates-users-guide#104)](https://github.com/NGEET/fates-users-guide/pull/104)
 
 ### [parteh switch names](https://github.com/NGEET/fates/pull/1472) 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
+- No new issues or discussions
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
