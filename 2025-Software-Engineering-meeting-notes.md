@@ -9,6 +9,10 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 
+
+### Wins and Whimsy :tada
+- Unit testing converted to use CIME tests for JSON PR
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tuesday 16 December
@@ -22,7 +26,11 @@
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
+*New*
 - [parameter file updates (fates-users-guide#104)](https://github.com/NGEET/fates-users-guide/pull/104)
+
+*Needs Reviews*
+- [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513)
 
 ### [parteh switch names](https://github.com/NGEET/fates/pull/1472) 
 
