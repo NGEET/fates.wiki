@@ -46,13 +46,13 @@
 
 # December 08, 2025
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] [Calibration update](https://github.com/adrifoster/fates-global-cal/discussions) (10 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -61,7 +61,9 @@
 
 ### Upcoming meetings and events :spiral_calendar: 
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Next meeting Jan 15 2026
+  - Cancelling next two due to AGU 2025 and New Year's holiday
+  - Charlie sent out cancellations
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -77,14 +79,14 @@
 - [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
    
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- 
-
+- [Write parameter values to log file (#1511)](https://github.com/NGEET/fates/issues/1511): Requested at last modeling meeting.  Ryan has incorporated into JSON PR.
+- [remove use_fates from fates (#1512)](https://github.com/NGEET/fates/issues/1512): Simple clean up that Ryan noticed.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- TBD
+- Work on JSON continutes as noted above.  Bringing NorESM fates updates over in progress.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- TBD
+- No new updates.
 
 ***
 
