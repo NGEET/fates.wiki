@@ -1,4 +1,4 @@
-# January 5, 20226
+# January 5, 2026
 
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
@@ -9,7 +9,7 @@
 - [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 
 
-### Wins and Whimsy :tada
+### Wins and Whimsy :tada:
 - Greg: nutrients test in BC refactor now B4B
 
 ### Machine status and notices :desktop_computer:

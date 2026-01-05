@@ -9,7 +9,7 @@
 - [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 
 
-### Wins and Whimsy :tada
+### Wins and Whimsy :tada:
 - Unit testing converted to use CIME tests for JSON PR
 
 ### Machine status and notices :desktop_computer:
