@@ -18,15 +18,27 @@
 - [NERSC](https://www.nersc.gov/users/status):
 
 ### Upcoming meetings and events :spiral_calendar:
-
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 January: TBD
+- NGEE-Arctic All-Hands: 12-13 January
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [JSON based parameters (#1493)](https://github.com/NGEET/fates/pull/1493), [FATES JSON parameter files (ctsm#3570)](https://github.com/ESCOMP/CTSM/pull/3570)
+
+*Review*
+- [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510)
 
 *Needs Reviews*
 - [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513)
 
+*New*
+- [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+- [Create release github branch (#1520)](https://github.com/NGEET/fates/issues/1520)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
