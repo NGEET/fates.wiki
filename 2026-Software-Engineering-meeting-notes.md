@@ -1,11 +1,11 @@
 # January 5, 2026
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 
 
 ### Wins and Whimsy :tada:
@@ -13,7 +13,7 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles):
+- [CISL](https://arc.ucar.edu/articles): none
 - [NERSC](https://www.nersc.gov/users/status): 21-23 January, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
@@ -28,21 +28,41 @@
 
 *Review*
 - [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510)
+  - Ryan: Ryan is creating a patch file for holding the nocomp negative init density runs.  Rosie can use this to update with the nocomp calibration values.
 
 *Needs Reviews*
-- [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513): Greg to review today
+- [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513): Greg to review toda
 
 *Updates*
 - [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472): Ryan and Sam continued to meet
+- [Updates to FATES zenith angles on the first step of non-continue restarts (E3SM#7899)](https://github.com/E3SM-Project/E3SM/pull/7899): Greg to test
 
 *New*
 - [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519)
+  - Walkthrough
+    - New script: `generate_empty_test` sets up boilerplate stuff for new test development
+      - See templates directory
+    - Same top line scripts for running tests
+    - Improved readme with test build walkthrough example
+    - Put tests in the `config` file when creating new ones
+    - Tests actually live in `testing/tests/<test_type>`
+    - `framework` is where the python testing infrastructure lives 
+      - Expanded classes for different test types
+      - `builder` is responsible for compiling everything
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Create release github branch (#1520)](https://github.com/NGEET/fates/issues/1520)
+- [Create release github branch (#1520)](https://github.com/NGEET/fates/issues/1520): task issue for the FATES-CLM6 freeze (see below)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Greg: Release tag deadline for ctsm still in flux
+  - #1510 is likely the last stuff that will need to come in to make a release
+    - NorESM freeze is imminent
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Discussion of boreal forest LAI issue
+  - MODIS LAI is much lower than fates
+  - Charlie: do we need to improve the canopy snow interception model (to adjust LAI due to snow occlusion)
+  - Ryan: two-stream model does account for snow occlusion, but are we passing this information to the HLM?
+- Adrianna: working on c4 grass calibration
 
 ***
