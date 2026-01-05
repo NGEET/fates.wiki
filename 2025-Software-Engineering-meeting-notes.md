@@ -10,7 +10,9 @@
 
 
 ### Wins and Whimsy :tada:
-- Unit testing converted to use CIME tests for JSON PR
+- Unit testing converted to use Adrianna's unit testing for JSON PR
+- NGEE 2.0 (NGEE-A follow on pilot) white paper submitted last Friday
+- ILAMB folks interested in getting demography 
 
 ### Machine status and notices :desktop_computer:
 
@@ -21,7 +23,6 @@
 
 - AGU25: This week
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday January 15
-- NGEET AI/ML meeting: Thursday January 08
   
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1) 
 
@@ -40,6 +41,19 @@
 - Discussed at last Thursday 
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Adrianna and Rosie are running ensembles currently (hopefully done before Derecho downtime)
+
+### Walk on Topics
+- Adrianna: Testing folder is getting a little disorganized.  Ok to reorg?
+  - Will create an issue to propose new structure
+- Rosie: CLM call paper plan discussion
+  - Documentation of NorESM-FATES (Rosie)
+  - Adrianna to write high-level CLM centered "intro" to FATES
+    - Fire, land use change, etc
+  - Charlie writing land use paper
+  - Jessica PPE land use paper (as followup to Charlie's)
+  - Adrianna writing boreal and SP mode calibration papers 
+  - Ryan: nutrient and hydraulics interactions 
 
 ***
 
