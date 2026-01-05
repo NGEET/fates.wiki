@@ -15,7 +15,7 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles):
-- [NERSC](https://www.nersc.gov/users/status):
+- [NERSC](https://www.nersc.gov/users/status): 21-23 January, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
  
@@ -31,13 +31,15 @@
 - [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510)
 
 *Needs Reviews*
-- [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513)
+- [Unit Fix to Smoothed NPP used for free living fixation](https://github.com/NGEET/fates/pull/1513): Greg to review today
+
+*Updates*
+- [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472): Ryan and Sam continued to meet
 
 *New*
 - [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
 - [Create release github branch (#1520)](https://github.com/NGEET/fates/issues/1520)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
