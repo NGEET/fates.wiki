@@ -1,15 +1,12 @@
 # January 12, 2026
 
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
-- [ ] Calibration progress update
-
-
-### Wins and Whimsy :tada:
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
+- [x] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,6 +16,10 @@
 ### Upcoming meetings and events :spiral_calendar:
  
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 January: Office hours
+- CLM Land Model Working Group meeting: 24-26 February
+  - Will: Request for presentations open until the 06 February.  Note this year is a CuPID tutorial.
+    - Will asked Rosie to give a talk about NorESM.  Adrianna will give a talk.  Would be good to get FATES overview talk like previous years.
+    - Adrianna: We should hold a hackathon to get FATES output variables into CuPID
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -28,19 +29,16 @@
 *Testing*
 - [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510): Waiting on computing account top up
 - [Updates to FATES zenith angles on the first step of non-continue restarts (E3SM#7899)](https://github.com/E3SM-Project/E3SM/pull/7899): Reviewing unexpected DIFFs
-
-*Needs Reviews*
-
-*Updates*
-
-*New*
+  - Greg and Ryan think they've ID'd a fix.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Site level simulation time zone (#1521)](https://github.com/NGEET/fates/issues/1521)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Will: Matvey has a number of PRs that address bugfixes
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- no updates
 
 ***
 # January 5, 2026
