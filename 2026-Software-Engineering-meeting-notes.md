@@ -1,3 +1,9 @@
+# January 19, 2026
+
+*Canceled due to federal holiday*
+
+***
+
 # January 12, 2026
 
 - [x] Wins (1 min)
@@ -41,6 +47,7 @@
 - no updates
 
 ***
+
 # January 5, 2026
 
 - [x] Wins (1 min)
