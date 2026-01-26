@@ -24,8 +24,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
- - [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510): Waiting on computing account top up (part 2)
-
+ - [changes for NorESM nocomp simulation efforts #1510](https://github.com/NGEET/fates/pull/1510)
 *Testing*
 - [Updates to FATES zenith angles on the first step of non-continue restarts (E3SM#7899)](https://github.com/E3SM-Project/E3SM/pull/7899)
 
