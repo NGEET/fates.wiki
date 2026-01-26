@@ -15,7 +15,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 15 January: Office hours
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
 - CLM Land Model Working Group meeting: 24-26 February
   - Will: Request for presentations open until the 06 February.  Note this year is a CuPID tutorial.
     - Will asked Rosie to give a talk about NorESM.  Adrianna will give a talk.  Would be good to get FATES overview talk like previous years.
