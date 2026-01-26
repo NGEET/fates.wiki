@@ -11,7 +11,7 @@
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): 03 February, derecho
-- [NERSC](https://www.nersc.gov/users/status): 21-23 January, perlmutter
+- [NERSC](https://www.nersc.gov/users/status): Jan 26, 13:00–14:00, perlmutter DTNs
 
 ### Upcoming meetings and events :spiral_calendar:
  
