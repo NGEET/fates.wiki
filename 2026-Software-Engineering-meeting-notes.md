@@ -30,8 +30,10 @@
     - Greg to check in end of day.  It's ok to just move forward with uploading the netcdf file.
 
 *Updates*
-- [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review
-- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477)
+- [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review, tested on pm-cpu 
+  - Get this into the integration queue ASAP so we can see how regression tests work out across other machines 
+  - Needs rebasing against master after #7899 integrated
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): ready for review, tests are (near) B4B
 
 *New*
 - [direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
