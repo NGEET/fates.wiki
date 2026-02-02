@@ -5,8 +5,8 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
 - [ ] Outputs for CMOR and simulations
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (1 min)
 - [ ] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
@@ -28,12 +28,13 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
 ### Outputs for CMOR and simulations (Rosie)
 - [NorESM CTSM issue #188](https://github.com/NorESMhub/CTSM/issues/188) 
 
-### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Lack of very big trees in the boreal region email thread
 
 
 ***
