@@ -22,9 +22,20 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
+- [Updates to FATES zenith angles on the first step of non-continue restarts (E3SM#7899)](https://github.com/E3SM-Project/E3SM/pull/7899): waiting to be integrated
+
 *Testing*
+- [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519): Greg to finish this
+
 *Updates*
+- [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477)
+
 *New*
+- [direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
+- [Add a FATES namelist option for land use transition logic #3728](https://github.com/ESCOMP/CTSM/pull/3728)
+  - Coupled with [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
+
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
