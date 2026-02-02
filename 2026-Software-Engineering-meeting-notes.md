@@ -1,13 +1,13 @@
 # February 02, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
-- [ ] Outputs for CMOR and simulations
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [x] Outputs for CMOR and simulations
+- [x] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
 
@@ -16,7 +16,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 12 February: TBD (likely office hours)
 - CLM Land Model Working Group meeting: 24-26 February
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
@@ -26,6 +26,8 @@
 
 *Testing*
 - [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519): Greg to finish this
+  - Adrianna to update the code to convert CDL to NetCDF.  
+    - Greg to check in end of day.  It's ok to just move forward with uploading the netcdf file.
 
 *Updates*
 - [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review
@@ -35,17 +37,29 @@
 - [direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
 - [Add a FATES namelist option for land use transition logic #3728](https://github.com/ESCOMP/CTSM/pull/3728)
   - Coupled with [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
+    - Keep the parameter file update, Jessie to update to JSON format, provide B4B values for new param in comments of the PR
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [CLM-FATES results in odd global forest patterns when hydro is on (#1527)](https://github.com/NGEET/fates/issues/1527)
+  - Marcos meeting with Steven on Thursday to discuss this more
+  - Charlie: Soil texture or temperature initial condition wrt.  Simple check, initialize soils to saturated and check.
+  - Marcos: Difference in pedotransfer between ELM and CLM? 
+  - Will: Maybe surface dataset differences?
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- relevant discussion below
 
 ### Outputs for CMOR and simulations (Rosie)
 - [NorESM CTSM issue #188](https://github.com/NorESMhub/CTSM/issues/188) 
+  - Rosie: Is CTSM going through this?
+    - Will: Yes, bringing in Sam Levis who has been working on this
+  - Charlie to reply in thread to remaining issues we didn't get to today
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- Lack of very big trees in the boreal region email thread
+- Lack of very big trees in the boreal region email thread (Adrianna, Rosie, Jessica)
+  - AGB allometry parameters seem to have the greatest impact on creating large trees (reducing too many little trees)
+    - GPP increased faster (wider DBH -> more leaves)
 
 
 ***
