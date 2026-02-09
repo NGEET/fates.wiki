@@ -22,46 +22,33 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-- [Updates to FATES zenith angles on the first step of non-continue restarts (E3SM#7899)](https://github.com/E3SM-Project/E3SM/pull/7899): waiting to be integrated
+- [Testing Framework (#1519)](https://github.com/NGEET/fates/pull/1519)
+- [E3SM Zenith Angle Updates](https://github.com/E3SM-Project/E3SM/pull/7899)
 
 *Testing*
-- [Testing Framework Update (#1519)](https://github.com/NGEET/fates/pull/1519): Greg to finish this
-  - Adrianna to update the code to convert CDL to NetCDF.  
-    - Greg to check in end of day.  It's ok to just move forward with uploading the netcdf file.
-
-*Updates*
+- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485) - Need Sam R approval
 - [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review, tested on pm-cpu 
   - Get this into the integration queue ASAP so we can see how regression tests work out across other machines 
   - Needs rebasing against master after #7899 integrated
 - [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477): ready for review, tests are (near) B4B
 
-*New*
+*Updates/Reviewing*
+- [ Add some biophysical variables (#1407)](https://github.com/NGEET/fates/pull/1407)
+
+*Discussing*
 - [direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
-- [Add a FATES namelist option for land use transition logic #3728](https://github.com/ESCOMP/CTSM/pull/3728)
-  - Coupled with [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
-    - Keep the parameter file update, Jessie to update to JSON format, provide B4B values for new param in comments of the PR
+
+*New*
+- [Damage Loop Escape (1532)](https://github.com/NGEET/fates/pull/1532)
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [CLM-FATES results in odd global forest patterns when hydro is on (#1527)](https://github.com/NGEET/fates/issues/1527)
-  - Marcos meeting with Steven on Thursday to discuss this more
-  - Charlie: Soil texture or temperature initial condition wrt.  Simple check, initialize soils to saturated and check.
-  - Marcos: Difference in pedotransfer between ELM and CLM? 
-  - Will: Maybe surface dataset differences?
+- [trimming initialization](https://github.com/NGEET/fates/issues/1530)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- relevant discussion below
-
-### Outputs for CMOR and simulations (Rosie)
-- [NorESM CTSM issue #188](https://github.com/NorESMhub/CTSM/issues/188) 
-  - Rosie: Is CTSM going through this?
-    - Will: Yes, bringing in Sam Levis who has been working on this
-  - Charlie to reply in thread to remaining issues we didn't get to today
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-- Lack of very big trees in the boreal region email thread (Adrianna, Rosie, Jessica)
-  - AGB allometry parameters seem to have the greatest impact on creating large trees (reducing too many little trees)
-    - GPP increased faster (wider DBH -> more leaves)
 
 
 ***
