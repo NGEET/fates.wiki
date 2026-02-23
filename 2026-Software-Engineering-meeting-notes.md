@@ -10,8 +10,8 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles)
-- [NERSC](https://www.nersc.gov/users/status): 18-19 March, Perlmutter
+- [CISL](https://arc.ucar.edu/articles): March 3rd, ALL HPC resources Maintenance
+- [NERSC](https://www.nersc.gov/users/status): 18-19 March, Perlmutter Maintenance
 
 ### Upcoming meetings and events :spiral_calendar:
  
