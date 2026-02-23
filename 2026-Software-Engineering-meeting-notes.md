@@ -10,8 +10,8 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): Nothing scheduled?
-- [NERSC](https://www.nersc.gov/users/status): 18-20 February, Perlmutter
+- [CISL](https://arc.ucar.edu/articles)
+- [NERSC](https://www.nersc.gov/users/status): 18-19 March, Perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
  
