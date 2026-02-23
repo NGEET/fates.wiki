@@ -1,3 +1,60 @@
+# February 23, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [Speed Refactor Overview](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
+- [ ] Calibration progress update
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Nothing scheduled?
+- [NERSC](https://www.nersc.gov/users/status): 18-20 February, Perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 12 February: TBD (likely office hours)
+- CLM Land Model Working Group meeting: 24-26 February
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Testing Framework (#1519)](https://github.com/NGEET/fates/pull/1519)
+- [E3SM Zenith Angle Updates](https://github.com/E3SM-Project/E3SM/pull/7899)
+
+
+
+*Testing*
+- [NEXT: frozen soil mortality](https://github.com/NGEET/fates/pull/1533)
+- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485) - Need Sam R approval
+- [JSON formatted FATES parameters](https://github.com/E3SM-Project/E3SM/pull/7954): ready for review, tested on pm-cpu 
+  - Get this into the integration queue ASAP so we can see how regression tests work out across other machines 
+  - Needs rebasing against master after #7899 integrated
+
+*Updates/Reviewing*
+- [Add some biophysical variables (#1407)](https://github.com/NGEET/fates/pull/1407)
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477)
+- [Damage Loop Escape (1532)](https://github.com/NGEET/fates/pull/1532)
+
+*Discussing*
+- [on hold: direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
+
+*New*
+-[add area and biomass history variables indexed by landuse x pft
+#1535](https://github.com/NGEET/fates/pull/1535)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [NorESM Restart Error](https://github.com/NorESMhub/CTSM/issues/200)
+- [NorESM Two-Stream Error](https://github.com/NorESMhub/CTSM/issues/195)
+- [TRS fails with overflow](https://github.com/NGEET/fates/issues/1534)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+***
 # February 09, 2026
   
 - [ ] Machine status and meeting notices (5 min)
