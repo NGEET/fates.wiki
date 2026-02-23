@@ -15,7 +15,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 12 February: TBD (likely office hours)
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 26 February: TBD 
 - CLM Land Model Working Group meeting: 24-26 February
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
