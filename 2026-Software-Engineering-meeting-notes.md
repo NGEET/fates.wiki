@@ -1,3 +1,51 @@
+# March 2, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Debrief from LMWG Meeting
+- [ ] Calibration progress update
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [ ] [Speed Refactor Updates](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): March 3rd, ALL HPC resources Maintenance
+- [NERSC](https://www.nersc.gov/users/status): 18-19 March, Perlmutter Maintenance
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 26 February: TBD 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*New*
+- [NorESM Mirror - vcmax age fix](https://github.com/NGEET/fates/pull/1537)
+
+*Integrated*
+- [Frozen Hydro Mort Fix (#1533)](https://github.com/NGEET/fates/pull/1533)
+- [E3SM JSON API (7954)](https://github.com/E3SM-Project/E3SM/pull/7954)
+
+*Testing*
+- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485)
+- [Damage Loop Escape (1532)](https://github.com/NGEET/fates/pull/1532)
+- [LU Super PR](https://github.com/NGEET/fates/pull/1536)
+
+*Updates/Reviewing*
+- [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477)
+
+*Discussing*
+- [on hold: direct usage of parameter datastructure - allometry proof of concept](https://github.com/NGEET/fates/pull/1528)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [NorESM Restart Error - COMPLETE](https://github.com/NorESMhub/CTSM/issues/200)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+***
 # February 23, 2026
   
 - [ ] Machine status and meeting notices (5 min)
