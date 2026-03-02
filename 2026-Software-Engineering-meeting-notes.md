@@ -16,7 +16,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 26 February: TBD 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): March 12: TBD 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -26,11 +26,12 @@
 *Integrated*
 - [Frozen Hydro Mort Fix (#1533)](https://github.com/NGEET/fates/pull/1533)
 - [E3SM JSON API (7954)](https://github.com/E3SM-Project/E3SM/pull/7954)
+- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485)
 
 *Testing*
-- [Adding some more land-use-change and globally-relevant history variables (#1485)](https://github.com/NGEET/fates/pull/1485)
 - [Damage Loop Escape (1532)](https://github.com/NGEET/fates/pull/1532)
 - [LU Super PR](https://github.com/NGEET/fates/pull/1536)
+- [Nitrogen Coupling (#1472)](https://github.com/NGEET/fates/pull/1472): Reproducing ERS restart failure.
 
 *Updates/Reviewing*
 - [Refactor boundary condition interface structure (#1477)](https://github.com/NGEET/fates/pull/1477)
