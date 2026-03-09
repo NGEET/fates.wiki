@@ -1,3 +1,22 @@
+# March 9, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Calibration progress update
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): March 3rd, ALL HPC resources Maintenance
+- [NERSC](https://www.nersc.gov/users/status): 18-19 March, Perlmutter Maintenance
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): March 12: Performance Improvements (Ryan) 
+
+
+***
+
 # March 2, 2026
   
 - [ ] Machine status and meeting notices (5 min)
