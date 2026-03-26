@@ -7,9 +7,13 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Date   | Speaker         | Topic        |
 | :---:  | :---            | :---         |
 | Jan 01 | *Canceled* | *New Year Holiday* |
+| Jan 15 | Office Hours |  |
+| Jan 29 | Adrianna Foster | "Emulating and calibrating Northwest Territories vegetation dynamics" |
+| Feb 12 | *Canceled* | -- |
+| Feb 26 | *Canceled* | CESM BGCWG |
 | Mar 12 | Ryan Knox | Performance Optimizations |
-| Mar 26 | *Canceled* | --
-| Apr 09 | Zachary Robbins | CRAFT Emulator-Assisted Calibration Tool| |
+| Mar 26 | *Canceled* | -- |
+| Apr 09 | Zachary Robbins | CRAFT Emulator-Assisted Calibration Tool|
 | *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo | Phenology Updates and Improvements |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
