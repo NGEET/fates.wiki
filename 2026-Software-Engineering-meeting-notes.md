@@ -1,9 +1,54 @@
-# March 9, 2026
+# April 06, 2026
   
+- [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
 - [ ] Calibration progress update
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday April 7, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wednesday April 15, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): April 9, Zachary Robbins
+- Improving Scientific Software conference: April 6-9
+  - CTSM SE meeting impacted
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Updates to land use clearing logic (#1489)](https://github.com/NGEET/fates/pull/1489)
+  - [ctsm5.4.030: Add a FATES namelist option for land use transition logic (ctsm#3728)](https://github.com/ESCOMP/CTSM/pull/3728): minor build update and re-test
+
+*New*
+- [Add guidance on the use of AI contributions (#1549)](https://github.com/NGEET/fates/pull/1549)
+- [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550)
+  - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910)
+
+*Under Review*
+- [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547)
+- [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- No new issues or discussions
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+
+***
+# March 9, 2026
+  
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,14 +64,14 @@
 
 # March 2, 2026
   
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Debrief from LMWG Meeting
-- [ ] Calibration progress update
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
-- [ ] [Speed Refactor Updates](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Debrief from LMWG Meeting
+- [x] Calibration progress update
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [x] [Speed Refactor Updates](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
 
 ### Machine status and notices :desktop_computer:
 
@@ -68,13 +113,13 @@
 ***
 # February 23, 2026
   
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [Speed Refactor Overview](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
-- [ ] Calibration progress update
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [Speed Refactor Overview](https://docs.google.com/presentation/d/1Pe_JddcUjjG7fAx4J6QY-xFlsWCR40hwRm8wJoFZ_q0/edit?usp=sharing)
+- [x] Calibration progress update
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -125,14 +170,13 @@
 ***
 # February 09, 2026
   
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-  - [ ] [NorESM-side fix for 1492](https://github.com/NorESMhub/fates/pull/50)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
-
-- [ ] Calibration progress update
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+  - [x] [NorESM-side fix for 1492](https://github.com/NorESMhub/fates/pull/50)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [x] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
 
