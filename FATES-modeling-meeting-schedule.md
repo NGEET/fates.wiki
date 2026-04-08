@@ -14,9 +14,9 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Mar 12 | Ryan Knox | Performance Optimizations |
 | Mar 26 | *Canceled* | -- |
 | Apr 09 | Zachary Robbins | CRAFT Emulator-Assisted Calibration Tool|
-| *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
 | Apr 23 | *currently open* | | 
 | May 7  | Junyan Ding | COMPASS FATES-hydro work |
+| *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo | Phenology Updates and Improvements |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
 | *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
