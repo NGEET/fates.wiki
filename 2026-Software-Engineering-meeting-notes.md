@@ -1,13 +1,13 @@
 # April 13, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] Poll results
-- [ ] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Poll results
+- [x] [FATES-CLM6 Code freeze status](https://github.com/orgs/NGEET/projects/17) (5 min)
+- [x] Calibration progress update
 
 ### Machine status and notices :desktop_computer:
 
@@ -25,6 +25,9 @@
 
 *New*
 - [Update LUH missing value checks (#1555)](https://github.com/NGEET/fates/pull/1555): B4B results against pre-intel compiler update
+  - Charlie: recommend keeping the old logic as well to provide backwards compat with folks who might be using the NaN `_FillValue` land use data sets
+    - Ryan: Note that `isnan` doesn't always work; Recommending checking that the value matches itself.
+  - Ryan: Historically we don't do logic tests against floats.
   - [ctsm5.4.033: Update FATES tag with fix for LUH no_nan data set issue (ESCOMP/ctsm#3926)](https://github.com/ESCOMP/CTSM/pull/3926)
   - [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
 - [fixed order of LUxPFT matrix read (#E3SM-Project/E3SM#8259)](https://github.com/E3SM-Project/E3SM/pull/8259)
@@ -33,22 +36,34 @@
 - [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547): Question to Rosie on status of last comment
   - Is the NorESM team not implementing the recent commits?
     - If so, should the main fates branch mirror that fact (i.e. should we revert those updates)?
-- [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548)
+      - Charlie is ok with going whichever way that Rosie wants to go.
+      - Action: change paranthesis to match previous logic 
+- [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548): Charlie made suggestions noting duplicates
+  - Ryan to review
 
 *Updates*
-- [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472): bring this in for fates-maintenance
+- [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550)
+  - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910)
+  - Ryan to work up alternate version of this
+- [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472): bring this in for fates-maintenance?
+  - Rosie: the sooner this comes into NorESM, the better.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [error in land use driver data in land use x PFT data (#1551)](https://github.com/NGEET/fates/issues/1551)
 - LUH `NaN` issues (see above new PRs): [#1552](https://github.com/NGEET/fates/issues/1552) with children [#1553](https://github.com/NGEET/fates/issues/1553), [#1554](https://github.com/NGEET/fates/issues/1554)
 - FYI: [not reproducible at year boundary (NorESMhub/NorESM#790)](https://github.com/NorESMhub/NorESM/issues/790): coupled restart issue
 
-### FATES 2.0 poll
+### FATES 2.0 poll results
+- Full support for update sci tag to 2.0.0
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- no updates
+
+### Walk-on topics
+- Rosie: Bringing MIMICS plus to FATES 
 
 
 ***
