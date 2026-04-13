@@ -36,6 +36,7 @@
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [error in land use driver data in land use x PFT data (#1551)](https://github.com/NGEET/fates/issues/1551)
 - LUH `NaN` issues (see above new PRs): [#1552](https://github.com/NGEET/fates/issues/1552) with children [#1553](https://github.com/NGEET/fates/issues/1553), [#1554](https://github.com/NGEET/fates/issues/1554)
+- FYI: [not reproducible at year boundary (NorESMhub/NorESM#790)](https://github.com/NorESMhub/NorESM/issues/790): coupled restart issue
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 
