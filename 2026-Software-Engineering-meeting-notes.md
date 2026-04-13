@@ -27,6 +27,7 @@
 - [Update LUH missing value checks (#1555)](https://github.com/NGEET/fates/pull/1555): B4B results against pre-intel compiler update
   - [ctsm5.4.033: Update FATES tag with fix for LUH no_nan data set issue (ESCOMP/ctsm#3926)](https://github.com/ESCOMP/CTSM/pull/3926)
   - [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
+- [fixed order of LUxPFT matrix read (#E3SM-Project/E3SM#8259)](https://github.com/E3SM-Project/E3SM/pull/8259)
 
 *Under Review*
 - [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547): Question to Rosie on status of last comment
@@ -35,11 +36,14 @@
 - [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548)
 
 *Updates*
+- [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472): bring this in for fates-maintenance
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [error in land use driver data in land use x PFT data (#1551)](https://github.com/NGEET/fates/issues/1551)
 - LUH `NaN` issues (see above new PRs): [#1552](https://github.com/NGEET/fates/issues/1552) with children [#1553](https://github.com/NGEET/fates/issues/1553), [#1554](https://github.com/NGEET/fates/issues/1554)
 - FYI: [not reproducible at year boundary (NorESMhub/NorESM#790)](https://github.com/NorESMhub/NorESM/issues/790): coupled restart issue
+
+### FATES 2.0 poll
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
