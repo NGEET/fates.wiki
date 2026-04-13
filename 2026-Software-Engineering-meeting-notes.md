@@ -42,6 +42,7 @@
 - FYI: [not reproducible at year boundary (NorESMhub/NorESM#790)](https://github.com/NorESMhub/NorESM/issues/790): coupled restart issue
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
