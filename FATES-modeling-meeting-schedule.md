@@ -20,6 +20,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | *TBD*  | Marcos Longo | Phenology Updates and Improvements |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
 | *TBD*  | Charlie Koven | FATES TRENDY benchmarks |
+| End of Summer? | Maoya Bassiouni |
 
 ## 2025
 
