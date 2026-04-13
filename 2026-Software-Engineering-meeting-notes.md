@@ -24,6 +24,8 @@
 
 *New*
 - [Update LUH missing value checks (#1555)](https://github.com/NGEET/fates/pull/1555): B4B results against pre-intel compiler update
+  - [ctsm5.4.033: Update FATES tag with fix for LUH no_nan data set issue (ESCOMP/ctsm#3926)](https://github.com/ESCOMP/CTSM/pull/3926)
+  - [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
 
 *Under Review*
 - [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547): Question to Rosie on status of last comment
