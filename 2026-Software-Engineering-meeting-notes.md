@@ -26,7 +26,9 @@
 - [Update LUH missing value checks (#1555)](https://github.com/NGEET/fates/pull/1555): B4B results against pre-intel compiler update
 
 *Under Review*
-- [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547)
+- [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547): Question to Rosie on status of last comment
+  - Is the NorESM team not implementing the recent commits?
+    - If so, should the main fates branch mirror that fact (i.e. should we revert those updates)?
 - [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548)
 
 *Updates*
