@@ -1,3 +1,43 @@
+# April 20, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday May 05, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wednesday May 20, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+
+*Under Review*
+
+*Updates*
+
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/ESCOMP/CTSM/milestone/46)
+- CTSM project board created (see subsection link)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk-on topics
+
+
+***
 # April 13, 2026
   
 - [x] Wins (1 min)
