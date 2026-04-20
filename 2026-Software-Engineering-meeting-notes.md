@@ -15,13 +15,22 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+  - April 23: Cancelled
+  - May 7: Junyan Ding, COMPASS FATES-hydro work
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
+- [Update LUH missing value checks (#1555)](https://github.com/NGEET/fates/pull/1555), [ctsm5.4.033: Update FATES tag with fix for LUH no_nan data set issue (ESCOMP/ctsm#3926)](https://github.com/ESCOMP/CTSM/pull/3926)
+
+*Testing*
+- [ctsm5.4.034: bug fix to the FATES land use driver input code (ESCOMP/ctsm#3902)](https://github.com/ESCOMP/CTSM/pull/3902)
+- [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548): Charlie made suggestions noting duplicates
 
 *Under Review*
+- [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
+  - [Complete the FATES-CLM nitrogen coupling (ESCOMP/ctsm#3409)](https://github.com/ESCOMP/CTSM/pull/3409)
 
 *Updates*
 
