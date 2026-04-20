@@ -8,9 +8,14 @@
 - [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 - [ ] Calibration progress update
 
+### Wins :tada:
+
+- Sam R: Presentation to NOAA about agentic coding
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): Tuesday May 05, derecho
+  - Sam R: this is moving to May 12-13
 - [NERSC](https://www.nersc.gov/users/status): Wednesday May 20, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
@@ -19,6 +24,9 @@
   - April 23: Cancelled
   - May 7: Junyan Ding, COMPASS FATES-hydro work
 - [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
+  - Purpose: discuss future plans for FATES API changes.  Coordination focus (e.g. avoid cherry-picking)
+  - Poll feedback
+    - Sam: Would be ideal to have date x time matrix selection.  Note NCAR can't use when2meet due to malware in ads
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -32,20 +40,24 @@
 *Under Review*
 - [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
   - [Complete the FATES-CLM nitrogen coupling (ESCOMP/ctsm#3409)](https://github.com/ESCOMP/CTSM/pull/3409)
+  - Greg: Move this to testing or more review?  Note that Sam Levis has been running build/run tests
+    - Sam R to add review
+    - Will: should this have testing beyond the regression testing?
+      - Discuss this within context of queue at CTSM SE meeting on Thursday as well as how to conduct future answer changing tests for ctsm-fates in the future.
 
 *Updates*
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278): added landuse transition option (#1489), land use no nan data sets (#1555), fates restart issue fix (ctsm#3940) 
+  - Merge [fixed order of LUxPFT matrix read (#E3SM-Project/E3SM#8259)](https://github.com/E3SM-Project/E3SM/pull/8259) into #8278 if above is B4B during testing
+- [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550): CTSM SE focused discussion last week has majority in support of brining this in
 
 *New*
+- [Enable DBH initialization to "full FATES" on coldstarts (#1558)](https://github.com/NGEET/fates/pull/1558)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
-### [FATES-CLM6 code freeze status](https://github.com/ESCOMP/CTSM/milestone/46)
-- CTSM project board created (see subsection link)
+- [Cold-starting full-FATES, options (#1559)](https://github.com/NGEET/fates/issues/1559): Discussion shows interest in enabling this capability.  Discuss with absent members next week as well.
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
-
-### Walk-on topics
-
+- deferred
 
 ***
 # April 13, 2026
