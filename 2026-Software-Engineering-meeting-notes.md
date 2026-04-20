@@ -18,6 +18,7 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
   - April 23: Cancelled
   - May 7: Junyan Ding, COMPASS FATES-hydro work
+- [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
