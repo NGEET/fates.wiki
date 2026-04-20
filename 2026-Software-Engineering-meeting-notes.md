@@ -1,3 +1,47 @@
+# April 27, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): May 12-13, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wednesday May 20, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+
+*Testing*
+
+*Under Review*
+
+*Updates*
+
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Cold-starting full-FATES, options (#1559)](https://github.com/NGEET/fates/issues/1559)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk-on topics
+***
 # April 20, 2026
   
 - [x] Wins (1 min)
