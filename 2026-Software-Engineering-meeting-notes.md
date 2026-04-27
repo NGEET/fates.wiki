@@ -23,14 +23,19 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
+- [ctsm5.4.034: bug fix to the FATES land use driver input code (ESCOMP/ctsm#3902)](https://github.com/ESCOMP/CTSM/pull/3902), [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548), [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547), [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
 
 *Testing*
+- [Complete the FATES-CLM nitrogen coupling (ESCOMP/ctsm#3409)](https://github.com/ESCOMP/CTSM/pull/3409)
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
 
 *Under Review*
 
 *Updates*
 
 *New*
+- [FATES API 45 (Nutrient NL switch updates) (#8325)](https://github.com/E3SM-Project/E3SM/pull/8325)
+
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Cold-starting full-FATES, options (#1559)](https://github.com/NGEET/fates/issues/1559)
