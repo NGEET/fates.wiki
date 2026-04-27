@@ -26,15 +26,18 @@
 - [ctsm5.4.034: bug fix to the FATES land use driver input code (ESCOMP/ctsm#3902)](https://github.com/ESCOMP/CTSM/pull/3902), [new LUPF variables (cherry-picked mirror of NorESMhub) (#1548)](https://github.com/NGEET/fates/pull/1548), [Update Grazing Logic (cherry-picked mirror of NorESMHub 55) (#1547)](https://github.com/NGEET/fates/pull/1547), [Complete the FATES-CLM nitrogen coupling (#1472)](https://github.com/NGEET/fates/pull/1472)
 
 *Testing*
-- [Complete the FATES-CLM nitrogen coupling (ESCOMP/ctsm#3409)](https://github.com/ESCOMP/CTSM/pull/3409)
-- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278): Greg waiting for final e3sm land developer test to complete.  Should be integrated this week. 
+- [Complete the FATES-CLM nitrogen coupling (ESCOMP/ctsm#3409)](https://github.com/ESCOMP/CTSM/pull/3409): Sam L addressing some review comments prior to testing
 
 *Under Review*
+- [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550)
+  - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910)
 
 *Updates*
 
 *New*
-- [FATES API 45 (Nutrient NL switch updates) (#8325)](https://github.com/E3SM-Project/E3SM/pull/8325)
+- [FATES API 45 (Nutrient NL switch updates) (#8325)](https://github.com/E3SM-Project/E3SM/pull/8325): Ryan drafted to bring align with [#1472](https://github.com/NGEET/fates/pull/1472) updates
+- [Boundary condition refactor - multi-column FATES MVP (glemieux/#36)](https://github.com/glemieux/fates/pull/36): building on top of [#1477](https://github.com/NGEET/fates/pull/1477)
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
