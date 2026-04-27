@@ -10,6 +10,9 @@
 
 ### Wins :tada:
 
+- Jing's A2MC agent found it's first bug in the code. 
+  - Ryan to create and issue and PR for this
+
 ### Machine status and notices :desktop_computer:
 
 - [CISL](https://arc.ucar.edu/articles): May 12-13, derecho
@@ -17,8 +20,9 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 7, Junyan Ding 
 - [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
+  - Ryan to use [rally](https://rallly.co/) or [timeful.app](https://timeful.app/)
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -38,10 +42,12 @@
 *New*
 - [FATES API 45 (Nutrient NL switch updates) (#8325)](https://github.com/E3SM-Project/E3SM/pull/8325): Ryan drafted to bring align with [#1472](https://github.com/NGEET/fates/pull/1472) updates
 - [Boundary condition refactor - multi-column FATES MVP (glemieux/#36)](https://github.com/glemieux/fates/pull/36): building on top of [#1477](https://github.com/NGEET/fates/pull/1477)
+  - This will be turned into its on PR on NGEET repo once #1477 is merged.
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Cold-starting full-FATES, options (#1559)](https://github.com/NGEET/fates/issues/1559)
+- [Adding a subdirectory to tools for supporting workflow pipelines (#1560)](https://github.com/NGEET/fates/discussions/1560)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
