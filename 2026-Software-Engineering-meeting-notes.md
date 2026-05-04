@@ -1,14 +1,17 @@
 # May 4, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
+
+- Greg figured out the ERS issue for the Multi-column MVP
+- Ryan making good progress on nutrients model updates
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,6 +23,7 @@
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): May 7, Junyan Ding 
 - [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
   - Remember to fill out the Rally form sent via email
+  - Looks like Tuesdays at 10AM ET / 7AM PT
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -30,12 +34,10 @@
 - [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
 - [ctsm5.4.037: mirror: ctsm5.4.002_noresm_v6: fix for (fates) year-boundary restart issue (ESCOMP/ctsm#3940)](https://github.com/ESCOMP/CTSM/pull/3940)
 
-*Testing*
-
 *Updates*
 - [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550): Reviewed.  Matvey to revert update to seed init parameter setting.
   - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910): Reviewed.  Matvey to add test for new option that updates seed init on the fly.
-
+- [improve hydro stability (#851)](https://github.com/NGEET/fates/pull/851): Ryan working on bringing this up-to-date and addressing issue that stalled this.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - no new issues
@@ -44,8 +46,16 @@
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 
 ### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+- Rosie: Issues with historical runs
+  - Jessie's run should be done tomorrow.
+  - Matvey reconciling ctsm5.4.034: https://github.com/NorESMhub/CTSM/pull/212
+    - We should get an updated fates parameter file after this
 
 ### Walk-on topics
+- Jennifer: report back from E3SM leadership meeting, v4/v5 planning
+  - Seasonal-to-decadal
+  - Water and energy, extremes, biology
+- Rosie: [ECHOSAT product bookmark issue](https://github.com/NorESMhub/xesmf_clm_fates_diagnostic/issues/83)
 
 ***
 
