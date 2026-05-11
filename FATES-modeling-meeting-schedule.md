@@ -17,6 +17,7 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Apr 23 | *Canceled* | | 
 | May 7  | Junyan Ding | COMPASS FATES-hydro work |
 | May 21  | Maoya Bassiouni | Cohort specific BTRAN calculations |
+| *TBD*  | Doaa Aboelyazeed | Differential modeling framework |
 | *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo | Phenology Updates and Improvements |
 | *TBD*  | Sam Rabin | Fire, forest edge effect |
