@@ -37,7 +37,10 @@
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- etc
+- [How does SPITFIRE mode 3 (prescribed successful ignition) work when the model is run on irregular grids? (#1562)](https://github.com/NGEET/fates/discussions/1562)
+- [Crops and land use and SP mode (#1563)](https://github.com/NGEET/fates/issues/1563)
+- [Link to NorESM-FATES historical run crash (NorESSM/CTSM issue 218) (#1564)](https://github.com/NGEET/fates/issues/1564)
+- [prescribed n uptake rate used for prescribed p (bug) (#1566)](https://github.com/NGEET/fates/issues/1566)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
