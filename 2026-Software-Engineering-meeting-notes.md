@@ -1,3 +1,52 @@
+# May 11, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): May 12-13, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wednesday May 20, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule):  
+- [Transatlantic coordination meeting setup](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?tab=t.0)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+
+*Ready to Integrate*
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
+- [ctsm5.4.037: mirror: ctsm5.4.002_noresm_v6: fix for (fates) year-boundary restart issue (ESCOMP/ctsm#3940)](https://github.com/ESCOMP/CTSM/pull/3940)
+
+*Updates*
+- [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550): Reviewed.  Matvey to revert update to seed init parameter setting.
+  - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910): Reviewed.  Matvey to add test for new option that updates seed init on the fly.
+- [improve hydro stability (#851)](https://github.com/NGEET/fates/pull/851): Ryan working on bringing this up-to-date and addressing issue that stalled this.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- etc
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk-on topics
+
+
+***
+
 # May 4, 2026
   
 - [x] Wins (1 min)
