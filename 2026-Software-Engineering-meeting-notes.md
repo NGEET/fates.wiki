@@ -26,6 +26,7 @@
 *New*
 
 - [1565 - update the petiole length](https://github.com/NGEET/fates/pull/1565)
+- [1567 - Initialize prescribed fire site-level variables](https://github.com/NGEET/fates/pull/1567)
 
 *Integrated*
 
