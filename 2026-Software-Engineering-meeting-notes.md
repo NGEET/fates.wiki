@@ -24,6 +24,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *New*
+- [1565 - update the petiole length](https://github.com/NGEET/fates/pull/1565)
 - [1567 - Initialize prescribed fire site-level variables](https://github.com/NGEET/fates/pull/1567)
 
 *Integrated*
