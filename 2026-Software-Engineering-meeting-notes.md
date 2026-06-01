@@ -1,4 +1,4 @@
-# May 11, 2026
+# June 1, 2026
   
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
@@ -7,6 +7,61 @@
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 - [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): 
+- [NERSC](https://www.nersc.gov/users/status): Wednesday June 17, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+ 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 4, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*New*
+
+*Integrated*
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
+
+*Ready to Integrate*
+
+*Testing*
+
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk-on topics
+
+
+***
+
+# May 25, 2026
+
+*Memorial Day Holiday*
+
+# May 18, 2026
+  
+*FATES transatlantic meeting week*
+
+***
+
+# May 11, 2026
+  
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
 
