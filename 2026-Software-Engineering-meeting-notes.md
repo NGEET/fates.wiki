@@ -23,15 +23,24 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *New*
+- [bug fix - termination for grazed cohorts (#1573)](https://github.com/NGEET/fates/pull/1573)
 
 *Integrated*
+- [Initialize prescribed fire site-level variables (#1567)](https://github.com/NGEET/fates/pull/1567) 
 
-*Ready to Integrate*
-
-*Testing*
+*Hold*
+- [Deactivate history fields in SP mode (#1568)](https://github.com/NGEET/fates/pull/1568)
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- NorESM CTSM issues:
+  - [Historic land only simulation crashed with water balance error (#218)](https://github.com/NorESMhub/CTSM/issues/218)
+    - FATES tracking issue: [Grazing and zero organ allocations (fix), what to do (#1575)](https://github.com/NGEET/fates/issues/1575)
+  - [More h2o balance errors in historic land only (#229)](https://github.com/NorESMhub/CTSM/issues/229)
+  - [Mass balance error - FATES land only simulation (#232)](https://github.com/NorESMhub/CTSM/issues/232)
+- [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
+- [Running FATES with soil thickness (#1574)](https://github.com/NGEET/fates/issues/1574)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
