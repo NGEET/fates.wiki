@@ -17,7 +17,8 @@
 
 ### Upcoming meetings and events :spiral_calendar:
  
-- [CESM 2026 Workshop](https://cesm.ucar.edu/events/workshops/cesm):  June 15 - 17, 2026
+- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 16
+- [CESM 2026 Workshop](https://cesm.ucar.edu/events/workshops/cesm):  June 15 - 17
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 18, TBD
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
