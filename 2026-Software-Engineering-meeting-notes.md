@@ -11,13 +11,13 @@
 ### Wins :tada:
 
 ### Machine status and notices :desktop_computer:
-
 - [CISL](https://arc.ucar.edu/articles): None planned
 - [NERSC](https://www.nersc.gov/users/status): Wednesday June 17, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
- 
 - [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 16
+  - Conflicts with CESM workshop
+    - Greg: Ask Charlie to move this to Tuesday June 22
 - [CESM 2026 Workshop](https://cesm.ucar.edu/events/workshops/cesm):  June 15 - 17
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 18, TBD
 
