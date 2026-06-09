@@ -10,6 +10,8 @@
 
 ### Wins :tada:
 
+- Lots of new bugs being found to be squashed!
+
 ### Machine status and notices :desktop_computer:
 - [CISL](https://arc.ucar.edu/articles): None planned
 - [NERSC](https://www.nersc.gov/users/status): Wednesday June 17, perlmutter
@@ -18,8 +20,11 @@
 - [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 16
   - Conflicts with CESM workshop
     - Greg: Ask Charlie to move this to Tuesday June 22
+    - Ryan: FATES-lite meeting the day before?  Consensus is yes.
+  - Rosie: Skip July due to holidays
 - [CESM 2026 Workshop](https://cesm.ucar.edu/events/workshops/cesm):  June 15 - 17
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): June 18, TBD
+  - Cancel: Ryan traveling and conflict
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -32,13 +37,30 @@
 *Hold*
 - [Deactivate history fields in SP mode (#1568)](https://github.com/NGEET/fates/pull/1568)
 
+*In progress*
+- [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
+- #1573: needs updating to cherry-pick
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - NorESM CTSM issues:
+  - Issues seem to be due to things that are on the verge of dying
   - [Historic land only simulation crashed with water balance error (#218)](https://github.com/NorESMhub/CTSM/issues/218)
     - FATES tracking issue: [Grazing and zero organ allocations (fix), what to do (#1575)](https://github.com/NGEET/fates/issues/1575)
+      - Rosie: Testing NorESM/ctsm#62 (with #61): DIFFs are small, adjusted grazing numbers
+        - Originally made it so that grazers could eat broad leaf evergreen trees.  Reduce palatabilty of tropical broadleaf evergreen to very low number (or zero)?
+        - NorESM team wants to move forward with addressing this even though it would require recalibration
+        - Marcos: insect herbivory already accounted for in leaf turnover rates?
+          - Aside: palabilty is a strong function on nitrogen content
   - [More h2o balance errors in historic land only (#229)](https://github.com/NorESMhub/CTSM/issues/229)
+    - Rosie: Absence of conticular conductance?
   - [Mass balance error - FATES land only simulation (#232)](https://github.com/NorESMhub/CTSM/issues/232)
+  - Testing support ideas
+    - See Jessie's spreadsheet emailed out for list of issues
+    - Use Jessie's restart files and runs directly into the crash.  Will this work if running on a different machine?
+      - Or do a landuse PPE
+        - Rosie to send Adrianna the reconstructed fates land use data files
+  - Jennifer: note we might need to model "zombie trees" for wildfire runs for the future
+    - JEDI shows real trees, but the question is do we add them to the model
 - [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
 - [Running FATES with soil thickness (#1574)](https://github.com/NGEET/fates/issues/1574)
 
