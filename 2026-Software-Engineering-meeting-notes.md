@@ -1,3 +1,47 @@
+# June 15, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+- [CISL](https://arc.ucar.edu/articles): Tuesday July 14, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wednesday June 17, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 23
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 2, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*New*
+- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577)
+
+*Testing*
+- [Remove variables to exclude for fates_sp user mod (#4079)](https://github.com/ESCOMP/CTSM/pull/4079)
+- [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
+- [Running FATES with soil thickness (#1574)](https://github.com/NGEET/fates/issues/1574)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+
+### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
+
+### Walk-on topics
+
+
+***
+
 # June 8, 2026
   
 - [x] Wins (1 min)
