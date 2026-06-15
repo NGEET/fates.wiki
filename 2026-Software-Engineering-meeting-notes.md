@@ -1,4 +1,4 @@
-# June 15, 2026
+# June 22, 2026
   
 - [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
@@ -39,6 +39,10 @@
 
 ### Walk-on topics
 
+
+# June 15, 2026
+
+*Canceled due to CESM workshop and other conflicts*
 
 ***
 
