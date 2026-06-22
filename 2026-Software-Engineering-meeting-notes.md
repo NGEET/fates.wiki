@@ -12,7 +12,7 @@
 
 ### Machine status and notices :desktop_computer:
 - [CISL](https://arc.ucar.edu/articles): Tuesday July 14, derecho
-- [NERSC](https://www.nersc.gov/users/status): Wednesday June 17, perlmutter
+- [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
 - [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 23
@@ -20,12 +20,16 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Integrated*
+- [Deactivate history fields in SP mode (#1568)](https://github.com/NGEET/fates/pull/1568)
+- [Remove variables to exclude for fates_sp user mod (ctsm#4079)](https://github.com/ESCOMP/CTSM/pull/4079)
+
+*Ready to Integrate*
+- [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
+
 *New*
 - [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577)
-
-*Testing*
-- [Remove variables to exclude for fates_sp user mod (#4079)](https://github.com/ESCOMP/CTSM/pull/4079)
-- [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
+- [Patch fusion crash in historic land only simulation fix (#1579)](https://github.com/NGEET/fates/pull/1579)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
