@@ -197,7 +197,7 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [CISL](https://arc.ucar.edu/articles): May 12-13, derecho
+- [CISL](https://arc.ucar.edu/articles): May 12-13, derecho and casper
 - [NERSC](https://www.nersc.gov/users/status): Wednesday May 20, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
@@ -215,15 +215,20 @@
 - [Split initial density into to parameters with a switch on HLM side (#1550)](https://github.com/NGEET/fates/pull/1550)
 
 *Ready to Integrate*
-- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278)
+- [Update FATES tag to API 44 (E3SM-Project/E3SM#8278)](https://github.com/E3SM-Project/E3SM/pull/8278): Was held up by integration machine mainenance.  This should start integration today. 
 
 *Testing*
   - [add new fates namelist switch for dbh init when nocomp is on (ctsm#3910)](https://github.com/ESCOMP/CTSM/pull/3910): final testing
+  
+*Updates*
+- [Enable DBH initialization to "full FATES" on coldstarts (#1558)](https://github.com/NGEET/fates/pull/1558): Consensus is that we will bring this in after 2.0
+- [Update CLMBuildNamelist to allow AD spinup with FATES (not SP) (#3962)](https://github.com/ESCOMP/CTSM/pull/3962): Adrianna to email NorESM team about setup issues
+  - Ryan: This would be a good topic for the first transatlantic meeting
 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [How does SPITFIRE mode 3 (prescribed successful ignition) work when the model is run on irregular grids? (#1562)](https://github.com/NGEET/fates/discussions/1562)
-- [Crops and land use and SP mode (#1563)](https://github.com/NGEET/fates/issues/1563)
+- [Crops and land use and SP mode (#1563)](https://github.com/NGEET/fates/issues/1563): defer conversation until the transatlantic meeting
 - [Link to NorESM-FATES historical run crash (NorESSM/CTSM issue 218) (#1564)](https://github.com/NGEET/fates/issues/1564)
 - [prescribed n uptake rate used for prescribed p (bug) (#1566)](https://github.com/NGEET/fates/issues/1566)
 
