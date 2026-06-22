@@ -10,13 +10,19 @@
 
 ### Wins :tada:
 
+- Jennifer is not the ELM lead
+- Charlie got the CESM distinguished contributor guide
+
 ### Machine status and notices :desktop_computer:
 - [CISL](https://arc.ucar.edu/articles): Tuesday July 14, derecho
 - [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
 - [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday June 23
+  - Action: Greg to send Rosie a reminder email
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 2, TBD
+  - Charlie will be out
+  - Action: Charlie to cancel
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -28,20 +34,32 @@
 - [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
 
 *New*
+- [Patch fusion crash in historic land only simulation fix (#1579)](https://github.com/NGEET/fates/pull/1579): cherry-picked from NorESM/fates
 - [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577)
-- [Patch fusion crash in historic land only simulation fix (#1579)](https://github.com/NGEET/fates/pull/1579)
+  - Related: column weighting discussion
+    - https://github.com/ESCOMP/CTSM/discussions/4096
+    - Bill noted this is fundamentally incompatible with a gross transitions scheme, but rewrite might be easy
+  - How do we handle canopy air turbulance physics?  Roughness length and zstar.
+    - How do we address these parameters from a complex FATES canopy?
+    - Testing
+      - Comparisons against eddy covariance sites in ST3 mode
+        - Adrianna started a similar project with NEON sites: will email notes
+      - Adrianna: functional unit testing
+      - Global no comp runs
+  - Charlie: Does SNICAR work on the bareground patches only?
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
 - [Running FATES with soil thickness (#1574)](https://github.com/NGEET/fates/issues/1574)
-- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
 
-### [Calibration progress update](https://github.com/adrifoster/fates-global-cal/discussions)
 
 ### Walk-on topics
+- CSEG LLM discussion emails
+- Adrianna: New CGD ASP postdoc in paleogroup.  Wants to use FATES for paleogroup. 
 
 
 # June 15, 2026
