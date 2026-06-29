@@ -1,42 +1,23 @@
 # June 29, 2026
   
-- [ ] Wins (1 min)
-- [ ] NorESM Updates (Matvey)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] NorESM Updates (Matvey)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 
-### Wins :tada:
-
-### Machine status and notices :desktop_computer:
-- [CISL](https://arc.ucar.edu/articles): None
-- [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
-
-### Upcoming meetings and events :spiral_calendar:
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 16, TBD
-
-### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
-
-*Integrated*
-- [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
-
-*Updates*
-- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Seeing crashes, but need to triage.  Ryan and Greg to discuss surface roughness.
-
-*New*
-- [Add output dimension: canopy layer x patch age x pft (#1580)](https://github.com/NGEET/fates/pull/1580)
-
-### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+### NorESM updates
+- H2O balance error issue discussion
+  - Charlie: conceptually there is a some survivorship of old cohorts during landuse patch transitions 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
-
-### Walk-on topics
-
+- Proposal (Ryan): We need to start bringing in non-B4B PRs into FATES.  
+  - Should we:
+    - A: Tag FATES at 2.0.0 now (and create maintenance branch)
+    - B: Start the maintenance branch even though we're not at 2.0.0 yet
+    - C: Create dev branch and merge non-B4B into dev branch (to be reconciled later)
+  - Consensus: Go with B
+    - Creating maintenance at 2.0.0 is ideal, but given uncertainty in 2.0 timeframe, better to start maintenance branch now
+    - Option C would require rebasing the dev branch onto main eventually and re-validating test results (complex)
 
 # June 22, 2026
   
