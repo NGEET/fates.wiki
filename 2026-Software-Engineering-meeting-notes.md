@@ -1,6 +1,7 @@
 # June 29, 2026
   
 - [ ] Wins (1 min)
+- [ ] NorESM Updates (Matvey)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
@@ -23,11 +24,12 @@
 - [FATES API 46 E3SM#8325](https://github.com/E3SM-Project/E3SM/pull/8325)
 
 *Updates*
-- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577)
+- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Seeing crashes, but need to triage.  Ryan and Greg to discuss surface roughness.
+
+*New*
+- [Add output dimension: canopy layer x patch age x pft (#1580)](https://github.com/NGEET/fates/pull/1580)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Variables in both bc_in and sites: Confusing and error-prone (#1576)](https://github.com/NGEET/fates/issues/1576)
-- [Running FATES with soil thickness (#1574)](https://github.com/NGEET/fates/issues/1574)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
