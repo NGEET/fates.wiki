@@ -1,3 +1,45 @@
+# July 6, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+- [CISL](https://arc.ucar.edu/articles): Tuesday July 14, derecho
+- [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday July 14
+  - Action: Greg to send Rosie a reminder email
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 16
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Fixed Prescribed P Uptake (#1587)](https://github.com/NGEET/fates/pull/1587)
+
+
+*Ready to Integrate*
+- [Hydro Stability (#851)](https://github.com/NGEET/fates/pull/851)
+
+*New*
+
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- 
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+
+### Walk-on topics
+
+
 # June 29, 2026
   
 - [x] NorESM Updates (Matvey)
