@@ -28,7 +28,7 @@
 - [Hydro Stability (#851)](https://github.com/NGEET/fates/pull/851)
 
 *New*
-
+- [Allocate Space to LU disturbance restart array](https://github.com/NGEET/fates/pull/1588)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - 
