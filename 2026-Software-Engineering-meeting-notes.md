@@ -22,9 +22,6 @@
 
 *Integrated*
 - [Fixed Prescribed P Uptake (#1587)](https://github.com/NGEET/fates/pull/1587)
-
-
-*Ready to Integrate*
 - [Hydro Stability (#851)](https://github.com/NGEET/fates/pull/851)
 
 *New*
