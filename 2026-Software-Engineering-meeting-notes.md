@@ -1,3 +1,42 @@
+# July 20, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+- [CISL](https://arc.ucar.edu/articles): Tuesday July 14, derecho
+- [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday July 14
+  - Was not held (too many people on vacation)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [Hydro Stability Hot Fix](https://github.com/NGEET/fates/pull/1593)
+
+*New*
+- [Leaf Biophysics Unit Test](https://github.com/NGEET/fates/pull/1589)
+- [Ci Solver Unit Test and Flag](https://github.com/NGEET/fates/pull/1590)
+
+*Next*
+- [Refactor phenology Memory (b4b?)]([https://github.com/NGEET/fates/pull/1389)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [normalized profiles and TRS](https://github.com/NGEET/fates/issues/1586)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+
+### Walk-on topics
+
 # July 6, 2026
   
 - [ ] Machine status and meeting notices (5 min)
