@@ -20,11 +20,20 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*B4B*
+- Which PRs should we integrate on that are purely B4B (prior to making maintenance branch/tag)?, [Allocate Space to LU disturbance restart array](https://github.com/NGEET/fates/pull/1588), [Hydro Stability Hot Fix](https://github.com/NGEET/fates/pull/1593)
+
+ 
+
 *Integrated*
+- [Refactor phenology Memory (b4b?)]([https://github.com/NGEET/fates/pull/1389), 
 
-*Ready to Integrate*
+*Updates*
+- [Add summary metrics for btran (and expand capability of running averages) (#1409)](https://github.com/NGEET/fates/pull/1409): Ryan testing this
+  - Issue with new miminimum btran history output
 
-*New*
+*Check in*
+- [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
