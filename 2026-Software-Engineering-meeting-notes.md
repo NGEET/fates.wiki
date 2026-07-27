@@ -37,12 +37,12 @@
 
 # July 6, 2026
   
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
 
