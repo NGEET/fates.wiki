@@ -1,32 +1,33 @@
 # July 27, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
+
+- All: good vacations and travel all around
 
 ### Machine status and notices :desktop_computer:
 - [CISL](https://arc.ucar.edu/articles): none
 - [NERSC](https://www.nersc.gov/users/status): July 22-Aug 03, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
-- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday August 11
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): July 30, TBD
+  - Charlie to cancel
+- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday August 11
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *B4B*
-- Which PRs should we integrate on that are purely B4B (prior to making maintenance branch/tag)?, [Allocate Space to LU disturbance restart array](https://github.com/NGEET/fates/pull/1588), [Hydro Stability Hot Fix](https://github.com/NGEET/fates/pull/1593)
-
- 
+- Which PRs should we integrate on that are purely B4B (prior to making maintenance branch/tag)?
 
 *Integrated*
-- [Refactor phenology Memory (b4b?)]([https://github.com/NGEET/fates/pull/1389), 
+- [Refactor phenology Memory (b4b?)]([https://github.com/NGEET/fates/pull/1389), [Allocate Space to LU disturbance restart array](https://github.com/NGEET/fates/pull/1588), [Hydro Stability Hot Fix](https://github.com/NGEET/fates/pull/1593)
 
 *Updates*
 - [Add summary metrics for btran (and expand capability of running averages) (#1409)](https://github.com/NGEET/fates/pull/1409): Ryan testing this
@@ -36,6 +37,7 @@
 - [#1459 Improved forest management](https://github.com/NGEET/fates/pull/1459)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- No new updates
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
