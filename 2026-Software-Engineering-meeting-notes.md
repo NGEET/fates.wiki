@@ -20,6 +20,14 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+
+*Testing*
+- [ctsm5.4.049: Fix typo, 'expontential' --> 'exponential' in fates c starvation model (ESCOMP/ctsm#4093)](https://github.com/ESCOMP/CTSM/pull/4093): izumi nag failure in CNPmod
+
+*Updates*
+- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Greg working on fixing CH4 failure mode during run testing
+
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
