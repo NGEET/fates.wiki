@@ -22,7 +22,8 @@
 
 
 *Testing*
-- [ctsm5.4.049: Fix typo, 'expontential' --> 'exponential' in fates c starvation model (ESCOMP/ctsm#4093)](https://github.com/ESCOMP/CTSM/pull/4093): izumi nag failure in CNPmod
+- [ctsm5.4.049: Fix typo, 'expontential' --> 'exponential' in fates c starvation model (ESCOMP/ctsm#4093)](https://github.com/ESCOMP/CTSM/pull/4093): izumi nag build failure in CNPmod
+  - Probably due to ESCOMP/ctsm#3331 (nag failures with debug off) issue
 
 *Updates*
 - [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Greg working on fixing CH4 failure mode during run testing
