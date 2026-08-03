@@ -1,12 +1,12 @@
 # August 03, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
 
@@ -20,14 +20,12 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-
 *Testing*
 - [ctsm5.4.049: Fix typo, 'expontential' --> 'exponential' in fates c starvation model (ESCOMP/ctsm#4093)](https://github.com/ESCOMP/CTSM/pull/4093): izumi nag build failure in CNPmod
   - Probably due to ESCOMP/ctsm#3331 (nag failures with debug off) issue
 
 *Updates*
 - [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Greg working on fixing CH4 failure mode during run testing
-
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
@@ -36,6 +34,8 @@
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
 
 ### Walk-on topics
+
+- Debrief regarding AI discussion last week
 
 
 ***
