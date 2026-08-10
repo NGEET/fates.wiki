@@ -15,7 +15,11 @@
 - [NERSC](https://www.nersc.gov/users/status): Wed 19 Aug, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
-- [Transatlantic FATES meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday August 11
+- [Transatlantic FATES meeting]
+  - Landuse Tools Same as theirs? (tiny transitions changes), can we spinup  similar to them?
+  - Thanks to Jessie et al for keeping us updated
+  - Update on that unified PR?
+(https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/): Tuesday August 11
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): August 13, TBD
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
