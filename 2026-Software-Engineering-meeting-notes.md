@@ -20,6 +20,13 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+- John Paul Alex's Stuff (pot pourri of model improvments)
+- NorESM Parameter File: https://github.com/NGEET/fates/pull/1595
+- interstitial bare ground: https://github.com/NGEET/fates/pull/1577
+- Rachael's TRS Fixes: https://github.com/NGEET/fates/pull/1572
+
+
+
 *Testing*
 
 *Updates*
