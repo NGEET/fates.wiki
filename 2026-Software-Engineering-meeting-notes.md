@@ -23,9 +23,11 @@
 *Updates*
 - [fungal wood respiration (#1543)](https://github.com/NGEET/fates/pull/1543): Anthony reviewed and approved
 - [update hydraulic conductivity scaling model (#1565)](https://github.com/NGEET/fates/pull/1565): Jenny validated and approved
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): exercising this with TRENDY runs
 
 *New*
 - [Marit dev (tools-fates-landuse#43)](https://github.com/NGEET/tools-fates-landusedata/pull/43): Includes small transitions handling
+  - Matvey is asking that we update to remove output that is not strictly necessary
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Hourly PFT-level GPP outputs? (#1606)](https://github.com/NGEET/fates/issues/1606)
