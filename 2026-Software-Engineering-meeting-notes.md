@@ -20,7 +20,15 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Updates*
+- [fungal wood respiration (#1543)](https://github.com/NGEET/fates/pull/1543): Anthony reviewed and approved
+- [update hydraulic conductivity scaling model (#1565)](https://github.com/NGEET/fates/pull/1565): Jenny validated and approved
+
+*New*
+- [Marit dev (tools-fates-landuse#43)](https://github.com/NGEET/tools-fates-landusedata/pull/43): Includes small transitions handling
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Hourly PFT-level GPP outputs? (#1606)](https://github.com/NGEET/fates/issues/1606)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
