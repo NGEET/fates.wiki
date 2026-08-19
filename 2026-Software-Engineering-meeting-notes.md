@@ -1,12 +1,12 @@
 # August 17, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
 
@@ -25,18 +25,24 @@
 - [update hydraulic conductivity scaling model (#1565)](https://github.com/NGEET/fates/pull/1565): Jenny validated and approved
 - [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): exercising this with TRENDY runs
 
-*New*
+*New* 
 - [Marit dev (tools-fates-landuse#43)](https://github.com/NGEET/tools-fates-landusedata/pull/43): Includes small transitions handling
-  - Matvey is asking that we update to remove output that is not strictly necessary
+  - Matvey is asking that we update to remove output that is not strictly necessary.
+    - Ryan has a version of the script from PR #37 from Jessie.  Greg to reach out to Jessie to ask for access/PR.
+    - Action: add protection against known cftime issue for very early dates
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Hourly PFT-level GPP outputs? (#1606)](https://github.com/NGEET/fates/issues/1606)
+  - Marcos: potential follow-on development: mean diurnal average of certain variables to reduce amount of output necessary
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+- No updates
 
 ### Walk on Topics
+- Trans-atlantic meeting improvements
+  - Will: Action item during meeting closeout
 
 
 ***
