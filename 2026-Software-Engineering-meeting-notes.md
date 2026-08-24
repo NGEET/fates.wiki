@@ -23,8 +23,7 @@
 - [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` 
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-
-- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609)
+- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): Greg investigating
  
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
