@@ -1,3 +1,45 @@
+# August 31, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+- [CISL](https://arc.ucar.edu/articles): 8/31 - 9/2, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wed 16 Sep, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 10, TBD
+- Future invite: Axel (South Korea).  Special time, 3 hours later than usual.  Rosie to follow up.
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` 
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): Greg investigating.  Suspect that this is just more cohorts getting general and that we need to increase the MEMLEAK tolerance for this test
+  - General consensus is that this is probably correct.
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+- No updates
+
+### Walk on Topics
+- Rosie: TRENDY crash discussion
+  - Matvey discovered that logging mortality write statement generates a very large number (lmort_direct ~42000)
+  - Jessie tracked it down to tiny primary land (EDLoggingMortalityMod @278)
+  - Not an issue with 2deg resolution, found with 1deg resolution
+
+***
+
 # August 24, 2026
   
 - [x] Wins (1 min)
