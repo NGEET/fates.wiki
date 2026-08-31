@@ -16,18 +16,18 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 10, TBD
-- Future invite: Axel (South Korea).  Special time, 3 hours later than usual.  Rosie to follow up.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
 - [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` (RGK: Checked through and should be equivalent to fates_recruit_init_seed)
 - [fix weighting for btran and rootr (NorESMHub/fates#84)](https://github.com/NorESMhub/fates/pull/84): NorESM-side update to btran fix. Matvey notes this should be minimially impactful to offline runs.
+- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Ported to E3SM to run baseline comparisons on perlmutter.  Ready for review.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): This is an issue with all `ERP` fates testmods using `nag`.  Low priority.
 - [Trendy26 bug in yr 1881 (harvest problem due to massive LU transitions) (NorESMHub/CTSM#251)](https://github.com/NorESMhub/CTSM/issues/251)
-
+- [Bug in parameter check for the Atkin respiration model (#1610)](https://github.com/NGEET/fates/issues/1610)
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
@@ -35,10 +35,6 @@
 - No updates
 
 ### Walk on Topics
-- Rosie: TRENDY crash discussion
-  - Matvey discovered that logging mortality write statement generates a very large number (lmort_direct ~42000)
-  - Jessie tracked it down to tiny primary land (EDLoggingMortalityMod @278)
-  - Not an issue with 2deg resolution, found with 1deg resolution
 
 ***
 
