@@ -21,7 +21,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` 
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` (RGK: Checked through and should be equivalent to fates_recruit_init_seed)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): Greg investigating.  Suspect that this is just more cohorts getting general and that we need to increase the MEMLEAK tolerance for this test
