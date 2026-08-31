@@ -22,10 +22,12 @@
 
 *Updates*
 - [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` (RGK: Checked through and should be equivalent to fates_recruit_init_seed)
+- [fix weighting for btran and rootr (NorESMHub/fates#84)](https://github.com/NorESMhub/fates/pull/84): NorESM-side update to btran fix. Matvey notes this should be minimially impactful to offline runs.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): Greg investigating.  Suspect that this is just more cohorts getting general and that we need to increase the MEMLEAK tolerance for this test
-  - General consensus is that this is probably correct.
+- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): This is an issue with all `ERP` fates testmods using `nag`.  Low priority.
+- [Trendy26 bug in yr 1881 (harvest problem due to massive LU transitions) (NorESMHub/CTSM#251)](https://github.com/NorESMhub/CTSM/issues/251)
+
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
