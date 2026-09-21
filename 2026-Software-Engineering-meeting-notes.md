@@ -29,7 +29,7 @@
 - [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596): Simple restart fix.  Testing underway.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [FATES_SAI_USTORY_SZ incorrectly reports LAI #1613](https://github.com/NGEET/fates/issues/1613): straight forward fix
+- [FATES_SAI_USTORY_SZ incorrectly reports LAI #1613](https://github.com/NGEET/fates/issues/1613): Fixed by #1614
 - [NorESMhub/NorESM3_land_only_dev_simulations#108](https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108): "Orphaned" seed issue.  PR fix is in on NorESM fates side.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
