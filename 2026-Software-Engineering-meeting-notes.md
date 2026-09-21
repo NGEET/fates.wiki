@@ -30,6 +30,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [FATES_SAI_USTORY_SZ incorrectly reports LAI #1613](https://github.com/NGEET/fates/issues/1613): straight forward fix
+- [NorESMhub/NorESM3_land_only_dev_simulations#108](https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108): "Orphaned" seed issue.  PR fix is in on NorESM fates side.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
