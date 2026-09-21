@@ -1,12 +1,12 @@
 # September 21, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
 
@@ -18,6 +18,7 @@
 ### Upcoming meetings and events :spiral_calendar:
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 24 September
+  - Office hours?  Greg to coordinate with Ryan.
 - FATES Transatlantic meeting: October 6, 7AM PT / 4PM CEST 
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
@@ -35,9 +36,11 @@
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
-- No updates
+- Aligning NorESMhub/fates to NGEET/fates
+  - CTSM stuff won't be pulled in to ESCOMP (mostly compsets)
+  - NorESM team needs to discuss with with their SE team (i.e. Matvey, Marianna)
+  - Rosie: Post-development NorESM work will be done with NGEET/fates
 
-### Walk on Topics
 
 ***
 
