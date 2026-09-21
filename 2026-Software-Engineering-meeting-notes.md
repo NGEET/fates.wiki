@@ -1,3 +1,57 @@
+# September 21, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles)
+- [NERSC](https://www.nersc.gov/users/status)
+
+### Upcoming meetings and events :spiral_calendar:
+
+- FATES Transatlantic meeting: October 6, 7AM PT / 4PM CEST 
+  - Ryan to add TRENDY/landuse transition issues to agenda
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): September 10, TBD
+  - Rosie to reach out to Axel (South Korea) soon.
+  - Greg and Ryan to hold office hours.
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Jessie has question about missing `fates_init_seed` (RGK: Checked through and should be equivalent to fates_recruit_init_seed)
+- [fix weighting for btran and rootr (NorESMHub/fates#84)](https://github.com/NorESMhub/fates/pull/84): NorESM-side update to btran fix. Matvey notes this should be minimially impactful to offline runs.
+- [Incrementing root_fines_frag so not to lose exudation into labile pool (#1611)](https://github.com/NGEET/fates/pull/1611): PR to fix issue that Jing found with A2MC testing.
+  - Anthony and company are aware of this fix
+  - Related: Jing noted that ECA mode in ELM is pretty slow.
+- [Interstitial bareground (#1577)](https://github.com/NGEET/fates/pull/1577): Ported to E3SM to run baseline comparisons on perlmutter.  Ready for review.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Memory leak exposed by exponential carbon starvation mortality (#1609)](https://github.com/NGEET/fates/issues/1609): This is an issue with all `ERP` fates testmods using `nag`.  Low priority.
+- [Trendy26 bug in yr 1881 (harvest problem due to massive LU transitions) (NorESMHub/CTSM#251)](https://github.com/NorESMhub/CTSM/issues/251)
+  - Jessie: potential issue is the NorESM update to clear everything except shrubs and grasses on rangelands.
+  - Charlie doesn't think changing logging frequency as he did in his TRENDY scripts will address the issue.  
+- [Bug in parameter check for the Atkin respiration model (#1610)](https://github.com/NGEET/fates/issues/1610)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+- No updates
+
+### Walk on Topics
+- Adrianna: Light compensation point project discussion
+  - Rosie: Linking respiration cost and photosynthesis cost (in carbon only mode)?
+  - Adrianna: Reaching out to Anthony for real-world data for observation comparison
+
+***
+
 # August 31, 2026
   
 - [x] Wins (1 min)
