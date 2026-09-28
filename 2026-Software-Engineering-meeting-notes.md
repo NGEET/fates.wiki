@@ -43,6 +43,10 @@ Ryan: Multi-century global simulations with nutrient model (CN) look good.
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [#1615](https://github.com/NGEET/fates/issues/1615), fixed, needs PR
 - [#1616 (grass allometry)](https://github.com/NGEET/fates/issues/1616)
+  - Rosie: Clonal reproduction?  FATES used to have this for grass.
+    - Ryan: increase number density
+    - Rosie: Clonal reproduction parameter setting fraction of reproduction to seed or clone
+  - Sam R: Some grasses have deep tap roots.  Might want to consider adding this as a process.
 - [NorESMhub/NorESM3_land_only_dev_simulations#108](https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108): "Orphaned" seed issue.  PR fix is in on NorESM fates side.
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
