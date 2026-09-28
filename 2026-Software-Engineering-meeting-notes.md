@@ -1,3 +1,48 @@
+# September 28, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [ ] Calibration progress update
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none
+- [NERSC](https://www.nersc.gov/users/status): Wed October 21, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- FATES Transatlantic meeting: October 6, 7AM PT / 4PM CEST 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): 
+- [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): reviews requested
+- [Crown fire Scott & Reinhardt 2001 #1362](https://github.com/NGEET/fates/pull/1362): Updates coming in October.
+- [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596): Simple restart fix.  Testing underway.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [#1615](https://github.com/NGEET/fates/issues/1615), fixed, needs PR
+- [#1616 (grass allometry)](https://github.com/NGEET/fates/issues/1616)
+- [NorESMhub/NorESM3_land_only_dev_simulations#108](https://github.com/NorESMhub/NorESM3_land_only_dev_simulations/issues/108): "Orphaned" seed issue.  PR fix is in on NorESM fates side.
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+- Aligning NorESMhub/fates to NGEET/fates
+  - CTSM stuff won't be pulled in to ESCOMP (mostly compsets)
+  - NorESM team needs to discuss with with their SE team (i.e. Matvey, Marianna)
+  - Rosie: Post-development NorESM work will be done with NGEET/fates
+
+
+***
 # September 21, 2026
   
 - [x] Wins (1 min)
