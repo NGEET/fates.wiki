@@ -1,14 +1,16 @@
 # September 28, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-- [ ] Calibration progress update
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+- [x] Calibration progress update
 
 ### Wins :tada:
+
+Ryan: Multi-century global simulations with nutrient model (CN) look good. 
 
 ### Machine status and notices :desktop_computer:
 
@@ -17,8 +19,11 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- FATES Transatlantic meeting: October 6, 7AM PT / 4PM CEST 
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 08 October, TBD
+  - Adrianna can present on co-existence
+  - Will: WEIMIP results summary.  Rosie (and Jessie) present?
+- [FATES Transatlantic meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?usp=sharing): October 6, 7AM PT / 4PM CEST 
+  - Compsets, land use tool, PR to NGEET status
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -26,13 +31,13 @@
 - [tree-lai to tree-sai history fix](https://github.com/NGEET/fates/pull/1614)
 
 *Merged*
-- [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596): Simple restart fix.  Testing underway.
-
+- [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596)
 
 *Updates*
-- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): 
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issues.  Greg and Ryan worked up plan for fix.
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): reviews requested
 - [Crown fire Scott & Reinhardt 2001 #1362](https://github.com/NGEET/fates/pull/1362): Updates coming in October.
+- [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey to test on `derecho` with ctsm this week.
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [#1615](https://github.com/NGEET/fates/issues/1615), fixed, needs PR

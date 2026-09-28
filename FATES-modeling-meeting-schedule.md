@@ -16,10 +16,12 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Apr 09 | Zachary Robbins | CRAFT Emulator-Assisted Calibration Tool|
 | Apr 23 | *Canceled* | -- | 
 | May 7  | Junyan Ding | COMPASS FATES-hydro work |
-| May 21  | Maoya Bassiouni | Cohort specific BTRAN calculations |
-| Jun 4  | *Canceled* | -- |
-| Oct 8 | Adrianna Foster | Shade Tolerance and competition, something like that |
+| May 21 | Maoya Bassiouni | Cohort specific BTRAN calculations |
+| Jun 04 | *Canceled* | -- |
+| Sep 24 | Office Hours |   |
+| Oct 08 | Adrianna Foster | Shade Tolerance and competition, something like that |
 | Oct 22 | Rosie Fisher and Jessica Needham | Wiemip ? |
+| *TBD*  | TBD | WEIMIP summary results |
 | *TBD*  | Doaa Aboelyazeed | Differential modeling framework |
 | *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
 | *TBD*  | Marcos Longo | Phenology Updates and Improvements |
