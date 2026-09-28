@@ -22,6 +22,9 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*New*
+- [tree-lai to tree-sai history fix](https://github.com/NGEET/fates/pull/1614)
+
 *Merged*
 - [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596): Simple restart fix.  Testing underway.
 
