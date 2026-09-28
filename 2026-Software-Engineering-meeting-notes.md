@@ -36,6 +36,7 @@ Ryan: Multi-century global simulations with nutrient model (CN) look good.
 *Updates*
 - [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issues.  Greg and Ryan worked up plan for fix.
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): reviews requested
+  - Greg to find common time for a proper walkthrough for a walkthrough. 
 - [Crown fire Scott & Reinhardt 2001 #1362](https://github.com/NGEET/fates/pull/1362): Updates coming in October.
 - [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey to test on `derecho` with ctsm this week.
 
