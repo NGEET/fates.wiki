@@ -1,13 +1,11 @@
 # October 05, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
-
-### Wins :tada:
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -23,17 +21,23 @@
 
 *Updates*
 - [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issue addressed.  Testing underway.
-- [Fix bugs in the Tree Recruitment Scheme with seedling dynamics #1572](https://github.com/NGEET/fates/pull/1572): testing underway
+- [Fix bugs in the Tree Recruitment Scheme with seedling dynamics #1572](https://github.com/NGEET/fates/pull/1572): Testing complete.  B4B.  To be integrated soon.
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): walkthrough completed.  Greg addressing suggestions/requests.
 - [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey ran into issues; Greg to test
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [Surface Datasets and Differentiating "Bareground" and "Uninhabitable ground" #1619](https://github.com/NGEET/fates/issues/1619)
- 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+### Walk-on Topics
+- Ryan: Working with Housen on vertical optical depth retreival LDRD discussion
+- Jennifer: Root history output audit.  Can we add in Jessie's coarse root history variable soon?
+  - Greg: yes
+- Adrianna: Diameter increment growth of an individual discussion.
+- Rosie: Discuss WEIMIP simulations tomorrow
 
 ***
 # September 28, 2026
