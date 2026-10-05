@@ -78,7 +78,7 @@ Ryan: Multi-century global simulations with nutrient model (CN) look good.
 
 ### Upcoming meetings and events :spiral_calendar:
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 24 September
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 24 September, TBD
   - Office hours?  Greg to coordinate with Ryan.
 - FATES Transatlantic meeting: October 6, 7AM PT / 4PM CEST 
 
