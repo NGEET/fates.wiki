@@ -21,13 +21,14 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-*New*
-
 *Updates*
+- [Fix bugs in the Tree Recruitment Scheme with seedling dynamics #1572](https://github.com/NGEET/fates/pull/1572): testing underway
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): walkthrough completed.  Greg addressing suggestions/requests.
 - [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey ran into issues; Greg to test
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Surface Datasets and Differentiating "Bareground" and "Uninhabitable ground" #1619](https://github.com/NGEET/fates/issues/1619)
+ 
 
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
