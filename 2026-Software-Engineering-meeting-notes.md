@@ -22,6 +22,7 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issue addressed.  Testing underway.
 - [Fix bugs in the Tree Recruitment Scheme with seedling dynamics #1572](https://github.com/NGEET/fates/pull/1572): testing underway
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): walkthrough completed.  Greg addressing suggestions/requests.
 - [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey ran into issues; Greg to test
@@ -71,7 +72,7 @@ Ryan: Multi-century global simulations with nutrient model (CN) look good.
 - [fix(restart): read, write, and register fates_c13disc_acc in FatesRestartInterfaceMod #1596](https://github.com/NGEET/fates/pull/1596)
 
 *Updates*
-- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issues.  Greg and Ryan worked up plan for fix.
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issue addressed.  Testing underway.
 - [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): reviews requested
   - Greg to find common time for a proper walkthrough for a walkthrough. 
 - [Crown fire Scott & Reinhardt 2001 #1362](https://github.com/NGEET/fates/pull/1362): Updates coming in October.
