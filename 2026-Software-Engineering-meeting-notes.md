@@ -1,3 +1,42 @@
+# October 12, 2026
+  
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): none
+- [NERSC](https://www.nersc.gov/users/status): Wed October 21, perlmutter
+  - Disk has been degraded lately, affecting jobs
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 22 October?
+- [FATES Transatlantic meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?usp=sharing): October 6, 7AM PT / 4PM CEST 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Restart issue addressed.  FATES testing is B4B
+- [Fix bugs in the Tree Recruitment Scheme with seedling dynamics #1572](https://github.com/NGEET/fates/pull/1572): Testing complete.  B4B.  To be integrated soon.
+- [Interstitial bareground #1577](https://github.com/NGEET/fates/pull/1577) and [Add FATES interstitial bareground handling namelist option #4094](https://github.com/ESCOMP/CTSM/pull/4094): walkthrough completed.  Greg addressing suggestions/requests.
+- [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Matvey ran into issues; Greg to test
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [Surface Datasets and Differentiating "Bareground" and "Uninhabitable ground" #1619](https://github.com/NGEET/fates/issues/1619)
+- Discussions on [Grass Allometry, 1616](https://github.com/NGEET/fates/issues/1616)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+### Walk-on Topics
+
+***
+
 # October 05, 2026
   
 - [x] Wins (1 min)
