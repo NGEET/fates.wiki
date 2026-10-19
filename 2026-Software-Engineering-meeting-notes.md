@@ -1,10 +1,46 @@
-# October 12, 2026
+# October 19, 2026
   
+- [ ] Wins (1 min)
 - [ ] Machine status and meeting notices (5 min)
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
 - [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Wed October 21, perlmutter
+- [CISL](https://arc.ucar.edu/articles): Tuesday November 03, derecho
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 22 October, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Waiting on HLM side PR
+- [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Focused review discussion held at CTSM SE meeting last Thursday.  What to do about BTRAN.
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [TwoStreamMLPEMod crash in offline historic simulation with land use #1623](https://github.com/NGEET/fates/issues/1623)
+- [How to handle documentation of release version of FATES #1624](https://github.com/NGEET/fates/issues/1624)
+- [re-evaluate why fall-back promotion is necessary #1625](https://github.com/NGEET/fates/issues/1625)
+
+### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
+- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
+- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
+
+### Walk-on Topics
+
+***
+# October 12, 2026
+  
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -33,8 +69,6 @@
 ### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
 - Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
 - [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
-
-### Walk-on Topics
 
 ***
 
