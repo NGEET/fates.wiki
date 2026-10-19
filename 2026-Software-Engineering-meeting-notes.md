@@ -1,10 +1,14 @@
 # October 19, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [x] Wins (1 min)
+- [x] Machine status and meeting notices (5 min)
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+
+### Wins :tada:
+
+Rosie: NorESM CLM-FATES is running in production mode!
 
 ### Machine status and notices :desktop_computer:
 
@@ -13,7 +17,12 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 22 October, TBD
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 22 October, office hours
+  - Ryan: will reach out to Xiangtao Shu for ED2 updates
+  - Rosie: will do NorESM-FATES update sometime around Nov after results embarge lifted
+- CTSM 2026 tutorial: FATES land use presentation Wed Nov 18
+  - Ryan to respond to email from Danica.  Charlie to potentially handle.  Discuss off line.
+  - Goal: Here's how LU in FATES is distinct and why.  Half of 45 minute section.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
@@ -24,14 +33,15 @@
 - [set radiation upper boundary to normalized for diagnostics #1594](https://github.com/NGEET/fates/pull/1594): Greg to test.  Integrate for maintenance tag.
 - [Add coarse root history vars #1571](https://github.com/NGEET/fates/pull/1571): Greg to test.  Integrate for maintenance tag.
 
-
 *New*
 - [fix cap on small transitions #45](https://github.com/NGEET/tools-fates-landusedata/pull/45): minor update
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [TwoStreamMLPEMod crash in offline historic simulation with land use #1623](https://github.com/NGEET/fates/issues/1623)
-- [How to handle documentation of release version of FATES #1624](https://github.com/NGEET/fates/issues/1624)
-- [re-evaluate why fall-back promotion is necessary #1625](https://github.com/NGEET/fates/issues/1625)
+- [TwoStreamMLPEMod crash in offline historic simulation with land use #1623](https://github.com/NGEET/fates/issues/1623): This might be specific to Jessie's setup.  Rosie states that Jessie believes that reworking landuse files may fix this, but Marit is also looking at possible fixes to increase FATES robustness.
+- [re-evaluate why fall-back promotion is necessary #1625](https://github.com/NGEET/fates/issues/1625): Ryan investigating, but this shouldn't hold on maintenance branch creation.
+- [How to handle documentation of release version of FATES #1624](https://github.com/NGEET/fates/issues/1624): Greg to create project board and label for reviewers to create issues.
+  - Related: CLM documentation project board: https://github.com/orgs/ESCOMP/projects/54
+  - Will: CTSM tutorial will present a good opportunity to work on documentation 
 
 ### Walk-on Topics
 
