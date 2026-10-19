@@ -5,7 +5,6 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
-- [ ] [FATES-CTSM6 Code freeze status](https://github.com/ESCOMP/CTSM/milestone/46) (5 min)
 
 ### Machine status and notices :desktop_computer:
 
@@ -19,17 +18,20 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Waiting on HLM side PR
+- [Incrementing root_fines_frag so not to lose exudation into labile pool #1611](https://github.com/NGEET/fates/pull/1611): Waiting on [CTSM#4233](https://github.com/ESCOMP/CTSM/pull/4233) review.
 - [NorESM to NGEET #1583](https://github.com/NGEET/fates/pull/1583): Focused review discussion held at CTSM SE meeting last Thursday.  What to do about BTRAN.
+- [Add tool for generating steady-state land use for model initialization tools-fates-landusedata#37](https://github.com/NGEET/tools-fates-landusedata/pull/37): Testing found some minor issues.  Greg to push to PR.
+- [set radiation upper boundary to normalized for diagnostics #1594](https://github.com/NGEET/fates/pull/1594): Greg to test.  Integrate for maintenance tag.
+- [Add coarse root history vars #1571](https://github.com/NGEET/fates/pull/1571): Greg to test.  Integrate for maintenance tag.
+
+
+*New*
+- [fix cap on small transitions #45](https://github.com/NGEET/tools-fates-landusedata/pull/45): minor update
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [TwoStreamMLPEMod crash in offline historic simulation with land use #1623](https://github.com/NGEET/fates/issues/1623)
 - [How to handle documentation of release version of FATES #1624](https://github.com/NGEET/fates/issues/1624)
 - [re-evaluate why fall-back promotion is necessary #1625](https://github.com/NGEET/fates/issues/1625)
-
-### [FATES-CLM6 code freeze status](https://github.com/orgs/NGEET/projects/17)
-- Reference: [maintenance branch document](https://docs.google.com/document/d/1LOxCUZXWPjDGldrd2aJmsGjIVjKOS8-oBBvG5nk_ElU/edit?tab=t.0)
-- [Historical transient project board](https://github.com/orgs/NGEET/projects/20)
 
 ### Walk-on Topics
 
