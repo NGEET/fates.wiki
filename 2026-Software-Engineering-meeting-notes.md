@@ -1,3 +1,39 @@
+# October 26, 2026
+  
+- [ ] Wins (1 min)
+- [ ] Machine status and meeting notices (5 min)
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [CISL](https://arc.ucar.edu/articles): Tuesday November 03, derecho
+- [NERSC](https://www.nersc.gov/users/status): Wed November 11, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Thursday 05 November, TBD
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+
+*New*
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+
+### [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
+- Assign people to issues
+- Review assignment
+  - [Megan technote fates-docs#75](https://github.com/NGEET/fates-docs/pull/75)
+
+### Walk-on Topics
+
+***
 # October 19, 2026
   
 - [x] Wins (1 min)
