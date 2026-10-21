@@ -1,10 +1,10 @@
 # October 26, 2026
   
-- [ ] Wins (1 min)
-- [ ] Machine status and meeting notices (5 min)
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule) (5 min)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1) (10 min)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues) (5 min)
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
 - [ ] [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
 
 ### Wins :tada:
