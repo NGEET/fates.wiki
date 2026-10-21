@@ -26,7 +26,7 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
-### [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
+### [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1) :book:
 - Assign people to issues
 - Review assignment
   - [Megan technote fates-docs#75](https://github.com/NGEET/fates-docs/pull/75)
