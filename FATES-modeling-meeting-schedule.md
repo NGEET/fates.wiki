@@ -20,7 +20,9 @@ Please join the [FATES Google Group](https://groups.google.com/g/fates_model) to
 | Jun 04 | *Canceled* | -- |
 | Sep 24 | Office Hours |   |
 | Oct 08 | Adrianna Foster | Shade Tolerance and competition, something like that |
-| Oct 22 | Rosie Fisher and Jessica Needham | Wiemip ? |
+| Oct 22 | Office hours |  |
+| Nov 05 | Zachary Robbins | Lessons learned in large code base AI transcription |
+| *TBD* | Rosie Fisher and Jessica Needham | Wiemip ? |
 | *TBD*  | TBD | WEIMIP summary results |
 | *TBD*  | Doaa Aboelyazeed | Differential modeling framework |
 | *TBD*  | Ryan Knox  | Rubisco limitation in the tropics |
