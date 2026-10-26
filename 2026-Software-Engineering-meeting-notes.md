@@ -26,6 +26,7 @@
 *Updates*
 
 *New*
+ - https://github.com/NGEET/fates/pull/1632
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
