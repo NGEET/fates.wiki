@@ -20,6 +20,9 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*Merged*
+ - https://github.com/NGEET/fates/pull/1611
+
 *Updates*
 
 *New*
