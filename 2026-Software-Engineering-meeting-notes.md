@@ -24,8 +24,8 @@
  - https://github.com/NGEET/fates/pull/1611
  - https://github.com/NGEET/fates/pull/1631
 
-
 *Updates*
+ - https://github.com/NGEET/fates/pull/1621 (modifications are in, retested)
 
 *New*
  - https://github.com/NGEET/fates/pull/1630
