@@ -5,6 +5,7 @@
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [ ] [terminating patches](https://docs.google.com/presentation/d/1SdmdWf3nlkkaJVpCP1WQnZN7P3h9jkFwZAEc7L5ag8s/edit?usp=sharing)
 - [ ] [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
 
 ### Wins :tada:
