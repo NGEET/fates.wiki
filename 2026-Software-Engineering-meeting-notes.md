@@ -22,6 +22,8 @@
 
 *Merged*
  - https://github.com/NGEET/fates/pull/1611
+ - https://github.com/NGEET/fates/pull/1631
+
 
 *Updates*
 
