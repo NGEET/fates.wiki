@@ -16,6 +16,7 @@
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
 - [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm)
+- Crop Coalition!
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
