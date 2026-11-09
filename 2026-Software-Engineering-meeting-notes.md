@@ -1,12 +1,12 @@
 # November 09, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
-
-### Wins :tada:
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Land use data tool and e3sm workflow
+- [x] Crop coalition
 
 ### Machine status and notices :desktop_computer:
 
@@ -15,42 +15,48 @@
 ### Upcoming meetings and events :spiral_calendar:
 
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+  - Cancel next meeting due to CLM tutorial
 - [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm)
-- Crop Coalition!
+  - Jessie is presenting
+  - Greg and Ryan to meet to discuss land use presentation
+- Crop Coalition meeting TBD
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Integrated*
-- [NorESM to NGEET #1621](https://github.com/NGEET/fates/pull/1621)
-
-*Testing*
-- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Running final tests and generating baselines
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595)
 
 *Updates*
 - [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633)
+  - Greg: 50 year nocomp + fbg without land use and differences look modest.  He will post on github PR.
+    - Going to run 50 year LUH2 test as better apples-to-apples comparison to noresm.
+    - Rosie confirmed that 
+  - Will/Adrianna: differences ok between noresmhub/clm-fates and escomp/clm-fates for production runs
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [ERP_D_Ld90.f45_f45_mg37.I2000Clm60Fates.izumi_nag.clm-FatesColdCStarvationEx hits wall clock on izumi #4289](https://github.com/ESCOMP/CTSM/issues/4289)
-- [Question about litter reporting #1635](https://github.com/NGEET/fates/issues/1635)
 - [NorESM parameter file update results in Hydro test failure #1634](https://github.com/NGEET/fates/issues/1634)
  
-
-### [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1) :book:
-- Review assignment
-  - [Megan technote fates-docs#75](https://github.com/NGEET/fates-docs/pull/75)
-
+### Land use data tool and e3sm
+- Ryan working on bringing the data tool into e3sm data pipeline and reconcile differences in how gridding is handled between cesm/noresm and e3sm
+- Will: spectral grids would be nice, but not priority for production runs
+  
+### Crop coalition
+- Ryan to reach out to Beth and Eva to coordinate a meeting with rest of coalition.  Also Kirsten Paff.
+- Jennifer: need to coordinate on integrating with ELM crop improvements as well as GCAM
+  
 ### Walk-on Topics
 
 
 # November 02, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
-- [ ] [terminating patches](https://docs.google.com/presentation/d/1SdmdWf3nlkkaJVpCP1WQnZN7P3h9jkFwZAEc7L5ag8s/edit?usp=sharing)
-- [ ] [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] [terminating patches](https://docs.google.com/presentation/d/1SdmdWf3nlkkaJVpCP1WQnZN7P3h9jkFwZAEc7L5ag8s/edit?usp=sharing)
+- [x] [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1)
 
 ### Wins :tada:
 
