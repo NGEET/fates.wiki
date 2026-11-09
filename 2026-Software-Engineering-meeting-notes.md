@@ -1,3 +1,46 @@
+# November 09, 2026
+  
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)(https://docs.google.com/presentation/d/1SdmdWf3nlkkaJVpCP1WQnZN7P3h9jkFwZAEc7L5ag8s/edit?usp=sharing)
+
+### Wins :tada:
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Wed November 11, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [NorESM to NGEET #1621](https://github.com/NGEET/fates/pull/1621)
+
+*Testing*
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595): Running final tests and generating baselines
+
+*Updates*
+- [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [ERP_D_Ld90.f45_f45_mg37.I2000Clm60Fates.izumi_nag.clm-FatesColdCStarvationEx hits wall clock on izumi #4289](https://github.com/ESCOMP/CTSM/issues/4289)
+- [Question about litter reporting #1635](https://github.com/NGEET/fates/issues/1635)
+- [NorESM parameter file update results in Hydro test failure #1634](https://github.com/NGEET/fates/issues/1634)
+ 
+
+### [FATES release documentation](https://github.com/orgs/NGEET/projects/21/views/1) :book:
+- Review assignment
+  - [Megan technote fates-docs#75](https://github.com/NGEET/fates-docs/pull/75)
+
+### Walk-on Topics
+
+
 # November 02, 2026
   
 - [ ] Wins
