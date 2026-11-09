@@ -4,7 +4,7 @@
 - [ ] Machine status and meeting notices
 - [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)(https://docs.google.com/presentation/d/1SdmdWf3nlkkaJVpCP1WQnZN7P3h9jkFwZAEc7L5ag8s/edit?usp=sharing)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
 
 ### Wins :tada:
 
