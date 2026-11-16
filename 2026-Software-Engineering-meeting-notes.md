@@ -13,21 +13,17 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
+- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm): this week
+  - Greg and Ryan presenting FATES land use on Thursday
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
   - Cancel next meeting due to CLM tutorial
-- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm)
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
-*Integrated*
-- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595)
-
 *Updates*
-- [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633)
-  - Greg: 50 year nocomp + fbg without land use and differences look modest.  He will post on github PR.
-    - Going to run 50 year LUH2 test as better apples-to-apples comparison to noresm.
-    - Rosie confirmed that 
-  - Will/Adrianna: differences ok between noresmhub/clm-fates and escomp/clm-fates for production runs
+- [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633): final regression testing
+  - `sci.1.94.0_api.47.0.0` baseline failing at year 2009, posted DIFFs
+  - Running `sci.1.95.0_api.47.0.0` (with NorESM param file) and `sci.1.93.5_api.47.0.0` (pre NorESM update) long term baselines as well
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - [ERP_D_Ld90.f45_f45_mg37.I2000Clm60Fates.izumi_nag.clm-FatesColdCStarvationEx hits wall clock on izumi #4289](https://github.com/ESCOMP/CTSM/issues/4289)
@@ -39,7 +35,6 @@
   
   
 ### Walk-on Topics
-
 
 
 # November 09, 2026
