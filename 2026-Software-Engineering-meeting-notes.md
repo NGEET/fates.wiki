@@ -1,3 +1,47 @@
+# November 16, 2026
+  
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [ ] Land use data tool and e3sm workflow
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Dec 16-17, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+  - Cancel next meeting due to CLM tutorial
+- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm)
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Integrated*
+- [noesm parameter file (#1595)](https://github.com/NGEET/fates/pull/1595)
+
+*Updates*
+- [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633)
+  - Greg: 50 year nocomp + fbg without land use and differences look modest.  He will post on github PR.
+    - Going to run 50 year LUH2 test as better apples-to-apples comparison to noresm.
+    - Rosie confirmed that 
+  - Will/Adrianna: differences ok between noresmhub/clm-fates and escomp/clm-fates for production runs
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [ERP_D_Ld90.f45_f45_mg37.I2000Clm60Fates.izumi_nag.clm-FatesColdCStarvationEx hits wall clock on izumi #4289](https://github.com/ESCOMP/CTSM/issues/4289)
+- [NorESM parameter file update results in Hydro test failure #1634](https://github.com/NGEET/fates/issues/1634)
+ 
+### Land use data tool and e3sm
+- Ryan working on bringing the data tool into e3sm data pipeline and reconcile differences in how gridding is handled between cesm/noresm and e3sm
+- Will: spectral grids would be nice, but not priority for production runs
+  
+  
+### Walk-on Topics
+
+
+
 # November 09, 2026
   
 - [x] Wins
