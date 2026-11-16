@@ -1,11 +1,11 @@
 # November 16, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
-- [ ] Land use data tool and e3sm workflow
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Land use data tool and e3sm workflow
 
 ### Machine status and notices :desktop_computer:
 
@@ -13,7 +13,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
-- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm): this week
+- [CLM Tutorial](https://www.cesm.ucar.edu/events/tutorials/clm): this week!
   - Greg and Ryan presenting FATES land use on Thursday
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
   - Cancel next meeting due to CLM tutorial
@@ -24,19 +24,15 @@
 - [Refactor terminate_patches #1633](https://github.com/NGEET/fates/pull/1633): final regression testing
   - `sci.1.94.0_api.47.0.0` baseline failing at year 2009, posted DIFFs
   - Running `sci.1.95.0_api.47.0.0` (with NorESM param file) and `sci.1.93.5_api.47.0.0` (pre NorESM update) long term baselines as well
+  - [Cherry picked fix for small patches (#91)](https://github.com/NorESMhub/fates/pull/91): NorESM version of fix
+
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [ERP_D_Ld90.f45_f45_mg37.I2000Clm60Fates.izumi_nag.clm-FatesColdCStarvationEx hits wall clock on izumi #4289](https://github.com/ESCOMP/CTSM/issues/4289)
-- [NorESM parameter file update results in Hydro test failure #1634](https://github.com/NGEET/fates/issues/1634)
+- No new issues of note
  
 ### Land use data tool and e3sm
 - Ryan working on bringing the data tool into e3sm data pipeline and reconcile differences in how gridding is handled between cesm/noresm and e3sm
-- Will: spectral grids would be nice, but not priority for production runs
   
-  
-### Walk-on Topics
-
-
 # November 09, 2026
   
 - [x] Wins
