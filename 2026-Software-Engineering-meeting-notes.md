@@ -6,9 +6,10 @@
 - [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
 - [ ] [Latest issues](https://github.com/NGEET/fates/issues)
 
-### Wins 
+### Wins :tada:
 
 - [CTSM updated](https://github.com/ESCOMP/CTSM/pull/4274) with [FATES maintenance tag](https://github.com/NGEET/fates/releases/tag/sci.1.95.1_api.47.0.0-maint-ctsm6.0-r01)
+- Ryan: Ran hydro + nutrients global simulation and ran for over 500 years (multiple pfts)
 
 ### Machine status and notices :desktop_computer:
 
@@ -17,7 +18,8 @@
 ### Upcoming meetings and events :spiral_calendar:
 
 - [FATES Transatlantic meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?usp=sharing): Dec 1 7:30 PT
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): AGU talk previews?
+  - Worked up agenda for tomorrow.
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): Cancel
 - NGEET Annual meeting: Sat Dec 5 - Sun Dec 6
 - AGU: Dec 7-11
 
@@ -36,6 +38,16 @@
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 - A number new issues
+  - Will: ICE model has been having a lot of struggles.  Brian had success using AI to discover issues and conducted similar for land.
+    - Example: https://github.com/ESCOMP/CTSM/issues/4336
+        - [Github markdown callouts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts)
+  - Greg: Is there anything that we need to prioritize for fates maintenance branch?
+    - NorESM/fates PRs: check in with Rosie once these have been tested?
+    - See "high priority" tag for issues on fates issue list
+
+### Walk-on topics
+- Rosie: [CLM-JAX preprint](https://arxiv.org/abs/2611.34574)
+  - Extenstential issue: how do we interact as a community when LLMs allow for much more rapidly develop alternate or forked versions?
  
 # November 16, 2026
   
