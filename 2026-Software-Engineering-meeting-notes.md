@@ -1,3 +1,38 @@
+# November 30, 2026
+  
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+
+### Wins 
+
+- [CTSM updated](https://github.com/ESCOMP/CTSM/pull/4274) with [FATES maintenance tag](https://github.com/NGEET/fates/releases/tag/sci.1.95.1_api.47.0.0-maint-ctsm6.0-r01)
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Dec 16-17, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): AGU talk previews?
+- NGEET Annual meeting: Sat Dec 5 - Sun Dec 6
+- AGU: Dec 7-11
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Updates*
+- [remove unused clm_time_manager reference #1638](https://github.com/NGEET/fates/pull/1638)
+
+*New*
+- [Fix swapped drought leaf-off/leaf-on day counters in history output #1648](https://github.com/NGEET/fates/pull/1648)
+
+*Draft*
+- [Exempt non-woody canopy plants from the treefall kill #1649](https://github.com/NGEET/fates/pull/1649)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+  
 # November 16, 2026
   
 - [x] Wins
