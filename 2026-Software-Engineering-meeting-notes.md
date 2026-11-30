@@ -16,6 +16,7 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
+- [FATES Transatlantic meeting](https://docs.google.com/document/d/1Agc1rYqpnT7mkv0kn3Odm_DCjY4IkRbT6imTZBjL1lA/edit?usp=sharing): Dec 1 7:30 PT
 - [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): AGU talk previews?
 - NGEET Annual meeting: Sat Dec 5 - Sun Dec 6
 - AGU: Dec 7-11
@@ -24,20 +25,17 @@
 
 *Updates*
 - [remove unused clm_time_manager reference - #1638](https://github.com/NGEET/fates/pull/1638): Simple clean up.  Approved. To be tested.  B4B.
-- [Performance Optimizations - #1540](https://github.com/NGEET/fates/pull/1540)
+- [Performance Optimizations - #1540](https://github.com/NGEET/fates/pull/1540): Brought up to date.  Ready for review.  Greg to review.
 
 *New*
 - [Use function to remove files from unit test build and remove more files - #1637](https://github.com/NGEET/fates/pull/1637)
 - [hydro: refactors and preventing zero compartment sizes & lengths - #1639](https://github.com/NGEET/fates/pull/1639)
-- [Fix swapped drought leaf-off/leaf-on day counters in history output - #1648](https://github.com/NGEET/fates/pull/1648)
 
 *Draft*
 - [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-- [Logging mortality units error (diagnostic, Claude generated issue) - #1651](https://github.com/NGEET/fates/issues/1651)
-- [Impact mortality carbon flux is 1000× too large in history output - #1650](https://github.com/NGEET/fates/issues/1650)
-- [Norman radiation: f_sun evaluated at wrong cumulative VAI for bins below the top - #1647](https://github.com/NGEET/fates/issues/1647)
+- A number new issues
  
 # November 16, 2026
   
