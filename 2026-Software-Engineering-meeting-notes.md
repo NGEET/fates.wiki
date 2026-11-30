@@ -23,16 +23,22 @@
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *Updates*
-- [remove unused clm_time_manager reference #1638](https://github.com/NGEET/fates/pull/1638)
+- [remove unused clm_time_manager reference - #1638](https://github.com/NGEET/fates/pull/1638): Simple clean up.  Approved. To be tested.  B4B.
+- [Performance Optimizations - #1540](https://github.com/NGEET/fates/pull/1540)
 
 *New*
-- [Fix swapped drought leaf-off/leaf-on day counters in history output #1648](https://github.com/NGEET/fates/pull/1648)
+- [Use function to remove files from unit test build and remove more files - #1637](https://github.com/NGEET/fates/pull/1637)
+- [hydro: refactors and preventing zero compartment sizes & lengths - #1639](https://github.com/NGEET/fates/pull/1639)
+- [Fix swapped drought leaf-off/leaf-on day counters in history output - #1648](https://github.com/NGEET/fates/pull/1648)
 
 *Draft*
-- [Exempt non-woody canopy plants from the treefall kill #1649](https://github.com/NGEET/fates/pull/1649)
+- [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
-  
+- [Logging mortality units error (diagnostic, Claude generated issue) - #1651](https://github.com/NGEET/fates/issues/1651)
+- [Impact mortality carbon flux is 1000× too large in history output - #1650](https://github.com/NGEET/fates/issues/1650)
+- [Norman radiation: f_sun evaluated at wrong cumulative VAI for bins below the top - #1647](https://github.com/NGEET/fates/issues/1647)
+ 
 # November 16, 2026
   
 - [x] Wins
