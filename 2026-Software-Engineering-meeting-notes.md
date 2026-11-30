@@ -1,10 +1,10 @@
 # November 30, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
 
 ### Wins :tada:
 
