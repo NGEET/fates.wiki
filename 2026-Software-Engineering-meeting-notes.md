@@ -24,6 +24,13 @@
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
+*[NorESM](https://github.com/NorESMhub/fates/pulls)*
+- [Impact mortality history units bug - #93](https://github.com/NorESMhub/fates/pull/93)
+- [logging mortality history units bug - #94](https://github.com/NorESMhub/fates/pull/94)
+
+*[Prioritization](https://github.com/orgs/NGEET/projects/13/views/9)*
+- [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
+
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### Walk-on topics
