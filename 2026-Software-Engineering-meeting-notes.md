@@ -1,13 +1,17 @@
 # December 07, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] NGEET pantropical model experiments freeze
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] NGEET pantropical model experiments freeze
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
 
 ### Wins :tada:
+
+- Rosie: NorESM WEIMIP is done!
+- Will: Matvey helped Sam L get fates-sp run going
+- Microrhizea model in MIMICS paper submited
 
 ### Machine status and notices :desktop_computer:
 
@@ -20,20 +24,29 @@
 ### NGEE-Tropics pantropical model experiments freeze
 - Project board: https://github.com/orgs/NGEET/projects/22
 - [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
-- Dedicated branch
+- Dedicated branch spun out of Ryan's nutrient-hydro branch
+- model configruations questions
+  - how confident can we be about fire results - is edge effects a missing piece?
+    - fire adapted reparameterization (Jackie's work) (savannah rainforest biome transitions)
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 
 *[NorESM](https://github.com/NorESMhub/fates/pulls)*
 - [Impact mortality history units bug - #93](https://github.com/NorESMhub/fates/pull/93)
 - [logging mortality history units bug - #94](https://github.com/NorESMhub/fates/pull/94)
+- [Fix to add termination mortality cflux into history terms - #96](https://github.com/NorESMhub/fates/pull/96)
+- Greg to take action port to fates
 
 *[Prioritization](https://github.com/orgs/NGEET/projects/13/views/9)*
 - [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
+  - Charlie to weigh in on this one
 
 ### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
 
 ### Walk-on topics
+- Rosie: spun up acceleration (AA - Anderson?)
+  - Analog to AD for growth?
+  - Size structure allometric equations? Similar to SASU?
 
 ---
  
