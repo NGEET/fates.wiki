@@ -1,15 +1,16 @@
 # December 14, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [NGEET pantropical model experiments freeze]()
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [NGEET pantropical model experiments freeze]()
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
 
 ### Wins :tada:
 
 - Greg: Rosie's [FATES visualization script](https://github.com/rosiealice/FATES_structure_visualization/)
+- Adrianna: seeing promising initial results in ctsm-fates runs
 
 ### Machine status and notices :desktop_computer:
 
@@ -23,6 +24,7 @@
 ### NGEE-Tropics pantropical model experiments freeze
 - Project board: https://github.com/orgs/NGEET/projects/22
 - [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
+  - Charlie: This milestone is good for now.
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 *Testing*
