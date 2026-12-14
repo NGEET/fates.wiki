@@ -24,13 +24,13 @@
 - [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+[Prioritization view](https://github.com/orgs/NGEET/projects/13/views/9)
 
 *Testing*
 [NorESM diagnostic fixes and updates to main-ctsm6.0 - #1660⁠](https://github.com/NGEET/fates/pull/1660/)
 
-*[Prioritization](https://github.com/orgs/NGEET/projects/13/views/9)*
+*Review*
 - [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
-  - Charlie to weigh in on this one
   
 *Updates*
 [spectral element regridding](https://github.com/NGEET/tools-fates-landusedata/pull/48): Draft, PR making progress
