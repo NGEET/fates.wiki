@@ -1,3 +1,53 @@
+# December 14, 2026
+  
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [NGEET pantropical model experiments freeze]()
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+
+### Wins :tada:
+
+- Greg: Rosie's [FATES visualization script](https://github.com/rosiealice/FATES_structure_visualization/)
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Dec 16, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 17 December: TBD
+
+### NGEE-Tropics pantropical model experiments freeze
+- Project board: https://github.com/orgs/NGEET/projects/22
+- [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+
+*Testing*
+[NorESM diagnostic fixes and updates to main-ctsm6.0 - #1660⁠](https://github.com/NGEET/fates/pull/1660/)
+
+*[Prioritization](https://github.com/orgs/NGEET/projects/13/views/9)*
+- [Exempt non-woody canopy plants from the treefall kill - #1649](https://github.com/NGEET/fates/pull/1649)
+  - Charlie to weigh in on this one
+  
+*Updates*
+[spectral element regridding](https://github.com/NGEET/tools-fates-landusedata/pull/48): Draft, PR making progress
+  
+*New*
+[Update land use data tool tag to capture latest improvements - #1662](https://github.com/NGEET/fates/pull/1662)
+[Add landuse x sizeclass history dimension - noresmhub/fates#98](https://github.com/NorESMhub/fates/pull/98)
+[Add AI design skills and documentation templates for future development - tools-fates-landusedata#50](https://github.com/NGEET/tools-fates-landusedata/pull/50)
+[Add codeowners file](https://github.com/NGEET/fates/pull/1661)
+
+### Latest [issues](https://github.com/NGEET/fates/issues) and [discussions](https://github.com/NGEET/fates/discussions) of note
+- [audit: ai assisted label](https://github.com/NGEET/fates/issues?q=is%3Aissue+state%3Aopen+label%3A%22audit%3A+AI+assisted%22)
+
+### Walk-on topics
+
+---
+ 
 # December 07, 2026
   
 - [x] Wins
@@ -11,7 +61,7 @@
 
 - Rosie: NorESM WEIMIP is done!
 - Will: Matvey helped Sam L get fates-sp run going
-- Microrhizea model in MIMICS paper submited
+- [ ] Microrhizea model in MIMICS paper submited
 
 ### Machine status and notices :desktop_computer:
 
