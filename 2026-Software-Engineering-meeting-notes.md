@@ -1,3 +1,35 @@
+# December 21, 2026
+  
+- [ ] Wins
+- [ ] Machine status and meeting notices
+- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [ ] [NGEET pantropical model experiments freeze]()
+- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+
+### Wins :tada:
+
+- Solstice!
+
+### Machine status and notices :desktop_computer:
+
+- [NERSC](https://www.nersc.gov/users/status): Dec 16, perlmutter
+
+### Upcoming meetings and events :spiral_calendar:
+
+- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 17 December: TBD
+  - Charlie to delete.  TSS folks will be out.
+
+### NGEE-Tropics pantropical model experiments freeze
+- Project board: https://github.com/orgs/NGEET/projects/22
+- [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
+ 
+
+### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
+- [spectral LU regridding](https://github.com/NGEET/tools-fates-landusedata/pull/48)
+
+---------------
+
 # December 14, 2026
   
 - [x] Wins
