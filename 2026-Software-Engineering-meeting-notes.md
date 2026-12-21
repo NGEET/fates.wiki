@@ -45,7 +45,7 @@
   - Fungal Respiration held up [1543](https://github.com/NGEET/fates/pull/1543)
   
 ### Walk on topics
-- Greg/Jennifer: Discussion of ELM Kokkos presentation next week
+- Greg/Jennifer: Discussion of ELM Kokkos presentation
   - Preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7814900
 - Greg: Addressing communication and coordination concerns of increased pace of development with agentic tools 
 
