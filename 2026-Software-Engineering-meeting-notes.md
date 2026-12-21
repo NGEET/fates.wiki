@@ -1,11 +1,11 @@
 # December 21, 2026
   
-- [ ] Wins
-- [ ] Machine status and meeting notices
-- [ ] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
-- [ ] [NGEET pantropical model experiments freeze]()
-- [ ] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
-- [ ] [Latest issues](https://github.com/NGEET/fates/issues)
+- [x] Wins
+- [x] Machine status and meeting notices
+- [x] [Upcoming Meetings](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule)
+- [x] [NGEET pantropical model experiments freeze]()
+- [x] [PR board status](https://github.com/orgs/NGEET/projects/13/views/1)
+- [x] [Latest issues](https://github.com/NGEET/fates/issues)
 
 ### Wins :tada:
 
@@ -13,20 +13,28 @@
 
 ### Machine status and notices :desktop_computer:
 
-- [NERSC](https://www.nersc.gov/users/status): Dec 16, perlmutter
+- [CISL](https://arc.ucar.edu/articles): Tuesday Jan 05, derecho
+- [NERSC](https://www.nersc.gov/users/status): Jan 11-15, perlmutter
 
 ### Upcoming meetings and events :spiral_calendar:
 
 - Not much, mostly holiday break
 
-### NGEE-Tropics pantropical model experiments freeze
+### [NGEE-Tropics pantropical model experiments freeze](https://github.com/orgs/NGEET/projects/22)
   - How to preserve the NCAR/CICERO calibration results until an updated calibration emerges?
   - Issue: if NGEET/fates main introduces non-b4b changes, the calibration becomes invalid:
     - Proposal: For changes that are greater than roundoff - add a model switch
     - Calibration switch: this checks to see if module switches match the NCAR/CICERO calibration and fails if not?
-  - Project board: https://github.com/orgs/NGEET/projects/22
-  - [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
- 
+    - Adrianna/Jennifer: Tagging on maintenance branch prefered.
+    - Jennifer: how tough to do a "light" recalibration?
+      - Adrianna: Tough for FATES right now; CLM can do this.
+      - Consensus: This is something we can/should work towards.  Will likely take substantial resources.
+      - Marcos: Scheduled recalibrations (e.g. every quarter) instead of with every commit
+        - Adrianna: Even just running through ILAMB to assess drift. 
+      - Ryan/Adrianna: Using [Meristem](https://github.com/adrifoster/meristem) for ensemble setup
+        - Adrianna: Would be great to get this tested on another machine.  Gives parameter files and csv key for each ensemble member run.  Could be used to input for other tools (e.g. CRAFT per Ryan)
+      - Ryan: ELM preference for specific calibration toolsets?
+        - Jennifer: OLMT but other work
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 - [spectral LU regridding](https://github.com/NGEET/tools-fates-landusedata/pull/48)
@@ -35,6 +43,11 @@
   - CTSM changes are not (no PR AFAIK)
   - E3SM changes are not 
   - Fungal Respiration held up [1543](https://github.com/NGEET/fates/pull/1543)
+  
+### Walk on topics
+- Greg/Jennifer: Discussion of ELM Kokkos presentation next week
+  - Preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7814900
+- Greg: Addressing communication and coordination concerns of increased pace of development with agentic tools 
 
 ---------------
 
