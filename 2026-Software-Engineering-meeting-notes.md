@@ -17,16 +17,24 @@
 
 ### Upcoming meetings and events :spiral_calendar:
 
-- [FATES modeling meeting](https://github.com/NGEET/fates/wiki/FATES-modeling-meeting-schedule): 17 December: TBD
-  - Charlie to delete.  TSS folks will be out.
+- Not much, mostly holiday break
 
 ### NGEE-Tropics pantropical model experiments freeze
-- Project board: https://github.com/orgs/NGEET/projects/22
-- [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
+  - How to preserve the NCAR/CICERO calibration results until an updated calibration emerges?
+  - Issue: if NGEET/fates main introduces non-b4b changes, the calibration becomes invalid:
+    - Proposal: For changes that are greater than roundoff - add a model switch
+    - Calibration switch: this checks to see if module switches match the NCAR/CICERO calibration and fails if not?
+  - Project board: https://github.com/orgs/NGEET/projects/22
+  - [Milestone](https://github.com/NGEET/fates/milestone/8): February 5, 2026
  
 
 ### [PR board status update](https://github.com/orgs/NGEET/projects/13/views/1)
 - [spectral LU regridding](https://github.com/NGEET/tools-fates-landusedata/pull/48)
+- [NBP Tracking](https://github.com/NGEET/fates/pull/1382)
+  - NorESM changes exist, [here](https://github.com/NorESMhub/CTSM/blob/noresm/src/utils/clmfates_interfaceMod.F90#L2993-L3042)
+  - CTSM changes are not (no PR AFAIK)
+  - E3SM changes are not 
+  - Fungal Respiration held up [1543](https://github.com/NGEET/fates/pull/1543)
 
 ---------------
 
